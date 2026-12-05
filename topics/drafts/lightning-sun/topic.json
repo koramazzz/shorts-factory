@@ -1,0 +1,252 @@
+{
+  "id": "lightning-sun",
+  "format": "footage",
+  "title": "Lightning Is Hotter Than the Sun's Surface",
+  "description": "A lightning bolt heats the air around it to about 28,000 degrees Celsius, five times the surface of the Sun. What that heat does, and how often it happens.",
+  "hashtags": [
+    "#shorts",
+    "#lightning",
+    "#weather",
+    "#sun",
+    "#science"
+  ],
+  "tags": [
+    "lightning",
+    "how hot is lightning",
+    "thunder",
+    "sun surface temperature",
+    "storm",
+    "science facts",
+    "shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You have seen this flash before, but never knew it is 5 times hotter than the surface of the Sun. How?",
+      "highlight": [
+        "5",
+        "hotter",
+        "how?"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lightning"
+          }
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Sun SDO"
+          },
+          "word": "5 times hotter"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "thunderstorm"
+          },
+          "word": "How?"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "temp",
+      "text": "For a split second, lightning heats the air around it to about 28,000 degrees Celsius.",
+      "highlight": [
+        "28,000"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lightning"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 28000,
+              "suffix": " °C",
+              "label": "air around the bolt",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "sun",
+      "text": "The surface of the Sun is about 5,500.",
+      "highlight": [
+        "5,500."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Sun photosphere"
+          },
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.2,
+              "highlight": 1,
+              "items": [
+                {
+                  "label": "Sun's surface",
+                  "value": 5500,
+                  "text": "5,500 °C"
+                },
+                {
+                  "label": "Lightning",
+                  "value": 28000,
+                  "text": "28,000 °C"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "thunder",
+      "text": "Air that hot expands so fast it explodes outward. That blast is the thunder you hear.",
+      "highlight": [
+        "explodes",
+        "thunder"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lightning strike"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "storm clouds"
+          },
+          "word": "That blast"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "count",
+      "text": "And somewhere on Earth, it happens about 40 times every second.",
+      "highlight": [
+        "40"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "lightning from space station"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 40,
+              "suffix": "",
+              "label": "flashes every second, worldwide",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So the next flash outside your window is hotter than the face of the Sun.",
+      "highlight": [
+        "hotter",
+        "sun."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lightning"
+          }
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Sun SDO"
+          },
+          "word": "the face of the Sun."
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "DSCOVR EPIC Earth",
+            "id": "GSFC_20171208_Archive_e000265"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Air around a lightning channel heated to as much as 50,000 F (~28,000 C), five times the surface of the Sun",
+      "source": "National Weather Service, What is Lightning?",
+      "url": "https://www.weather.gov/mlb/what_is_lightning"
+    },
+    {
+      "claim": "Sun's photosphere about 5,500 C",
+      "source": "NASA, Sun lithograph",
+      "url": "https://www.nasa.gov/wp-content/uploads/2009/12/sun_lithograph.pdf"
+    },
+    {
+      "claim": "Heated air explodes outward, causing thunder",
+      "source": "NOAA NSSL, Severe Weather 101: Lightning",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
+    },
+    {
+      "claim": "About 40 lightning flashes a second worldwide (NASA satellite research)",
+      "source": "National Weather Service Albuquerque, Lightning",
+      "url": "https://www.weather.gov/abq/northamericanmonsoon-lightning"
+    }
+  ]
+}
