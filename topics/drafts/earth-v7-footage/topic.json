@@ -34,14 +34,6 @@
             "query": "airglow",
             "id": "iss073e0982823"
           }
-        },
-        {
-          "word": "tissue.",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "napkin"
-          }
         }
       ],
       "fx": []
@@ -302,14 +294,6 @@
             "kind": "image",
             "query": "Earth limb",
             "id": "ast-27-2339"
-          }
-        },
-        {
-          "word": "tissue.",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "tissues"
           }
         }
       ],
