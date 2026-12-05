@@ -35,14 +35,17 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sunrise"
+            "query": "sunrise",
+            "id": "1844",
+            "start": 12
           }
         },
         {
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "orbital sunrise space station"
+            "query": "orbital sunrise space station",
+            "id": "iss072e487315"
           },
           "word": "Some people see 16,"
         },
@@ -50,7 +53,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "sunrise from the International Space Station"
+            "query": "sunrise from the International Space Station",
+            "id": "iss071e439624"
           },
           "word": "and never"
         }
@@ -69,7 +73,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "International Space Station over Earth"
+            "query": "International Space Station over Earth",
+            "id": "iss040e007413"
           },
           "graphics": [
             {
@@ -93,7 +98,9 @@
           "broll": {
             "provider": "nasa",
             "kind": "video",
-            "query": "Earth Views from the International Space Station"
+            "query": "Earth Views from the International Space Station",
+            "id": "NHQ_2019_0626_Earth Views from the ISS",
+            "start": 396
           },
           "graphics": [
             {
@@ -122,7 +129,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Earth at night from space station"
+            "query": "Earth at night from space station",
+            "id": "iss070e062746"
           },
           "graphics": [
             {
@@ -140,7 +148,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "orbital sunrise"
+            "query": "orbital sunrise",
+            "id": "iss071e001425"
           },
           "word": "Then the Sun"
         }
@@ -159,7 +168,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Moon from the space station"
+            "query": "Moon from the space station",
+            "id": "iss074e0431864"
           },
           "graphics": [
             {
@@ -183,7 +193,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "sunrise limb atmosphere layers"
+            "query": "sunrise limb atmosphere layers",
+            "id": "STS052-23-022"
           }
         }
       ],
@@ -201,7 +212,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sunrise"
+            "query": "sunrise",
+            "id": "201308",
+            "start": 8
           },
           "graphics": [
             {
@@ -220,7 +233,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "sunrise over Earth from orbit"
+            "query": "sunrise over Earth from orbit",
+            "id": "iss028e007274"
           },
           "word": "they will get 16.",
           "graphics": [
