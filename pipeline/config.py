@@ -1,0 +1,23 @@
+"""Loads the channel configuration and resolves its paths against the repository root."""
+import json
+from dataclasses import dataclass
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_CONFIG = ROOT / "config" / "channel.json"
+
+
+@dataclass(frozen=True)
+class Config:
+    data: dict
+    root: Path
+
+    def __getitem__(self, key):
+        return self.data[key]
+
+    def path(self, name: str) -> Path:
+        return self.root / self.data["paths"][name]
+
+
+def load_config(path: Path = DEFAULT_CONFIG, root: Path = ROOT) -> Config:
+    return Config(json.loads(Path(path).read_text()), root)
