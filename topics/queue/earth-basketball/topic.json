@@ -1,0 +1,80 @@
+{
+  "id": "earth-basketball",
+  "title": "Earth as a Basketball: The Air Is Thinner Than Paper",
+  "description": "Shrink Earth to the size of a basketball and everything above the ground fits in a couple of millimetres. Every number here is scaled from real measurements.",
+  "hashtags": ["#shorts", "#space", "#earth", "#science", "#scale"],
+  "tags": ["earth scale", "atmosphere", "basketball", "mount everest", "karman line", "international space station", "science facts"],
+  "overlay": "earth-basketball",
+  "textures": ["earth"],
+  "data": {
+    "earthKm": 12742,
+    "ballMm": 240,
+    "everestKm": 8.849,
+    "halfAirKm": 5.6,
+    "karmanKm": 100,
+    "issKm": 400,
+    "paperMm": 0.1
+  },
+  "sources": [
+    {"claim": "Earth's mean diameter 12,742 km (mean radius 6,371 km)", "source": "NASA Earth Fact Sheet", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"},
+    {"claim": "Size 7 basketball diameter about 24 cm", "source": "Dimensions.com, Basketball", "url": "https://www.dimensions.com/element/basketball"},
+    {"claim": "Mount Everest 8,848.86 m", "source": "Britannica, The height of Everest", "url": "https://www.britannica.com/place/Mount-Everest/The-height-of-Everest"},
+    {"claim": "Air pressure (so the air above you) halves about every 5.6 km", "source": "Earth's atmosphere (encyclopedia)", "url": "https://www.chemeurope.com/en/encyclopedia/Earth%27s_atmosphere.html"},
+    {"claim": "Kármán line at 100 km", "source": "Earth's atmosphere (encyclopedia)", "url": "https://www.chemeurope.com/en/encyclopedia/Earth%27s_atmosphere.html"},
+    {"claim": "ISS average altitude about 250 miles (400 km)", "source": "NASA, What Is the International Space Station?", "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station/"},
+    {"claim": "Standard 80 gsm office paper is about 0.1 mm thick", "source": "BachelorPrint, Paper thickness", "url": "https://www.bachelorprint.com/printing-guide/printer-paper/paper-weight/paper-thickness"}
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Half of all the air on Earth sits in a layer thinner than a sheet of paper.",
+      "highlight": ["half", "air", "paper."],
+      "broll": {"provider": "nasa", "kind": "image", "query": "Earth limb atmosphere", "window": [0, null]}
+    },
+    {
+      "id": "shrink",
+      "text": "Watch. Shrink the entire planet down to the size of a basketball.",
+      "highlight": ["basketball."],
+      "broll": {"provider": "pixabay", "kind": "video", "query": "basketball spinning", "window": [1.9, null]},
+      "fx": [{"type": "pop", "at": 0}, {"type": "pop", "at": "broll_end"}]
+    },
+    {
+      "id": "numbers",
+      "text": "Twelve thousand seven hundred kilometers, squeezed into twenty-four centimeters.",
+      "highlight": ["kilometers,", "twenty-four", "centimeters."]
+    },
+    {
+      "id": "everest",
+      "text": "Mount Everest, the tallest mountain on Earth, is now less than two sheets of paper tall.",
+      "highlight": ["everest,", "two", "sheets"],
+      "broll": {"provider": "pixabay", "kind": "video", "query": "mount everest", "window": [0, 2.3]},
+      "fx": [{"type": "pop", "at": 0}, {"type": "whoosh_in", "at": "broll_end"}]
+    },
+    {
+      "id": "half",
+      "text": "And half of the atmosphere? Just one tenth of a millimeter. One single sheet.",
+      "highlight": ["half", "one", "tenth", "single"],
+      "broll": {"provider": "pixabay", "kind": "video", "query": "clouds timelapse sky", "window": [0, 1.5]},
+      "fx": [{"type": "pop", "at": 0}, {"type": "pop", "at": "broll_end"}]
+    },
+    {
+      "id": "karman",
+      "text": "The official edge of space is less than two millimeters away.",
+      "highlight": ["edge", "space", "two"],
+      "broll": {"provider": "nasa", "kind": "image", "query": "airglow Earth horizon", "window": [0, 1.6]},
+      "fx": [{"type": "pop", "at": 0}, {"type": "pop", "at": "broll_end"}]
+    },
+    {
+      "id": "iss",
+      "text": "And the space station orbits under eight millimeters above the surface.",
+      "highlight": ["space", "station", "eight"],
+      "broll": {"provider": "nasa", "kind": "image", "query": "International Space Station over Earth", "window": [0, 1.8]},
+      "fx": [{"type": "pop", "at": 0}, {"type": "whoosh_out", "at": "broll_end"}]
+    },
+    {
+      "id": "outro",
+      "text": "Everything that keeps us alive is a film you could wipe off with a tissue. Follow for more.",
+      "highlight": ["alive", "tissue.", "follow"]
+    }
+  ]
+}
