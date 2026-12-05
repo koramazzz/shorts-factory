@@ -35,8 +35,8 @@ def test_video_broll_custom_start(cfg):
 def test_image_broll_uses_ken_burns(cfg):
     scene = {"duration": 4.0, "broll": {"kind": "image", "path": "p.jpg", "window": [0, 2.0], "start": None}}
     cmd = scene_command(scene, Path("o.mov"), Path("s.mp4"), cfg)
-    assert "-loop" in cmd and cmd[cmd.index("-t") + 1] == "2.0"
-    assert "zoompan" in graph(cmd)
+    assert "-loop" not in cmd                                    # the photo is decoded once
+    assert "zoompan" in graph(cmd) and ":d=60:" in graph(cmd)       # 2.0 s at 30 fps from one frame
 
 
 def test_compose_scene_renames_only_after_success(cfg, tmp_path):

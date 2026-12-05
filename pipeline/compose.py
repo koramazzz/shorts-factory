@@ -17,7 +17,7 @@ def _broll_filter(broll: dict, video: dict, look: dict) -> str:
         zoom = look["ken_burns_zoom"]
         frame = (f"scale={2 * w}:{2 * h}:force_original_aspect_ratio=increase,crop={2 * w}:{2 * h},"
                  f"zoompan=z='1+{zoom}*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
-                 f"d=1:s={w}x{h}:fps={fps},setsar=1")
+                 f"d={frames}:s={w}x{h}:fps={fps},setsar=1")
     return f"[1:v]{frame},{darken},trim=duration={span},setpts=PTS-STARTPTS+{w0}/TB[b]"
 
 
@@ -35,7 +35,7 @@ def scene_command(scene: dict, overlay: Path, out: Path, cfg) -> list:
             cmd += ["-ss", str(look["video_start"] if start is None else start),
                     "-t", str(w1 - w0), "-i", broll["path"]]           # never decode the rest of a long clip
         else:
-            cmd += ["-loop", "1", "-framerate", str(fps), "-t", str(w1 - w0), "-i", broll["path"]]
+            cmd += ["-i", broll["path"]]                    # one decode: -loop would re-read the photo every frame
         graph.append(_broll_filter(broll, video, look))
         graph.append(f"[base][b]overlay=enable='between(t,{w0},{w1})':eof_action=pass[bg]")
         bg = "[bg]"
