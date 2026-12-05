@@ -35,6 +35,7 @@ async function openPage(timeline, channel) {
   await page.goto("file://" + path.join(__dirname, "overlay.html"));
   await page.addScriptTag({ path: path.join(__dirname, "vendor", "three.js") });
   await page.addScriptTag({ path: path.join(__dirname, "core.js") });
+  await page.addScriptTag({ path: path.join(__dirname, "space.js") });   // shared 3D kit
   await page.addScriptTag({ path: path.join(__dirname, "scenes", `${SHARED_SCENES}.js`) });
   if (timeline.overlay !== SHARED_SCENES) {
     await page.addScriptTag({ path: path.join(__dirname, "scenes", `${timeline.overlay}.js`) });
