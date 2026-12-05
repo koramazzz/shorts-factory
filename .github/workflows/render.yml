@@ -96,6 +96,7 @@ jobs:
           topic="${{ steps.pick.outputs.topic }}"
           git config user.name "shorts-factory bot"
           git config user.email "actions@users.noreply.github.com"
+          mkdir -p topics/done
           git mv "$topic" "topics/done/$(basename "$topic")"
           git commit -m "Mark $(basename "$topic") as rendered" -m "Rendered in run ${{ github.run_number }}."
           git push
