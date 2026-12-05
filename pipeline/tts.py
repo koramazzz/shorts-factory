@@ -1,10 +1,16 @@
-"""Narration with Kokoro (offline, free): one clip per scene, trimmed, with estimated word timings."""
+"""Narration with Kokoro (offline, free): one clip per scene, trimmed, with word timings that are
+aligned by speech recognition when available and estimated otherwise."""
 from dataclasses import dataclass
 from pathlib import Path
 
+import logging
+
 import numpy as np
 
+from .align import make_aligner
 from .net import download
+
+log = logging.getLogger(__name__)
 
 
 @dataclass
@@ -40,9 +46,23 @@ def _engine(cfg):
     return Kokoro(str(model), str(voices))
 
 
-def narrate(cfg, scenes: list, engine=None) -> Narration:
+def timed_words(text: str, audio: np.ndarray, rate: int, lead: float, aligner) -> list:
+    words, speech = text.split(), len(audio) / rate
+    if aligner:
+        try:
+            times = aligner(audio, rate, words)
+            return [{"w": w, "t0": round(lead + t0, 3), "t1": round(lead + t1, 3)} for w, (t0, t1) in zip(words, times)]
+        except Exception as exc:
+            log.warning("alignment failed for %r, estimating: %s", text[:40], exc)
+    return word_timings(text, lead, speech)
+
+
+def narrate(cfg, scenes: list, engine=None, aligner=False) -> Narration:
+    """aligner: a callable, None for estimated timings, or False (default) to use the configured one."""
     v = cfg["voice"]
     engine = engine or _engine(cfg)
+    if aligner is False:
+        aligner = make_aligner(cfg["align"], cfg.path("models"))
     clips, out, cursor, rate = [], [], 0.0, None
     for i, scene in enumerate(scenes):
         audio, rate = engine.create(scene["text"], voice=v["voice"], speed=v["speed"], lang=v["lang"])
@@ -51,7 +71,7 @@ def narrate(cfg, scenes: list, engine=None) -> Narration:
         speech = len(audio) / rate
         duration = lead + speech + v["tail"]
         out.append({"start": round(cursor, 3), "duration": round(duration, 3),
-                    "words": word_timings(scene["text"], lead, speech)})
+                    "words": timed_words(scene["text"], audio, rate, lead, aligner)})
         clips.append(np.concatenate([np.zeros(int(lead * rate)), audio, np.zeros(int(v["tail"] * rate))]))
         cursor += duration
     return Narration(np.concatenate(clips).astype(np.float32), rate, out)

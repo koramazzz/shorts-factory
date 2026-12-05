@@ -234,5 +234,13 @@
     "queue": "topics/queue",
     "done": "topics/done",
     "renderer": "renderer"
+  },
+  "align": {
+    "enabled": true,
+    "model": "base.en",
+    "compute_type": "int8",
+    "rate": 16000,
+    "beam_size": 1,
+    "language": "en"
   }
 }

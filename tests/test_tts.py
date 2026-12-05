@@ -40,7 +40,7 @@ class FakeEngine:
 def test_narrate_lays_scenes_back_to_back(cfg):
     v = cfg["voice"]
     scenes = [{"text": "abcd"}, {"text": "abcdefgh"}]
-    n = narrate(cfg, scenes, engine=FakeEngine())
+    n = narrate(cfg, scenes, engine=FakeEngine(), aligner=None)
     first, second = n.scenes
     assert first["start"] == 0
     assert second["start"] == pytest.approx(first["duration"], abs=1e-3)
