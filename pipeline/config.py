@@ -3,6 +3,9 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
+
+from .merge import deep_merge
+
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CONFIG = ROOT / "config" / "channel.json"
 
@@ -17,6 +20,9 @@ class Config:
 
     def path(self, name: str) -> Path:
         return self.root / self.data["paths"][name]
+
+    def merged(self, overrides: dict) -> "Config":
+        return Config(deep_merge(self.data, overrides), self.root)
 
 
 def load_config(path: Path = DEFAULT_CONFIG, root: Path = ROOT) -> Config:
