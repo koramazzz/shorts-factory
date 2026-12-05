@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+from .merge import deep_merge
+
 REQUIRED_TOPIC = ("id", "title", "description", "overlay", "scenes", "sources")
 REQUIRED_SCENE = ("id", "text", "highlight")
 BROLL_PROVIDERS = ("nasa", "pixabay")
@@ -28,6 +30,8 @@ def validate(topic: dict) -> dict:
     missing = [k for k in REQUIRED_TOPIC if k not in topic]
     if missing:
         raise TopicError(f"topic is missing {missing}")
+    if not isinstance(topic.get("overrides", {}), dict):
+        raise TopicError("overrides must be an object")
     if not topic["scenes"]:
         raise TopicError("topic has no scenes")
     seen = set()
@@ -40,8 +44,44 @@ def validate(topic: dict) -> dict:
         seen.add(scene["id"])
         if "broll" in scene:
             _check_broll(scene["id"], scene["broll"])
+        for g in scene.get("graphics", []):
+            if not g.get("kind"):
+                raise TopicError(f"{scene['id']}: every graphic needs a kind")
+    return topic
+
+
+def apply_scene_overrides(scenes: list, overrides: dict) -> list:
+    """Merge per-scene changes by scene id; a null value removes that key from the scene."""
+    unknown = set(overrides) - {s["id"] for s in scenes}
+    if unknown:
+        raise TopicError(f"scene_overrides name unknown scenes {sorted(unknown)}")
+    out = []
+    for scene in scenes:
+        change = overrides.get(scene["id"], {})
+        merged = deep_merge(scene, {k: v for k, v in change.items() if v is not None})
+        out.append({k: v for k, v in merged.items() if change.get(k, 0) is not None})
+    return out
+
+
+def find_topic(topics_root: Path, topic_id: str) -> Path:
+    """A topic lives in one of the stage folders (queue, done); find it by id wherever it is now."""
+    found = [d / topic_id for d in sorted(topics_root.iterdir()) if (d / topic_id / "topic.json").exists()]
+    if not found:
+        raise TopicError(f"base topic {topic_id!r} not found under {topics_root}")
+    return found[0]
+
+
+def resolve(raw: dict, topic_dir: Path) -> dict:
+    """A variant names a base topic by id and lists only what it changes."""
+    if "base" not in raw:
+        return raw
+    base_dir = find_topic(Path(topic_dir).resolve().parent.parent, raw["base"])
+    base = resolve(json.loads((base_dir / "topic.json").read_text()), base_dir)
+    variant = {k: v for k, v in raw.items() if k not in ("base", "scene_overrides")}
+    topic = deep_merge(base, variant)
+    topic["scenes"] = apply_scene_overrides(topic["scenes"], raw.get("scene_overrides", {}))
     return topic
 
 
 def load_topic(topic_dir: Path) -> dict:
-    return validate(json.loads((Path(topic_dir) / "topic.json").read_text()))
+    return validate(resolve(json.loads((Path(topic_dir) / "topic.json").read_text()), topic_dir))

@@ -15,8 +15,8 @@ log = logging.getLogger("pipeline")
 
 
 def build(topic_dir: Path) -> Path:
-    cfg = load_config()
     topic = load_topic(topic_dir)
+    cfg = load_config().merged(topic.get("overrides", {}))
     work = cfg.path("build") / topic["id"]
     out_dir = cfg.path("out")
     for d in (work / "overlay", work / "scenes", out_dir):
@@ -38,9 +38,10 @@ def build(topic_dir: Path) -> Path:
     tl_path.write_text(json.dumps(tl, indent=1))
 
     log.info("overlay")
-    renderer = cfg.path("renderer")
-    subprocess.run(["node", str(renderer / "render.js"), str(tl_path), str(work / "overlay"),
-                    str(cfg.root / "config" / "channel.json")], check=True)
+    channel_path = work / "channel.json"
+    channel_path.write_text(json.dumps(cfg.data, indent=1))
+    subprocess.run(["node", str(cfg.path("renderer") / "render.js"), str(tl_path), str(work / "overlay"),
+                    str(channel_path)], check=True)
 
     log.info("compose")
     scene_files = []

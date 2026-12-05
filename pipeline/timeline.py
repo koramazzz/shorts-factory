@@ -35,7 +35,7 @@ def build(topic: dict, narration_scenes: list, assets: list) -> dict:
         scenes.append({
             "id": scene["id"], "start": timing["start"], "duration": timing["duration"],
             "words": timing["words"], "highlight": [h.lower() for h in scene["highlight"]],
-            "broll": broll, "fx": resolve_fx(fx, window),
+            "broll": broll, "fx": resolve_fx(fx, window), "graphics": scene.get("graphics", []),
         })
     total = scenes[-1]["start"] + scenes[-1]["duration"]
     return {"id": topic["id"], "overlay": topic["overlay"], "data": topic.get("data", {}),

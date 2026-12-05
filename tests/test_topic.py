@@ -1,4 +1,3 @@
-import json
 from pathlib import Path
 
 import pytest
@@ -65,5 +64,5 @@ def test_every_queued_and_done_topic_is_valid():
 
 def test_every_topic_has_an_overlay_module():
     for path in (ROOT / "topics").glob("*/*/topic.json"):
-        overlay = json.loads(path.read_text())["overlay"]
+        overlay = load_topic(path.parent)["overlay"]
         assert (ROOT / "renderer" / "scenes" / f"{overlay}.js").exists(), overlay

@@ -39,3 +39,10 @@ def test_default_fx_after_first_scene(topic):
     del topic["scenes"][1]["fx"]
     tl = build(topic, TIMING, [None, None])
     assert tl["scenes"][1]["fx"] == [{"type": "pop", "at": 0}]
+
+
+def test_graphics_pass_through(topic):
+    topic["scenes"][0]["graphics"] = [{"kind": "tag", "text": "Hi"}]
+    tl = build(topic, TIMING, [None, None])
+    assert tl["scenes"][0]["graphics"] == [{"kind": "tag", "text": "Hi"}]
+    assert tl["scenes"][1]["graphics"] == []
