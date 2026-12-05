@@ -205,8 +205,8 @@
       ],
       "credit": "Imagery: NASA (images.nasa.gov). NASA does not endorse this channel.",
       "video_suffixes": [
-        "~orig.mp4",
         "~large.mp4",
+        "~orig.mp4",
         "~medium.mp4"
       ],
       "preview_suffixes": [
