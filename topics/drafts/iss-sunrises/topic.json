@@ -1,0 +1,290 @@
+{
+  "id": "iss-sunrises",
+  "format": "footage",
+  "title": "16 Sunrises a Day: Life on the Space Station",
+  "description": "The space station laps the planet so fast its crew sees the Sun rise again and again. The numbers behind 16 sunrises a day.",
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#iss",
+    "#sunrise",
+    "#science"
+  ],
+  "tags": [
+    "international space station",
+    "iss",
+    "sunrise from space",
+    "orbit",
+    "astronaut life",
+    "science facts",
+    "shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You see 1 sunrise a day. Some people see 16, and never a day longer than 90 minutes. Where are they?",
+      "highlight": [
+        "16",
+        "90",
+        "where"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sunrise"
+          }
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "orbital sunrise space station"
+          },
+          "word": "Some people see 16,"
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "sunrise from the International Space Station"
+          },
+          "word": "and never"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "turn",
+      "text": "On the International Space Station, 400 kilometers up.",
+      "highlight": [
+        "station,",
+        "400"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "International Space Station over Earth"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Altitude · 400 km",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "speed",
+      "text": "It circles Earth at about 28,000 kilometers an hour.",
+      "highlight": [
+        "28,000"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "video",
+            "query": "Earth Views from the International Space Station"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 28000,
+              "suffix": " km/h",
+              "label": "orbital speed",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "lap",
+      "text": "One lap takes about 90 minutes. Then the Sun comes up again.",
+      "highlight": [
+        "90",
+        "again."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth at night from space station"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 90,
+              "suffix": " min",
+              "label": "one lap",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "orbital sunrise"
+          },
+          "word": "Then the Sun"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "moon",
+      "text": "In a single day it covers about the distance to the Moon and back.",
+      "highlight": [
+        "moon",
+        "back."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Moon from the space station"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "~1 day = to the Moon and back",
+              "at": 0.5
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "seconds",
+      "text": "And each sunrise up there is over in a few seconds.",
+      "highlight": [
+        "seconds."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "sunrise limb atmosphere layers"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So while you get 1 sunrise today, they will get 16.",
+      "highlight": [
+        "1",
+        "16."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sunrise"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1,
+              "suffix": "",
+              "label": "your sunrises today",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9,
+              "from": 1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "sunrise over Earth from orbit"
+          },
+          "word": "they will get 16.",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 16,
+              "suffix": "",
+              "label": "theirs",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9,
+              "from": 1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "DSCOVR EPIC Earth",
+            "id": "GSFC_20171208_Archive_e000265"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Orbits every 90 minutes, 16 orbits and 16 sunrises and sunsets in 24 hours; covers the distance to the Moon and back in about a day",
+      "source": "NASA, Space Station Facts and Figures",
+      "url": "https://www.nasa.gov/feature/facts-and-figures"
+    },
+    {
+      "claim": "About 17,500 mph (about 28,000 km/h)",
+      "source": "NASA SVS, HD Earth Views from Space",
+      "url": "https://svs.gsfc.nasa.gov/cgi-bin/details.cgi?aid=10766"
+    },
+    {
+      "claim": "Average altitude about 250 miles (400 km)",
+      "source": "NASA, What Is the International Space Station?",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station/"
+    },
+    {
+      "claim": "Each sunrise and sunset lasts only a few seconds (astronaut Joseph Allen)",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/?p=1067908"
+    }
+  ]
+}
