@@ -71,9 +71,10 @@
           vec3 n = normalize(vNormal), v = normalize(cameraPosition - vPos);
           float ndl = dot(n, sunDir), lit = max(ndl, 0.0);
           float day = smoothstep(-0.12, 0.22, ndl);
-          vec3 albedo = lin(texture2D(dayMap, vUv).rgb);
+          vec3 tex = texture2D(dayMap, vUv).rgb, albedo = lin(tex);
           float water = smoothstep(0.02, 0.08, albedo.b - max(albedo.r, albedo.g));
-          albedo = mix(albedo, seabed * (0.7 + 0.6 * albedo.b), water * dry);
+          float sea = smoothstep(0.008, 0.025, tex.b - max(tex.r, tex.g));     // dark navy oceans included
+          albedo = mix(albedo, seabed, sea * dry);
           float cloud = texture2D(cloudMap, vUv + vec2(cloudShift, 0.0)).r * cloudOpacity * (1.0 - dry);
           vec3 col = albedo * (0.015 + 1.15 * lit) + haze * lit * (1.0 - dry);
           vec3 h = normalize(sunDir + v);
