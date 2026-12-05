@@ -24,7 +24,28 @@
     "gain": 0.16,
     "ducked": 0.07,
     "chord_seconds": 2.4,
-    "chords": [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]],
+    "chords": [
+      [
+        57,
+        60,
+        64
+      ],
+      [
+        53,
+        57,
+        60
+      ],
+      [
+        48,
+        52,
+        55
+      ],
+      [
+        55,
+        59,
+        62
+      ]
+    ],
     "fade_out": 0.6
   },
   "fx": {
@@ -34,24 +55,105 @@
   },
   "style": {
     "colors": {
-      "bgTop": "#050816", "bgBottom": "#0b1638", "text": "#ffffff", "highlight": "#ffd84d",
-      "accent": "#5ec8ff", "label": "#cfe6ff", "paper": "#f4f1ea", "stroke": "#000000",
-      "pillFill": "rgba(8,18,44,0.85)"
+      "bgTop": "#050608",
+      "bgBottom": "#0a0d12",
+      "text": "#ffffff",
+      "highlight": "#ffd84d",
+      "accent": "#5ec8ff",
+      "label": "#cfe6ff",
+      "paper": "#f4f1ea",
+      "stroke": "#000000",
+      "shadow": "rgba(0,0,0,0.85)",
+      "line": "rgba(255,255,255,0.9)",
+      "panel": "rgba(0,0,0,0.45)",
+      "air": "rgba(140,200,255,0.45)"
     },
     "fonts": {
       "package": "@fontsource/inter",
       "family": "Inter",
-      "weights": [700, 800, 900],
-      "caption": "900 92px Inter",
-      "label": "800 40px Inter",
-      "small": "700 32px Inter",
-      "title": "900 64px Inter"
+      "weights": [
+        600,
+        700,
+        800,
+        900
+      ],
+      "caption": "600 54px Inter",
+      "label": "700 40px Inter",
+      "small": "600 30px Inter",
+      "title": "800 64px Inter",
+      "stat": "800 150px Inter",
+      "kicker": "600 34px Inter"
     },
-    "caption": { "y": 1400, "maxWords": 3, "popTime": 0.14, "maxWidth": 980, "stroke": 18, "linger": 0.3 },
+    "caption": {
+      "y": 1500,
+      "maxWords": 6,
+      "animation": "fade",
+      "popTime": 0.12,
+      "maxWidth": 940,
+      "stroke": 0,
+      "shadow": 14,
+      "uppercase": false,
+      "highlight": false,
+      "box": null,
+      "boxPad": 28,
+      "boxHeight": 84,
+      "boxRadius": 12,
+      "linger": 0.3
+    },
     "brollFade": 0.3,
-    "stars": { "count": 260, "seed": 42, "drift": 6 },
-    "light": { "x": -0.55, "y": -0.45, "z": 0.70 },
-    "sphere": { "spin": 0.22, "tilt": 0.38, "specPower": 42 }
+    "stars": {
+      "count": 0,
+      "seed": 42,
+      "drift": 0
+    },
+    "light": {
+      "x": -0.55,
+      "y": -0.45,
+      "z": 0.7
+    },
+    "sphere": {
+      "spin": 0.22,
+      "tilt": 0.38,
+      "specPower": 42,
+      "rim": 0.35,
+      "halo": 0
+    },
+    "text": {
+      "stroke": 0,
+      "shadow": 12
+    },
+    "pill": {
+      "fill": "rgba(0,0,0,0.55)",
+      "border": 0,
+      "radius": 10,
+      "height": 62,
+      "padding": 26,
+      "color": "text",
+      "font": "small"
+    },
+    "doc": {
+      "titleY": 300,
+      "statY": 820,
+      "panelPad": 36,
+      "bars": {
+        "x": 110,
+        "width": 860,
+        "y": 640,
+        "row": 150,
+        "height": 34,
+        "stagger": 0.6,
+        "grow": 0.7
+      },
+      "gauge": {
+        "x": 950,
+        "top": 260,
+        "bottom": 1320,
+        "tick": 18
+      },
+      "tagY": 230,
+      "fade": 0.35,
+      "statLabelGap": 125
+    }
   },
   "broll": {
     "dim": 0.25,
@@ -65,15 +167,34 @@
       "api": "https://pixabay.com/api/videos/",
       "key_env": "PIXABAY_API_KEY",
       "per_page": 20,
-      "renditions": ["large", "medium"],
+      "renditions": [
+        "large",
+        "medium"
+      ],
       "min_height": 720,
       "credit": "Footage: Pixabay (pixabay.com)"
     },
     "nasa": {
       "api": "https://images-api.nasa.gov",
       "page_size": 30,
-      "image_suffixes": ["~orig.jpg", "~large.jpg", "~medium.jpg"],
-      "exclude_terms": ["astronaut", "portrait", "crew", "logo", "insignia", "press", "briefing", "conference", "ceremony", "selfie", "spacewalk"],
+      "image_suffixes": [
+        "~orig.jpg",
+        "~large.jpg",
+        "~medium.jpg"
+      ],
+      "exclude_terms": [
+        "astronaut",
+        "portrait",
+        "crew",
+        "logo",
+        "insignia",
+        "press",
+        "briefing",
+        "conference",
+        "ceremony",
+        "selfie",
+        "spacewalk"
+      ],
       "credit": "Imagery: NASA (images.nasa.gov). NASA does not endorse this channel."
     },
     "textures": {

@@ -69,7 +69,7 @@
   }
 
   // ---------- sphere ----------
-  K.sphere = (name, cx, cy, R, { rot = 0, alpha = 1, glow = 1 } = {}) => {
+  K.sphere = (name, cx, cy, R, { rot = 0, alpha = 1, glow = STYLE.sphere.rim, halo = STYLE.sphere.halo } = {}) => {
     const tex = textures[name];
     R = Math.round(R);
     if (!tex || R < 2 || alpha <= 0) return;
@@ -98,10 +98,10 @@
       }
     }
     offCtx.putImageData(img, 0, 0);
-    if (glow > 0) {
+    if (halo > 0) {
       const g = ctx.createRadialGradient(cx, cy, R * 0.96, cx, cy, R * 1.18);
-      g.addColorStop(0, `rgba(110,190,255,${0.55 * glow * alpha})`);
-      g.addColorStop(0.35, `rgba(70,140,255,${0.22 * glow * alpha})`);
+      g.addColorStop(0, `rgba(110,190,255,${0.55 * halo * alpha})`);
+      g.addColorStop(0.35, `rgba(70,140,255,${0.22 * halo * alpha})`);
       g.addColorStop(1, "rgba(40,90,255,0)");
       ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * 1.18, 0, Math.PI * 2); ctx.fill();
     }
@@ -138,23 +138,28 @@
   // ---------- text and labels ----------
   K.font = name => STYLE.fonts[name];
   K.color = name => STYLE.colors[name];
-  K.text = (str, x, y, { font = "label", color = "text", align = "center", alpha = 1, stroke = 10, scale = 1 } = {}) => {
+  K.text = (str, x, y, { font = "label", color = "text", align = "center", alpha = 1, stroke = STYLE.text.stroke,
+                         shadow = STYLE.text.shadow, scale = 1 } = {}) => {
     if (alpha <= 0) return;
     ctx.save();
     ctx.globalAlpha = alpha; ctx.translate(x, y); ctx.scale(scale, scale);
-    ctx.font = STYLE.fonts[font]; ctx.textAlign = align; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
+    ctx.font = STYLE.fonts[font] || font; ctx.textAlign = align; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
     if (stroke) { ctx.lineWidth = stroke; ctx.strokeStyle = STYLE.colors.stroke; ctx.strokeText(str, 0, 0); }
+    if (shadow) { ctx.shadowColor = STYLE.colors.shadow; ctx.shadowBlur = shadow; ctx.shadowOffsetY = shadow / 4; }
     ctx.fillStyle = STYLE.colors[color] || color; ctx.fillText(str, 0, 0);
     ctx.restore();
   };
-  K.pill = (str, x, y, { alpha = 1, color = "accent", font = "small", scale = 1 } = {}) => {
+  K.measure = (str, font) => { ctx.save(); ctx.font = STYLE.fonts[font] || font; const w = ctx.measureText(str).width; ctx.restore(); return w; };
+  K.pill = (str, x, y, { alpha = 1, color = STYLE.pill.color, font = STYLE.pill.font, scale = 1 } = {}) => {
     if (alpha <= 0) return;
+    const P = STYLE.pill;
     ctx.save();
     ctx.globalAlpha = alpha; ctx.translate(x, y); ctx.scale(scale, scale);
     ctx.font = STYLE.fonts[font];
-    const wd = ctx.measureText(str).width + 56, ht = 66, col = STYLE.colors[color];
-    ctx.fillStyle = STYLE.colors.pillFill; ctx.strokeStyle = col; ctx.lineWidth = 4;
-    ctx.beginPath(); ctx.roundRect(-wd / 2, -ht / 2, wd, ht, ht / 2); ctx.fill(); ctx.stroke();
+    const wd = ctx.measureText(str).width + 2 * P.padding, ht = P.height, col = STYLE.colors[color];
+    ctx.fillStyle = P.fill;
+    ctx.beginPath(); ctx.roundRect(-wd / 2, -ht / 2, wd, ht, P.radius); ctx.fill();
+    if (P.border) { ctx.strokeStyle = col; ctx.lineWidth = P.border; ctx.stroke(); }
     ctx.fillStyle = col; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(str, 0, 2);
     ctx.restore();
   };
@@ -164,10 +169,6 @@
     ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
     ctx.fillStyle = STYLE.colors.label; ctx.beginPath(); ctx.arc(x1, y1, 7, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
-  };
-  K.flash = (t, at, width = 0.15, strength = 0.5) => {
-    const f = Math.max(0, 1 - Math.abs(t - at) / width);
-    if (f > 0) { ctx.fillStyle = `rgba(200,230,255,${f * strength})`; ctx.fillRect(0, 0, W, H); }
   };
 
   // ---------- captions ----------
@@ -185,18 +186,25 @@
     const g = groups.find((c, i) => t >= c[0].t0 &&
       (i === groups.length - 1 ? t <= c[c.length - 1].t1 + C.linger : t < groups[i + 1][0].t0));
     if (!g) return;
-    const pop = K.easeBack((t - g[0].t0) / C.popTime);
+    const k = (t - g[0].t0) / C.popTime;
+    const pop = C.animation === "pop" ? K.easeBack(k) : 1, alpha = C.animation === "pop" ? clamp(k * 3) : K.easeOut(k);
     ctx.save(); ctx.font = STYLE.fonts.caption;
-    const parts = g.map(w => w.w.toUpperCase()), space = ctx.measureText(" ").width;
+    const parts = g.map(w => (C.uppercase ? w.w.toUpperCase() : w.w)), space = ctx.measureText(" ").width;
     const widths = parts.map(p => ctx.measureText(p).width);
     ctx.restore();
     const total = widths.reduce((a, b) => a + b, 0) + space * (parts.length - 1);
-    const s = Math.min(1, C.maxWidth / total) * (0.85 + 0.15 * pop);
+    const s = Math.min(1, C.maxWidth / total) * (C.animation === "pop" ? 0.85 + 0.15 * pop : 1);
+    if (C.box) {
+      ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = C.box;
+      const bw = total * s + 2 * C.boxPad, bh = C.boxHeight;
+      ctx.beginPath(); ctx.roundRect(W / 2 - bw / 2, C.y - bh / 2, bw, bh, C.boxRadius); ctx.fill();
+      ctx.restore();
+    }
     let x = W / 2 - (total * s) / 2;
     g.forEach((w, i) => {
-      const hot = scene.highlight.includes(w.w.toLowerCase());
+      const hot = C.highlight && scene.highlight.includes(w.w.toLowerCase());
       K.text(parts[i], x + (widths[i] * s) / 2, C.y, { font: "caption", color: hot ? "highlight" : "text",
-        stroke: C.stroke, scale: s, alpha: clamp(pop * 3) });
+        stroke: C.stroke, shadow: C.shadow, scale: s, alpha });
       x += (widths[i] + space) * s;
     });
   }
@@ -214,6 +222,7 @@
     const r = rng(style.stars.seed);
     STARS = Array.from({ length: style.stars.count }, () => ({ x: r() * W, y: r() * H, s: 0.6 + r() * 2.2, p: r() * 6.28, f: 0.6 + r() * 1.8 }));
     for (const [name, url] of Object.entries(urls)) if (url) textures[name] = await imageTexture(url);
+    window.DOC.setup(K, style);
     if (window.SCENE_SETUP) window.SCENE_SETUP(K, { data: timeline.data || {}, hasTexture: n => Boolean(textures[n]) });
     return true;
   };
@@ -222,7 +231,9 @@
     const scene = TIMELINE.scenes[index];
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, W, H);
-    window.SCENES[scene.id](t, scene, scene.start + t);
+    const custom = window.SCENES && window.SCENES[scene.id];
+    if (custom) custom(t, scene, scene.start + t);
+    else window.DOC.scene(t, scene, scene.start + t);
     captions(scene, t);
     return true;
   };
