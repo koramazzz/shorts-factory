@@ -7,6 +7,7 @@ const { spawn } = require("child_process");
 const puppeteer = require("puppeteer-core");
 
 const CHROME = process.env.CHROME_PATH || "/usr/bin/google-chrome";
+const SHARED_SCENES = "doc";   // scenes/doc.js: data-driven graphics every topic can use
 
 function fontFaces(fonts) {
   const dir = path.join(path.dirname(require.resolve(`${fonts.package}/package.json`)), "files");
@@ -34,7 +35,10 @@ async function openPage(timeline, channel) {
   page.on("console", m => m.type() === "error" && console.error("console:", m.text()));
   await page.goto("file://" + path.join(__dirname, "overlay.html"));
   await page.addScriptTag({ path: path.join(__dirname, "core.js") });
-  await page.addScriptTag({ path: path.join(__dirname, "scenes", `${timeline.overlay}.js`) });
+  await page.addScriptTag({ path: path.join(__dirname, "scenes", `${SHARED_SCENES}.js`) });
+  if (timeline.overlay !== SHARED_SCENES) {
+    await page.addScriptTag({ path: path.join(__dirname, "scenes", `${timeline.overlay}.js`) });
+  }
   const textures = Object.fromEntries(Object.entries(timeline.textures || {}).map(([k, v]) => [k, dataUrl(v)]));
   await page.evaluate((payload) => window.K.setup(payload),
     { timeline, video: channel.video, style: channel.style, fonts: fontFaces(channel.style.fonts), textures });
