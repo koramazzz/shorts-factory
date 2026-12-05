@@ -234,8 +234,7 @@
         "credit": "Night lights: NASA Earth Observatory, Black Marble 2016"
       },
       "earth_clouds": {
-        "url": "https://neo.gsfc.nasa.gov/archive/bluemarble/cloud_combined_8192.tif",
-        "max_width": 8192,
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.jpg",
         "credit": "Clouds: NASA Blue Marble cloud composite"
       }
     }
