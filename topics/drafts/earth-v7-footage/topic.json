@@ -40,7 +40,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tissue"
+            "query": "napkin"
           }
         }
       ],
@@ -309,7 +309,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tissue"
+            "query": "tissues"
           }
         }
       ],
