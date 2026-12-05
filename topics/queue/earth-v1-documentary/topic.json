@@ -1,0 +1,30 @@
+{
+  "base": "earth-basketball",
+  "id": "earth-v1-documentary",
+  "variant_note": "Documentary: real footage, line-art diagrams, small lower captions, male US voice.",
+  "scene_overrides": {
+    "numbers": {
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "basketball spinning",
+        "pick": 1,
+        "window": [
+          0,
+          null
+        ]
+      }
+    },
+    "outro": {
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Blue Marble Apollo 17 Earth",
+        "window": [
+          0,
+          null
+        ]
+      }
+    }
+  }
+}

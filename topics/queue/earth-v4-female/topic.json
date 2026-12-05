@@ -1,0 +1,21 @@
+{
+  "base": "earth-v1-documentary",
+  "id": "earth-v4-female",
+  "variant_note": "As v1, female narrator, bold uppercase captions in the middle (no bounce, no colour).",
+  "overrides": {
+    "voice": {
+      "voice": "af_heart",
+      "speed": 1.0
+    },
+    "style": {
+      "fonts": {
+        "caption": "800 66px Inter"
+      },
+      "caption": {
+        "y": 1330,
+        "uppercase": true,
+        "maxWords": 3
+      }
+    }
+  }
+}

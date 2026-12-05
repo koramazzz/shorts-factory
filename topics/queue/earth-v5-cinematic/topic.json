@@ -1,0 +1,50 @@
+{
+  "base": "earth-v2-footage",
+  "id": "earth-v5-cinematic",
+  "variant_note": "Cinematic: footage only, slower voice, darker grade, quieter music, no pops, small captions.",
+  "overrides": {
+    "voice": {
+      "speed": 0.92
+    },
+    "broll": {
+      "dim": 0.4,
+      "ken_burns_zoom": 0.07
+    },
+    "music": {
+      "gain": 0.1,
+      "ducked": 0.045
+    },
+    "style": {
+      "fonts": {
+        "caption": "600 44px Inter"
+      },
+      "caption": {
+        "y": 1560,
+        "maxWords": 8
+      }
+    }
+  },
+  "scene_overrides": {
+    "shrink": {
+      "fx": []
+    },
+    "numbers": {
+      "fx": []
+    },
+    "everest": {
+      "fx": []
+    },
+    "half": {
+      "fx": []
+    },
+    "karman": {
+      "fx": []
+    },
+    "iss": {
+      "fx": []
+    },
+    "outro": {
+      "fx": []
+    }
+  }
+}

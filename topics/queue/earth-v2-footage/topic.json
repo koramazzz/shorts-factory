@@ -1,0 +1,221 @@
+{
+  "base": "earth-basketball",
+  "id": "earth-v2-footage",
+  "overlay": "doc",
+  "textures": [],
+  "variant_note": "Footage only: every scene is real footage, only numbers and labels on top.",
+  "scene_overrides": {
+    "hook": {
+      "graphics": [
+        {
+          "kind": "title",
+          "kicker": "If Earth were a",
+          "headline": "basketball…"
+        }
+      ]
+    },
+    "shrink": {
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "basketball spinning",
+        "window": [
+          0,
+          null
+        ]
+      },
+      "fx": [
+        {
+          "type": "pop",
+          "at": 0
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "≈ 24 cm across",
+          "at": 1.9
+        }
+      ]
+    },
+    "numbers": {
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "basketball spinning",
+        "pick": 1,
+        "window": [
+          0,
+          null
+        ]
+      },
+      "graphics": [
+        {
+          "kind": "stat",
+          "value": 12742,
+          "suffix": " km",
+          "label": "Earth, coast to coast",
+          "until": 2.3
+        },
+        {
+          "kind": "stat",
+          "value": 24,
+          "suffix": " cm",
+          "label": "the ball",
+          "at": 2.4,
+          "count": 0.6
+        }
+      ]
+    },
+    "everest": {
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "mount everest",
+        "window": [
+          0,
+          null
+        ]
+      },
+      "fx": [
+        {
+          "type": "pop",
+          "at": 0
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "Mount Everest · 8,849 m",
+          "until": 2.4
+        },
+        {
+          "kind": "stat",
+          "value": 0.17,
+          "decimals": 2,
+          "suffix": " mm",
+          "label": "on the basketball",
+          "at": 2.4,
+          "count": 0.8
+        }
+      ]
+    },
+    "half": {
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "clouds timelapse sky",
+        "window": [
+          0,
+          null
+        ]
+      },
+      "fx": [
+        {
+          "type": "pop",
+          "at": 0
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "Half of all air · below 5.6 km",
+          "until": 1.8
+        },
+        {
+          "kind": "stat",
+          "value": 0.1,
+          "decimals": 1,
+          "suffix": " mm",
+          "label": "one sheet of paper",
+          "at": 1.8,
+          "count": 0.6
+        }
+      ]
+    },
+    "karman": {
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "airglow Earth horizon",
+        "window": [
+          0,
+          null
+        ]
+      },
+      "fx": [
+        {
+          "type": "pop",
+          "at": 0
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "Edge of space · 100 km",
+          "until": 1.6
+        },
+        {
+          "kind": "stat",
+          "value": 1.9,
+          "decimals": 1,
+          "suffix": " mm",
+          "label": "on the basketball",
+          "at": 1.6,
+          "count": 0.6
+        }
+      ]
+    },
+    "iss": {
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "International Space Station over Earth",
+        "window": [
+          0,
+          null
+        ]
+      },
+      "fx": [
+        {
+          "type": "pop",
+          "at": 0
+        }
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "Space station · 400 km",
+          "until": 1.8
+        },
+        {
+          "kind": "stat",
+          "value": 7.5,
+          "decimals": 1,
+          "suffix": " mm",
+          "label": "above the surface",
+          "at": 1.8,
+          "count": 0.6
+        }
+      ]
+    },
+    "outro": {
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Blue Marble Apollo 17 Earth",
+        "window": [
+          0,
+          null
+        ]
+      },
+      "graphics": [
+        {
+          "kind": "follow",
+          "text": "Follow for more",
+          "at": 3.6
+        }
+      ]
+    }
+  }
+}

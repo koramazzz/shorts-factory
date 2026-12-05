@@ -1,0 +1,18 @@
+{
+  "base": "earth-v1-documentary",
+  "id": "earth-v3-british",
+  "variant_note": "As v1, British narrator, subtitles on a dark box.",
+  "overrides": {
+    "voice": {
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.98
+    },
+    "style": {
+      "caption": {
+        "box": "rgba(0,0,0,0.6)",
+        "shadow": 0
+      }
+    }
+  }
+}
