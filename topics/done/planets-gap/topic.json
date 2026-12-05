@@ -1,8 +1,8 @@
 {
   "id": "planets-gap",
   "format": "3d",
-  "title": "Do All the Planets Fit Between Earth and the Moon?",
-  "description": "The famous picture says every planet fits in the gap between Earth and the Moon. At the Moon's average distance they do not. Here is when they really fit, to scale.",
+  "title": "7 Planets, 1 Moon Gap: Do They Fit?",
+  "description": "Do all the planets fit between Earth and the Moon? At the Moon's average distance (384,400 km) the line of planets is about 11,700 km too long.\nThey only fit when the Moon is near its farthest point, 405,500 km away. Shown to scale with numbers from NASA's planetary fact sheets.",
   "hashtags": [
     "#shorts",
     "#space",
@@ -12,13 +12,13 @@
   ],
   "tags": [
     "planets between earth and moon",
-    "solar system scale",
-    "moon distance",
-    "apogee",
+    "do all planets fit between earth and moon",
+    "distance to the moon",
+    "moon apogee",
+    "solar system to scale",
     "jupiter",
     "saturn",
-    "science facts",
-    "shorts"
+    "space shorts"
   ],
   "overlay": "planets-gap",
   "textures": [
