@@ -20,6 +20,7 @@ def test_video_broll_is_cropped_held_and_windowed(cfg):
     cmd = scene_command(scene, Path("o.mov"), Path("s.mp4"), cfg)
     g = graph(cmd)
     assert cmd[cmd.index("-ss") + 1] == str(cfg["broll"]["video_start"])
+    assert cmd[cmd.index("-ss") + 2: cmd.index("-ss") + 4] == ["-t", "2.0"]          # only the window is read
     assert "crop=1080:1920" in g and "tpad=stop_mode=clone" in g
     assert "between(t,1.0,3.0)" in g and "PTS-STARTPTS+1.0/TB" in g
     assert f"drawbox=c=black@{cfg['broll']['dim']}" in g
@@ -42,7 +43,8 @@ def test_compose_scene_renames_only_after_success(cfg, tmp_path):
     out = tmp_path / "scene.mp4"
     seen = []
 
-    def runner(cmd):
+    def runner(cmd, timeout):
+        assert timeout == cfg["video"]["ffmpeg_timeout"]
         seen.append(cmd[-1])
         Path(cmd[-1]).write_bytes(b"v")
 
@@ -53,7 +55,7 @@ def test_compose_scene_renames_only_after_success(cfg, tmp_path):
 def test_finish_copies_video_and_cleans_up(cfg, tmp_path):
     cmds = []
     out = finish([tmp_path / "a.mp4", tmp_path / "b.mp4"], tmp_path / "mix.wav", tmp_path / "v.mp4", cfg,
-                 runner=cmds.append)
+                 runner=lambda cmd, timeout: cmds.append(cmd))
     cmd = cmds[0]
     assert "-c:v" in cmd and cmd[cmd.index("-c:v") + 1] == "copy"
     assert out == tmp_path / "v.mp4"

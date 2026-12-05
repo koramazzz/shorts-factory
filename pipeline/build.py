@@ -2,6 +2,7 @@
 import json
 import logging
 import subprocess
+import time
 from pathlib import Path
 
 import soundfile as sf
@@ -46,8 +47,10 @@ def build(topic_dir: Path) -> Path:
     log.info("compose")
     scene_files = []
     for i, scene in enumerate(tl["scenes"]):
+        started = time.monotonic()
         overlay = work / "overlay" / f"overlay_{i:02d}.mov"
         scene_files.append(compose.compose_scene(scene, overlay, work / "scenes" / f"scene_{i:02d}.mp4", cfg))
+        log.info("  scene %d (%s): %.1fs", i, scene["id"], time.monotonic() - started)
 
     log.info("audio")
     mix_path = work / "mix.wav"

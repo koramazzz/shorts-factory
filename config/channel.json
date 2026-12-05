@@ -6,7 +6,8 @@
     "crf": 18,
     "preset": "veryfast",
     "audio_bitrate": "192k",
-    "audio_rate": 48000
+    "audio_rate": 48000,
+    "ffmpeg_timeout": 600
   },
   "voice": {
     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",

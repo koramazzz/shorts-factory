@@ -32,7 +32,8 @@ def scene_command(scene: dict, overlay: Path, out: Path, cfg) -> list:
         w0, w1 = broll["window"]
         if broll["kind"] == "video":
             start = broll.get("start")
-            cmd += ["-ss", str(look["video_start"] if start is None else start), "-i", broll["path"]]
+            cmd += ["-ss", str(look["video_start"] if start is None else start),
+                    "-t", str(w1 - w0), "-i", broll["path"]]           # never decode the rest of a long clip
         else:
             cmd += ["-loop", "1", "-framerate", str(fps), "-t", str(w1 - w0), "-i", broll["path"]]
         graph.append(_broll_filter(broll, video, look))
@@ -44,13 +45,13 @@ def scene_command(scene: dict, overlay: Path, out: Path, cfg) -> list:
                   "-pix_fmt", "yuv420p", "-an", str(out)]
 
 
-def run(cmd: list) -> None:
-    subprocess.run(cmd, check=True)
+def run(cmd: list, timeout: float = None) -> None:
+    subprocess.run(cmd, check=True, timeout=timeout)
 
 
 def compose_scene(scene: dict, overlay: Path, out: Path, cfg, runner=run) -> Path:
     tmp = out.with_name(out.stem + ".tmp.mp4")       # a stopped render must not leave a playable file
-    runner(scene_command(scene, overlay, tmp, cfg))
+    runner(scene_command(scene, overlay, tmp, cfg), timeout=cfg["video"]["ffmpeg_timeout"])
     tmp.rename(out)
     return out
 
@@ -60,6 +61,7 @@ def finish(scene_files: list, audio: Path, out: Path, cfg, runner=run) -> Path:
     concat.write_text("".join(f"file '{Path(f).resolve()}'\n" for f in scene_files))
     runner(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
             "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
-            "-b:a", cfg["video"]["audio_bitrate"], "-shortest", "-movflags", "+faststart", str(out)])
+            "-b:a", cfg["video"]["audio_bitrate"], "-shortest", "-movflags", "+faststart", str(out)],
+           timeout=cfg["video"]["ffmpeg_timeout"])
     concat.unlink()
     return out
