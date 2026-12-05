@@ -37,7 +37,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "paper"
+            "query": "paper",
+            "id": "277042",
+            "start": 0.5
           }
         }
       ],
@@ -50,7 +52,9 @@
           "broll": {
             "provider": "nasa",
             "kind": "video",
-            "query": "Earth from International Space Station time lapse"
+            "query": "Earth from International Space Station time lapse",
+            "id": "GSFC_20180105_GOLD_m12817_Airglow_Milkyway",
+            "start": 3
           }
         },
         {
@@ -58,7 +62,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "basketball"
+            "query": "basketball",
+            "id": "8880",
+            "start": 15.5
           },
           "graphics": [
             {
@@ -78,7 +84,9 @@
           "broll": {
             "provider": "nasa",
             "kind": "video",
-            "query": "Earth from space station"
+            "query": "Earth from space station",
+            "id": "Earth Views from the International Space Station",
+            "start": 30
           },
           "graphics": [
             {
@@ -97,7 +105,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "basketball"
+            "query": "basketball",
+            "id": "43594",
+            "start": 0.8
           },
           "graphics": [
             {
@@ -121,7 +131,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "everest"
+            "query": "everest",
+            "id": "307398",
+            "start": 2
           },
           "graphics": [
             {
@@ -146,7 +158,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "paper"
+            "query": "paper",
+            "id": "207982",
+            "start": 1
           },
           "graphics": [
             {
@@ -181,7 +195,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "paper"
+            "query": "paper",
+            "id": "13053",
+            "start": 18
           },
           "graphics": [
             {
@@ -195,14 +211,6 @@
               "from": 0.1
             }
           ]
-        },
-        {
-          "word": "single sheet",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "paper"
-          }
         }
       ],
       "fx": []
@@ -214,7 +222,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "airglow"
+            "query": "airglow",
+            "id": "sts099-356-026"
           },
           "graphics": [
             {
@@ -227,9 +236,10 @@
         {
           "word": "two millimeters",
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "ruler"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb",
+            "id": "s32-72-050"
           },
           "graphics": [
             {
@@ -254,7 +264,7 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "International Space Station"
+            "query": "space station backdropped by Earth"
           },
           "graphics": [
             {
@@ -267,9 +277,10 @@
         {
           "word": "eight millimeters",
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "ruler"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb",
+            "id": "STS067-709-007"
           },
           "graphics": [
             {
@@ -304,7 +315,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Earth limb"
+            "query": "Earth limb",
+            "id": "ast-27-2339"
           }
         },
         {
