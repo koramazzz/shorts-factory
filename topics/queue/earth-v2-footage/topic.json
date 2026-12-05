@@ -42,12 +42,13 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "basketball close up",
+        "query": "basketball spinning",
         "pick": 0,
         "window": [
           0,
           null
-        ]
+        ],
+        "start": 7
       },
       "graphics": [
         {
@@ -203,7 +204,7 @@
       "broll": {
         "provider": "nasa",
         "kind": "image",
-        "query": "Blue Marble Apollo 17",
+        "query": "DSCOVR EPIC Earth",
         "window": [
           0,
           null
