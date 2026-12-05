@@ -12,7 +12,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Earth limb sunset from orbit"
+            "query": "Earth limb sunset from orbit",
+            "id": "iss028e007274"
           },
           "graphics": [
             {
@@ -27,7 +28,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "airglow Earth horizon"
+            "query": "airglow Earth horizon",
+            "id": "iss073e0982823"
           }
         },
         {
@@ -35,7 +37,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sheet of paper"
+            "query": "paper"
           }
         }
       ],
@@ -56,7 +58,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "basketball spinning on finger"
+            "query": "basketball"
           },
           "graphics": [
             {
@@ -95,7 +97,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "basketball close up ball"
+            "query": "basketball"
           },
           "graphics": [
             {
@@ -119,7 +121,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mount everest aerial"
+            "query": "everest"
           },
           "graphics": [
             {
@@ -134,7 +136,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "himalaya summit snow"
+            "query": "himalaya summit snow",
+            "id": "258654",
+            "start": 1
           }
         },
         {
@@ -142,7 +146,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "stack of paper sheets"
+            "query": "paper"
           },
           "graphics": [
             {
@@ -167,7 +171,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clouds from airplane window"
+            "query": "clouds from airplane window",
+            "id": "382391",
+            "start": 3
           }
         },
         {
@@ -175,7 +181,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "paper edge macro"
+            "query": "paper"
           },
           "graphics": [
             {
@@ -195,7 +201,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "single sheet of paper falling"
+            "query": "paper"
           }
         }
       ],
@@ -208,7 +214,7 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "airglow over Earth's horizon"
+            "query": "airglow"
           },
           "graphics": [
             {
@@ -223,7 +229,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ruler millimeter macro"
+            "query": "ruler"
           },
           "graphics": [
             {
@@ -248,7 +254,7 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "International Space Station over Earth"
+            "query": "International Space Station"
           },
           "graphics": [
             {
@@ -263,7 +269,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ruler measuring close up"
+            "query": "ruler"
           },
           "graphics": [
             {
@@ -288,7 +294,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "forest river aerial"
+            "query": "forest river aerial",
+            "id": "168783",
+            "start": 4
           }
         },
         {
@@ -296,7 +304,7 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Earth limb atmosphere thin blue line"
+            "query": "Earth limb"
           }
         },
         {
@@ -304,7 +312,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "DSCOVR EPIC Earth"
+            "query": "DSCOVR EPIC Earth",
+            "id": "GSFC_20171208_Archive_e000265"
           },
           "graphics": [
             {
