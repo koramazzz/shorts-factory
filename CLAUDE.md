@@ -59,6 +59,7 @@ renderer/                  Node + headless Chrome: draws the transparent overlay
 renderer/scenes/<id>.js    one overlay module per topic
 .github/workflows/         render in CI, publish the video as an artifact
 latest-render (branch)     the newest video + metadata, force-pushed by every render
+releases (one per topic)   every rendered video with its upload text (title, description, tags)
 ```
 
 ## Writing (the yt-* skills in .claude/skills)
@@ -78,14 +79,17 @@ The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skil
 
 ## Making a video
 
-1. Write `topics/drafts/<id>/topic.json`: script, sources, and shots (each shot starts on a word of
+1. Write `topics/drafts/<id>/topic.json`: script, sources, `format` ("footage" or "3d", kept in the
+   metadata so the formats can be compared), and shots (each shot starts on a word of
    its scene's text and asks for footage with a provider, kind and query).
 2. Scout: run the Render workflow by hand with mode=scout and topic=topics/drafts/<id>. Fetch the
    `scout` branch and look at every sheet; copy the chosen candidate's id (and a "start" second
    for clips) into each shot. Never pick a clip with an identifiable person, a logo, or a subject
    that is not what the narration says.
-3. Move the topic to `topics/queue/`; the push renders it. Check frames from the `latest-render`
-   branch before handing the video over.
+3. Move the topic to `topics/queue/`; the push renders it, and each run starts the next one until
+   the queue is empty. Check frames from the topic's release before handing the video over. The
+   owner uploads from the releases with each platform's own scheduler (API uploads from unaudited
+   apps are locked to private on YouTube and TikTok).
 
 Run locally: `python -m pipeline build topics/queue/<id>` (needs ffmpeg, Chrome, `npm ci` in
 `renderer/`).
