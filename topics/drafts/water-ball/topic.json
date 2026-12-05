@@ -1,0 +1,34 @@
+{
+  "id": "water-ball",
+  "format": "3d",
+  "title": "All the Water on Earth Fits in One Small Ball",
+  "description": "Pull every drop of water off the planet and roll it into one ball: oceans, ice, groundwater, even the water in you. It is smaller than the Moon, and the water we use every day is a tiny drop of it.",
+  "hashtags": ["#shorts", "#earth", "#water", "#science", "#scale"],
+  "tags": ["all the water on earth", "water sphere", "fresh water", "usgs", "earth scale", "science facts", "shorts"],
+  "overlay": "water-ball",
+  "textures": ["earth", "earth_night", "earth_clouds"],
+  "data": {
+    "earthKm": 12742,
+    "moonKm": 3475,
+    "spheres": [
+      {"id": "all", "km": 1385, "lat": 39.0, "lon": -104.0},
+      {"id": "fresh", "km": 272.8, "lat": 37.5, "lon": -85.0},
+      {"id": "lakes", "km": 56.2, "lat": 33.7, "lon": -84.4}
+    ]
+  },
+  "scenes": [
+    {"id": "hook", "text": "You would die without it, but all of it fits in one small ball. How big is all the water on Earth?", "highlight": ["die", "ball.", "water"], "fx": []},
+    {"id": "drain", "text": "Take every drop: the oceans, the ice, the groundwater, even the water inside you.", "highlight": ["every", "inside"], "fx": []},
+    {"id": "size", "text": "Roll it into one ball and it is only 1,385 kilometers across.", "highlight": ["one", "1,385"], "fx": []},
+    {"id": "moon", "text": "That is smaller than the Moon, which is 3,475 kilometers wide.", "highlight": ["smaller", "3,475"], "fx": []},
+    {"id": "fresh", "text": "All the liquid fresh water makes a ball just 273 kilometers wide.", "highlight": ["fresh", "273"], "fx": []},
+    {"id": "lakes", "text": "And every lake and river on the planet? 56 kilometers.", "highlight": ["lake", "56"], "fx": []},
+    {"id": "payoff", "text": "Most of the water we use every day comes from that tiny drop.", "highlight": ["most", "tiny"], "fx": []},
+    {"id": "close", "text": "Follow for more.", "highlight": ["follow"], "fx": []}
+  ],
+  "sources": [
+    {"claim": "All of Earth's water (oceans, ice caps and glaciers, lakes, rivers, groundwater, atmosphere, even the water in you) in one sphere about 1,385 km across", "source": "USGS Water Science School, How Much Water is There on Earth?", "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"},
+    {"claim": "Liquid fresh water sphere 272.8 km; lakes and rivers sphere 56.2 km; most of the water people need every day comes from these surface sources", "source": "USGS Water Science School, How Much Water is There on Earth?", "url": "https://www.usgs.gov/index.php/special-topic/water-science-school/science/how-much-water-there-earth"},
+    {"claim": "Moon diameter 3,475 km; Earth mean diameter 12,742 km", "source": "NASA Planetary Fact Sheet", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"}
+  ]
+}
