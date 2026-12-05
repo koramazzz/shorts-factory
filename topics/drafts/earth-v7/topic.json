@@ -1,0 +1,82 @@
+{
+  "base": "earth-basketball",
+  "id": "earth-v7",
+  "variant_note": "Rewritten with yt-script: scored riddle hook (74, STRONG), turn, beats, explicit payoff, one ask. Visuals to be designed.",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Shrink Earth to 24 centimeters. You would die without it, but you could wipe it off with one tissue. What is it?",
+      "highlight": [
+        "die",
+        "tissue.",
+        "what"
+      ]
+    },
+    {
+      "id": "turn",
+      "text": "The air. Watch how thin it gets.",
+      "highlight": [
+        "air.",
+        "thin"
+      ]
+    },
+    {
+      "id": "scale",
+      "text": "Earth is 12,742 kilometers across. On the ball, 24 centimeters.",
+      "highlight": [
+        "12,742",
+        "24"
+      ]
+    },
+    {
+      "id": "everest",
+      "text": "Mount Everest, the tallest mountain on Earth, is 0.17 millimeters. Less than two sheets of paper.",
+      "highlight": [
+        "everest,",
+        "0.17",
+        "two"
+      ]
+    },
+    {
+      "id": "half",
+      "text": "Most of the air you breathe sits below its summit. Half of it is even lower: 0.1 millimeters. One sheet.",
+      "highlight": [
+        "most",
+        "half",
+        "0.1"
+      ]
+    },
+    {
+      "id": "karman",
+      "text": "The edge of space? 1.9 millimeters.",
+      "highlight": [
+        "edge",
+        "1.9"
+      ]
+    },
+    {
+      "id": "iss",
+      "text": "The space station orbits just 7.5 millimeters up.",
+      "highlight": [
+        "station",
+        "7.5"
+      ]
+    },
+    {
+      "id": "payoff",
+      "text": "That is the thing you would die without. A film of air you could wipe off with one tissue.",
+      "highlight": [
+        "die",
+        "film",
+        "tissue."
+      ]
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ]
+    }
+  ]
+}
