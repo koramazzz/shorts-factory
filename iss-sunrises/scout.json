@@ -1,0 +1,578 @@
+{
+ "topic": "iss-sunrises",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "You see 1 sunrise a day. Some people see 16, and never a day longer than 90 minutes. Where are they?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "sunrise",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "59291",
+     "title": "mountains, fog, clouds, sunset, sunrise, forest, vietnam",
+     "page": "https://pixabay.com/videos/id-59291/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "2119",
+     "title": "islands, ocean, sunrise, landscape, woods, sunlight, morning, sunrise landscape, trees, sea, forest landscape, forest, romantic, aerial",
+     "page": "https://pixabay.com/videos/id-2119/",
+     "duration": 25.0
+    },
+    {
+     "n": 2,
+     "id": "153821",
+     "title": "mountain, sunrise, nepal, mardi, dhaulagiri",
+     "page": "https://pixabay.com/videos/id-153821/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "1844",
+     "title": "sunrise, sunset, weather, sky, clouds, twilight, atmosphere, timelapse",
+     "page": "https://pixabay.com/videos/id-1844/",
+     "duration": 28.0
+    },
+    {
+     "n": 4,
+     "id": "328740",
+     "title": "alps, sunrise, fog, sea of fog, clouds, landscape, switzerland, nature",
+     "page": "https://pixabay.com/videos/id-328740/",
+     "duration": 46.0
+    },
+    {
+     "n": 5,
+     "id": "201308",
+     "title": "beach, ocean, sunset, sea, nature, sky, sun, sunrise, summer, outdoors",
+     "page": "https://pixabay.com/videos/id-201308/",
+     "duration": 59.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "Some people see 16,",
+   "text": "You see 1 sunrise a day. Some people see 16, and never a day longer than 90 minutes. Where are they?",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "orbital sunrise space station",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss074e0037338",
+     "title": "The International Space Station begins to shine brightly as it orbits into a sunrise",
+     "page": "https://images.nasa.gov/details/iss074e0037338",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "iss073e0299808",
+     "title": "The light from an orbital sunrise refracts through a window inside the International Space Station",
+     "page": "https://images.nasa.gov/details/iss073e0299808",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "iss072e487315",
+     "title": "An orbital sunrise above Namibia in Africa",
+     "page": "https://images.nasa.gov/details/iss072e487315",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "iss058e001781",
+     "title": "The SpaceX Dragon above Quebec",
+     "page": "https://images.nasa.gov/details/iss058e001781",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss071e439624",
+     "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+     "page": "https://images.nasa.gov/details/iss071e439624",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "iss040e006303",
+     "title": "Sunrise",
+     "page": "https://images.nasa.gov/details/iss040e006303",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "and never",
+   "text": "You see 1 sunrise a day. Some people see 16, and never a day longer than 90 minutes. Where are they?",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "sunrise from the International Space Station",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss073e0299808",
+     "title": "The light from an orbital sunrise refracts through a window inside the International Space Station",
+     "page": "https://images.nasa.gov/details/iss073e0299808",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "iss072e487315",
+     "title": "An orbital sunrise above Namibia in Africa",
+     "page": "https://images.nasa.gov/details/iss072e487315",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "iss071e439624",
+     "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+     "page": "https://images.nasa.gov/details/iss071e439624",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "iss043e193779",
+     "title": "Night galaxy sequence",
+     "page": "https://images.nasa.gov/details/iss043e193779",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss066e091822",
+     "title": "iss066e091822",
+     "page": "https://images.nasa.gov/details/iss066e091822",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "iss065e013242",
+     "title": "iss065e013242",
+     "page": "https://images.nasa.gov/details/iss065e013242",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "turn",
+   "shot": 0,
+   "word": "(start)",
+   "text": "On the International Space Station, 400 kilometers up.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "International Space Station over Earth",
+   "sheet": "turn-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss040e080833",
+     "title": "Earth Observation",
+     "page": "https://images.nasa.gov/details/iss040e080833",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "iss062e148363",
+     "title": "iss062e148363",
+     "page": "https://images.nasa.gov/details/iss062e148363",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "iss040e092688",
+     "title": "Moon setting",
+     "page": "https://images.nasa.gov/details/iss040e092688",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "iss028e018216",
+     "title": "Shuttle Atlantis enters Earth's Atmosphere",
+     "page": "https://images.nasa.gov/details/iss028e018216",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss072e574663",
+     "title": "Earth Observations",
+     "page": "https://images.nasa.gov/details/iss072e574663",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "iss040e007413",
+     "title": "Earth Observation",
+     "page": "https://images.nasa.gov/details/iss040e007413",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "speed",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It circles Earth at about 28,000 kilometers an hour.",
+   "provider": "nasa",
+   "kind": "video",
+   "query": "Earth Views from the International Space Station",
+   "sheet": "speed-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "Earth Views from the International Space Station",
+     "title": "Earth Views from the International Space Station",
+     "page": "https://images.nasa.gov/details/Earth Views from the International Space Station",
+     "duration": 200.866667
+    },
+    {
+     "n": 1,
+     "id": "NHQ_2019_0626_Earth Views from the ISS",
+     "title": "Earth Views from the ISS",
+     "page": "https://images.nasa.gov/details/NHQ_2019_0626_Earth Views from the ISS",
+     "duration": 2640.2
+    },
+    {
+     "n": 2,
+     "id": "GSFC_20170419_EarthFleet_m12586_2017",
+     "title": "NASA's Vantage Point to View Earth",
+     "page": "https://images.nasa.gov/details/GSFC_20170419_EarthFleet_m12586_2017",
+     "duration": 89.333333
+    },
+    {
+     "n": 3,
+     "id": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4",
+     "title": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4",
+     "page": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4",
+     "duration": 3155.0
+    },
+    {
+     "n": 4,
+     "id": "iss065m261891729_Expedition_65_WFLA_210708",
+     "title": "iss065m261891729_Expedition_65_WFLA_210708",
+     "page": "https://images.nasa.gov/details/iss065m261891729_Expedition_65_WFLA_210708",
+     "duration": 1271.466667
+    },
+    {
+     "n": 5,
+     "id": "iss063m261131609_EXP_63_ABC_NASA_Social_Cassidy_200422",
+     "title": "iss063m261131609_EXP_63_ABC_NASA_Social_Cassidy_200422",
+     "page": "https://images.nasa.gov/details/iss063m261131609_EXP_63_ABC_NASA_Social_Cassidy_200422",
+     "duration": 1211.8
+    }
+   ]
+  },
+  {
+   "scene": "lap",
+   "shot": 0,
+   "word": "(start)",
+   "text": "One lap takes about 90 minutes. Then the Sun comes up again.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "Earth at night from space station",
+   "sheet": "lap-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss071e439624",
+     "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+     "page": "https://images.nasa.gov/details/iss071e439624",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "iss045e013851",
+     "title": "Earth Observation from the International Space Station",
+     "page": "https://images.nasa.gov/details/iss045e013851",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "iss049e007067",
+     "title": "iss049e007067",
+     "page": "https://images.nasa.gov/details/iss049e007067",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "iss070e062746",
+     "title": "iss070e062746",
+     "page": "https://images.nasa.gov/details/iss070e062746",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss040e117941",
+     "title": "Earth Observation",
+     "page": "https://images.nasa.gov/details/iss040e117941",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "iss063e058447",
+     "title": "iss063e058447",
+     "page": "https://images.nasa.gov/details/iss063e058447",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "lap",
+   "shot": 1,
+   "word": "Then the Sun",
+   "text": "One lap takes about 90 minutes. Then the Sun comes up again.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "orbital sunrise",
+   "sheet": "lap-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss071e000922",
+     "title": "Orbital Sunrise",
+     "page": "https://images.nasa.gov/details/iss071e000922",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "iss072e487315",
+     "title": "An orbital sunrise above Namibia in Africa",
+     "page": "https://images.nasa.gov/details/iss072e487315",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "iss071e001425",
+     "title": "An orbital sunrise",
+     "page": "https://images.nasa.gov/details/iss071e001425",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "iss071e439624",
+     "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+     "page": "https://images.nasa.gov/details/iss071e439624",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss040e069192",
+     "title": "Cygnus - Orbital sunrise",
+     "page": "https://images.nasa.gov/details/iss040e069192",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "iss073e0028091",
+     "title": "An orbital sunrise breaks above the clouds",
+     "page": "https://images.nasa.gov/details/iss073e0028091",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "moon",
+   "shot": 0,
+   "word": "(start)",
+   "text": "In a single day it covers about the distance to the Moon and back.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "Moon from the space station",
+   "sheet": "moon-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss074e0431854",
+     "title": "The full Moon is pictured from the International Space Station",
+     "page": "https://images.nasa.gov/details/iss074e0431854",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "iss072e364168",
+     "title": "The Full Moon is pictured from the International Space Station",
+     "page": "https://images.nasa.gov/details/iss072e364168",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "iss074e0430435",
+     "title": "The waxing gibbous Moon is seen from the International Space Station",
+     "page": "https://images.nasa.gov/details/iss074e0430435",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "iss074e0460378",
+     "title": "The waning crescent Moon is pictured from the International Space Station",
+     "page": "https://images.nasa.gov/details/iss074e0460378",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss074e0431864",
+     "title": "The waxing gibbous Moon is seen from the International Space Station",
+     "page": "https://images.nasa.gov/details/iss074e0431864",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "iss058e024106",
+     "title": "The Earth's moon in its waning gibbous stage",
+     "page": "https://images.nasa.gov/details/iss058e024106",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "seconds",
+   "shot": 0,
+   "word": "(start)",
+   "text": "And each sunrise up there is over in a few seconds.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "sunrise limb atmosphere layers",
+   "sheet": "seconds-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss028e007274",
+     "title": "Earth Observation",
+     "page": "https://images.nasa.gov/details/iss028e007274",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "STS052-23-022",
+     "title": "Sunrise, Earth Limb",
+     "page": "https://images.nasa.gov/details/STS052-23-022",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "PIA21590",
+     "title": "Blue Rays: New Horizons High-Res Farewell to Pluto",
+     "page": "https://images.nasa.gov/details/PIA21590",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So while you get 1 sunrise today, they will get 16.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "sunrise",
+   "sheet": "payoff-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "59291",
+     "title": "mountains, fog, clouds, sunset, sunrise, forest, vietnam",
+     "page": "https://pixabay.com/videos/id-59291/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "2119",
+     "title": "islands, ocean, sunrise, landscape, woods, sunlight, morning, sunrise landscape, trees, sea, forest landscape, forest, romantic, aerial",
+     "page": "https://pixabay.com/videos/id-2119/",
+     "duration": 25.0
+    },
+    {
+     "n": 2,
+     "id": "153821",
+     "title": "mountain, sunrise, nepal, mardi, dhaulagiri",
+     "page": "https://pixabay.com/videos/id-153821/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "1844",
+     "title": "sunrise, sunset, weather, sky, clouds, twilight, atmosphere, timelapse",
+     "page": "https://pixabay.com/videos/id-1844/",
+     "duration": 28.0
+    },
+    {
+     "n": 4,
+     "id": "328740",
+     "title": "alps, sunrise, fog, sea of fog, clouds, landscape, switzerland, nature",
+     "page": "https://pixabay.com/videos/id-328740/",
+     "duration": 46.0
+    },
+    {
+     "n": 5,
+     "id": "201308",
+     "title": "beach, ocean, sunset, sea, nature, sky, sun, sunrise, summer, outdoors",
+     "page": "https://pixabay.com/videos/id-201308/",
+     "duration": 59.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 1,
+   "word": "they will get 16.",
+   "text": "So while you get 1 sunrise today, they will get 16.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "sunrise over Earth from orbit",
+   "sheet": "payoff-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "sts093-708-037",
+     "title": "Earth observations taken from Space Shuttle Columbia during STS-93 mission",
+     "page": "https://images.nasa.gov/details/sts093-708-037",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "iss028e007274",
+     "title": "Earth Observation",
+     "page": "https://images.nasa.gov/details/iss028e007274",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "STS052-23-022",
+     "title": "Sunrise, Earth Limb",
+     "page": "https://images.nasa.gov/details/STS052-23-022",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "PIA22836",
+     "title": "MISR Records the View as NASA's Terra Satellite Passes Its 100,000th Orbit",
+     "page": "https://images.nasa.gov/details/PIA22836",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss024e006136",
+     "title": "Earth Observations",
+     "page": "https://images.nasa.gov/details/iss024e006136",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "KSC-20200715-PH-JBS01_0012",
+     "title": "Creative Photography - Sunrise; SpaceX",
+     "page": "https://images.nasa.gov/details/KSC-20200715-PH-JBS01_0012",
+     "duration": 0
+    }
+   ]
+  }
+ ]
+}
