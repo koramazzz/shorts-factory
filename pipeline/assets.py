@@ -47,7 +47,7 @@ class NasaImages:
         out = []
         for item in res.get("collection", {}).get("items", []):
             data = (item.get("data") or [{}])[0]
-            text = " ".join([data.get("title", ""), data.get("description", ""), " ".join(data.get("keywords", []))])
+            text = " ".join([data.get("title", ""), " ".join(data.get("keywords", []))])
             if not is_excluded(text, self.cfg["exclude_terms"]):
                 out.append(data)
         return out

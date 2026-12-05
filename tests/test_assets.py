@@ -23,7 +23,7 @@ def nasa_fetch(url, params, timeout):
     if url.endswith("/search"):
         return {"collection": {"items": [
             {"data": [{"nasa_id": "p1", "title": "Astronaut portrait", "description": "", "keywords": []}]},
-            {"data": [{"nasa_id": "e1", "title": "Earth limb", "description": "thin blue line", "keywords": ["earth"]}]},
+            {"data": [{"nasa_id": "e1", "title": "Earth limb", "description": "photographed by an astronaut", "keywords": ["earth"]}]},
             {"data": [{"nasa_id": "e2", "title": "Earth again", "description": "", "keywords": []}]},
         ]}}
     nasa_id = url.rsplit("/", 1)[1]
