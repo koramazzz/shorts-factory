@@ -25,6 +25,12 @@ def frame_times(duration: float, fractions: list) -> list:
     return [round(duration * f, 1) for f in fractions]
 
 
+def probe_duration(path: Path) -> float:
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True, timeout=60).stdout.strip()
+    return float(out) if out else 0.0
+
+
 def _frames(preview: Path, kind: str, times: list, tile: list, work: Path) -> list:
     """9:16 centre crops of the preview at the given seconds (a photo gives the same crop each time)."""
     w, h = tile
@@ -80,14 +86,15 @@ def scout(topic_dir: Path, out_dir: Path) -> Path:
                 try:
                     suffix = Path(c.preview_url.split("?")[0]).suffix or ".bin"
                     preview = download(c.preview_url, work / f"{c.id}-preview{suffix}", cfg["assets"]["timeout"])
-                    times = frame_times(c.duration, s_cfg["fractions"]) if c.preview_kind == "video" and c.duration else [0]
+                    duration = c.duration or (probe_duration(preview) if c.preview_kind == "video" else 0)
+                    times = frame_times(duration, s_cfg["fractions"]) if duration else [0]
                     frames = _frames(preview, c.preview_kind, times, s_cfg["tile"], work)
                 except Exception as exc:          # one broken preview must not stop the sheet
                     log.warning("scout: preview of %s failed: %s", c.id, exc)
                     continue
-                rows.append((f"#{n}\n{c.id}\n{c.duration:.0f}s" if c.duration else f"#{n}\n{c.id}",
+                rows.append((f"#{n}\n{c.id[:12]}\n{duration:.0f}s" if duration else f"#{n}\n{c.id[:12]}",
                              [(f, f"{t}s") for f, t in zip(frames, times)]))
-                listed.append({"n": n, "id": c.id, "title": c.title, "page": c.page_url, "duration": c.duration})
+                listed.append({"n": n, "id": c.id, "title": c.title, "page": c.page_url, "duration": duration})
             sheet = f"{scene['id']}-{k}.jpg"
             if rows:
                 _sheet(rows, s_cfg, out_dir / sheet)

@@ -69,9 +69,11 @@ class NasaLibrary:
 
     def _complete(self, nasa_id: str, kind: str, title: str) -> Candidate:
         files = self._files(nasa_id)
-        preview, preview_kind = self._first(files, self.cfg["preview_suffixes"]), "image"
-        if not preview and kind == "video":
+        preview, preview_kind = "", "image"
+        if kind == "video":                       # frames over time show title cards and talking heads
             preview, preview_kind = self._first(files, self.cfg["video_preview_suffixes"]), "video"
+        if not preview:
+            preview, preview_kind = self._first(files, self.cfg["preview_suffixes"]), "image"
         return Candidate(nasa_id, kind, title, f"https://images.nasa.gov/details/{nasa_id}",
                          self._first(files, self.cfg[f"{kind}_suffixes"]), preview, preview_kind)
 
@@ -157,7 +159,7 @@ class AssetLibrary:
         return found[pick] if len(found) > pick else None
 
     def _cache_base(self, provider_name: str, request: dict) -> Path:
-        key = f"id-{request['id']}" if request.get("id") else f"{slug(request['query'])}-{request.get('pick', 0)}"
+        key = f"id-{slug(str(request['id']))}" if request.get("id") else f"{slug(request['query'])}-{request.get('pick', 0)}"
         return self.cache / provider_name / f"{key}-{request['kind']}"
 
     def broll(self, request: dict):

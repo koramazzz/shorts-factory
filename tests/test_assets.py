@@ -50,6 +50,18 @@ def test_nasa_video_by_id_previews_with_small_video():
     assert c.file_url.endswith("v1~orig.mp4") and c.preview_url.endswith("v1~mobile.mp4") and c.preview_kind == "video"
 
 
+def test_nasa_video_without_small_clip_previews_with_thumbnail():
+    def fetch(url, params, timeout):
+        return {"collection": {"items": [{"href": "http://nasa.test/v2~orig.mp4"}, {"href": "http://nasa.test/v2~thumb.jpg"}]}}
+    c = NasaLibrary(NASA_CFG, 1, fetch=fetch).by_id("v2", "video")
+    assert c.preview_url.endswith("v2~thumb.jpg") and c.preview_kind == "image"
+
+
+def test_cache_name_of_ids_with_spaces(lib):
+    library, _ = lib
+    assert library._cache_base("nasa", {"id": "NHQ 2019 Earth Views", "kind": "video"}).name == "id-nhq-2019-earth-views-video"
+
+
 def test_nasa_by_id_without_usable_file():
     assert NasaLibrary(NASA_CFG, 1, fetch=nasa_fetch).by_id("nofile", "image") is None
 
