@@ -1,0 +1,321 @@
+{
+  "base": "earth-basketball",
+  "id": "earth-v6-cuts",
+  "overlay": "doc",
+  "textures": [],
+  "variant_note": "Shot-level cuts: every 1.5-2.5 s a new real clip tied to the spoken word; picked from scout sheets.",
+  "scene_overrides": {
+    "hook": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb sunset from orbit"
+          },
+          "graphics": [
+            {
+              "kind": "title",
+              "kicker": "If Earth were a",
+              "headline": "basketball…"
+            }
+          ]
+        },
+        {
+          "word": "layer",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "airglow Earth horizon"
+          }
+        },
+        {
+          "word": "sheet of paper",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sheet of paper"
+          }
+        }
+      ],
+      "fx": []
+    },
+    "shrink": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "video",
+            "query": "Earth from International Space Station time lapse"
+          }
+        },
+        {
+          "word": "basketball",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "basketball spinning on finger"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "≈ 24 cm across",
+              "at": 0.3
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "numbers": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "video",
+            "query": "Earth from space station"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 12742,
+              "suffix": " km",
+              "label": "Earth, coast to coast",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 1.2
+            }
+          ]
+        },
+        {
+          "word": "squeezed",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "basketball close up ball"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 24,
+              "suffix": " cm",
+              "label": "the ball",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "everest": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mount everest aerial"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Mount Everest · 8,849 m",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "word": "tallest",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "himalaya summit snow"
+          }
+        },
+        {
+          "word": "less than two",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "stack of paper sheets"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0.17,
+              "suffix": " mm",
+              "label": "Everest, on the ball",
+              "decimals": 2,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 0.17
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "half": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clouds from airplane window"
+          }
+        },
+        {
+          "word": "one tenth",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "paper edge macro"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0.1,
+              "suffix": " mm",
+              "label": "half of all air",
+              "decimals": 1,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 0.1
+            }
+          ]
+        },
+        {
+          "word": "single sheet",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "single sheet of paper falling"
+          }
+        }
+      ],
+      "fx": []
+    },
+    "karman": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "airglow over Earth's horizon"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Edge of space · 100 km",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "word": "two millimeters",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ruler millimeter macro"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1.9,
+              "suffix": " mm",
+              "label": "on the basketball",
+              "decimals": 1,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 1.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "iss": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "International Space Station over Earth"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Space station · 400 km",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "word": "eight millimeters",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ruler measuring close up"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 7.5,
+              "suffix": " mm",
+              "label": "above the surface",
+              "decimals": 1,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 7.5
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "outro": {
+      "broll": null,
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "forest river aerial"
+          }
+        },
+        {
+          "word": "film",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb atmosphere thin blue line"
+          }
+        },
+        {
+          "word": "Follow",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "DSCOVR EPIC Earth"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  }
+}
