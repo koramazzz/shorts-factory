@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 
+from .align import normalize
 from .merge import deep_merge
 
 REQUIRED_TOPIC = ("id", "title", "description", "overlay", "scenes", "sources")
@@ -42,12 +43,48 @@ def validate(topic: dict) -> dict:
         if scene["id"] in seen:
             raise TopicError(f"duplicate scene id {scene['id']!r}")
         seen.add(scene["id"])
+        if "broll" in scene and "shots" in scene:
+            raise TopicError(f"{scene['id']}: use either broll or shots, not both")
         if "broll" in scene:
             _check_broll(scene["id"], scene["broll"])
-        for g in scene.get("graphics", []):
+        _check_shots(scene)
+        for g in scene.get("graphics", []) + [g for s in scene.get("shots", []) for g in s.get("graphics", [])]:
             if not g.get("kind"):
                 raise TopicError(f"{scene['id']}: every graphic needs a kind")
     return topic
+
+
+def _check_shots(scene: dict) -> None:
+    """A scene may be cut into shots; every shot after the first starts on a word of the script."""
+    script = [normalize(w) for w in scene["text"].split()]
+    cursor = 0
+    for i, shot in enumerate(scene.get("shots", [])):
+        if "broll" in shot:
+            _check_broll(scene["id"], shot["broll"])
+        if i == 0:
+            continue
+        if not shot.get("word"):
+            raise TopicError(f"{scene['id']}: shot {i} needs the word it starts on")
+        at = find_phrase(script, shot["word"], cursor)
+        if at is None:
+            raise TopicError(f"{scene['id']}: shot {i} word {shot['word']!r} is not in the script after shot {i - 1}")
+        cursor = at + 1
+
+
+def find_phrase(script_words: list, phrase: str, start: int = 0):
+    """Index of the first script word where phrase begins, at or after start (words normalised)."""
+    target = [normalize(w) for w in phrase.split()]
+    for i in range(start, len(script_words) - len(target) + 1):
+        if script_words[i:i + len(target)] == target:
+            return i
+    return None
+
+
+def shot_requests(scene: dict) -> list:
+    """The footage a scene asks for, one entry per shot (None for a shot without footage)."""
+    if "shots" in scene:
+        return [s.get("broll") for s in scene["shots"]]
+    return [scene["broll"]] if "broll" in scene else []
 
 
 def apply_scene_overrides(scenes: list, overrides: dict) -> list:

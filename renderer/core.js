@@ -110,15 +110,28 @@
   K.spin = T => T * STYLE.sphere.spin;
 
   // ---------- backdrop: drawn space, faded out wherever real footage shows ----------
-  K.brollVisible = (scene, t) => {
-    if (!scene.broll) return 0;
-    const [a, b] = scene.broll.window, f = STYLE.brollFade;
-    const fadeIn = a > 0 ? K.seg(t, a, a + f) : t >= a ? 1 : 0;
-    const fadeOut = b < scene.duration ? 1 - K.seg(t, b - f, b) : 1;
-    return t < a || t > b ? 0 : Math.min(fadeIn, fadeOut);
+  // shots that touch merge into one stretch of footage; the drawing fades only at a stretch's ends
+  const footageSpans = scene => {
+    const spans = [];
+    for (const { window: [a, b] } of [...scene.shots].sort((x, y) => x.window[0] - y.window[0])) {
+      const last = spans[spans.length - 1];
+      if (last && a <= last[1] + 1e-3) last[1] = Math.max(last[1], b);
+      else spans.push([a, b]);
+    }
+    return spans;
   };
-  K.brollEnd = scene => (scene.broll ? scene.broll.window[1] : 0);
-  K.hasBroll = scene => Boolean(scene.broll);
+  K.brollVisible = (scene, t) => {
+    const f = STYLE.brollFade;
+    for (const [a, b] of footageSpans(scene)) {
+      if (t < a || t > b) continue;
+      const fadeIn = a > 0 ? K.seg(t, a, a + f) : 1;
+      const fadeOut = b < scene.duration ? 1 - K.seg(t, b - f, b) : 1;
+      return Math.min(fadeIn, fadeOut);
+    }
+    return 0;
+  };
+  K.brollEnd = scene => Math.max(0, ...scene.shots.map(s => s.window[1]));
+  K.hasBroll = scene => scene.shots.length > 0;
 
   K.backdrop = (T, alpha = 1) => {
     if (alpha <= 0) return;

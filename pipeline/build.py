@@ -10,7 +10,7 @@ import soundfile as sf
 from . import audio, compose, metadata, timeline, tts
 from .assets import AssetLibrary
 from .config import load_config
-from .topic import load_topic
+from .topic import load_topic, shot_requests
 
 log = logging.getLogger("pipeline")
 
@@ -28,12 +28,13 @@ def build(topic_dir: Path) -> Path:
 
     log.info("footage")
     library = AssetLibrary(cfg)
-    assets = [library.broll(s["broll"]) if "broll" in s else None for s in topic["scenes"]]
-    for s, a in zip(topic["scenes"], assets):
-        log.info("  %-10s %s", s["id"], f"{a.provider}: {a.title[:60]}" if a else "drawn")
+    assets = [[library.broll(r) if r else None for r in shot_requests(s)] for s in topic["scenes"]]
+    for s, found in zip(topic["scenes"], assets):
+        for a in found or [None]:
+            log.info("  %-10s %s", s["id"], f"{a.provider}: {a.title[:60]}" if a else "drawn")
     textures = {name: library.texture(name) for name in topic.get("textures", [])}
 
-    tl = timeline.build(topic, narration.scenes, assets)
+    tl = timeline.build(topic, narration.scenes, assets, cfg["shots"]["cut_lead"])
     tl["textures"] = {k: str(v) if v else None for k, v in textures.items()}
     tl_path = work / "timeline.json"
     tl_path.write_text(json.dumps(tl, indent=1))
@@ -58,7 +59,8 @@ def build(topic_dir: Path) -> Path:
 
     video = compose.finish(scene_files, mix_path, out_dir / f"{topic['id']}.mp4", cfg)
     used = [name for name, path in textures.items() if path]
-    meta = metadata.describe(topic, metadata.credits(assets, cfg["assets"], used, cfg["assets"]["textures"]))
+    all_assets = [a for found in assets for a in found]
+    meta = metadata.describe(topic, metadata.credits(all_assets, cfg["assets"], used, cfg["assets"]["textures"]))
     (out_dir / f"{topic['id']}.json").write_text(json.dumps(meta, indent=1))
     log.info("done: %s (%.1fs)", video, tl["total"])
     return video

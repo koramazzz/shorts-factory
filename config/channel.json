@@ -159,7 +159,9 @@
   "broll": {
     "dim": 0.25,
     "ken_burns_zoom": 0.12,
-    "video_start": 0.5
+    "video_start": 0.5,
+    "punch_in": 0.08,
+    "motion_margin": 1.15
   },
   "assets": {
     "cache_dir": "cache/assets",
@@ -242,5 +244,8 @@
     "rate": 16000,
     "beam_size": 1,
     "language": "en"
+  },
+  "shots": {
+    "cut_lead": 0.08
   }
 }
