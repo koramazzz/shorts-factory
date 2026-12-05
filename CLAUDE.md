@@ -49,6 +49,8 @@ first, motion graphics on top, narration and captions generated, rendered in Git
 
 ```
 config/channel.json        all tunables (video, voice, music, providers, paths)
+channel/voice.md           the channel's voice profile for every script, title and description
+.claude/skills/yt-*        vendored YouTube writing skills (see .claude/skills/README.md)
 topics/drafts/<id>/        topics being written; scout their footage here, then move to queue
 topics/queue/<id>/         topics waiting to be rendered (topic.json)
 topics/done/<id>/          rendered topics
@@ -58,6 +60,20 @@ renderer/scenes/<id>.js    one overlay module per topic
 .github/workflows/         render in CI, publish the video as an artifact
 latest-render (branch)     the newest video + metadata, force-pushed by every render
 ```
+
+## Writing (the yt-* skills in .claude/skills)
+
+The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skill asks for
+`~/.claude/youtube/voice.md`.
+
+- Topic: `yt-viral` (what is working in the niche) and `yt-plan` (what to post next).
+- Script: `yt-script`. Generate its scored hooks and only go on with one whose verdict is at least
+  `config/channel.json` `writing.min_hook_verdict`; write the script with its retention beats.
+  Spell numbers out in the narration as they should be spoken.
+- Packaging: `yt-package` for the title, `yt-seo` for the description and tags; they go into the
+  topic's `title`, `description` and `tags`.
+- After publishing: `yt-retention` on the Studio retention export, `yt-comment` for replies; what
+  they teach goes into the next scripts.
 
 ## Making a video
 

@@ -288,5 +288,8 @@
       "--enable-unsafe-swiftshader",
       "--ignore-gpu-blocklist"
     ]
+  },
+  "writing": {
+    "min_hook_verdict": 60
   }
 }
