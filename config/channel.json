@@ -1,0 +1,94 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 18,
+    "preset": "veryfast",
+    "audio_bitrate": "192k",
+    "audio_rate": 48000
+  },
+  "voice": {
+    "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+    "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "lang": "en-us",
+    "lead_in": 0.25,
+    "tail": 0.35,
+    "silence_db": -40,
+    "trim_pad": 0.03,
+    "peak": 0.9
+  },
+  "music": {
+    "gain": 0.16,
+    "ducked": 0.07,
+    "chord_seconds": 2.4,
+    "chords": [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]],
+    "fade_out": 0.6
+  },
+  "fx": {
+    "whoosh_seconds": 0.8,
+    "whoosh_lead": 0.3,
+    "pop_seconds": 0.12
+  },
+  "style": {
+    "colors": {
+      "bgTop": "#050816", "bgBottom": "#0b1638", "text": "#ffffff", "highlight": "#ffd84d",
+      "accent": "#5ec8ff", "label": "#cfe6ff", "paper": "#f4f1ea", "stroke": "#000000",
+      "pillFill": "rgba(8,18,44,0.85)"
+    },
+    "fonts": {
+      "package": "@fontsource/inter",
+      "family": "Inter",
+      "weights": [700, 800, 900],
+      "caption": "900 92px Inter",
+      "label": "800 40px Inter",
+      "small": "700 32px Inter",
+      "title": "900 64px Inter"
+    },
+    "caption": { "y": 1400, "maxWords": 3, "popTime": 0.14, "maxWidth": 980, "stroke": 18, "linger": 0.3 },
+    "brollFade": 0.3,
+    "stars": { "count": 260, "seed": 42, "drift": 6 },
+    "light": { "x": -0.55, "y": -0.45, "z": 0.70 },
+    "sphere": { "spin": 0.22, "tilt": 0.38, "specPower": 42 }
+  },
+  "broll": {
+    "dim": 0.25,
+    "ken_burns_zoom": 0.12,
+    "video_start": 0.5
+  },
+  "assets": {
+    "cache_dir": "cache/assets",
+    "timeout": 60,
+    "pixabay": {
+      "api": "https://pixabay.com/api/videos/",
+      "key_env": "PIXABAY_API_KEY",
+      "per_page": 20,
+      "renditions": ["large", "medium"],
+      "min_height": 720,
+      "credit": "Footage: Pixabay (pixabay.com)"
+    },
+    "nasa": {
+      "api": "https://images-api.nasa.gov",
+      "page_size": 30,
+      "image_suffixes": ["~orig.jpg", "~large.jpg", "~medium.jpg"],
+      "exclude_terms": ["astronaut", "portrait", "crew", "logo", "insignia", "press", "briefing", "conference", "ceremony", "selfie", "spacewalk"],
+      "credit": "Imagery: NASA (images.nasa.gov). NASA does not endorse this channel."
+    },
+    "textures": {
+      "earth": {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/july/world.topo.bathy.200407.3x5400x2700.jpg",
+        "credit": "Earth texture: NASA Blue Marble Next Generation"
+      }
+    }
+  },
+  "paths": {
+    "models": "cache/models",
+    "build": "build",
+    "out": "out",
+    "queue": "topics/queue",
+    "done": "topics/done",
+    "renderer": "renderer"
+  }
+}
