@@ -1,0 +1,61 @@
+# shorts-factory: rules for every Claude session
+
+Automated English educational Shorts (YouTube Shorts, Instagram Reels, TikTok): real footage
+first, motion graphics on top, narration and captions generated, rendered in GitHub Actions.
+
+## How to work
+
+- The owner wants results, not lessons: move in big steps, write the code yourself, keep the
+  explanation short. He does not review code line by line, so the code must be right on its own.
+- Think before coding: state assumptions, ask when a choice is genuinely his (content, channel
+  direction, money). Pick sensible defaults for everything else and say what you picked.
+- Simplicity first (YAGNI): build what the task needs, nothing speculative.
+- Surgical changes: touch only what the task needs. Never revert something that is staged, even if
+  it looks unrelated: it was staged on purpose.
+- Goal-driven: define how you will verify the result (a test, a rendered frame, a workflow run)
+  and verify it before saying it is done.
+- He may steer the session from his phone: keep messages short and scannable.
+
+## Code rules
+
+- Clean code, SOLID, DRY, YAGNI. Small modules with one job each.
+- Nothing hardcoded, ever: tunables live in `config/channel.json`; per-video content lives in the
+  topic's `topic.json`. Layout constants of a topic's overlay live in the `CFG` object at the top of
+  its scene file.
+- Comprehensive tests for pure logic (`tests/`), but never change main code only to make it testable.
+- Clean folder structure; new code goes where its responsibility already lives.
+
+## Commits
+
+- Follow Chris Beams' seven rules (https://chris.beams.io/git-commit#seven-rules): subject in the
+  imperative, capitalised, no period, max 50 chars; blank line; body wrapped at 72 explaining what
+  and why.
+- Every commit is atomic: one change, even if small.
+
+## Content rules (these protect the channel)
+
+- Real footage and imagery first (NASA, Pixabay). Code-drawn graphics explain; they do not replace
+  real images. No AI-generated video or images.
+- Every number in a script is checked against a source, and the check is written down in the topic's
+  `sources` list. No invented facts.
+- NASA material: never use the NASA logo, never imply NASA endorses the channel, avoid footage that
+  shows identifiable people.
+- Pixabay: avoid identifiable people and brands/logos.
+- Credit the sources in the video description (the pipeline writes this into the metadata).
+- Vary format, structure and wording between videos. Mass-produced, near-identical videos are not
+  monetisable on YouTube ("inauthentic content") and lose reach on Meta.
+
+## Layout
+
+```
+config/channel.json        all tunables (video, voice, music, providers, paths)
+topics/queue/<id>/         topics waiting to be rendered (topic.json)
+topics/done/<id>/          rendered topics
+pipeline/                  Python: tts, assets, audio, compose, CLI
+renderer/                  Node + headless Chrome: draws the transparent overlay per scene
+renderer/scenes/<id>.js    one overlay module per topic
+.github/workflows/         render in CI, publish the video as an artifact
+```
+
+Run locally: `python -m pipeline build topics/queue/<id>` (needs ffmpeg, Chrome, `npm ci` in
+`renderer/`).
