@@ -11,8 +11,7 @@
     look: { nightGain: 0.5, oceanShine: 0.6, rim: 0.85, cloudOpacity: 0.85, haze: [0.025, 0.06, 0.15], seabed: [0.1, 0.085, 0.07] },
     stars: { count: 1400, seed: 21, radius: 40, size: 0.05, brightness: 0.5 },
     water: { deep: [0.02, 0.16, 0.45], shallow: [0.25, 0.62, 1.0], shine: 90, rise: 0.8 },
-    moon: { gap: 0.06, palette: [[70, 70, 70], [128, 126, 122], [172, 170, 166]],
-            noise: { scale: 3, octaves: 5, weight: 1 }, size: [512, 256] },
+    moon: { gap: 0.06, size: [512, 256] },
     // camera: distance from the globe's centre and where it aims, per shot
     wide: { distance: 6.4, aimY: -0.22 },
     near: { distance: 2.0, lift: 0.18 },          // over North America, the water balls in frame
@@ -70,7 +69,7 @@
       return [s.id, { ...s, r, n, mesh: m }];
     }));
     moon = new THREE.Mesh(new THREE.SphereGeometry(1, 96, 96),
-      SPACE.paintedPlanet(K, { seed: 3, size: CFG.moon.size, palette: CFG.moon.palette, noise: CFG.moon.noise }));
+      SPACE.paintedPlanet(K, { seed: 3, size: CFG.moon.size, ...SPACE.palettes.Moon }));
     stars = SPACE.starField(K, CFG.stars);
     const light = new THREE.DirectionalLight(0xfff4e6, 3.0); light.position.copy(sunDir);
     scene.add(earth, p.air, moon, stars, light, new THREE.AmbientLight(0x404a5a, 0.25));

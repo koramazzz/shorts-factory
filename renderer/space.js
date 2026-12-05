@@ -221,8 +221,20 @@
     return (r / (d * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2))) * (K.H / 2);
   }
 
+  // colour recipes for painted planets (paintedPlanet), shared by every video that shows them
+  const palettes = {
+    Mercury: { palette: [[80, 78, 75], [132, 128, 122], [176, 171, 164]], noise: { scale: 3, octaves: 5, weight: 1 } },
+    Venus: { palette: [[196, 160, 108], [224, 196, 146], [240, 222, 182]], bands: 6, bandWarp: 0.6, noise: { scale: 2, octaves: 4, weight: 0.5 } },
+    Mars: { palette: [[110, 52, 30], [176, 92, 52], [206, 142, 96]], noise: { scale: 2.5, octaves: 5, weight: 1 } },
+    Jupiter: { palette: [[140, 100, 72], [202, 170, 134], [236, 222, 202], [176, 128, 92]], bands: 22, bandWarp: 0.35, noise: { scale: 3, octaves: 4, weight: 0.25 } },
+    Saturn: { palette: [[182, 150, 102], [218, 192, 142], [236, 216, 172]], bands: 18, bandWarp: 0.2, noise: { scale: 3, octaves: 3, weight: 0.15 } },
+    Uranus: { palette: [[140, 194, 206], [168, 214, 222]], bands: 4, bandWarp: 0.1, noise: { scale: 2, octaves: 2, weight: 0.1 } },
+    Neptune: { palette: [[44, 74, 164], [66, 104, 196], [100, 140, 222]], bands: 8, bandWarp: 0.3, noise: { scale: 2, octaves: 3, weight: 0.3 } },
+    Moon: { palette: [[70, 70, 70], [128, 126, 122], [170, 168, 164]], noise: { scale: 3, octaves: 5, weight: 1 } },
+  };
+
   const at = (K, sc, phrase, fallback) => K.wordAt(sc, phrase) ?? fallback;
 
   window.SPACE = { V, world, clip, texture, earthMaterial, atmosphereMaterial, planetWithAir, paintedPlanet,
-                   basketball, glow, starField, project, screenRadius, at };
+                   basketball, glow, starField, project, screenRadius, at, palettes };
 })();
