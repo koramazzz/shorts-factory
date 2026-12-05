@@ -69,7 +69,8 @@ The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skil
 - Topic: `yt-viral` (what is working in the niche) and `yt-plan` (what to post next).
 - Script: `yt-script`. Generate its scored hooks and only go on with one whose verdict is at least
   `config/channel.json` `writing.min_hook_verdict`; write the script with its retention beats.
-  Spell numbers out in the narration as they should be spoken.
+  Write numbers as digits with the unit as a word ("24 centimeters"): the voice reads them
+  correctly, captions show digits, and the word aligner matches them.
 - Packaging: `yt-package` for the title, `yt-seo` for the description and tags; they go into the
   topic's `title`, `description` and `tags`.
 - After publishing: `yt-retention` on the Studio retention export, `yt-comment` for replies; what
