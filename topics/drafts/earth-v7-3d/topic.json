@@ -1,0 +1,40 @@
+{
+  "base": "earth-v7",
+  "id": "earth-v7-3d",
+  "overlay": "earth-3d",
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "variant_note": "v7 script as a 3D film: NASA-mapped globe, basketball, tissue, true-scale macro props.",
+  "scene_overrides": {
+    "hook": {
+      "fx": []
+    },
+    "turn": {
+      "fx": []
+    },
+    "scale": {
+      "fx": []
+    },
+    "everest": {
+      "fx": []
+    },
+    "half": {
+      "fx": []
+    },
+    "karman": {
+      "fx": []
+    },
+    "iss": {
+      "fx": []
+    },
+    "payoff": {
+      "fx": []
+    },
+    "close": {
+      "fx": []
+    }
+  }
+}
