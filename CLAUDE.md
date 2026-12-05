@@ -55,6 +55,7 @@ pipeline/                  Python: tts, assets, audio, compose, CLI
 renderer/                  Node + headless Chrome: draws the transparent overlay per scene
 renderer/scenes/<id>.js    one overlay module per topic
 .github/workflows/         render in CI, publish the video as an artifact
+latest-render (branch)     the newest video + metadata, force-pushed by every render
 ```
 
 Run locally: `python -m pipeline build topics/queue/<id>` (needs ffmpeg, Chrome, `npm ci` in
