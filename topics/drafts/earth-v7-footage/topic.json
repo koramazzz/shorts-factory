@@ -1,0 +1,339 @@
+{
+  "base": "earth-v7",
+  "id": "earth-v7-footage",
+  "overlay": "doc",
+  "textures": [],
+  "variant_note": "v7 script, real footage cut on the spoken word.",
+  "scene_overrides": {
+    "hook": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "DSCOVR EPIC Earth",
+            "id": "GSFC_20171208_Archive_e000265"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 24,
+              "suffix": " cm",
+              "label": "Earth, shrunk",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "word": "die",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "airglow",
+            "id": "iss073e0982823"
+          }
+        },
+        {
+          "word": "tissue.",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tissue"
+          }
+        }
+      ],
+      "fx": []
+    },
+    "turn": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb sunset",
+            "id": "iss028e007274"
+          }
+        },
+        {
+          "word": "thin",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "airglow",
+            "id": "sts099-356-026"
+          }
+        }
+      ],
+      "fx": []
+    },
+    "scale": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "video",
+            "query": "earth",
+            "id": "Earth Views from the International Space Station",
+            "start": 30
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 12742,
+              "suffix": " km",
+              "label": "Earth, coast to coast",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 1.1
+            }
+          ]
+        },
+        {
+          "word": "On the ball,",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "basketball",
+            "id": "8880",
+            "start": 15.5
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 24,
+              "suffix": " cm",
+              "label": "the ball",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 24
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "everest": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "everest",
+            "id": "307398",
+            "start": 2
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Mount Everest · 8,849 m",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "word": "tallest",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "himalaya",
+            "id": "258654",
+            "start": 1
+          }
+        },
+        {
+          "word": "Less than two",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "paper",
+            "id": "207982",
+            "start": 1
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0.17,
+              "suffix": " mm",
+              "label": "Everest, on the ball",
+              "decimals": 2,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 0.17
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "half": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "airplane window",
+            "id": "382391",
+            "start": 3
+          }
+        },
+        {
+          "word": "Half",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb",
+            "id": "STS067-709-007"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0.1,
+              "suffix": " mm",
+              "label": "half of all air",
+              "decimals": 1,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 0.1
+            }
+          ]
+        },
+        {
+          "word": "One sheet.",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "paper",
+            "id": "277042",
+            "start": 3
+          }
+        }
+      ],
+      "fx": []
+    },
+    "karman": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb",
+            "id": "s32-72-050"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Edge of space · 100 km",
+              "at": 0.2
+            },
+            {
+              "kind": "stat",
+              "value": 1.9,
+              "suffix": " mm",
+              "label": "on the ball",
+              "decimals": 1,
+              "at": 1.0,
+              "count": 0.6,
+              "from": 1.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "iss": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "space station",
+            "id": "iss032e010639"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Space station · 400 km",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "word": "7.5",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "space station",
+            "id": "iss036e047951"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 7.5,
+              "suffix": " mm",
+              "label": "above the surface",
+              "decimals": 1,
+              "at": 0.15,
+              "count": 0.6,
+              "from": 7.5
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    "payoff": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "forest river aerial",
+            "id": "168783",
+            "start": 4
+          }
+        },
+        {
+          "word": "film",
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Earth limb",
+            "id": "ast-27-2339"
+          }
+        },
+        {
+          "word": "tissue.",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tissue"
+          }
+        }
+      ],
+      "fx": []
+    },
+    "close": {
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "DSCOVR EPIC Earth",
+            "id": "GSFC_20171208_Archive_e000265"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  }
+}
