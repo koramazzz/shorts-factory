@@ -1,0 +1,344 @@
+{
+  "id": "mariana-everest",
+  "format": "footage",
+  "title": "Drop Everest in the Ocean and It Disappears",
+  "description": "The deepest point in the ocean is deeper than the tallest mountain is tall. Here is how deep the Challenger Deep goes, and where Everest's peak would end up.",
+  "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#marianatrench",
+    "#everest",
+    "#science"
+  ],
+  "tags": [
+    "mariana trench",
+    "challenger deep",
+    "mount everest",
+    "deepest point on earth",
+    "ocean depth",
+    "science facts",
+    "shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You could drop Mount Everest here and never see it again. But where is here, and how deep does it go?",
+      "highlight": [
+        "everest",
+        "never",
+        "deep"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ocean"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "everest"
+          },
+          "word": "Mount Everest"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "underwater"
+          },
+          "word": "never"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "abyss"
+          },
+          "word": "how deep"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "turn",
+      "text": "It is the Challenger Deep, at the bottom of the Mariana Trench in the Pacific.",
+      "highlight": [
+        "challenger",
+        "mariana"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Mariana Trench"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Challenger Deep · Pacific Ocean",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "depth",
+      "text": "It goes down 10,935 meters. The average ocean is 3,688 meters deep. This is nearly 3 times deeper.",
+      "highlight": [
+        "10,935",
+        "3"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "deep sea"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 10935,
+              "suffix": " m",
+              "label": "Challenger Deep",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ocean"
+          },
+          "word": "The average ocean",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 1,
+              "items": [
+                {
+                  "label": "Average ocean",
+                  "value": 3688,
+                  "text": "3,688 m"
+                },
+                {
+                  "label": "Challenger Deep",
+                  "value": 10935,
+                  "text": "10,935 m"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "light",
+      "text": "Sunlight fades out by 1,000 meters. Below that, it is dark all the way down.",
+      "highlight": [
+        "1,000",
+        "dark"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sunbeams underwater"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Sunlight ends · 1,000 m",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "jellyfish"
+          },
+          "word": "Below that,"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "pressure",
+      "text": "At the bottom, the water presses more than 1,000 times harder than the air at the surface.",
+      "highlight": [
+        "1,000"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bubbles"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1000,
+              "suffix": "×",
+              "label": "the pressure at the surface",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9,
+              "from": 1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "everest",
+      "text": "Now lower Everest in. 8,849 meters tall.",
+      "highlight": [
+        "everest",
+        "8,849"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "everest"
+          },
+          "graphics": [
+            {
+              "kind": "gauge",
+              "max": 10935,
+              "from": 0,
+              "to": 8849,
+              "unit": "m",
+              "at": 0.3,
+              "move": 1.6,
+              "marks": [
+                {
+                  "value": 0,
+                  "label": "Surface"
+                },
+                {
+                  "value": 1000,
+                  "label": "Light ends"
+                },
+                {
+                  "value": 10935,
+                  "label": "Bottom"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
+      "highlight": [
+        "2",
+        "darkness."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "underwater"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 2086,
+              "suffix": " m",
+              "label": "of water above the summit",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.9
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "abyss"
+          },
+          "word": "in total darkness."
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "DSCOVR EPIC Earth",
+            "id": "GSFC_20171208_Archive_e000265"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Challenger Deep 10,935 m (±6 m) below mean sea level",
+      "source": "NOAA, Revised depth of the Challenger Deep (Deep Sea Research I, 2021)",
+      "url": "https://repository.library.noaa.gov/view/noaa/33477"
+    },
+    {
+      "claim": "Average ocean depth 3,688 m",
+      "source": "Britannica, How deep is the ocean?",
+      "url": "https://www.britannica.com/topic/Understanding-the-depth-of-Earths-oceans-2231362"
+    },
+    {
+      "claim": "Nearly 3 times the average depth; pressure over 1,000 times sea level",
+      "source": "Royal Museums Greenwich, Challenger Deep",
+      "url": "https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean"
+    },
+    {
+      "claim": "No sunlight below about 1,000 m (end of the twilight zone)",
+      "source": "NOAA ocean zones, via CNN",
+      "url": "https://amp.cnn.com/cnn/2023/06/23/world/mariana-trench-challenger-deep-facts-scn"
+    },
+    {
+      "claim": "Mount Everest 8,848.86 m; 10,935 - 8,849 = 2,086 m (about 2 km) above the summit",
+      "source": "Britannica, The height of Everest",
+      "url": "https://www.britannica.com/place/Mount-Everest/The-height-of-Everest"
+    }
+  ]
+}
