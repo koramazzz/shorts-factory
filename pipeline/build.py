@@ -62,5 +62,6 @@ def build(topic_dir: Path) -> Path:
     all_assets = [a for found in assets for a in found]
     meta = metadata.describe(topic, metadata.credits(all_assets, cfg["assets"], used, cfg["assets"]["textures"]))
     (out_dir / f"{topic['id']}.json").write_text(json.dumps(meta, indent=1))
+    (out_dir / f"{topic['id']}.txt").write_text(metadata.notes(meta))
     log.info("done: %s (%.1fs)", video, tl["total"])
     return video

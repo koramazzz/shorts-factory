@@ -57,3 +57,15 @@ def test_describe_lists_sources_credits_and_hashtags(topic):
     assert d.startswith("D") and "Sources:" in d and "- c: s (https://example.org)" in d
     assert "Footage: X" in d and d.endswith("#shorts")
     assert meta["title"] == "T" and meta["tags"] == []
+
+
+def test_describe_carries_the_topic_format(topic):
+    assert metadata.describe(topic, [])["format"] is None
+    topic["format"] = "3d"
+    assert metadata.describe(topic, [])["format"] == "3d"
+
+
+def test_notes_put_title_description_and_tags_in_order(topic):
+    topic["tags"] = ["earth", "space"]
+    text = metadata.notes(metadata.describe(topic, []))
+    assert text.startswith("T\n\nD") and text.endswith("Tags: earth, space")

@@ -18,5 +18,10 @@ def describe(topic: dict, credit_lines: list) -> dict:
         body += ["", *credit_lines]
     if topic.get("hashtags"):
         body += ["", " ".join(topic["hashtags"])]
-    return {"id": topic["id"], "title": topic["title"], "description": "\n".join(body),
-            "tags": topic.get("tags", [])}
+    return {"id": topic["id"], "format": topic.get("format"), "title": topic["title"],
+            "description": "\n".join(body), "tags": topic.get("tags", [])}
+
+
+def notes(meta: dict) -> str:
+    """The text to copy into an upload form: title, description and tags."""
+    return "\n".join([meta["title"], "", meta["description"], "", "Tags: " + ", ".join(meta["tags"])])
