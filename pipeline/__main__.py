@@ -1,6 +1,7 @@
 """CLI.
 
   python -m pipeline build <topic_dir>    render one topic to out/<id>.mp4 (+ out/<id>.json)
+  python -m pipeline scout <topic_dir>    write candidate footage sheets to scout/<id>/ for picking
   python -m pipeline next                 print the first topic waiting in the queue (or nothing)
 """
 import logging
@@ -23,6 +24,10 @@ def main(argv: list) -> int:
     if len(argv) >= 2 and argv[0] == "build":
         from .build import build          # heavy imports only when rendering
         build(Path(argv[1]))
+    elif len(argv) >= 2 and argv[0] == "scout":
+        from .scout import scout          # needs Pillow and ffmpeg
+        topic_dir = Path(argv[1])
+        print(scout(topic_dir, load_config().path("scout") / topic_dir.name))
     elif argv[:1] == ["next"]:
         next_topic()
     else:
