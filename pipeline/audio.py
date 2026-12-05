@@ -7,8 +7,8 @@ def midi_hz(note: float) -> float:
     return 440.0 * 2 ** ((note - 69) / 12)
 
 
-def music(seconds: float, cfg: dict, rate: int) -> np.ndarray:
-    t = np.arange(int(seconds * rate)) / rate
+def music(samples: int, cfg: dict, rate: int) -> np.ndarray:
+    t = np.arange(samples) / rate
     out = np.zeros_like(t)
     step, chords, span = int(cfg["chord_seconds"] * rate), cfg["chords"], cfg["chord_seconds"]
     for k, start in enumerate(range(0, len(t), step)):
@@ -68,7 +68,7 @@ def mix(voice: np.ndarray, voice_rate: int, timeline: dict, cfg) -> np.ndarray:
 
     speaking = np.convolve(np.abs(voice), np.ones(rate // 10) / (rate // 10), mode="same") > 0.02
     duck = np.convolve(speaking.astype(float), np.ones(rate // 5) / (rate // 5), mode="same")
-    out = voice + music(total / rate, m, rate)[:total] * (m["gain"] - (m["gain"] - m["ducked"]) * duck)
+    out = voice + music(total, m, rate) * (m["gain"] - (m["gain"] - m["ducked"]) * duck)
 
     for scene in timeline["scenes"]:
         for cue in scene["fx"]:

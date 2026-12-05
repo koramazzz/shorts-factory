@@ -31,6 +31,17 @@ def test_mix_is_bounded_and_fades(cfg):
     assert abs(out[-1]) < 1e-3
 
 
+def test_music_has_exactly_the_requested_length(cfg):
+    for n in (1, 1880872, 12345):
+        assert len(audio.music(n, cfg["music"], 48000)) == n
+
+
+def test_mix_length_follows_voice_after_resampling(cfg):
+    voice = np.random.default_rng(0).standard_normal(940436).astype(np.float32) * 0.1   # 24 kHz -> 48 kHz
+    out = audio.mix(voice, 24000, {"scenes": []}, cfg)
+    assert len(out) == len(audio.resample(voice, 24000, cfg["video"]["audio_rate"]))
+
+
 def test_credits_dedupe_and_textures(cfg):
     a = cfg["assets"]
     used = [Asset("image", "p", "t", "u", "nasa"), None, Asset("image", "p2", "t2", "u2", "nasa"),
