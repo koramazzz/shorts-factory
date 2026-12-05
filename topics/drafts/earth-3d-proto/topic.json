@@ -1,0 +1,41 @@
+{
+  "base": "earth-basketball",
+  "id": "earth-3d-proto",
+  "overlay": "earth-3d",
+  "variant_note": "3D prototype: first three lines as a Three.js film of a NASA-textured globe and a basketball.",
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Half of all the air on Earth sits in a layer thinner than a sheet of paper.",
+      "highlight": [
+        "half",
+        "air",
+        "paper."
+      ],
+      "fx": []
+    },
+    {
+      "id": "shrink",
+      "text": "Watch. Shrink the entire planet down to the size of a basketball.",
+      "highlight": [
+        "basketball."
+      ],
+      "fx": []
+    },
+    {
+      "id": "numbers",
+      "text": "Twelve thousand seven hundred kilometers, squeezed into twenty-four centimeters.",
+      "highlight": [
+        "kilometers,",
+        "twenty-four",
+        "centimeters."
+      ],
+      "fx": []
+    }
+  ]
+}
