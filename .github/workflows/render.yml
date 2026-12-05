@@ -1,7 +1,9 @@
 name: Render
 
-# Renders the first topic waiting in topics/queue, publishes the video as an artifact and on the
-# latest-render branch (overwritten each run), then moves the topic to topics/done. Runs when a topic is pushed, twice a day, or by hand.
+# Renders the first topic waiting in topics/queue, publishes the video as a release named after the
+# topic (video plus the upload text) and on the latest-render branch (overwritten each run), moves
+# the topic to topics/done, and starts the next run while the queue is not empty.
+# Runs when a topic is pushed, twice a day, or by hand.
 on:
   push:
     branches: [main]
@@ -21,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: render
@@ -78,6 +81,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the queue as it is now, not as it was when this run was triggered
 
       - name: Pick topic
         id: pick
@@ -140,6 +145,15 @@ jobs:
           git commit -q -m "Latest render: $(basename "${{ steps.pick.outputs.topic }}")"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" latest-render
 
+      - name: Publish the video as a release
+        if: steps.pick.outputs.topic != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id="$(basename "${{ steps.pick.outputs.topic }}")"
+          gh release delete "$id" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$id" "out/$id.mp4" "out/$id.json" --title "$id" --notes-file "out/$id.txt"
+
       - name: Move topic to done
         if: steps.pick.outputs.topic != '' && startsWith(steps.pick.outputs.topic, 'topics/queue/')
         run: |
@@ -154,3 +168,10 @@ jobs:
             echo "push failed (attempt $attempt), retrying"; sleep $((attempt * 10))
           done
           exit 1
+
+      - name: Render the next topic in the queue
+        if: steps.pick.outputs.topic != '' && startsWith(steps.pick.outputs.topic, 'topics/queue/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(python -m pipeline next)" ]; then gh workflow run render.yml --ref main; fi
