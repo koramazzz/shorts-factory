@@ -49,6 +49,7 @@ first, motion graphics on top, narration and captions generated, rendered in Git
 
 ```
 config/channel.json        all tunables (video, voice, music, providers, paths)
+topics/drafts/<id>/        topics being written; scout their footage here, then move to queue
 topics/queue/<id>/         topics waiting to be rendered (topic.json)
 topics/done/<id>/          rendered topics
 pipeline/                  Python: tts, assets, audio, compose, CLI
@@ -57,6 +58,17 @@ renderer/scenes/<id>.js    one overlay module per topic
 .github/workflows/         render in CI, publish the video as an artifact
 latest-render (branch)     the newest video + metadata, force-pushed by every render
 ```
+
+## Making a video
+
+1. Write `topics/drafts/<id>/topic.json`: script, sources, and shots (each shot starts on a word of
+   its scene's text and asks for footage with a provider, kind and query).
+2. Scout: run the Render workflow by hand with mode=scout and topic=topics/drafts/<id>. Fetch the
+   `scout` branch and look at every sheet; copy the chosen candidate's id (and a "start" second
+   for clips) into each shot. Never pick a clip with an identifiable person, a logo, or a subject
+   that is not what the narration says.
+3. Move the topic to `topics/queue/`; the push renders it. Check frames from the `latest-render`
+   branch before handing the video over.
 
 Run locally: `python -m pipeline build topics/queue/<id>` (needs ffmpeg, Chrome, `npm ci` in
 `renderer/`).

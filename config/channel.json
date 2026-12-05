@@ -236,7 +236,8 @@
     "queue": "topics/queue",
     "done": "topics/done",
     "renderer": "renderer",
-    "scout": "scout"
+    "scout": "scout",
+    "drafts": "topics/drafts"
   },
   "align": {
     "enabled": true,
