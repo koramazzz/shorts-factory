@@ -35,14 +35,17 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ocean"
+            "query": "ocean",
+            "id": "33194",
+            "start": 6
           }
         },
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "everest"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "everest",
+            "id": "iss069e003192"
           },
           "word": "Mount Everest"
         },
@@ -50,7 +53,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "underwater"
+            "query": "underwater",
+            "id": "13704",
+            "start": 2
           },
           "word": "never"
         },
@@ -58,7 +63,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "abyss"
+            "query": "abyss",
+            "id": "797",
+            "start": 4
           },
           "word": "how deep"
         }
@@ -77,12 +84,13 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Mariana Trench"
+            "query": "Mariana Trench",
+            "id": "s103e5361"
           },
           "graphics": [
             {
               "kind": "tag",
-              "text": "Challenger Deep · Pacific Ocean",
+              "text": "Mariana Islands, from orbit",
               "at": 0.2
             }
           ]
@@ -102,7 +110,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "deep sea"
+            "query": "deep sea",
+            "id": "304019",
+            "start": 2
           },
           "graphics": [
             {
@@ -120,7 +130,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ocean"
+            "query": "ocean",
+            "id": "33194",
+            "start": 20
           },
           "word": "The average ocean",
           "graphics": [
@@ -158,7 +170,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sunbeams underwater"
+            "query": "sunbeams underwater",
+            "id": "244754",
+            "start": 24
           },
           "graphics": [
             {
@@ -172,7 +186,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "jellyfish"
+            "query": "jellyfish",
+            "id": "264272",
+            "start": 4
           },
           "word": "Below that,"
         }
@@ -190,7 +206,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bubbles"
+            "query": "bubbles",
+            "id": "26818",
+            "start": 2
           },
           "graphics": [
             {
@@ -218,9 +236,10 @@
       "shots": [
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "everest"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "everest",
+            "id": "STS058-101-014"
           },
           "graphics": [
             {
@@ -263,7 +282,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "underwater"
+            "query": "underwater",
+            "id": "797",
+            "start": 14
           },
           "graphics": [
             {
@@ -281,7 +302,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "abyss"
+            "query": "abyss",
+            "id": "26818",
+            "start": 9
           },
           "word": "in total darkness."
         }
