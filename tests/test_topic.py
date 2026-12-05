@@ -1,0 +1,69 @@
+import json
+from pathlib import Path
+
+import pytest
+
+from pipeline.topic import TopicError, load_topic, validate
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_valid_topic_passes(topic):
+    assert validate(topic) is topic
+
+
+@pytest.mark.parametrize("key", ["id", "title", "description", "overlay", "scenes", "sources"])
+def test_missing_topic_key(topic, key):
+    del topic[key]
+    with pytest.raises(TopicError):
+        validate(topic)
+
+
+def test_no_scenes(topic):
+    topic["scenes"] = []
+    with pytest.raises(TopicError):
+        validate(topic)
+
+
+def test_duplicate_scene_id(topic):
+    topic["scenes"][1]["id"] = "a"
+    with pytest.raises(TopicError, match="duplicate"):
+        validate(topic)
+
+
+def test_scene_missing_text(topic):
+    del topic["scenes"][0]["text"]
+    with pytest.raises(TopicError):
+        validate(topic)
+
+
+@pytest.mark.parametrize("field,value", [("provider", "youtube"), ("kind", "gif"), ("query", "")])
+def test_bad_broll(topic, field, value):
+    topic["scenes"][1]["broll"][field] = value
+    with pytest.raises(TopicError):
+        validate(topic)
+
+
+@pytest.mark.parametrize("window", [[-1, 2], [2, 2], [3, 1]])
+def test_bad_broll_window(topic, window):
+    topic["scenes"][1]["broll"]["window"] = window
+    with pytest.raises(TopicError):
+        validate(topic)
+
+
+def test_open_ended_window_is_valid(topic):
+    topic["scenes"][1]["broll"]["window"] = [1.0, None]
+    validate(topic)
+
+
+def test_every_queued_and_done_topic_is_valid():
+    topics = list((ROOT / "topics").glob("*/*/topic.json"))
+    assert topics
+    for path in topics:
+        load_topic(path.parent)
+
+
+def test_every_topic_has_an_overlay_module():
+    for path in (ROOT / "topics").glob("*/*/topic.json"):
+        overlay = json.loads(path.read_text())["overlay"]
+        assert (ROOT / "renderer" / "scenes" / f"{overlay}.js").exists(), overlay

@@ -1,0 +1,48 @@
+import numpy as np
+import pytest
+
+from pipeline import audio, metadata
+from pipeline.assets import Asset
+
+
+def test_effect_kinds(cfg):
+    fx, rate = cfg["fx"], 8000
+    s, lead = audio.effect("pop", fx, rate)
+    assert lead == 0 and len(s) == int(fx["pop_seconds"] * rate)
+    s, lead = audio.effect("whoosh_in", fx, rate)
+    assert lead == fx["whoosh_lead"] and np.abs(s).max() <= 0.5 + 1e-9
+    with pytest.raises(ValueError):
+        audio.effect("boom", fx, rate)
+
+
+def test_resample_length():
+    assert len(audio.resample(np.zeros(100), 100, 200)) == 200
+    x = np.arange(5.0)
+    assert audio.resample(x, 10, 10) is x
+
+
+def test_mix_is_bounded_and_fades(cfg):
+    cfg.data["video"]["audio_rate"] = 8000
+    voice = np.sin(np.linspace(0, 400, 16000)).astype(np.float32)
+    tl = {"scenes": [{"start": 0.0, "fx": []}, {"start": 1.0, "fx": [{"type": "pop", "at": 0}]}]}
+    out = audio.mix(voice, 8000, tl, cfg)
+    assert len(out) == 16000 and out.dtype == np.float32
+    assert np.abs(out).max() <= 0.98 + 1e-6
+    assert abs(out[-1]) < 1e-3
+
+
+def test_credits_dedupe_and_textures(cfg):
+    a = cfg["assets"]
+    used = [Asset("image", "p", "t", "u", "nasa"), None, Asset("image", "p2", "t2", "u2", "nasa"),
+            Asset("video", "v", "t", "u", "pixabay")]
+    lines = metadata.credits(used, a, ["earth"], a["textures"])
+    assert lines == [a["nasa"]["credit"], a["pixabay"]["credit"], a["textures"]["earth"]["credit"]]
+
+
+def test_describe_lists_sources_credits_and_hashtags(topic):
+    topic["hashtags"] = ["#shorts"]
+    meta = metadata.describe(topic, ["Footage: X"])
+    d = meta["description"]
+    assert d.startswith("D") and "Sources:" in d and "- c: s (https://example.org)" in d
+    assert "Footage: X" in d and d.endswith("#shorts")
+    assert meta["title"] == "T" and meta["tags"] == []
