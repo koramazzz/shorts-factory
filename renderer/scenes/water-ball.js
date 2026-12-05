@@ -8,7 +8,7 @@
     fov: 35, exposure: 1.0,
     sun: [-0.35, 0.45, 0.85],
     earth: { segments: 160, atmosphere: 1.022, phase: 0.0, spin: 0.08 },
-    look: { nightGain: 0.5, oceanShine: 0.6, rim: 0.85, cloudOpacity: 0.85, haze: [0.025, 0.06, 0.15], seabed: [0.1, 0.085, 0.07] },
+    look: { nightGain: 0.5, oceanShine: 0.6, rim: 0.85, cloudOpacity: 0.85, haze: [0.025, 0.06, 0.15], seabed: [0.06, 0.055, 0.05] },
     stars: { count: 1400, seed: 21, radius: 40, size: 0.05, brightness: 0.5 },
     water: { deep: [0.02, 0.16, 0.45], shallow: [0.25, 0.62, 1.0], shine: 90, rise: 0.8 },
     moon: { gap: 0.06, size: [512, 256] },
@@ -16,7 +16,9 @@
     wide: { distance: 6.4, aimY: -0.22 },
     near: { distance: 2.0, lift: 0.18 },          // over North America, the water balls in frame
     compare: { distance: 4.6, lift: 0.1 },        // pulled back far enough to fit the Moon below the ball
-    macro: { distance: 1.2, lift: 0.0 },          // close on the lakes-and-rivers drop
+    macro: { distance: 1.25, lift: 0.0 },         // close on the lakes-and-rivers drop
+    pair: { distance: 2.3, lift: 0.12 },          // both the all-water and the fresh-water balls
+    settle: [0.2, 2.0],                           // seconds over which a shot glides to its next pose
     labelGap: 46,
   };
   let K, D, R, scene, camera, earth, earthMat, syncAir, stars, balls, moon;
@@ -95,8 +97,10 @@
   }
   function worldOf(id) { earth.updateMatrixWorld(); return balls[id].mesh.getWorldPosition(new THREE.Vector3()); }
   // camera on the line from the globe's centre through a place, at a distance, nudged up
-  function over(id, { distance, lift }) {
-    const n = balls[id].n.clone().applyQuaternion(earth.quaternion);
+  function over(id, pose) { aim(balls[id].n, pose); }
+  function between(a, b, pose) { aim(balls[a].n.clone().add(balls[b].n).normalize(), pose); }
+  function aim(normal, { distance, lift }) {
+    const n = normal.clone().applyQuaternion(earth.quaternion);
     camera.position.copy(n).multiplyScalar(distance).add(V([0, lift, 0]));
     camera.up.set(0, 1, 0);
     camera.lookAt(n);
@@ -173,7 +177,7 @@
     // All the liquid fresh water makes a ball just 273 kilometers wide.
     fresh(t, sc, T) {
       reset(T); earthMat.uniforms.dry.value = 1; rise("all", 1);
-      blend(() => over("all", CFG.compare), () => over("all", CFG.near), K.ease(K.seg(t, 0, 1.2)));
+      blend(() => over("all", CFG.compare), () => between("all", "fresh", CFG.pair), K.ease(K.seg(t, ...CFG.settle)));
       const tf = at(sc, "fresh", 0.5), tn = at(sc, "273", sc.duration * 0.6);
       rise("fresh", K.seg(t, tf, tf + CFG.water.rise));
       frame(T);
@@ -185,7 +189,7 @@
       reset(T); earthMat.uniforms.dry.value = 1; rise("all", 1); rise("fresh", 1);
       const tl = at(sc, "lake", 0.5), tn = at(sc, "56", sc.duration * 0.7);
       rise("lakes", K.seg(t, tl, tl + CFG.water.rise));
-      blend(() => over("all", CFG.near), () => over("lakes", CFG.macro), K.ease(K.seg(t, 0.2, tn)));
+      blend(() => between("all", "fresh", CFG.pair), () => over("lakes", CFG.macro), K.ease(K.seg(t, ...CFG.settle)));
       frame(T);
       label("lakes", "Lakes and rivers", `${Math.round(D.spheres[2].km)} km`, K.seg(t, tn - 0.3, tn));
     },
@@ -193,7 +197,7 @@
     // Most of the water we use every day comes from that tiny drop.
     payoff(t, sc, T) {
       reset(T); earthMat.uniforms.dry.value = 1; rise("all", 1); rise("fresh", 1); rise("lakes", 1);
-      blend(() => over("lakes", CFG.macro), () => over("all", CFG.near), K.ease(K.seg(t, 0.4, sc.duration)));
+      blend(() => over("lakes", CFG.macro), () => between("all", "fresh", CFG.pair), K.ease(K.seg(t, sc.duration * 0.55, sc.duration)));
       frame(T);
       const w = worldOf("lakes"), [x, y] = project(w), c = K.ctx;
       c.save(); c.globalAlpha = 1 - K.seg(t, sc.duration * 0.6, sc.duration); c.strokeStyle = K.color("highlight"); c.lineWidth = 4;
@@ -203,7 +207,7 @@
     // Follow for more.
     close(t, sc, T) {
       reset(T); earthMat.uniforms.dry.value = 1 - K.seg(t, 0, sc.duration); rise("all", 1); rise("fresh", 1); rise("lakes", 1);
-      blend(() => over("all", CFG.near), wide, K.ease(K.seg(t, 0, sc.duration)));
+      blend(() => between("all", "fresh", CFG.pair), wide, K.ease(K.seg(t, 0, sc.duration)));
       frame(T);
       K.pill("Follow for more", K.W / 2, K.H * 0.1, { alpha: K.seg(t, 0, 0.3), font: "label" });
     },
