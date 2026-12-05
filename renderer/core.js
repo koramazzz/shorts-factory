@@ -52,10 +52,14 @@
   K.proceduralTexture = proceduralTexture;
   K.registerTexture = (name, tex) => { textures[name] = tex; };
 
-  async function imageTexture(url) {
+  const images = {};
+  K.image = name => images[name];
+
+  async function imageTexture(name, url) {
     const img = new Image();
     img.src = url;
     await img.decode();
+    images[name] = img;
     const c = document.createElement("canvas");
     c.width = img.naturalWidth; c.height = img.naturalHeight;
     const cc = c.getContext("2d");
@@ -129,6 +133,15 @@
       return Math.min(fadeIn, fadeOut);
     }
     return 0;
+  };
+  // seconds into the scene where a phrase starts (null if the script has no such words)
+  const norm = w => w.toLowerCase().replace(/[^a-z0-9]/g, "");
+  K.wordAt = (scene, phrase) => {
+    const target = phrase.split(/\s+/).map(norm), words = scene.words.map(w => norm(w.w));
+    for (let i = 0; i + target.length <= words.length; i++) {
+      if (target.every((t, k) => words[i + k] === t)) return scene.words[i].t0;
+    }
+    return null;
   };
   K.brollEnd = scene => Math.max(0, ...scene.shots.map(s => s.window[1]));
   K.hasBroll = scene => scene.shots.length > 0;
@@ -227,6 +240,7 @@
     TIMELINE = timeline; STYLE = style; W = video.width; H = video.height;
     canvas = document.getElementById("c"); canvas.width = W; canvas.height = H;
     ctx = canvas.getContext("2d"); K.ctx = ctx; K.W = W; K.H = H;
+    K.glCanvas = document.getElementById("gl"); K.glCanvas.width = W; K.glCanvas.height = H;
     for (const f of fonts) {
       const bytes = Uint8Array.from(atob(f.data), ch => ch.charCodeAt(0));
       const face = new FontFace(style.fonts.family, bytes, { weight: String(f.weight) });
@@ -234,7 +248,7 @@
     }
     const r = rng(style.stars.seed);
     STARS = Array.from({ length: style.stars.count }, () => ({ x: r() * W, y: r() * H, s: 0.6 + r() * 2.2, p: r() * 6.28, f: 0.6 + r() * 1.8 }));
-    for (const [name, url] of Object.entries(urls)) if (url) textures[name] = await imageTexture(url);
+    for (const [name, url] of Object.entries(urls)) if (url) textures[name] = await imageTexture(name, url);
     window.DOC.setup(K, style);
     if (window.SCENE_SETUP) window.SCENE_SETUP(K, { data: timeline.data || {}, hasTexture: n => Boolean(textures[n]) });
     return true;

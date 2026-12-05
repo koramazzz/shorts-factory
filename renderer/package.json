@@ -3,10 +3,15 @@
   "private": true,
   "description": "Draws each scene's transparent overlay with headless Chrome",
   "scripts": {
-    "render": "node render.js"
+    "render": "node render.js",
+    "postinstall": "esbuild vendor/three-entry.js --bundle --minify --format=iife --outfile=vendor/three.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.1.0",
-    "puppeteer-core": "^24.0.0"
+    "puppeteer-core": "^24.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
   }
 }

@@ -267,5 +267,15 @@
     "background": "#111111",
     "text": "#ffffff",
     "quality": 85
+  },
+  "renderer": {
+    "chrome_args": [
+      "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--ignore-gpu-blocklist"
+    ]
   }
 }

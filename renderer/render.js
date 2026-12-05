@@ -27,13 +27,13 @@ function dataUrl(file) {
 
 async function openPage(timeline, channel) {
   const { width, height } = channel.video;
-  const browser = await puppeteer.launch({ executablePath: CHROME, headless: true,
-    args: ["--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage"] });
+  const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: channel.renderer.chrome_args });
   const page = await browser.newPage();
   await page.setViewport({ width, height, deviceScaleFactor: 1 });
   page.on("pageerror", e => console.error("page error:", e.message));
   page.on("console", m => m.type() === "error" && console.error("console:", m.text()));
   await page.goto("file://" + path.join(__dirname, "overlay.html"));
+  await page.addScriptTag({ path: path.join(__dirname, "vendor", "three.js") });
   await page.addScriptTag({ path: path.join(__dirname, "core.js") });
   await page.addScriptTag({ path: path.join(__dirname, "scenes", `${SHARED_SCENES}.js`) });
   if (timeline.overlay !== SHARED_SCENES) {
