@@ -1,0 +1,161 @@
+{
+  "id": "planets-gap",
+  "format": "3d",
+  "title": "Do All the Planets Fit Between Earth and the Moon?",
+  "description": "The famous picture says every planet fits in the gap between Earth and the Moon. At the Moon's average distance they do not. Here is when they really fit, to scale.",
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#planets",
+    "#moon",
+    "#science"
+  ],
+  "tags": [
+    "planets between earth and moon",
+    "solar system scale",
+    "moon distance",
+    "apogee",
+    "jupiter",
+    "saturn",
+    "science facts",
+    "shorts"
+  ],
+  "overlay": "planets-gap",
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "data": {
+    "earthKm": 12756,
+    "moonKm": 3475,
+    "moonAvgKm": 384400,
+    "moonApogeeKm": 405500,
+    "moonPerigeeKm": 363300,
+    "planets": [
+      {
+        "name": "Mercury",
+        "km": 4879
+      },
+      {
+        "name": "Venus",
+        "km": 12104
+      },
+      {
+        "name": "Mars",
+        "km": 6792
+      },
+      {
+        "name": "Jupiter",
+        "km": 142984
+      },
+      {
+        "name": "Saturn",
+        "km": 120536
+      },
+      {
+        "name": "Uranus",
+        "km": 51118
+      },
+      {
+        "name": "Neptune",
+        "km": 49528
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You have heard every planet fits between Earth and the Moon. But most of the time they never would. Why?",
+      "highlight": [
+        "every",
+        "never",
+        "why?"
+      ],
+      "fx": []
+    },
+    {
+      "id": "distance",
+      "text": "On average, the Moon is 384,400 kilometers away.",
+      "highlight": [
+        "384,400"
+      ],
+      "fx": []
+    },
+    {
+      "id": "stack",
+      "text": "Line up the other 7 planets. Together: 387,941 kilometers.",
+      "highlight": [
+        "7",
+        "387,941"
+      ],
+      "fx": []
+    },
+    {
+      "id": "miss",
+      "text": "Leave room for Earth and the Moon, and the line misses by about 11,700 kilometers.",
+      "highlight": [
+        "misses",
+        "11,700"
+      ],
+      "fx": []
+    },
+    {
+      "id": "orbit",
+      "text": "But the Moon's orbit is stretched. At its farthest, it is 405,500 kilometers away.",
+      "highlight": [
+        "stretched.",
+        "405,500"
+      ],
+      "fx": []
+    },
+    {
+      "id": "fit",
+      "text": "Now all 7 fit, with about 9,400 kilometers to spare.",
+      "highlight": [
+        "fit,",
+        "9,400"
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So the famous picture is true only when the Moon is near its farthest point.",
+      "highlight": [
+        "only",
+        "farthest"
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Planet diameters (Mercury 4,879, Venus 12,104, Earth 12,756, Moon 3,475, Mars 6,792, Jupiter 142,984, Saturn 120,536, Uranus 51,118, Neptune 49,528 km); sum of the seven others 387,941 km",
+      "source": "NASA Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "claim": "Moon distance: semimajor axis 384,400 km, apogee 405,500 km, perigee 363,300 km; Earth equatorial radius 6,378.1 km, Moon 1,738.1 km",
+      "source": "NASA Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    {
+      "claim": "Surface to surface: 384,400 - 6,378 - 1,738 = 376,284 km, 11,657 km short; at apogee 397,384 km, 9,443 km to spare",
+      "source": "Computed from the two NASA fact sheets above",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    {
+      "claim": "The planets fit only around apogee, not at the average distance",
+      "source": "Phil Plait, Bad Astronomy (SYFY Wire)",
+      "url": "https://www.syfy.com/syfy-wire/can-you-really-fit-all-planets-between-earth-and-moon"
+    }
+  ]
+}
