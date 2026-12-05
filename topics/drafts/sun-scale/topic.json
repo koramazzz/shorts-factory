@@ -1,0 +1,42 @@
+{
+  "id": "sun-scale",
+  "format": "3d",
+  "title": "If the Sun Were a Basketball, Where Is the Next Star?",
+  "description": "Shrink the Sun to a 24 cm basketball and lay the solar system out to scale: Earth is a 2 mm speck 26 m away, Neptune is 779 m out, and the next star is thousands of kilometers away.",
+  "hashtags": ["#shorts", "#space", "#sun", "#solarsystem", "#science"],
+  "tags": ["solar system to scale", "sun as a basketball", "proxima centauri", "how far is the nearest star", "space scale", "science facts", "shorts"],
+  "overlay": "sun-scale",
+  "textures": ["earth", "earth_night", "earth_clouds"],
+  "data": {
+    "sunKm": 1391400,
+    "ballM": 0.24,
+    "earthKm": 12742,
+    "auKm": 149600000,
+    "moonKm": 3475,
+    "moonDistKm": 384400,
+    "jupiterKm": 142984,
+    "jupiterDistKm": 778500000,
+    "neptuneKm": 49528,
+    "neptuneDistKm": 4515000000,
+    "proximaRadiusSun": 0.1542,
+    "proximaLy": 4.2465,
+    "lyKm": 9460700000000
+  },
+  "scenes": [
+    {"id": "hook", "text": "Shrink the Sun to a basketball and you reach Earth in 26 meters. But you would never walk to the next star. Why?", "highlight": ["basketball", "26", "never"], "fx": []},
+    {"id": "earth", "text": "Earth is now a 2 millimeter speck, 26 meters from the ball.", "highlight": ["2", "26"], "fx": []},
+    {"id": "moon", "text": "The Moon is smaller than 1 millimeter, just 6.6 centimeters away.", "highlight": ["1", "6.6"], "fx": []},
+    {"id": "jupiter", "text": "Jupiter, the giant, is a 2.5 centimeter ball, 134 meters out.", "highlight": ["2.5", "134"], "fx": []},
+    {"id": "neptune", "text": "Neptune, the last planet, sits 779 meters away.", "highlight": ["last", "779"], "fx": []},
+    {"id": "star", "text": "The next star, Proxima Centauri, is a 3.7 centimeter ball. It is 6,930 kilometers away.", "highlight": ["3.7", "6,930"], "fx": []},
+    {"id": "payoff", "text": "So you would never walk there. Between those 2 balls: 6,930 kilometers of almost empty space.", "highlight": ["never", "empty"], "fx": []},
+    {"id": "close", "text": "Follow for more.", "highlight": ["follow"], "fx": []}
+  ],
+  "sources": [
+    {"claim": "Sun diameter about 1,391,400 km (109 Earths)", "source": "NASA Sun Fact Sheet", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"},
+    {"claim": "Size 7 basketball diameter about 24 cm", "source": "Dimensions.com, Basketball", "url": "https://www.dimensions.com/element/basketball"},
+    {"claim": "Earth 12,742 km; Moon 3,475 km at 384,400 km; Jupiter 142,984 km at 778.5 million km; Neptune 49,528 km at 4,515 million km; Earth-Sun 149.6 million km", "source": "NASA Planetary Fact Sheet", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"},
+    {"claim": "Proxima Centauri 4.2465 light-years away, radius 0.1542 of the Sun's", "source": "Proxima Centauri (Wikipedia, citing Gaia DR3 and Faria et al. 2022)", "url": "https://en.wikipedia.org/wiki/Proxima_Centauri"},
+    {"claim": "Scaled with 24 cm / 1,391,400 km: Earth 2.2 mm at 25.8 m; Moon 0.6 mm, 6.6 cm from Earth; Jupiter 2.5 cm at 134 m; Neptune 8.5 mm at 779 m; Proxima 3.7 cm at 6,930 km (1 light-year = 9.4607 trillion km)", "source": "Computed from the sources above", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"}
+  ]
+}
