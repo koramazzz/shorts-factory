@@ -173,7 +173,12 @@
         "medium"
       ],
       "min_height": 720,
-      "credit": "Footage: Pixabay (pixabay.com)"
+      "credit": "Footage: Pixabay (pixabay.com)",
+      "preview_renditions": [
+        "tiny",
+        "small"
+      ],
+      "max_candidates": 6
     },
     "nasa": {
       "api": "https://images-api.nasa.gov",
@@ -196,7 +201,24 @@
         "selfie",
         "spacewalk"
       ],
-      "credit": "Imagery: NASA (images.nasa.gov). NASA does not endorse this channel."
+      "credit": "Imagery: NASA (images.nasa.gov). NASA does not endorse this channel.",
+      "video_suffixes": [
+        "~orig.mp4",
+        "~large.mp4",
+        "~medium.mp4"
+      ],
+      "preview_suffixes": [
+        "~thumb.jpg",
+        "~small.jpg",
+        "~medium.jpg"
+      ],
+      "video_preview_suffixes": [
+        "~mobile.mp4",
+        "~small.mp4",
+        "~preview.mp4",
+        "~medium.mp4"
+      ],
+      "max_candidates": 6
     },
     "textures": {
       "earth": {

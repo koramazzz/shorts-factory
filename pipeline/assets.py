@@ -1,8 +1,10 @@
-"""Real footage and imagery: NASA image library (no key) and Pixabay videos (free key).
+"""Real footage and imagery: NASA's library (images and videos, no key) and Pixabay videos (free key).
 
-Each provider turns a b-roll request ({query, kind, pick}) into a downloaded file plus the credit
-that goes into the video description. A request that cannot be met returns None, and the scene
-falls back to its drawn version, so a missing key or an empty search never breaks a render.
+A b-roll request names a provider, a kind ("image"/"video") and either the exact clip ("id", chosen
+from a scout sheet) or a search ("query" plus an optional "pick" index). Providers list candidates
+for scouting and fetch one by id for rendering, so the clip picked by looking is the clip rendered.
+A request that cannot be met returns None and the shot falls back to the drawn backdrop: a missing
+key or an empty search never breaks a render.
 """
 import json
 import logging
@@ -25,6 +27,18 @@ class Asset:
     provider: str
 
 
+@dataclass(frozen=True)
+class Candidate:
+    id: str
+    kind: str
+    title: str
+    page_url: str
+    file_url: str = ""         # what a render downloads
+    preview_url: str = ""      # something small to look at when scouting
+    preview_kind: str = ""     # "image" or "video"
+    duration: float = 0.0
+
+
 def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
@@ -34,72 +48,93 @@ def is_excluded(text: str, terms: list) -> bool:
     return any(re.search(rf"\b{re.escape(t)}", low) for t in terms)
 
 
-class NasaImages:
-    """images-api.nasa.gov: search, filter out people/logos, pick the largest usable JPEG."""
+class NasaLibrary:
+    """images-api.nasa.gov: people, logos and events are filtered out by title and keywords."""
     name = "nasa"
 
     def __init__(self, cfg: dict, timeout: float, fetch=get_json):
         self.cfg, self.timeout, self.fetch = cfg, timeout, fetch
 
-    def candidates(self, query: str) -> list:
+    def _files(self, nasa_id: str) -> list:
+        res = self.fetch(f"{self.cfg['api']}/asset/{nasa_id}", {}, self.timeout)
+        return [i["href"].replace("http://", "https://", 1) for i in res.get("collection", {}).get("items", [])]
+
+    @staticmethod
+    def _first(hrefs: list, suffixes: list) -> str:
+        for suffix in suffixes:
+            for h in hrefs:
+                if h.lower().endswith(suffix):
+                    return h
+        return ""
+
+    def _complete(self, nasa_id: str, kind: str, title: str) -> Candidate:
+        files = self._files(nasa_id)
+        preview, preview_kind = self._first(files, self.cfg["preview_suffixes"]), "image"
+        if not preview and kind == "video":
+            preview, preview_kind = self._first(files, self.cfg["video_preview_suffixes"]), "video"
+        return Candidate(nasa_id, kind, title, f"https://images.nasa.gov/details/{nasa_id}",
+                         self._first(files, self.cfg[f"{kind}_suffixes"]), preview, preview_kind)
+
+    def search(self, query: str, kind: str) -> list:
         res = self.fetch(f"{self.cfg['api']}/search",
-                         {"q": query, "media_type": "image", "page_size": self.cfg["page_size"]}, self.timeout)
-        out = []
+                         {"q": query, "media_type": kind, "page_size": self.cfg["page_size"]}, self.timeout)
+        found = []
         for item in res.get("collection", {}).get("items", []):
             data = (item.get("data") or [{}])[0]
             text = " ".join([data.get("title", ""), " ".join(data.get("keywords", []))])
-            if not is_excluded(text, self.cfg["exclude_terms"]):
-                out.append(data)
-        return out
+            if data.get("nasa_id") and not is_excluded(text, self.cfg["exclude_terms"]):
+                c = self._complete(data["nasa_id"], kind, data.get("title", data["nasa_id"]))
+                if c.file_url:
+                    found.append(c)
+            if len(found) >= self.cfg["max_candidates"]:
+                break
+        return found
 
-    def file_url(self, nasa_id: str):
-        res = self.fetch(f"{self.cfg['api']}/asset/{nasa_id}", {}, self.timeout)
-        hrefs = [i["href"] for i in res.get("collection", {}).get("items", [])]
-        for suffix in self.cfg["image_suffixes"]:
-            for h in hrefs:
-                if h.lower().endswith(suffix):
-                    return h.replace("http://", "https://", 1)
-        return None
-
-    def resolve(self, query: str, kind: str, pick: int):
-        if kind != "image":
-            return None
-        for data in self.candidates(query)[pick:]:
-            url = self.file_url(data["nasa_id"])
-            if url:
-                return url, data.get("title", data["nasa_id"]), f"https://images.nasa.gov/details/{data['nasa_id']}"
-        return None
+    def by_id(self, nasa_id: str, kind: str):
+        c = self._complete(nasa_id, kind, nasa_id)
+        return c if c.file_url else None
 
 
 class PixabayVideos:
-    """pixabay.com/api/videos: the first hit with a rendition tall enough to crop to 9:16."""
+    """pixabay.com/api/videos: renditions tall enough to crop to 9:16."""
     name = "pixabay"
 
     def __init__(self, cfg: dict, timeout: float, fetch=get_json, env=os.environ):
         self.cfg, self.timeout, self.fetch = cfg, timeout, fetch
         self.key = env.get(cfg["key_env"])
 
-    def pick_rendition(self, hit: dict):
-        for name in self.cfg["renditions"]:
+    @staticmethod
+    def _rendition(hit: dict, names: list, min_height: int = 0) -> str:
+        for name in names:
             r = hit.get("videos", {}).get(name)
-            if r and r.get("url") and r.get("height", 0) >= self.cfg["min_height"]:
+            if r and r.get("url") and r.get("height", 0) >= min_height:
                 return r["url"]
-        return None
+        return ""
 
-    def resolve(self, query: str, kind: str, pick: int):
-        if kind != "video":
+    def _candidate(self, hit: dict):
+        url = self._rendition(hit, self.cfg["renditions"], self.cfg["min_height"])
+        if not url:
             return None
+        return Candidate(str(hit["id"]), "video", hit.get("tags", ""), hit.get("pageURL", "https://pixabay.com"),
+                         url, self._rendition(hit, self.cfg["preview_renditions"]), "video",
+                         float(hit.get("duration", 0)))
+
+    def _query(self, params: dict) -> list:
         if not self.key:
-            log.warning("pixabay: %s is not set, skipping %r", self.cfg["key_env"], query)
-            return None
-        res = self.fetch(self.cfg["api"], {"key": self.key, "q": query, "per_page": self.cfg["per_page"],
-                                           "safesearch": "true", "video_type": "film"}, self.timeout)
-        usable = [(h, self.pick_rendition(h)) for h in res.get("hits", [])]
-        usable = [(h, u) for h, u in usable if u]
-        if len(usable) <= pick:
-            return None
-        hit, url = usable[pick]
-        return url, hit.get("tags", query), hit.get("pageURL", "https://pixabay.com")
+            log.warning("pixabay: %s is not set", self.cfg["key_env"])
+            return []
+        res = self.fetch(self.cfg["api"], {"key": self.key, "safesearch": "true", **params}, self.timeout)
+        return [c for c in map(self._candidate, res.get("hits", [])) if c]
+
+    def search(self, query: str, kind: str) -> list:
+        if kind != "video":
+            return []
+        found = self._query({"q": query, "per_page": self.cfg["per_page"], "video_type": "film"})
+        return found[: self.cfg["max_candidates"]]
+
+    def by_id(self, clip_id: str, kind: str):
+        found = self._query({"id": clip_id}) if kind == "video" else []
+        return found[0] if found else None
 
 
 class AssetLibrary:
@@ -108,28 +143,41 @@ class AssetLibrary:
         self.cache = cfg.root / a["cache_dir"]
         self.timeout = a["timeout"]
         self.textures = a["textures"]
-        self.providers = providers or {p.name: p for p in (NasaImages(a["nasa"], self.timeout),
+        self.providers = providers or {p.name: p for p in (NasaLibrary(a["nasa"], self.timeout),
                                                           PixabayVideos(a["pixabay"], self.timeout))}
+
+    def candidates(self, request: dict) -> list:
+        return self.providers[request["provider"]].search(request["query"], request["kind"])
+
+    def _choose(self, provider, request: dict):
+        if request.get("id"):
+            return provider.by_id(str(request["id"]), request["kind"])
+        found = provider.search(request["query"], request["kind"])
+        pick = request.get("pick", 0)
+        return found[pick] if len(found) > pick else None
+
+    def _cache_base(self, provider_name: str, request: dict) -> Path:
+        key = f"id-{request['id']}" if request.get("id") else f"{slug(request['query'])}-{request.get('pick', 0)}"
+        return self.cache / provider_name / f"{key}-{request['kind']}"
 
     def broll(self, request: dict):
         provider = self.providers[request["provider"]]
-        pick = request.get("pick", 0)
-        base = self.cache / provider.name / f"{slug(request['query'])}-{request['kind']}-{pick}"
+        base = self._cache_base(provider.name, request)
         meta = base.with_suffix(".json")
         if meta.exists():
             return Asset(**json.loads(meta.read_text()))
+        label = request.get("id") or request.get("query")
         try:
-            found = provider.resolve(request["query"], request["kind"], pick)
-            if not found:
-                log.warning("%s: nothing usable for %r", provider.name, request["query"])
+            chosen = self._choose(provider, request)
+            if not chosen:
+                log.warning("%s: nothing usable for %r", provider.name, label)
                 return None
-            url, title, page = found
-            ext = Path(url.split("?")[0]).suffix or (".mp4" if request["kind"] == "video" else ".jpg")
-            path = download(url, base.with_suffix(ext), self.timeout)
-        except Exception as exc:  # network or API failure: the scene falls back to its drawn version
-            log.warning("%s: %r failed: %s", provider.name, request["query"], exc)
+            ext = Path(chosen.file_url.split("?")[0]).suffix or (".mp4" if chosen.kind == "video" else ".jpg")
+            path = download(chosen.file_url, base.with_suffix(ext), self.timeout)
+        except Exception as exc:  # network or API failure: the shot falls back to the backdrop
+            log.warning("%s: %r failed: %s", provider.name, label, exc)
             return None
-        asset = Asset(request["kind"], str(path), title, page, provider.name)
+        asset = Asset(chosen.kind, str(path), chosen.title, chosen.page_url, provider.name)
         meta.write_text(json.dumps(asdict(asset)))
         return asset
 
