@@ -171,3 +171,26 @@ def test_texture_failure_returns_none(cfg, monkeypatch):
         raise OSError("offline")
     monkeypatch.setattr(assets, "download", boom)
     assert AssetLibrary(cfg, providers={}).texture("earth") is None
+
+
+def test_prepare_texture_converts_and_limits_width(tmp_path):
+    from PIL import Image
+    from pipeline.assets import prepare_texture
+    src = tmp_path / "map.source.tif"
+    Image.new("L", (400, 200), 128).save(src)
+    out = prepare_texture(src, tmp_path / "map.jpg", max_width=100)
+    with Image.open(out) as im:
+        assert im.format == "JPEG" and im.size == (100, 50) and im.mode == "RGB"
+    assert prepare_texture(src, tmp_path / "map.jpg", max_width=100) == out          # reused
+
+
+def test_texture_downloads_then_prepares(cfg, monkeypatch):
+    from PIL import Image
+
+    def fake(url, dest, timeout):
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        Image.new("RGB", (64, 32)).save(dest, format="PNG")
+        return dest
+    monkeypatch.setattr(assets, "download", fake)
+    path = AssetLibrary(cfg, providers={}).texture("earth")
+    assert path.name == "earth.jpg" and path.exists()

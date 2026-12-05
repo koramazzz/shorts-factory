@@ -184,10 +184,26 @@ class AssetLibrary:
         return asset
 
     def texture(self, name: str):
+        """A map for the renderer: downloaded once, then turned into a JPEG no wider than max_width
+        (browsers cannot read NASA's TIFFs, and smaller maps travel faster into the page)."""
         spec = self.textures[name]
-        dest = self.cache / "textures" / f"{name}{Path(spec['url']).suffix}"
+        folder = self.cache / "textures"
         try:
-            return download(spec["url"], dest, self.timeout)
+            source = download(spec["url"], folder / f"{name}.source{Path(spec['url']).suffix}", self.timeout)
+            return prepare_texture(source, folder / f"{name}.jpg", spec.get("max_width"))
         except Exception as exc:
             log.warning("texture %s failed: %s", name, exc)
             return None
+
+
+def prepare_texture(source: Path, dest: Path, max_width=None) -> Path:
+    if dest.exists() and dest.stat().st_mtime >= source.stat().st_mtime:
+        return dest
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS = None                 # NASA maps are legitimately enormous
+    with Image.open(source) as im:
+        im = im.convert("RGB")
+        if max_width and im.width > max_width:
+            im = im.resize((max_width, round(im.height * max_width / im.width)), Image.LANCZOS)
+        im.save(dest, quality=92)
+    return dest
