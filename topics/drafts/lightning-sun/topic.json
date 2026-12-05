@@ -35,14 +35,17 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lightning"
+            "query": "lightning",
+            "id": "1344",
+            "start": 1.2
           }
         },
         {
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Sun SDO"
+            "query": "Sun SDO",
+            "id": "GSFC_20171208_Archive_e000790"
           },
           "word": "5 times hotter"
         },
@@ -50,7 +53,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "thunderstorm"
+            "query": "thunderstorm",
+            "id": "16160",
+            "start": 32
           },
           "word": "How?"
         }
@@ -68,7 +73,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lightning"
+            "query": "lightning",
+            "id": "222308",
+            "start": 1.5
           },
           "graphics": [
             {
@@ -96,7 +103,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Sun photosphere"
+            "query": "Sun photosphere",
+            "id": "PIA22661"
           },
           "graphics": [
             {
@@ -133,14 +141,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lightning strike"
+            "query": "lightning strike",
+            "id": "283428",
+            "start": 26
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "storm clouds"
+            "query": "storm clouds",
+            "id": "16160",
+            "start": 10
           },
           "word": "That blast"
         }
@@ -158,7 +170,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "lightning from space station"
+            "query": "lightning from space station",
+            "id": "iss073e0080280"
           },
           "graphics": [
             {
@@ -187,14 +200,17 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lightning"
+            "query": "lightning",
+            "id": "222308",
+            "start": 1.8
           }
         },
         {
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Sun SDO"
+            "query": "Sun SDO",
+            "id": "GSFC_20171208_Archive_e000759"
           },
           "word": "the face of the Sun."
         }
