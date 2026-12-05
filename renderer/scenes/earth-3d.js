@@ -15,7 +15,7 @@
     hook: { startScale: 1.0, endScale: 0.42, y: 0.1, labelGap: 0.62, pulse: 1.4 },
     stack: { earthY: 0.52, ballY: -0.42, radius: 0.33, swap: 0.35 },
     ball: { size: [2048, 1024], pebble: 220, seam: 0.012, color: [214, 98, 36], roughness: 0.62, bump: 0.012 },
-    tissue: { size: [1.6, 2.0], folds: 0.045, sweep: 0.9, z: 0.55, cover: 1.15, tilt: 0.35, opacity: 0.96 },
+    tissue: { size: [1.6, 2.0], folds: 0.045, sweep: 0.9, gap: 0.12, cover: 1.15, tilt: 0.35, opacity: 0.96 },
     // macro shots on the basketball-sized Earth: 1 unit = the ball's radius = 120 mm
     // (all lengths below in mm): a low camera a few millimeters from the props, Everest left, paper right
     macro: {
@@ -290,12 +290,13 @@
     camera.up.set(0, 0, 1);
     camera.lookAt(site.localToWorld(new THREE.Vector3(0, mm(K.lerp(M.aim, M.liftAim, lift)), 0)));
   }
-  function sweepTissue(t, start, over) {
-    const T = CFG.tissue, p = K.seg(t, start, start + T.sweep);
+  // the tissue slides across the globe just in front of its atmosphere
+  function sweepTissue(t, start) {
+    const T = CFG.tissue, p = K.seg(t, start, start + T.sweep), r = earth.scale.x, size = r * T.cover;
     tissue.visible = p > 0 && p < 1;
-    tissue.position.set(K.lerp(1.9, -1.9, K.ease(p)) * over.scale, over.y, over.z);
+    tissue.position.set(K.lerp(1.9, -1.9, K.ease(p)) * size, earth.position.y, r * CFG.earth.atmosphere + T.gap);
     tissue.rotation.set(T.tilt * Math.sin(p * Math.PI), 0.3, -0.25 + 0.5 * p);
-    tissue.scale.setScalar(over.scale);
+    tissue.scale.setScalar(size);
     return p;
   }
   function labelAt(local, liftMm = 0) {
@@ -314,7 +315,7 @@
       reset(); wide();
       const H = CFG.hook, tYou = at(sc, "You", 1.8), s = K.ease(K.seg(t, 0.1, tYou));
       earth.scale.setScalar(K.lerp(H.startScale, H.endScale, s)); earth.position.set(0, H.y, 0);
-      sweepTissue(t, at(sc, "tissue.", sc.duration * 0.7) - 0.35, { scale: H.endScale * CFG.tissue.cover, y: H.y, z: CFG.tissue.z });
+      sweepTissue(t, at(sc, "tissue.", sc.duration * 0.7) - 0.35);
       const tw = at(sc, "What", sc.duration - 0.8);
       atmosphere.material.uniforms.strength.value = 1 + H.pulse * K.seg(t, tw, tw + 0.5);
       frame(T);
@@ -419,7 +420,7 @@
       reset(); wide(C.y - 0.25);
       earth.scale.setScalar(C.scale); earth.position.set(0, C.y, 0);
       const tf = at(sc, "film", sc.duration * 0.45), tt = at(sc, "tissue.", sc.duration * 0.8) - 0.35;
-      const p = sweepTissue(t, tt, { scale: C.scale * CFG.tissue.cover, y: C.y, z: CFG.tissue.z });
+      const p = sweepTissue(t, tt);
       atmosphere.material.uniforms.strength.value = (1 + 0.8 * K.seg(t, tf, tf + 0.4)) * (1 - K.seg(p, 0.35, 0.6));
       frame(T);
     },
