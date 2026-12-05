@@ -3,6 +3,7 @@
 "use strict";
 (() => {
   const CFG = {
+    labelTolerance: 0.06,
     hero: { x: 540, y: 760, r0: 380, r1: 430 },
     pair: { left: 300, right: 800, y: 780, r: 210, labelY: 1060 },
     merged: { x: 540, y: 760, r: 300 },
@@ -18,7 +19,12 @@
   };
   let K, D, mmFromKm;
 
-  const mmLabel = mm => `${mm < 1 ? mm.toFixed(2).replace(/0$/, "") : mm.toFixed(1)} mm`;
+  // one decimal when that is within CFG.labelTolerance of the value (0.105 -> "0.1"), else two (0.167 -> "0.17")
+  const mmLabel = mm => {
+    const one = Number(mm.toFixed(1));
+    const text = mm >= 1 || Math.abs(one - mm) / mm <= CFG.labelTolerance ? mm.toFixed(1) : mm.toFixed(2);
+    return `${text} mm`;
+  };
 
   window.SCENE_SETUP = (k, { data, hasTexture }) => {
     K = k; D = data;
