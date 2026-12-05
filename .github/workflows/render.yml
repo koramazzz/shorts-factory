@@ -1,0 +1,101 @@
+name: Render
+
+# Renders the first topic waiting in topics/queue, publishes the video as an artifact and moves
+# the topic to topics/done. Runs when a topic is pushed, twice a day, or by hand.
+on:
+  push:
+    branches: [main]
+    paths: ["topics/queue/**"]
+  schedule:
+    - cron: "17 7,16 * * *"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Topic folder to render (default: first in topics/queue)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  render:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick topic
+        id: pick
+        run: |
+          topic="${{ github.event.inputs.topic }}"
+          if [ -z "$topic" ]; then topic="$(python -m pipeline next)"; fi
+          echo "topic=$topic" >> "$GITHUB_OUTPUT"
+          if [ -z "$topic" ]; then echo "Queue is empty."; else echo "Rendering $topic"; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.pick.outputs.topic != ''
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        if: steps.pick.outputs.topic != ''
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: renderer/package-lock.json
+
+      - name: Install
+        if: steps.pick.outputs.topic != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt
+          npm ci --prefix renderer
+
+      - name: Cache models and footage
+        if: steps.pick.outputs.topic != ''
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: cache-${{ hashFiles('config/channel.json') }}-${{ github.run_id }}
+          restore-keys: cache-${{ hashFiles('config/channel.json') }}-
+
+      - name: Render
+        if: steps.pick.outputs.topic != ''
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CHROME_PATH: /usr/bin/google-chrome
+        run: python -m pipeline build "${{ steps.pick.outputs.topic }}"
+
+      - name: Publish video
+        if: steps.pick.outputs.topic != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: out/
+          retention-days: 90
+
+      - name: Move topic to done
+        if: steps.pick.outputs.topic != '' && startsWith(steps.pick.outputs.topic, 'topics/queue/')
+        run: |
+          topic="${{ steps.pick.outputs.topic }}"
+          git config user.name "shorts-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          git mv "$topic" "topics/done/$(basename "$topic")"
+          git commit -m "Mark $(basename "$topic") as rendered" -m "Rendered in run ${{ github.run_number }}."
+          git push
