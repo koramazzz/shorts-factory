@@ -1,0 +1,12 @@
+{
+  "name": "shorts-factory-renderer",
+  "private": true,
+  "description": "Draws each scene's transparent overlay with headless Chrome",
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}
