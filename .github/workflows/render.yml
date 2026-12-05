@@ -110,4 +110,8 @@ jobs:
           mkdir -p topics/done
           git mv "$topic" "topics/done/$(basename "$topic")"
           git commit -m "Mark $(basename "$topic") as rendered" -m "Rendered in run ${{ github.run_number }}."
-          git push
+          for attempt in 1 2 3; do
+            git pull -q --rebase && git push && exit 0
+            echo "push failed (attempt $attempt), retrying"; sleep $((attempt * 10))
+          done
+          exit 1
