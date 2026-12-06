@@ -48,4 +48,6 @@ YouTube Shorts / Reels / TikTok, vertical, 30 to 45 seconds, English. Faceless: 
 no face on camera. No intro, no channel name: the first line is the hook and lands within 1.5 s.
 One idea per video, built step by step on a single comparison. Pictures are real footage or
 carefully made 3D, changing about every two seconds on the spoken word. Small sentence-case
-subtitles. The last line turns the idea into one sentence to remember, then "Follow for more."
+subtitles. How it ends follows the topic's `ending` (see "Making a video" in
+CLAUDE.md): "follow" turns the idea into one sentence to remember, then "Follow for more."; "loop"
+leaves out the call and lets the last line run straight back into the first.

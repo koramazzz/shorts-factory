@@ -80,8 +80,16 @@ The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skil
 ## Making a video
 
 1. Write `topics/drafts/<id>/topic.json`: script, sources, `format` ("footage" or "3d", kept in the
-   metadata so the formats can be compared), and shots (each shot starts on a word of
-   its scene's text and asks for footage with a provider, kind and query).
+   metadata so the formats can be compared), `ending` (see below), and shots (each shot starts on
+   a word of its scene's text and asks for footage with a provider, kind and query).
+
+   Endings are an A/B test, kept in the metadata like `format`. Give each new topic the ending
+   that fewer topics in `topics/done` and `topics/queue` have (a tie goes to "loop"), so both
+   groups stay the same size across formats:
+   - "follow": the last line turns the idea into one sentence to remember, then "Follow for more."
+     (spoken, and the overlay shows the "Follow for more" pill).
+   - "loop": no call to follow, in the narration or the overlay. The last line is written so it
+     runs straight back into the hook: when the video restarts, the first line completes it.
 2. Scout: run the Render workflow by hand with mode=scout and topic=topics/drafts/<id>. Fetch the
    `scout` branch and look at every sheet; copy the chosen candidate's id (and a "start" second
    for clips) into each shot. Never pick a clip with an identifiable person, a logo, or a subject
