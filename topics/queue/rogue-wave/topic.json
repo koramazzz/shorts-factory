@@ -59,9 +59,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sailing ship storm",
-            "id": "3588",
-            "start": 4
+            "query": "stormy sea",
+            "id": "197525",
+            "start": 3
           },
           "word": "But for centuries,"
         },
@@ -71,7 +71,7 @@
             "kind": "video",
             "query": "storm ocean waves",
             "id": "16160",
-            "start": 30
+            "start": 32.5
           },
           "word": "until 1995."
         }
@@ -277,7 +277,8 @@
               "label": "waves over 25 m, in 3 weeks",
               "decimals": 0,
               "at": 0.3,
-              "count": 0.9
+              "count": 0.9,
+              "from": 10
             }
           ]
         }
