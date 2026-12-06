@@ -1,0 +1,167 @@
+{
+ "topic": "sky-river",
+ "shots": [
+  {
+   "scene": "tree",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It starts with 1 big tree. It pulls water from the soil and breathes out over 1,000 liters a day.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "huge tree trunk jungle",
+   "sheet": "tree-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "216696",
+     "title": "baboons, apes, cub, family, tree trunk, sitting, wildlife",
+     "page": "https://pixabay.com/videos/id-216696/",
+     "duration": 16.0
+    },
+    {
+     "n": 1,
+     "id": "191354",
+     "title": "volcano, mountain, jungle, aerial, drone, forest, palm trees, island, exotic, bali, nature, indonesia",
+     "page": "https://pixabay.com/videos/id-191354/",
+     "duration": 7.0
+    },
+    {
+     "n": 2,
+     "id": "90954",
+     "title": "tree, grass, forest, woods, pond, lake, plant, woodland, scenery, branch, trunk, jungle, river, creek, stream, reservoir, land, outdoors, nature, landscape",
+     "page": "https://pixabay.com/videos/id-90954/",
+     "duration": 8.0
+    },
+    {
+     "n": 3,
+     "id": "123660",
+     "title": "fountain, water, tree trunk, water fountain, fluent, plants, leaves, nature",
+     "page": "https://pixabay.com/videos/id-123660/",
+     "duration": 25.0
+    },
+    {
+     "n": 4,
+     "id": "7795",
+     "title": "spider, arachnid, insect, octapod, animal, walking spider, wood trunk",
+     "page": "https://pixabay.com/videos/id-7795/",
+     "duration": 11.0
+    },
+    {
+     "n": 5,
+     "id": "91064",
+     "title": "fountain, tree trunk, water fountain, pond, autumn leaves, water, fluent, nature",
+     "page": "https://pixabay.com/videos/id-91064/",
+     "duration": 29.0
+    }
+   ]
+  },
+  {
+   "scene": "count",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Now count the trees: about 390 billion.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "jungle canopy aerial",
+   "sheet": "count-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "386378",
+     "title": "mossman gorge, daintree national park, queensland, australia, aerial view, drone shot, rainforest river, tropical jungle, emerald water, river gorge, lush green forest, nature, landscape, scenic view, australian nature, tropical canopy, wilderness, travel australia, river from above, tropical paradise, beautiful river, pristine nature",
+     "page": "https://pixabay.com/videos/id-386378/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "364525",
+     "title": "rocky stream, turquoise pool, lush jungle, natural oasis, rainforest canopy, aerial drone shot, scenic landscape, wilderness travel, untouched nature, forest river, geological formations, tropical valley",
+     "page": "https://pixabay.com/videos/id-364525/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "191354",
+     "title": "volcano, mountain, jungle, aerial, drone, forest, palm trees, island, exotic, bali, nature, indonesia",
+     "page": "https://pixabay.com/videos/id-191354/",
+     "duration": 7.0
+    },
+    {
+     "n": 3,
+     "id": "216058",
+     "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+     "page": "https://pixabay.com/videos/id-216058/",
+     "duration": 33.0
+    },
+    {
+     "n": 4,
+     "id": "18390",
+     "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+     "page": "https://pixabay.com/videos/id-18390/",
+     "duration": 11.0
+    },
+    {
+     "n": 5,
+     "id": "110594",
+     "title": "waterfall, cliff, jungle, drone, aerial view, nature, sunrise, panorama, australia",
+     "page": "https://pixabay.com/videos/id-110594/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "total",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Together, they lift those 20 billion tonnes into the sky.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "fog rising rainforest",
+   "sheet": "total-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "15023",
+     "title": "fog, mountains, seis am schlern, nature, mood, landscape, winter, rising fog, time lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-15023/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "328740",
+     "title": "alps, sunrise, fog, sea of fog, clouds, landscape, switzerland, nature",
+     "page": "https://pixabay.com/videos/id-328740/",
+     "duration": 46.0
+    },
+    {
+     "n": 2,
+     "id": "260397",
+     "title": "fog, sun, fog ceiling, sunshine, mist, ripe, hoarfrost, winter's day, winter morning, sunrise, sunlight, sunbeams, sea of fog, nature, landscape",
+     "page": "https://pixabay.com/videos/id-260397/",
+     "duration": 40.0
+    },
+    {
+     "n": 3,
+     "id": "13821",
+     "title": "fog, clouds, rising fog, weather, mood, early fog, contrails, plane, time lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-13821/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "28975",
+     "title": "sunrise, fog, sea of fog, fall, landscape, tomorrow, dusk, silhouette, mood, clouds, sun, law, midland, fog blanket, time lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-28975/",
+     "duration": 27.0
+    },
+    {
+     "n": 5,
+     "id": "325636",
+     "title": "alps, mountains, sea of fog, switzerland, fog, clouds, sun, light",
+     "page": "https://pixabay.com/videos/id-325636/",
+     "duration": 15.0
+    }
+   ]
+  }
+ ]
+}
