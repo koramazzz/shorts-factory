@@ -18,7 +18,8 @@ def describe(topic: dict, credit_lines: list) -> dict:
         body += ["", *credit_lines]
     if topic.get("hashtags"):
         body += ["", " ".join(topic["hashtags"])]
-    return {"id": topic["id"], "format": topic.get("format"), "title": topic["title"],
+    return {"id": topic["id"], "format": topic.get("format"),
+            "ending": topic.get("ending"), "title": topic["title"],
             "description": "\n".join(body), "tags": topic.get("tags", [])}
 
 

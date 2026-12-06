@@ -65,6 +65,12 @@ def test_describe_carries_the_topic_format(topic):
     assert metadata.describe(topic, [])["format"] == "3d"
 
 
+def test_describe_carries_the_topic_ending(topic):
+    assert metadata.describe(topic, [])["ending"] is None
+    topic["ending"] = "loop"
+    assert metadata.describe(topic, [])["ending"] == "loop"
+
+
 def test_notes_put_title_description_and_tags_in_order(topic):
     topic["tags"] = ["earth", "space"]
     text = metadata.notes(metadata.describe(topic, []))
