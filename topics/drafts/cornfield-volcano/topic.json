@@ -2,10 +2,30 @@
   "id": "cornfield-volcano",
   "format": "footage",
   "ending": "follow",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "A Volcano Grew in His Cornfield in 1943",
+  "description": "Parícutin, the volcano that grew out of a cornfield in Mexico in 1943: 50 meters tall within 1 day, 100 meters after 1 week, and 424 meters when it went quiet in 1952.\nIts lava buried 2 towns. The church tower of San Juan Parangaricutiro still stands in the lava, and Parícutin is 1 of over 1,000 volcanoes in the Michoacán-Guanajuato volcanic field.",
+  "hashtags": [
+    "#shorts",
+    "#volcano",
+    "#geology",
+    "#mexico",
+    "#science"
+  ],
+  "tags": [
+    "paricutin",
+    "paricutin volcano",
+    "volcano in a cornfield",
+    "volcano born in a cornfield",
+    "how fast can a volcano grow",
+    "youngest volcano",
+    "cinder cone",
+    "Michoacan volcano",
+    "Mexico volcano 1943",
+    "Dionisio Pulido",
+    "volcano birth",
+    "geology",
+    "science shorts"
+  ],
   "overlay": "doc",
   "textures": [],
   "scenes": [
@@ -63,7 +83,7 @@
     },
     {
       "id": "farmer",
-      "text": "Mexico, 1943. A farmer was burning weeds when his field split.",
+      "text": "Mexico, 1943. A farmer was burning brush when his field split.",
       "highlight": [
         "1943.",
         "split."
@@ -89,7 +109,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lava fissure"
+            "query": "lava fissure",
+            "id": "378988",
+            "start": 2.0
           },
           "word": "when his field"
         }
@@ -98,7 +120,7 @@
     },
     {
       "id": "week",
-      "text": "In 1 week, the new cone was 100 meters tall.",
+      "text": "In 1 week, the new cone reached 100 meters.",
       "highlight": [
         "1",
         "100"
@@ -108,7 +130,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cinder cone"
+            "query": "cinder cone",
+            "id": "130156",
+            "start": 3.0
           },
           "graphics": [
             {
@@ -141,33 +165,31 @@
             "query": "lava flow",
             "id": "152085",
             "start": 2.0
-          }
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "1943 to 1952",
+              "at": 0.2
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "black lava rock"
+            "query": "black lava rock",
+            "id": "144678",
+            "start": 0.5
           },
-          "word": "It buried"
-        }
-      ],
-      "fx": []
-    },
-    {
-      "id": "church",
-      "text": "Only a church tower still rises from the black rock.",
-      "highlight": [
-        "church",
-        "black"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "Paricutin"
-          }
+          "word": "It buried",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "2 towns buried",
+              "at": 0.1
+            }
+          ]
         }
       ],
       "fx": []
@@ -185,11 +207,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "volcanic cone plain",
-            "id": "244134",
+            "query": "cinder cone",
+            "id": "244135",
             "start": 2.0
           },
           "graphics": [
+            {
+              "kind": "tag",
+              "text": "A cinder cone like it",
+              "at": 0.1
+            },
             {
               "kind": "stat",
               "value": 424,
@@ -246,14 +273,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "volcanic cones aerial"
+            "query": "volcanic cone plain",
+            "id": "244134",
+            "start": 2.0
           },
           "graphics": [
             {
               "kind": "stat",
               "value": 1148,
               "suffix": "",
-              "label": "volcanoes in this field",
+              "label": "volcanoes in the same field",
               "decimals": 0,
               "at": 0.8,
               "count": 1.0
@@ -321,5 +350,51 @@
       "fx": []
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "The eruption began on 20 February 1943 in a cornfield owned by Dionisio Pulido; within 24 hours there was a scoria cone 50 meters high; by the end of the first week reports held it was 100 to 150 meters high",
+      "source": "Wikipedia, Parícutin",
+      "url": "https://en.wikipedia.org/wiki/Par%C3%ADcutin"
+    },
+    {
+      "claim": "Dionisio Pulido and his wife were burning shrubbery in their cornfield when the fissure opened; 50 m cone after 24 hours, 100 m after a week; final height 424 m; eruption ended in 1952; lava and ash covered the villages of Paricutin and San Juan Parangaricutiro",
+      "source": "San Diego State University, How Volcanoes Work: Paricutin",
+      "url": "https://volcanoes.sdsu.edu/Paricutin.html"
+    },
+    {
+      "claim": "Two towns were completely evacuated and buried by lava; the cone ended 424 meters above the valley floor when the eruptions ended in 1952",
+      "source": "Wikipedia, Parícutin",
+      "url": "https://en.wikipedia.org/wiki/Par%C3%ADcutin"
+    },
+    {
+      "claim": "A 424-meter-high scoria cone and a 25 square kilometer lava field formed during a 9-year eruption (1943-1952); the lava buried San Juan Parangaricutiro and its church tower still stands in the lava",
+      "source": "IUGS Geological Heritage Sites, Parícutin Volcano",
+      "url": "https://iugs-geoheritage.org/?p=10748"
+    },
+    {
+      "claim": "The volcano grew out of a Mexican cornfield and erupted from 1943 to 1952",
+      "source": "Smithsonian National Museum of Natural History, Parícutin",
+      "url": "https://naturalhistory.si.edu/node/9458"
+    },
+    {
+      "claim": "The Eiffel Tower is 330 meters tall since 2022, less than Parícutin's 424 meters",
+      "source": "Tour Eiffel (official site), The Eiffel Tower grows to 330 meters",
+      "url": "https://www.toureiffel.paris/en/news/events/eiffel-tower-grows-330-meters-tall"
+    },
+    {
+      "claim": "The Michoacán-Guanajuato volcanic field holds at least 1,148 volcanoes (over 1,000), mostly monogenetic cinder cones; Parícutin (1943-1952) is its most recent eruption",
+      "source": "USGS Professional Paper 1890-I",
+      "url": "https://pubs.usgs.gov/publication/pp1890I/full"
+    },
+    {
+      "claim": "The field contains about 1,400 vents, mostly cinder cones",
+      "source": "Wikipedia, Michoacán-Guanajuato volcanic field",
+      "url": "https://en.wikipedia.org/wiki/Michoac%C3%A1n%E2%80%93Guanajuato_volcanic_field"
+    },
+    {
+      "claim": "Within one lifetime: the whole eruption, from a flat field to a 424 m cone, took 9 years (1943-1952)",
+      "source": "IUGS Geological Heritage Sites, Parícutin Volcano",
+      "url": "https://iugs-geoheritage.org/?p=10748"
+    }
+  ]
 }
