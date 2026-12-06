@@ -108,9 +108,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica aerial",
-            "id": "230003",
-            "start": 2
+            "query": "antarctica map",
+            "id": "30088",
+            "start": 1
           },
           "graphics": [
             {
@@ -148,7 +148,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica"
+            "query": "antarctica glacier",
+            "id": "53906",
+            "start": 40
           },
           "graphics": [
             {
@@ -166,7 +168,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ice sheet"
+            "query": "antarctica iceberg",
+            "id": "213424",
+            "start": 0.5
           },
           "word": "about 100",
           "graphics": [
@@ -197,14 +201,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "iceberg drone"
+            "query": "antarctica ice aerial",
+            "id": "213351",
+            "start": 6
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "glacier ice blue"
+            "query": "antarctica ice wall",
+            "id": "53906",
+            "start": 52
           },
           "word": "All of it",
           "graphics": [
@@ -234,14 +242,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "airplane snow mountains"
+            "query": "airplane window snow mountains",
+            "id": "115613",
+            "start": 5
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctic"
+            "query": "antarctica ice",
+            "id": "230003",
+            "start": 10
           },
           "word": "so in 2019,",
           "graphics": [
@@ -256,7 +268,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "polar ice"
+            "query": "glacier crevasses",
+            "id": "234081",
+            "start": 3
           },
           "word": "the physics"
         }
@@ -279,14 +293,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "iceberg sunset"
+            "query": "dead sea shore",
+            "id": "128259",
+            "start": 12
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "crevasse"
+            "query": "antarctica glacier",
+            "id": "53906",
+            "start": 30
           },
           "word": "It is a canyon"
         }
@@ -304,9 +322,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica landscape",
-            "id": "53906",
-            "start": 45
+            "query": "antarctica sunset",
+            "id": "53907",
+            "start": 1
           },
           "graphics": [
             {
