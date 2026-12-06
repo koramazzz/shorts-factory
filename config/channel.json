@@ -260,7 +260,8 @@
     "compute_type": "int8",
     "rate": 16000,
     "beam_size": 1,
-    "language": "en"
+    "language": "en",
+    "max_words_per_second": 6
   },
   "shots": {
     "cut_lead": 0.08

@@ -39,6 +39,12 @@ def _fill(times: list, words: list, duration: float) -> list:
     return out
 
 
+def plausible(times: list, max_words_per_second: float) -> bool:
+    """False when the timings squeeze the words faster than anyone speaks (a recogniser misfire)."""
+    span = times[-1][1] - times[0][0] if times else 0.0
+    return bool(times) and len(times) <= max_words_per_second * span
+
+
 def assign_times(script_words: list, heard: list, duration: float) -> list:
     """heard: [(word, t0, t1)] from the recogniser. Returns one (t0, t1) per script word, in order."""
     a = [normalize(w) for w in script_words]
@@ -68,7 +74,10 @@ class WhisperAligner:
                                             beam_size=self.cfg["beam_size"], vad_filter=False,
                                             initial_prompt=" ".join(script_words))
         heard = [(w.word, w.start, w.end) for s in segments for w in (s.words or [])]
-        return assign_times(script_words, heard, len(audio) / rate)
+        times = assign_times(script_words, heard, len(audio) / rate)
+        if not plausible(times, self.cfg["max_words_per_second"]):
+            raise ValueError(f"heard timings put {len(times)} words in {times[-1][1] - times[0][0]:.2f}s")
+        return times
 
 
 def make_aligner(cfg, models_dir):

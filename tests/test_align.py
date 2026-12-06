@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from pipeline.align import assign_times, make_aligner, normalize
+from pipeline.align import assign_times, make_aligner, normalize, plausible
 from pipeline.tts import narrate
 
 
@@ -37,6 +37,21 @@ def test_unmatched_edges_use_clip_bounds_and_stay_ordered():
 def test_nothing_heard_spreads_over_the_clip():
     times = assign_times(["a", "bb"], [], 1.0)
     assert times[0][0] == 0 and times[-1][1] == pytest.approx(1.0)
+
+
+def test_plausible_accepts_normal_speech():
+    times = [(0.3 * i, 0.3 * i + 0.25) for i in range(24)]          # about 3 words a second
+    assert plausible(times, 6)
+
+
+def test_plausible_rejects_words_squeezed_together():
+    times = [(0.25 + 0.002 * i, 0.252 + 0.002 * i) for i in range(23)] + [(0.3, 1.0)]
+    assert not plausible(times, 6)
+
+
+def test_plausible_rejects_no_words_or_no_time():
+    assert not plausible([], 6)
+    assert not plausible([(1.0, 1.0)], 6)
 
 
 def test_make_aligner_disabled(tmp_path):
