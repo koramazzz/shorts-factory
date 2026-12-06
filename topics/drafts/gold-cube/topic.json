@@ -1,0 +1,16 @@
+{
+  "id": "gold-cube",
+  "format": "3d",
+  "ending": "loop",
+  "title": "All the Gold Ever Mined (Draft)",
+  "description": "Draft: every tonne of gold ever mined, shown as one cube at true scale.",
+  "overlay": "gold-cube",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Every gold ring, coin and bar ever made fits in one cube.",
+      "highlight": ["one", "cube."]
+    }
+  ],
+  "sources": []
+}
