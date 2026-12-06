@@ -29,31 +29,93 @@
     {
       "id": "hook",
       "text": "The honey on your teaspoon cost 12 bees their whole lives. Now watch what your jar cost.",
-      "highlight": ["12", "whole", "jar"],
+      "highlight": [
+        "12",
+        "whole",
+        "jar"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "honey spoon dripping"}},
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "honeybees honeycomb"},
-          "word": "12 bees",
-          "graphics": [{"kind": "stat", "value": 12, "suffix": "", "label": "bees for 1 teaspoon", "decimals": 0, "at": 0.1, "count": 0.6}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "honey dipper"
+          }
         },
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "honey jar"}, "word": "Now watch"}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "honeybees honeycomb",
+            "id": "107950",
+            "start": 1.0
+          },
+          "word": "12 bees",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 12,
+              "suffix": "",
+              "label": "bees for 1 teaspoon",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "honey glass"
+          },
+          "word": "Now watch"
+        }
       ],
       "fx": []
     },
     {
       "id": "life",
       "text": "In summer, a worker bee lives just 5 to 6 weeks. On every trip out, she visits 50 to 100 flowers.",
-      "highlight": ["5", "6", "weeks.", "100"],
+      "highlight": [
+        "5",
+        "6",
+        "weeks.",
+        "100"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "bee flying"},
-          "graphics": [{"kind": "tag", "text": "Summer lifespan: 5 to 6 weeks", "at": 0.6}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bee flying",
+            "id": "35907",
+            "start": 3.0
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Summer lifespan: 5 to 6 weeks",
+              "at": 0.6
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "bee pollen flower"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bee pollen flower",
+            "id": "108220",
+            "start": 2.0
+          },
           "word": "On every trip",
-          "graphics": [{"kind": "tag", "text": "50 to 100 flowers per trip", "at": 0.3}]
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "50 to 100 flowers per trip",
+              "at": 0.3
+            }
+          ]
         }
       ],
       "fx": []
@@ -61,16 +123,51 @@
     {
       "id": "gram",
       "text": "All that work makes less than 1 gram of honey. So 1 teaspoon takes 12 of her.",
-      "highlight": ["1", "gram", "12"],
+      "highlight": [
+        "1",
+        "gram",
+        "12"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "bees honeycomb hive"},
-          "graphics": [{"kind": "stat", "value": 1, "prefix": "< ", "suffix": " g", "label": "of honey in one bee's life", "decimals": 0, "at": 0.6, "count": 0.6}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bees honeycomb hive",
+            "id": "273485",
+            "start": 1.0
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1,
+              "prefix": "< ",
+              "suffix": " g",
+              "label": "of honey in one bee's life",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.6
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "honey teaspoon"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "honey drip"
+          },
           "word": "So 1 teaspoon",
-          "graphics": [{"kind": "stat", "value": 12, "suffix": " bees", "label": "per teaspoon", "decimals": 0, "at": 0.2, "count": 0.6}]
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 12,
+              "suffix": " bees",
+              "label": "per teaspoon",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.6
+            }
+          ]
         }
       ],
       "fx": []
@@ -78,21 +175,73 @@
     {
       "id": "jar",
       "text": "Now fill a 450 gram jar. That takes nearly 800 bees, and 2 million flowers.",
-      "highlight": ["450", "800", "2", "million"],
+      "highlight": [
+        "450",
+        "800",
+        "2",
+        "million"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "honey pouring jar"},
-          "graphics": [{"kind": "stat", "value": 450, "suffix": " g", "label": "one jar of honey", "decimals": 0, "at": 0.4, "count": 0.8}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "honey pouring"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 450,
+              "suffix": " g",
+              "label": "one jar of honey",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.8
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "beehive frame bees"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "beehive frame bees",
+            "id": "6475",
+            "start": 0.5
+          },
           "word": "That takes",
-          "graphics": [{"kind": "stat", "value": 800, "prefix": "~", "suffix": "", "label": "bee lifetimes", "decimals": 0, "at": 0.3, "count": 0.8}]
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 800,
+              "prefix": "~",
+              "suffix": "",
+              "label": "bee lifetimes",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "flower meadow"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "flower meadow",
+            "id": "182517",
+            "start": 2.0
+          },
           "word": "2 million",
-          "graphics": [{"kind": "stat", "value": 2, "suffix": " million", "label": "flowers", "decimals": 0, "at": 0.1, "count": 0.5}]
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 2,
+              "suffix": " million",
+              "label": "flowers",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.5
+            }
+          ]
         }
       ],
       "fx": []
@@ -100,14 +249,39 @@
     {
       "id": "flight",
       "text": "Together, they fly over 88,000 kilometers. More than twice around the Earth.",
-      "highlight": ["88,000", "twice"],
+      "highlight": [
+        "88,000",
+        "twice"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "bee flying slow motion"},
-          "graphics": [{"kind": "stat", "value": 88000, "suffix": " km", "label": "of flying for 1 jar", "decimals": 0, "at": 0.6, "count": 1.0}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bee flying slow motion",
+            "id": "39120",
+            "start": 6.0
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 88000,
+              "suffix": " km",
+              "label": "of flying for 1 jar",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 1.0
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "bees hive entrance"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bees hive entrance",
+            "id": "231078",
+            "start": 3.0
+          },
           "word": "More than twice",
           "graphics": [
             {
@@ -116,8 +290,16 @@
               "highlight": 1,
               "scale": "linear",
               "items": [
-                {"label": "Once around the Earth", "value": 40075, "text": "40,075 km"},
-                {"label": "Bees, for 1 jar", "value": 88000, "text": "88,000 km"}
+                {
+                  "label": "Once around the Earth",
+                  "value": 40075,
+                  "text": "40,075 km"
+                },
+                {
+                  "label": "Bees, for 1 jar",
+                  "value": 88000,
+                  "text": "88,000 km"
+                }
               ]
             }
           ]
@@ -128,20 +310,43 @@
     {
       "id": "payoff",
       "text": "So a jar of honey is more than food. It is nearly 800 lifetimes, sealed in glass.",
-      "highlight": ["800", "lifetimes,"],
+      "highlight": [
+        "800",
+        "lifetimes,"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "honey jar golden"}}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "liquid honey"
+          }
+        }
       ],
       "fx": []
     },
     {
       "id": "close",
       "text": "Follow for more.",
-      "highlight": ["follow"],
+      "highlight": [
+        "follow"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "bee on flower"},
-          "graphics": [{"kind": "follow", "text": "Follow for more", "at": 0.1}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bee on flower",
+            "id": "358431",
+            "start": 2.0
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
         }
       ],
       "fx": []
