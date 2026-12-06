@@ -1,4 +1,5 @@
-"""Real footage and imagery: NASA's library (images and videos, no key) and Pixabay videos (free key).
+"""Footage and imagery: NASA's library (images and videos, no key), Pixabay videos (free key) and AI
+clips made in Flow for the "ai" format, uploaded as assets of a GitHub release.
 
 A b-roll request names a provider, a kind ("image"/"video") and either the exact clip ("id", chosen
 from a scout sheet) or a search ("query" plus an optional "pick" index). Providers list candidates
@@ -139,6 +140,22 @@ class PixabayVideos:
         return found[0] if found else None
 
 
+class GeneratedClips:
+    """AI clips generated outside the pipeline and uploaded as release assets. The request id is
+    "<release tag>/<file name>" and its query keeps the prompt the clip was generated from."""
+    name = "generated"
+
+    def __init__(self, cfg: dict):
+        self.cfg = cfg
+
+    def search(self, query: str, kind: str) -> list:
+        return []
+
+    def by_id(self, clip_id: str, kind: str):
+        url = self.cfg["url"].format(id=clip_id)
+        return Candidate(clip_id, kind, clip_id, url, url)
+
+
 class AssetLibrary:
     def __init__(self, cfg, providers=None):
         a = cfg["assets"]
@@ -146,7 +163,8 @@ class AssetLibrary:
         self.timeout = a["timeout"]
         self.textures = a["textures"]
         self.providers = providers or {p.name: p for p in (NasaLibrary(a["nasa"], self.timeout),
-                                                          PixabayVideos(a["pixabay"], self.timeout))}
+                                                          PixabayVideos(a["pixabay"], self.timeout),
+                                                          GeneratedClips(a["generated"]))}
 
     def candidates(self, request: dict) -> list:
         return self.providers[request["provider"]].search(request["query"], request["kind"])

@@ -7,7 +7,7 @@ from .merge import deep_merge
 
 REQUIRED_TOPIC = ("id", "title", "description", "overlay", "scenes", "sources")
 REQUIRED_SCENE = ("id", "text", "highlight")
-BROLL_PROVIDERS = ("nasa", "pixabay")
+BROLL_PROVIDERS = ("nasa", "pixabay", "generated")
 BROLL_KINDS = ("image", "video")
 ENDINGS = ("loop", "follow")
 
