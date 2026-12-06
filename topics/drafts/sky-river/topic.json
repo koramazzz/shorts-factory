@@ -43,7 +43,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "amazon rainforest aerial"
+            "query": "amazon rainforest aerial",
+            "id": "148042",
+            "start": 2.5
           },
           "graphics": []
         },
@@ -51,7 +53,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rainforest mist"
+            "query": "rainforest mist",
+            "id": "210305",
+            "start": 5
           },
           "word": "20 billion",
           "graphics": [
@@ -70,7 +74,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clouds over forest"
+            "query": "clouds over forest",
+            "id": "216057",
+            "start": 8
           },
           "word": "But it never",
           "graphics": []
@@ -79,7 +85,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rain forest rain"
+            "query": "rain forest rain",
+            "id": "143635",
+            "start": 3
           },
           "word": "until it rains.",
           "graphics": []
@@ -99,7 +107,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "giant tree rainforest"
+            "query": "huge tree trunk jungle"
           },
           "graphics": []
         },
@@ -107,7 +115,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tree roots forest"
+            "query": "tree roots forest",
+            "id": "175925",
+            "start": 6
           },
           "word": "It pulls water",
           "graphics": []
@@ -116,7 +126,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rainforest canopy fog"
+            "query": "rainforest clouds",
+            "id": "265333",
+            "start": 2
           },
           "word": "breathes out",
           "graphics": [
@@ -145,7 +157,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rainforest canopy drone"
+            "query": "jungle canopy aerial"
           },
           "graphics": [
             {
@@ -173,7 +185,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clouds timelapse forest"
+            "query": "fog rising rainforest"
           },
           "graphics": [
             {
@@ -202,7 +214,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "amazon river aerial"
+            "query": "amazon river aerial",
+            "id": "216058",
+            "start": 5
           },
           "graphics": []
         },
@@ -210,7 +224,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "mouth of the Amazon River"
+            "query": "mouth of the Amazon River",
+            "id": "STS046-80-009"
           },
           "word": "pours just over",
           "graphics": [
@@ -240,7 +255,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clouds above jungle"
+            "query": "clouds above jungle",
+            "id": "203322",
+            "start": 1.5
           },
           "graphics": [
             {
@@ -266,7 +283,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water surface pool"
+            "query": "water surface pool",
+            "id": "263676",
+            "start": 2.5
           },
           "word": "8 million",
           "graphics": [
@@ -295,7 +314,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "South America clouds from space"
+            "query": "South America clouds from space",
+            "id": "as09-22-3374"
           },
           "graphics": [
             {
@@ -319,7 +339,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "storm clouds rain"
+            "query": "storm clouds rain",
+            "id": "212725",
+            "start": 0.3
           },
           "graphics": []
         }
