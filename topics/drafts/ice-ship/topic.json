@@ -3,9 +3,30 @@
   "format": "ai",
   "ending": "follow",
   "title": "180 Tons of Ice Sailed to India in 1833",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "description": "How did people get ice before fridges? In 1833, Frederic Tudor's ship Tuscany carried 180 tons of New England pond ice from Boston to Calcutta, India: a 4-month voyage through the tropics. About 100 tons arrived still frozen.\nThe ice was harvested in winter from ponds near Boston, scored into a grid of blocks with a horse-drawn ice cutter invented by Nathaniel Wyeth, and packed in sawdust to keep the heat out. The voyage left Boston on 12 May 1833 and reached Calcutta on 10 September 1833.",
+  "hashtags": [
+    "#shorts",
+    "#history",
+    "#icetrade",
+    "#1800s",
+    "#everydayhistory"
+  ],
+  "tags": [
+    "ice trade",
+    "frederic tudor",
+    "ice king",
+    "ice to india",
+    "ice shipped to calcutta 1833",
+    "tuscany ice ship",
+    "how did people get ice before refrigerators",
+    "history of ice",
+    "ice harvesting",
+    "nathaniel wyeth ice cutter",
+    "sawdust ice insulation",
+    "life before fridges",
+    "19th century history",
+    "history shorts"
+  ],
   "overlay": "doc",
   "textures": [],
   "scenes": [
@@ -70,7 +91,7 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Wide shot of a frozen pond in 1830s New England winter, two draft horses pulling a wooden ice-cutting blade that scores long straight grooves into the ice, a grid of cut lines on the surface, a few workers small in the distance seen from behind, snowy trees, overcast light. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "query": "High wide shot from behind of two draft horses pulling a wooden ice-cutting blade across a frozen pond in 1830s New England winter, the blade cutting long straight grooves into the ice in a grid pattern, snowy pine trees, overcast light, no people in the frame. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
             "id": "clips-ice-ship/pond.mp4"
           },
           "graphics": [
@@ -152,7 +173,7 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Close-up of a glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation running down the glass, sunlight through shutters, slow push-in. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "query": "Static close-up of a still glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation droplets slowly running down the outside of the glass, sunlight through shutters, very slow push-in, nothing poured. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
             "id": "clips-ice-ship/glass.mp4"
           }
         }
@@ -168,7 +189,7 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Close-up of a glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation running down the glass, sunlight through shutters, slow push-in. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "query": "Static close-up of a still glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation droplets slowly running down the outside of the glass, sunlight through shutters, very slow push-in, nothing poured. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
             "id": "clips-ice-ship/glass.mp4",
             "start": 6.0
           },
@@ -184,5 +205,31 @@
       "fx": []
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "Tudor's diary, 12 May 1833: the ship Tuscany sailed from Boston (loaded at Charlestown) for Calcutta 'with 180 tons of ice'; the captain wrote that he 'arrived in Calcutta Sept. 10th with one hundred tons of ice': '180 tons of Boston ice', 'On September 10th, the ship reached Calcutta. About 100 tons were still frozen'; 12 May to 10 September is 121 days, about 4 months; checked 2026-12-06",
+      "source": "American Heritage, Cold Mine (on Frederic Tudor and the ice trade)",
+      "url": "https://www.americanheritage.com/cold-mine"
+    },
+    {
+      "claim": "In 1833 Tudor shipped ice to Calcutta, 'a four-month-long journey': '4 months crossing the tropics to India' (Calcutta, at about 22.6 degrees N, lies inside the Tropic of Cancer); checked 2026-12-06",
+      "source": "National Geographic, Frederic Tudor: The King of Ice",
+      "url": "https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice"
+    },
+    {
+      "claim": "Nathaniel Wyeth's two-bladed horse-drawn ice cutter (1825) scored grooves into the ice, overlaid at right angles 'to produce a grid', and the scored blocks were cut out: 'scored into a grid of blocks by a blade pulled by horses'; Wyeth's innovation of packing sawdust between the blocks preserved the ice: 'The trick was sawdust. Packed tight between the blocks'; checked 2026-12-06",
+      "source": "American Heritage, Cold Mine",
+      "url": "https://www.americanheritage.com/cold-mine"
+    },
+    {
+      "claim": "Wyeth supplied Tudor from Fresh Pond in Cambridge, Massachusetts, next to Boston ('frozen ponds near Boston'); Wyeth created a horse-pulled ice cutter in 1825; sawdust was used to insulate the ice; the 1833 Calcutta shipment on the Tuscany landed around a hundred tons that sold successfully; checked 2026-12-06",
+      "source": "Wikipedia, Ice trade",
+      "url": "https://en.wikipedia.org/wiki/Ice_trade"
+    },
+    {
+      "claim": "100 of 180 tons is 56 percent of the cargo; the overlay shows 180 tons and 100 tons; the script does not claim any other share",
+      "source": "Arithmetic from the figures above",
+      "url": "https://www.americanheritage.com/cold-mine"
+    }
+  ]
 }
