@@ -46,7 +46,11 @@ narration).
 
 YouTube Shorts / Reels / TikTok, vertical, 30 to 45 seconds, English. Faceless: no presenter,
 no face on camera. No intro, no channel name: the first line is the hook and lands within 1.5 s.
-One idea per video, built step by step on a single comparison. Pictures are real footage or
+One idea per video, built step by step. The video types rotate so the channel never
+becomes one template: a scale comparison (one thing shown at its true size), a story (a real
+event told in a few beats), myth or fact (a common belief taken apart with the evidence), how it
+works (an everyday thing opened up step by step), and what if (a scenario worked out from real
+physics or data, clearly framed as hypothetical). Pictures are real footage or
 carefully made 3D, changing about every two seconds on the spoken word. Small sentence-case
 subtitles. How it ends follows the topic's `ending` (see "Making a video" in
 CLAUDE.md): "follow" turns the idea into one sentence to remember, then "Follow for more."; "loop"
