@@ -43,9 +43,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "brake lights traffic night",
-            "id": "12769",
-            "start": 6
+            "query": "traffic jam"
           }
         },
         {
@@ -191,9 +189,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "traffic jam stopped cars",
-            "id": "23712",
-            "start": 3
+            "query": "stuck in traffic"
           },
           "graphics": [
             {
@@ -237,9 +233,8 @@
             {
               "kind": "stat",
               "value": 20,
-              "prefix": "about ",
               "suffix": " km/h",
-              "label": "the jam, rolling backward",
+              "label": "roughly: the jam, rolling backward",
               "decimals": 0,
               "at": 0.2,
               "count": 0.8
