@@ -43,7 +43,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rush hour traffic"
+            "query": "highway traffic night aerial",
+            "id": "360754",
+            "start": 3
           }
         },
         {
@@ -227,8 +229,8 @@
             "provider": "pixabay",
             "kind": "video",
             "query": "highway traffic night aerial",
-            "id": "360754",
-            "start": 3
+            "id": "356866",
+            "start": 10
           },
           "word": "at roughly",
           "graphics": [
