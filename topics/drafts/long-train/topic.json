@@ -66,7 +66,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "walking on tracks"
+            "query": "walking on railway ballast",
+            "id": "3171",
+            "start": 4.5
           },
           "word": "walking past"
         },
@@ -365,16 +367,10 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train sunset"
+            "query": "railway sunset aerial",
+            "id": "202761",
+            "start": 4
           }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "railway sunset"
-          },
-          "word": "1 pair"
         }
       ],
       "fx": []
@@ -390,7 +386,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "railroad"
+            "query": "railroad sunset",
+            "id": "4745",
+            "start": 2
           },
           "graphics": [
             {
