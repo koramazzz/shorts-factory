@@ -40,14 +40,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "huge wave"
+            "query": "huge wave",
+            "id": "283533",
+            "start": 4
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "stormy sea"
+            "query": "stormy sea",
+            "id": "201766",
+            "start": 3
           },
           "word": "twice"
         },
@@ -55,7 +59,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sailing ship storm"
+            "query": "sailing ship storm",
+            "id": "3588",
+            "start": 4
           },
           "word": "But for centuries,"
         },
@@ -63,7 +69,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "storm ocean waves"
+            "query": "storm ocean waves",
+            "id": "16160",
+            "start": 30
           },
           "word": "until 1995."
         }
@@ -82,7 +90,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "offshore platform"
+            "query": "oil rig"
           },
           "graphics": [
             {
@@ -96,7 +104,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "laser beam"
+            "query": "laser"
           },
           "word": "laser"
         },
@@ -104,7 +112,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil rig sea"
+            "query": "offshore"
           },
           "word": "gas platform"
         },
@@ -112,7 +120,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ocean waves aerial"
+            "query": "ocean waves aerial",
+            "id": "204565",
+            "start": 4
           },
           "word": "measuring the waves"
         }
@@ -130,7 +140,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rough sea waves"
+            "query": "rough sea waves",
+            "id": "197439",
+            "start": 3
           },
           "graphics": [
             {
@@ -158,7 +170,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "giant wave"
+            "query": "giant wave",
+            "id": "214592",
+            "start": 2
           },
           "graphics": [
             {
@@ -189,7 +203,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil platform"
+            "query": "drilling platform"
           },
           "graphics": [
             {
@@ -203,7 +217,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "waves crashing"
+            "query": "waves crashing",
+            "id": "205011",
+            "start": 18
           },
           "word": "20 meters.",
           "graphics": [
@@ -242,14 +258,17 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "ocean from space"
+            "query": "ocean from space",
+            "id": "S44-79-077"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ocean storm"
+            "query": "ocean storm",
+            "id": "205009",
+            "start": 3
           },
           "word": "In just 3 weeks",
           "graphics": [
@@ -279,7 +298,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "open ocean"
+            "query": "open ocean",
+            "id": "71122",
+            "start": 3
           }
         }
       ],
