@@ -2,79 +2,276 @@
   "id": "sea-cable",
   "format": "footage",
   "ending": "loop",
-  "title": "The Internet Lives on the Sea Floor",
-  "description": "",
-  "hashtags": ["#shorts", "#internet", "#technology", "#ocean", "#science"],
-  "tags": [],
+  "title": "Undersea Cables Break 200 Times a Year",
+  "description": "How does the internet cross the ocean? Over 99% of the data between continents travels through undersea cables about as wide as a garden hose, with glass fibers as thin as a hair inside.\nDo sharks bite internet cables? From 2007 to 2014, fish bites caused 0 cable faults. About 200 faults happen every year, and 2 in 3 come from fishing gear and ships' dragging anchors. Over 1.5 million kilometers of cable run under the sea, 37 times around the Earth.",
+  "hashtags": [
+    "#shorts",
+    "#internet",
+    "#technology",
+    "#undersea",
+    "#science"
+  ],
+  "tags": [
+    "undersea cables",
+    "submarine cables",
+    "undersea internet cables",
+    "how does the internet cross the ocean",
+    "how the internet works",
+    "fiber optic cable",
+    "do sharks bite internet cables",
+    "shark internet cable",
+    "cable faults",
+    "ship anchor cable",
+    "internet infrastructure",
+    "technology shorts",
+    "science shorts"
+  ],
   "overlay": "doc",
   "textures": [],
   "scenes": [
     {
       "id": "hook",
       "text": "Your call overseas almost never goes to space. It dives to the sea floor, in cables as wide as a garden hose. But what breaks them 200 times a year?",
-      "highlight": ["never", "garden", "hose.", "200"],
+      "highlight": [
+        "never",
+        "garden",
+        "hose.",
+        "200"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "starry night sky"}},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "underwater deep ocean"}, "word": "It dives"},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "garden hose"}, "word": "in cables",
-         "graphics": [{"kind": "tag", "text": "Undersea cable: about as wide as a garden hose", "at": 0.2}]},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "stormy sea ship"}, "word": "But what breaks",
-         "graphics": [{"kind": "stat", "value": 200, "suffix": "", "label": "cable faults a year", "decimals": 0, "at": 0.4, "count": 0.9}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "starry night sky"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "underwater deep ocean"
+          },
+          "word": "It dives"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "garden hose"
+          },
+          "word": "in cables",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Undersea cable: about as wide as a garden hose",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "stormy sea ship"
+          },
+          "word": "But what breaks",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 200,
+              "suffix": "",
+              "label": "cable faults a year",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.9
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "inside",
       "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
-      "highlight": ["glass", "hair.", "light"],
+      "highlight": [
+        "glass",
+        "hair.",
+        "light"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "fiber optic"}},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "fiber optic light"}, "word": "Lasers fire"}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fiber optic"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fiber optic light"
+          },
+          "word": "Lasers fire"
+        }
       ],
       "fx": []
     },
     {
       "id": "length",
       "text": "Over 1.5 million kilometers of these cables run under the sea: 37 times around the Earth.",
-      "highlight": ["1.5", "37"],
+      "highlight": [
+        "1.5",
+        "37"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "ocean aerial"},
-         "graphics": [{"kind": "stat", "value": 1.5, "suffix": " million km", "label": "of cable under the sea", "decimals": 1, "at": 0.3, "count": 1.0}]},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "earth globe rotating"}, "word": "37 times",
-         "graphics": [{"kind": "stat", "value": 37, "suffix": "x", "label": "around the Earth", "decimals": 0, "at": 0.1, "count": 0.8}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ocean aerial"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1.5,
+              "suffix": " million km",
+              "label": "of cable under the sea",
+              "decimals": 1,
+              "at": 0.3,
+              "count": 1.0
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "earth globe rotating"
+          },
+          "word": "37 times",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 37,
+              "suffix": "x",
+              "label": "around the Earth",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.8
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "sharks",
       "text": "Sharks get the blame. But from 2007 to 2014, fish bites caused 0 faults.",
-      "highlight": ["Sharks", "0"],
+      "highlight": [
+        "Sharks",
+        "0"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "shark"}},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "shark swimming"}, "word": "But from 2007",
-         "graphics": [{"kind": "stat", "value": 0, "suffix": "", "label": "faults from fish bites, 2007 to 2014", "decimals": 0, "at": 0.3, "count": 0.3}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "shark"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "shark swimming"
+          },
+          "word": "But from 2007",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0,
+              "suffix": "",
+              "label": "faults from fish bites, 2007 to 2014",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.3
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "ships",
       "text": "2 in 3 faults come from ships: fishing gear and dragging anchors.",
-      "highlight": ["2", "3", "ships:"],
+      "highlight": [
+        "2",
+        "3",
+        "ships:"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "fishing boat sea"},
-         "graphics": [{"kind": "tag", "text": "2 in 3 faults: fishing and anchors", "at": 0.2}]},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "ship anchor"}, "word": "dragging anchors"}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fishing boat sea"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "2 in 3 faults: fishing and anchors",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ship anchor"
+          },
+          "word": "dragging anchors"
+        }
       ],
       "fx": []
     },
     {
       "id": "loop",
       "text": "Still, these hoses carry over 99 percent of the data between continents. So even with satellites overhead,",
-      "highlight": ["99", "satellites"],
+      "highlight": [
+        "99",
+        "satellites"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "earth night city lights"},
-         "graphics": [{"kind": "stat", "value": 99, "prefix": "over ", "suffix": "%", "label": "of data between continents", "decimals": 0, "at": 0.3, "count": 1.0}]},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "satellite night sky"}, "word": "So even with"}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "earth night city lights"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 99,
+              "prefix": "over ",
+              "suffix": "%",
+              "label": "of data between continents",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 1.0
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "satellite night sky"
+          },
+          "word": "So even with"
+        }
       ],
       "fx": []
     }
