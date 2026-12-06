@@ -2,15 +2,134 @@
   "id": "cash-stack",
   "format": "3d",
   "ending": "follow",
-  "title": "A Trillion Dollars Stacked in 100s",
-  "description": "",
+  "title": "$1 Trillion in $100 Bills: 1,100 km Tall",
+  "description": "How tall is a trillion dollars in 100 dollar bills? Stacked flat, about 1,100 km: past the edge of space and higher than the space station.\nMillion vs billion vs trillion, to scale: 1 bill is about 0.1 mm thin, so $1 million (10,000 bills) stacks just over 1 meter tall, and $1 billion reaches 1.1 km, taller than the tallest building on Earth (828 m).\nA $1 trillion stack passes the edge of space at 100 km and the space station's orbit at about 400 km before it ends near 1,100 km.",
+  "hashtags": [
+    "#shorts",
+    "#money",
+    "#trillion",
+    "#economics",
+    "#scale"
+  ],
+  "tags": [
+    "how tall is a trillion dollars",
+    "trillion dollars in 100 dollar bills",
+    "million vs billion vs trillion",
+    "how big is a billion",
+    "billion dollars stacked",
+    "how tall is a million dollars in 100s",
+    "trillion dollars visualized",
+    "money to scale",
+    "100 dollar bill thickness",
+    "stack of money to space",
+    "money shorts"
+  ],
   "overlay": "cash-stack",
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "data": {
+    "note": {
+      "lengthMm": 156,
+      "widthMm": 66.3,
+      "thicknessMm": 0.10922,
+      "value": 100
+    },
+    "bundleNotes": 100,
+    "millionNotes": 10000,
+    "buildingM": 828,
+    "spaceKm": 100,
+    "stationKm": 400,
+    "earthRadiusKm": 6371
+  },
   "scenes": [
     {
       "id": "hook",
-      "text": "Placeholder while the script is written.",
-      "highlight": []
+      "text": "Stack a trillion dollars in 100 dollar bills next to you, and you would never see the top. But how high does it go?",
+      "highlight": [
+        "trillion",
+        "never",
+        "high"
+      ]
+    },
+    {
+      "id": "bill",
+      "text": "Start with 1 bill: about 0.1 millimeters thin.",
+      "highlight": [
+        "1",
+        "0.1"
+      ]
+    },
+    {
+      "id": "million",
+      "text": "A million dollars is 10,000 bills. Stacked, just over 1 meter tall.",
+      "highlight": [
+        "million",
+        "10,000",
+        "1"
+      ]
+    },
+    {
+      "id": "billion",
+      "text": "A billion is 1,000 of those stacks: 1.1 kilometers, taller than the tallest building on Earth, at 828 meters.",
+      "highlight": [
+        "billion",
+        "1.1",
+        "828"
+      ]
+    },
+    {
+      "id": "trillion",
+      "text": "Now a trillion. It passes the edge of space at 100 kilometers, then the space station at 400, and stops at about 1,100 kilometers.",
+      "highlight": [
+        "trillion.",
+        "100",
+        "400",
+        "1,100"
+      ]
+    },
+    {
+      "id": "follow",
+      "text": "A million is a stack. A billion is a skyscraper. A trillion reaches space. Follow for more.",
+      "highlight": [
+        "stack.",
+        "skyscraper.",
+        "space."
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "Every US banknote weighs about 1 gram whatever its denomination; a stack of currency 1 mile (1,609 m) high would hold more than 14.5 million notes, so 1 note is at most 0.111 mm thick; checked 2026-12-06",
+      "source": "U.S. Currency Education Program (Federal Reserve), Currency Facts",
+      "url": "https://www.uscurrency.gov/currency-facts"
+    },
+    {
+      "claim": "A US note measures 6.14 x 2.61 x 0.0043 inches = 156 x 66.3 x 0.11 mm: 'about 0.1 millimeters thin'; the overlay uses 0.10922 mm; checked 2026-12-06",
+      "source": "Wikipedia, United States one-dollar bill (specifications; all current notes share the size)",
+      "url": "https://en.wikipedia.org/wiki/United_States_one-dollar_bill"
+    },
+    {
+      "claim": "Arithmetic: $1 million = 10,000 x $100 notes = 1.09 m (0.0043 in) to 1.11 m (uscurrency.gov stack): 'just over 1 meter'; $1 billion = 1,000 such stacks = 10 million notes = 1,092 to 1,110 m: '1.1 kilometers'; $1 trillion = 10 billion notes = 1,092 to 1,110 km: 'about 1,100 kilometers'; checked 2026-12-06",
+      "source": "Calculation from the two sources above",
+      "url": "https://www.uscurrency.gov/currency-facts"
+    },
+    {
+      "claim": "Burj Khalifa, 828 m (2,717 ft), is the tallest building in the world: 'taller than the tallest building on Earth, at 828 meters' (1,092 m > 828 m); checked 2026-12-06",
+      "source": "Guinness World Records, Burj Khalifa: the tallest building in the world",
+      "url": "https://www.guinnessworldrecords.com/records/icons/burj-khalifa-the-tallest-building-in-the-world"
+    },
+    {
+      "claim": "The Karman line, 100 km (62 miles) above sea level, is where the FAI and the international community put the start of space: 'the edge of space at 100 kilometers'; checked 2026-12-06",
+      "source": "Space.com, The Karman Line: Where does space begin?",
+      "url": "https://www.space.com/karman-line-where-does-space-begin"
+    },
+    {
+      "claim": "The International Space Station orbits at an average altitude of approximately 250 miles (402 km): 'the space station at 400'; checked 2026-12-06",
+      "source": "NASA, What Is the International Space Station?",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station/"
+    }
+  ]
 }
