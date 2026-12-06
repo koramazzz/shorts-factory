@@ -2,6 +2,7 @@ from pathlib import Path
 
 import pytest
 
+from pipeline.config import load_config
 from pipeline.topic import TopicError, load_topic, validate
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -67,14 +68,20 @@ def test_open_ended_window_is_valid(topic):
     validate(topic)
 
 
+def queued_and_done_topics() -> list:
+    """Drafts are work in progress (a fresh claim may hold only an id), so only these must be whole."""
+    cfg = load_config()
+    return [p for stage in ("queue", "done") for p in cfg.path(stage).glob("*/topic.json")]
+
+
 def test_every_queued_and_done_topic_is_valid():
-    topics = list((ROOT / "topics").glob("*/*/topic.json"))
+    topics = queued_and_done_topics()
     assert topics
     for path in topics:
         load_topic(path.parent)
 
 
 def test_every_topic_has_an_overlay_module():
-    for path in (ROOT / "topics").glob("*/*/topic.json"):
+    for path in queued_and_done_topics():
         overlay = load_topic(path.parent)["overlay"]
         assert (ROOT / "renderer" / "scenes" / f"{overlay}.js").exists(), overlay
