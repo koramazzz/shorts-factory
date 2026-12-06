@@ -2,15 +2,361 @@
   "id": "sky-river",
   "format": "footage",
   "ending": "loop",
-  "title": "The Amazon's river in the sky",
-  "description": "Draft: the water Amazon trees release into the air each day, compared with the Amazon River.",
+  "title": "Amazon's Sky River: 20B Tonnes a Day",
+  "description": "Amazon flying rivers: the trees of the Amazon rainforest release about 20 billion tonnes of water into the air every day, more than the just over 17 billion tonnes the Amazon River pours into the Atlantic.\nHow much water does a tree release? A big Amazon tree transpires over 1,000 liters a day, and the forest has about 390 billion trees. Winds carry that water vapor south, where it falls as rain over Brazil, Paraguay and Argentina.",
+  "hashtags": [
+    "#shorts",
+    "#amazon",
+    "#rainforest",
+    "#trees",
+    "#science"
+  ],
+  "tags": [
+    "flying rivers",
+    "amazon flying rivers",
+    "rivers in the sky",
+    "amazon rainforest",
+    "amazon rainforest water cycle",
+    "how much water does a tree release",
+    "transpiration",
+    "amazon river",
+    "biotic pump",
+    "antonio nobre",
+    "rainforest",
+    "trees",
+    "water cycle",
+    "science shorts"
+  ],
   "overlay": "doc",
+  "textures": [],
   "scenes": [
     {
       "id": "hook",
-      "text": "The biggest river in the Amazon flows above the trees.",
-      "highlight": ["above"]
+      "text": "The biggest river you will never see flows over the Amazon, 20 billion tonnes a day. But it never touches the ground, until it rains.",
+      "highlight": [
+        "never",
+        "20",
+        "rains."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "amazon rainforest aerial"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainforest mist"
+          },
+          "word": "20 billion",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 20,
+              "suffix": " billion t",
+              "label": "of water a day",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clouds over forest"
+          },
+          "word": "But it never",
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rain forest rain"
+          },
+          "word": "until it rains.",
+          "graphics": []
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "tree",
+      "text": "It starts with 1 big tree. It pulls water from the soil and breathes out over 1,000 liters a day.",
+      "highlight": [
+        "1",
+        "1,000"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "giant tree rainforest"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tree roots forest"
+          },
+          "word": "It pulls water",
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainforest canopy fog"
+          },
+          "word": "breathes out",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1000,
+              "suffix": "+ liters",
+              "label": "from 1 big tree, every day",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "count",
+      "text": "Now count the trees: about 390 billion.",
+      "highlight": [
+        "390"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainforest canopy drone"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 390,
+              "suffix": " billion",
+              "label": "trees in the Amazon",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "total",
+      "text": "Together, they lift those 20 billion tonnes into the sky.",
+      "highlight": [
+        "20"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clouds timelapse forest"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 20,
+              "suffix": " billion t",
+              "label": "into the air, every day",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "river",
+      "text": "The Amazon River, the largest on Earth, pours just over 17 billion tonnes into the ocean.",
+      "highlight": [
+        "largest",
+        "17"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "amazon river aerial"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "mouth of the Amazon River"
+          },
+          "word": "pours just over",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 17,
+              "suffix": " billion t",
+              "label": "into the Atlantic, every day",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "compare",
+      "text": "The river in the sky is bigger: 8 million Olympic pools, every single day.",
+      "highlight": [
+        "bigger:",
+        "8"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clouds above jungle"
+          },
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 1,
+              "items": [
+                {
+                  "label": "Amazon River, into the ocean",
+                  "value": 17,
+                  "text": "17 billion t"
+                },
+                {
+                  "label": "Trees, into the sky",
+                  "value": 20,
+                  "text": "20 billion t"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "water surface pool"
+          },
+          "word": "8 million",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 8,
+              "suffix": " million",
+              "label": "Olympic pools a day",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "south",
+      "text": "Winds carry it south, over Brazil, Paraguay and Argentina.",
+      "highlight": [
+        "south,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "South America clouds from space"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Brazil · Paraguay · Argentina",
+              "at": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "loop",
+      "text": "So the next storm over Paraguay may have fallen from",
+      "highlight": [
+        "storm"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "storm clouds rain"
+          },
+          "graphics": []
+        }
+      ],
+      "fx": []
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "A large tree can transpire over 1,000 liters a day; all the trees in the Amazon basin transpire 20 billion tons of water per day; the Amazon River discharges slightly more than 17 billion tons per day into the Atlantic; the aerial rivers carry this moisture to the southern part of South America",
+      "source": "Antonio Donato Nobre, The Future Climate of Amazonia, scientific assessment report (2014), pp. 13-18",
+      "url": "https://www.aquatis.ch/fileadmin/AQA/Fichiers/the_future_climate_of_amazonia_report.pdf"
+    },
+    {
+      "claim": "Same figures in Nobre's own words: a large tree releases 1,000 liters a day; 20 billion metric tons a day on a typical sunny day; the Amazon River pours 17 billion tons a day into the Atlantic",
+      "source": "TED Ideas, This airborne river may be the largest river on Earth (Antonio Donato Nobre)",
+      "url": "https://ideas.ted.com/this-airborne-river-may-be-the-largest-river-on-earth/"
+    },
+    {
+      "claim": "Greater Amazonia has around 390 billion individual trees (ter Steege et al., Science, 17 October 2013, Hyperdominance in the Amazonian Tree Flora)",
+      "source": "ScienceDaily, Field Museum release on ter Steege et al. 2013",
+      "url": "https://www.sciencedaily.com/releases/2013/10/131017144538.htm"
+    },
+    {
+      "claim": "The Amazon is the largest river system in the world by volume of flow",
+      "source": "Encyclopaedia Britannica, Amazon River",
+      "url": "https://www.britannica.com/place/Amazon-River"
+    },
+    {
+      "claim": "Olympic-size pool: 50 m x 25 m x 2 m nominal = 2,500 cubic meters. 20 billion tonnes of water = about 20 billion cubic meters; 20,000,000,000 / 2,500 = 8,000,000 pools",
+      "source": "Wikipedia, Olympic-size swimming pool (World Aquatics specification)",
+      "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool"
+    },
+    {
+      "claim": "Flying rivers carry Amazon moisture towards central and southern Brazil, northern Argentina, Paraguay and Uruguay, where it falls as rain (so a storm over Paraguay 'may' carry Amazon water)",
+      "source": "Wikipedia, Flying river",
+      "url": "https://en.wikipedia.org/wiki/Flying_river"
+    }
+  ]
 }
