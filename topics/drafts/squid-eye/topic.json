@@ -2,8 +2,177 @@
   "id": "squid-eye",
   "format": "3d",
   "ending": "loop",
-  "title": "",
+  "title": "Giant Squid Eye vs Yours: 27 cm",
+  "description": "How big is a giant squid's eye? About 27 cm across, the largest eye of any living animal: you could line up 11 of your eyes across it.\nLined up to scale: your eye (24 mm), an ostrich eye (5 cm, bigger than its brain), a blue whale eye (11 cm) and the giant squid's 27 cm eye, wider than a soccer ball, with a 9 cm pupil.\nWhy so big? Deep down, almost no sunlight is left. A diving sperm whale sets tiny creatures glowing, and an eye this size can see that glow more than 120 meters away: a warning to escape.",
+  "hashtags": [
+    "#shorts",
+    "#giantsquid",
+    "#animals",
+    "#ocean",
+    "#science"
+  ],
+  "tags": [
+    "giant squid eye",
+    "how big is a giant squid eye",
+    "biggest eye in the world",
+    "largest eye of any animal",
+    "colossal squid eye",
+    "giant squid vs sperm whale",
+    "blue whale eye size",
+    "ostrich eye bigger than brain",
+    "animal eyes to scale",
+    "deep sea animals",
+    "animals shorts"
+  ],
   "overlay": "squid-eye",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "eyes": [
+      {
+        "id": "human",
+        "name": "Your eye",
+        "cm": 2.42
+      },
+      {
+        "id": "ostrich",
+        "name": "Ostrich",
+        "cm": 5
+      },
+      {
+        "id": "whale",
+        "name": "Blue whale",
+        "cm": 10.9
+      },
+      {
+        "id": "squid",
+        "name": "Giant squid",
+        "cm": 27
+      }
+    ],
+    "squidPupilCm": 9,
+    "soccerBallCircumferenceCm": 69,
+    "warningMeters": 120
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You could line up 11 of your eyes across this one. 27 centimeters, made to spot a killer before it strikes. How?",
+      "highlight": [
+        "11",
+        "27",
+        "killer"
+      ],
+      "fx": []
+    },
+    {
+      "id": "human",
+      "text": "Yours: about 24 millimeters.",
+      "highlight": [
+        "yours:",
+        "24"
+      ]
+    },
+    {
+      "id": "ostrich",
+      "text": "An ostrich eye: 5 centimeters. Bigger than its own brain.",
+      "highlight": [
+        "5",
+        "brain."
+      ]
+    },
+    {
+      "id": "whale",
+      "text": "The blue whale, the largest animal ever: 11 centimeters.",
+      "highlight": [
+        "largest",
+        "11"
+      ]
+    },
+    {
+      "id": "squid",
+      "text": "Now the giant squid: 27 centimeters. Wider than a soccer ball.",
+      "highlight": [
+        "27",
+        "soccer"
+      ]
+    },
+    {
+      "id": "pupil",
+      "text": "Its pupil alone is 9 centimeters, almost 4 of your eyes.",
+      "highlight": [
+        "9",
+        "4"
+      ]
+    },
+    {
+      "id": "dark",
+      "text": "It lives where hardly any sunlight is left. Its killer: the sperm whale.",
+      "highlight": [
+        "sunlight",
+        "sperm"
+      ]
+    },
+    {
+      "id": "glow",
+      "text": "A diving whale sets tiny creatures glowing. That eye sees it from over 120 meters.",
+      "highlight": [
+        "glowing.",
+        "120"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Time to jet away. Staying alive down there takes an eye so big that",
+      "highlight": [
+        "jet",
+        "alive"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Giant squid (and colossal squid) have the largest eyes of any living animal: a giant squid eye of at least 27 cm across (1981 specimen off Hawaii); colossal squid 27 to 28 cm; checked 2026-12-06",
+      "source": "Guinness World Records, Largest eye",
+      "url": "https://www.guinnessworldrecords.com/world-records/70673-largest-eye"
+    },
+    {
+      "claim": "Giant and colossal squid eyes reach about 27 cm with a 9 cm pupil, nearly 3 times the diameter of any other living animal's; below 600 m they could detect sperm whales at distances over 120 m, an early warning to escape; checked 2026-12-06",
+      "source": "Nilsson et al. 2012, A Unique Advantage for Giant Eyes in Giant Squid, Current Biology 22(8): 683-688",
+      "url": "https://ui.adsabs.harvard.edu/abs/2012CBio...22..683N"
+    },
+    {
+      "claim": "Eyes up to 27 cm (10.6 inches) in diameter with a 9 cm pupil; the squid could see a sperm whale's bioluminescent wake from about 120 m; checked 2026-12-06",
+      "source": "NBC News / LiveScience, Why giant squid have eyes the size of basketballs (2012)",
+      "url": "https://www.nbcnews.com/id/wbna46749434"
+    },
+    {
+      "claim": "Average adult human eyeball about 24.2 mm transverse x 23.7 mm sagittal x 22.0 to 24.8 mm axial: 'about 24 millimeters'; 27 cm / 2.42 cm = 11.2, so 11 human eyes (26.6 cm) fit across: '11 of your eyes'; the 9 cm pupil is 3.7 human eyes: 'almost 4'; checked 2026-12-06",
+      "source": "Bekerman et al. 2014, Variations in Eyeball Diameters of the Healthy Adults, Journal of Ophthalmology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25431659/"
+    },
+    {
+      "claim": "Ostrich eye up to 50 mm across (largest of any land animal), larger than its walnut-sized brain: '5 centimeters, bigger than its own brain'; checked 2026-12-06",
+      "source": "Guinness World Records, Largest eyes for a land animal",
+      "url": "https://www.guinnessworldrecords.com/world-records/516760-largest-eyes-for-a-land-animal"
+    },
+    {
+      "claim": "Blue whale eye axial diameter about 10.9 cm (largest eye of a living vertebrate): 'about 11 centimeters'; National Geographic also gives about 11 cm; checked 2026-12-06",
+      "source": "Guinness World Records, Largest eyes on a living vertebrate",
+      "url": "https://www.guinnessworldrecords.com/world-records/716787-largest-eyes-on-a-living-vertebrate"
+    },
+    {
+      "claim": "Blue whales are the largest animals ever to live on our planet; checked 2026-12-06",
+      "source": "NOAA Fisheries, Blue Whale species page",
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "claim": "A match ball has a circumference of 68 to 70 cm, so a diameter of 21.6 to 22.3 cm, smaller than the 27 cm squid eye: 'wider than a soccer ball'; the overlay uses 69 cm; checked 2026-12-06",
+      "source": "IFAB Laws of the Game, Law 2 The Ball",
+      "url": "https://www.theifab.com/laws/chapter/22/section/32"
+    },
+    {
+      "claim": "These squid live so deep there is hardly any sunlight left; a diving sperm whale disturbs tiny bioluminescent creatures that light up, and the squid sees the glowing mass and jets away; checked 2026-12-06",
+      "source": "NPR, Just How Big Are The Eyes Of A Giant Squid? (2012)",
+      "url": "https://www.npr.org/2012/03/15/148694025/just-how-big-are-the-eyes-of-a-giant-squid"
+    }
+  ]
 }
