@@ -1,0 +1,221 @@
+{
+ "topic": "banana-clone",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "and yours",
+   "text": "Almost every banana you buy is a clone. We lost the one before it in the 1950s, and yours could be next.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ripe bananas",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1019",
+     "title": "fruit salad, bowl, fruits, fruit, healthy, food, fresh, kiwi, strawberry, diet, dessert, orange, tropical, breakfast, juicy, nutrition, organic, delicious, variety, banana, ripe, peach, vitamins, appetizer, green, fresh fruit, apple, vegetarian, citrus, colorful, red, sweet",
+     "page": "https://pixabay.com/videos/id-1019/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "260397",
+     "title": "fog, sun, fog ceiling, sunshine, mist, ripe, hoarfrost, winter's day, winter morning, sunrise, sunlight, sunbeams, sea of fog, nature, landscape",
+     "page": "https://pixabay.com/videos/id-260397/",
+     "duration": 40.0
+    },
+    {
+     "n": 2,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 4,
+     "id": "87068",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87068/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "87069",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87069/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "seeds",
+   "shot": 0,
+   "word": "(start)",
+   "text": "No seeds. Each plant grows from a piece of an old one, with the same genes.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "peeled banana",
+   "sheet": "seeds-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 2,
+     "id": "95104",
+     "title": "tree, branches, buckets, forest, autumn, sky, leaves, green, cold, peeled, trunk",
+     "page": "https://pixabay.com/videos/id-95104/",
+     "duration": 11.0
+    },
+    {
+     "n": 3,
+     "id": "87068",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87068/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "87069",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87069/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "1019",
+     "title": "fruit salad, bowl, fruits, fruit, healthy, food, fresh, kiwi, strawberry, diet, dessert, orange, tropical, breakfast, juicy, nutrition, organic, delicious, variety, banana, ripe, peach, vitamins, appetizer, green, fresh fruit, apple, vegetarian, citrus, colorful, red, sweet",
+     "page": "https://pixabay.com/videos/id-1019/",
+     "duration": 13.0
+    }
+   ]
+  },
+  {
+   "scene": "tr4",
+   "shot": 2,
+   "word": "and no spray",
+   "text": "Now a new strain kills Cavendish too. It is in 21 countries, and no spray stops it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "tractor spraying",
+   "sheet": "tr4-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "10176",
+     "title": "tractor in field spraying fertilizer, tractor, bulldozer, machine, car, field, meadow, fertilizer, manure, agricultural, motor, farm, fazenda, work, spray, atomization, the soil, land, harvest, furrow, sowing, agriculture, agronomy, landscape, rural, rustic, village, mechanism, farmer, the forest",
+     "page": "https://pixabay.com/videos/id-10176/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "10177",
+     "title": "tractor in field spraying fertilizer, tractor, bulldozer, machine, car, field, meadow, fertilizer, manure, agricultural, motor, farm, fazenda, work, spray, atomization, the soil, land, harvest, furrow, sowing, agriculture, agronomy, landscape, rural, rustic, village, mechanism, farmer, the forest",
+     "page": "https://pixabay.com/videos/id-10177/",
+     "duration": 11.0
+    },
+    {
+     "n": 2,
+     "id": "10290",
+     "title": "harvester, tractor in field harvests, tractor, bulldozer, machine, car, field, meadow, fertilizer, manure, agricultural, motor, farm, fazenda, work, spray, atomization, the soil, land, harvest, furrow, sowing, agriculture, agronomy, landscape, rural, rustic, village, mechanism, farmer, the forest",
+     "page": "https://pixabay.com/videos/id-10290/",
+     "duration": 23.0
+    },
+    {
+     "n": 3,
+     "id": "10289",
+     "title": "harvester, tractor in field harvests, tractor, bulldozer, machine, car, field, meadow, fertilizer, manure, agricultural, motor, farm, fazenda, work, spray, atomization, the soil, land, harvest, furrow, sowing, agriculture, agronomy, landscape, rural, rustic, village, mechanism, farmer, the forest",
+     "page": "https://pixabay.com/videos/id-10289/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "80268",
+     "title": "airplane, wildfire, forest, fighting, fire, fight, smoke, firefighters, firefighter, emergency, burning, spray, water, air tractor at-802a, plane, mountain, burn, flying, fly, aircraft, drop, fire boss, airtractor, trees, fireboss",
+     "page": "https://pixabay.com/videos/id-80268/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "80269",
+     "title": "airplane, wildfire, forest, fighting, fire, fight, smoke, firefighters, firefighter, emergency, burning, spray, water, air tractor at-802a, plane, mountain, burn, flying, fly, aircraft, drop, fire boss, airtractor, trees, fireboss",
+     "page": "https://pixabay.com/videos/id-80269/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Which is a problem, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "banana fruit",
+   "sheet": "loop-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1019",
+     "title": "fruit salad, bowl, fruits, fruit, healthy, food, fresh, kiwi, strawberry, diet, dessert, orange, tropical, breakfast, juicy, nutrition, organic, delicious, variety, banana, ripe, peach, vitamins, appetizer, green, fresh fruit, apple, vegetarian, citrus, colorful, red, sweet",
+     "page": "https://pixabay.com/videos/id-1019/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    },
+    {
+     "n": 2,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 3,
+     "id": "207417",
+     "title": "bird, banana, fruit, nature, colombia",
+     "page": "https://pixabay.com/videos/id-207417/",
+     "duration": 30.0
+    },
+    {
+     "n": 4,
+     "id": "18091",
+     "title": "banana, fruit, market, cambridge, uk, england, united kingdom, stall",
+     "page": "https://pixabay.com/videos/id-18091/",
+     "duration": 7.0
+    },
+    {
+     "n": 5,
+     "id": "136466",
+     "title": "farm, fruit, agriculture, harvest, banana, trees, plants, flora, leaves",
+     "page": "https://pixabay.com/videos/id-136466/",
+     "duration": 37.0
+    }
+   ]
+  }
+ ]
+}
