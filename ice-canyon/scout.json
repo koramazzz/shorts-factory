@@ -1,0 +1,448 @@
+{
+ "topic": "ice-canyon",
+ "shots": [
+  {
+   "scene": "depth",
+   "shot": 0,
+   "word": "(start)",
+   "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "antarctica",
+   "sheet": "depth-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "327101",
+     "title": "penguin, nature, animal, wildlife, fauna, winter, birds, snow, cold, antarctica",
+     "page": "https://pixabay.com/videos/id-327101/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "230003",
+     "title": "mountains, ice, iceberg, snow, cold, frozen, winter, antarctica, polar, nature, landscape",
+     "page": "https://pixabay.com/videos/id-230003/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "30088",
+     "title": "antarctica, map, global, international, earth, world, oceania",
+     "page": "https://pixabay.com/videos/id-30088/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "213351",
+     "title": "glaciers, ice, ocean, icebergs, winter, cold, antarctica",
+     "page": "https://pixabay.com/videos/id-213351/",
+     "duration": 11.0
+    },
+    {
+     "n": 4,
+     "id": "53906",
+     "title": "icebergs, antarctica, ice, arctic, cold, glacier, sea, winter, frozen, landscape, ocean, water, travel, antarctic, icebreaker, berg",
+     "page": "https://pixabay.com/videos/id-53906/",
+     "duration": 63.0
+    },
+    {
+     "n": 5,
+     "id": "220444",
+     "title": "icebergs, ice, glacier, snow, cold, winter, frozen, water, antarctica, icicles, frost, summer, nature",
+     "page": "https://pixabay.com/videos/id-220444/",
+     "duration": 13.0
+    }
+   ]
+  },
+  {
+   "scene": "depth",
+   "shot": 1,
+   "word": "about 100",
+   "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ice sheet",
+   "sheet": "depth-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "21",
+     "title": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice floes, sheets of ice, floating, freezing, romantic, sunset, beautiful, atmosphere, setting sun, evening, outdoors",
+     "page": "https://pixabay.com/videos/id-21/",
+     "duration": 45.0
+    },
+    {
+     "n": 1,
+     "id": "114439",
+     "title": "water, bach, river course, fluent, stones, stream, flow, nature, landscape, ice cream, winter, ice sheet, frozen",
+     "page": "https://pixabay.com/videos/id-114439/",
+     "duration": 19.0
+    },
+    {
+     "n": 2,
+     "id": "115230",
+     "title": "flow, water, fluent, stream, stones, ice sheet, cold, frozen, nature, landscape",
+     "page": "https://pixabay.com/videos/id-115230/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "385163",
+     "title": "greenland, giant iceberg, arctic, icebergs, massive ice, glacial landscape, frozen ocean, polar region, cold climate, ice floating, arctic wilderness, extreme nature, remote place, north pole, dramatic landscape, blue ice, natural wonder, massive glacier, ice sheet, global warming, arctic ocean, travel documentary, aerial view, drone shot, freezing",
+     "page": "https://pixabay.com/videos/id-385163/",
+     "duration": 7.0
+    },
+    {
+     "n": 4,
+     "id": "1409",
+     "title": "mountaineering, ice climbing, ice climber, ice, himalaya, clouds, mountain, ice pick, ice axe, falling, shock, adventure, climbing, extreme, mountain range, sports, cold, altitude, height, crampons, spurs, 145271222",
+     "page": "https://pixabay.com/videos/id-1409/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "206294",
+     "title": "horses, animals, wildlife, running, ice, nature",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "filled",
+   "shot": 0,
+   "word": "(start)",
+   "text": "And it is not empty. All of it is filled with ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "iceberg drone",
+   "sheet": "filled-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "47614",
+     "title": "glacier, lagoon, iceland, iceberg, landscape, nature, cold, sky, icebergs, frozen, lake, jokulsarlon, vatnajokull, water, blue, glacial, travel, drone, areal",
+     "page": "https://pixabay.com/videos/id-47614/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "47615",
+     "title": "lagoon, glacier, iceland, landscape, iceberg, arctic, water, nature, blue, ice, cold, icebergs, frozen, lake, jokulsarlon, waters, vatnajokull, drone",
+     "page": "https://pixabay.com/videos/id-47615/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "385163",
+     "title": "greenland, giant iceberg, arctic, icebergs, massive ice, glacial landscape, frozen ocean, polar region, cold climate, ice floating, arctic wilderness, extreme nature, remote place, north pole, dramatic landscape, blue ice, natural wonder, massive glacier, ice sheet, global warming, arctic ocean, travel documentary, aerial view, drone shot, freezing",
+     "page": "https://pixabay.com/videos/id-385163/",
+     "duration": 7.0
+    },
+    {
+     "n": 4,
+     "id": "216058",
+     "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+     "page": "https://pixabay.com/videos/id-216058/",
+     "duration": 33.0
+    },
+    {
+     "n": 5,
+     "id": "293788",
+     "title": "ocean, sea, water, coastline, beach, shoreline, turquoise water, blue sea, aerial view, drone, drone shot, 4k drone, cinematic drone, drone footage, drone over ocean, remote island, clear water, ocean view, peaceful, relaxing, natural beauty, calm, travel, vacation, bali",
+     "page": "https://pixabay.com/videos/id-293788/",
+     "duration": 13.0
+    }
+   ]
+  },
+  {
+   "scene": "filled",
+   "shot": 1,
+   "word": "All of it",
+   "text": "And it is not empty. All of it is filled with ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "glacier ice blue",
+   "sheet": "filled-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "47615",
+     "title": "lagoon, glacier, iceland, landscape, iceberg, arctic, water, nature, blue, ice, cold, icebergs, frozen, lake, jokulsarlon, waters, vatnajokull, drone",
+     "page": "https://pixabay.com/videos/id-47615/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "15036",
+     "title": "winter, quebec, canada, river, water, nature, cold, outdoor, blue, frozen, white, day, landscape, snow, frost, ice, weather, natural, freeze, icy, glacier, north, melting, bridge",
+     "page": "https://pixabay.com/videos/id-15036/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "15037",
+     "title": "winter, st-lawrence, quebec, canada, river, water, nature, cold, outdoor, blue, frozen, white, day, landscape, snow, frost, ice, weather, natural, freeze, icy, glacier, north, melting, boat, ship, container ship",
+     "page": "https://pixabay.com/videos/id-15037/",
+     "duration": 61.0
+    },
+    {
+     "n": 3,
+     "id": "15497",
+     "title": "river, ice cream, frozen, winter, china, aerial view, drone, frozen river, ice, cold, nature, frost, mountain, snow, mountain landscape, thunder hill, glacier, water, landscape, blue, forest, rocks, dry leave",
+     "page": "https://pixabay.com/videos/id-15497/",
+     "duration": 23.0
+    },
+    {
+     "n": 4,
+     "id": "15498",
+     "title": "river, ice cream, frozen, winter, china, aerial view, drone, frozen river, ice, cold, nature, frost, mountain, snow, mountain landscape, thunder hill, glacier, water, landscape, blue, forest, rocks, dry leave",
+     "page": "https://pixabay.com/videos/id-15498/",
+     "duration": 45.0
+    },
+    {
+     "n": 5,
+     "id": "385163",
+     "title": "greenland, giant iceberg, arctic, icebergs, massive ice, glacial landscape, frozen ocean, polar region, cold climate, ice floating, arctic wilderness, extreme nature, remote place, north pole, dramatic landscape, blue ice, natural wonder, massive glacier, ice sheet, global warming, arctic ocean, travel documentary, aerial view, drone shot, freezing",
+     "page": "https://pixabay.com/videos/id-385163/",
+     "duration": 7.0
+    }
+   ]
+  },
+  {
+   "scene": "found",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Radar flights over the ice left gaps, so in 2019, a University of California team filled them with the physics of moving ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "airplane snow mountains",
+   "sheet": "found-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "115613",
+     "title": "mountain, snow, clouds, albania, sky, relax, airplane, flight, nature",
+     "page": "https://pixabay.com/videos/id-115613/",
+     "duration": 39.0
+    },
+    {
+     "n": 1,
+     "id": "67645",
+     "title": "mountains, snow, winter, road, bridge, kelp, plane, trees, high, trail, rock, cold, evening, alps, italy, landscape",
+     "page": "https://pixabay.com/videos/id-67645/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "67647",
+     "title": "mountains, snow, winter, road, bridge, kelp, plane, trees, high, trail, rock, cold, evening, alps, italy, landscape",
+     "page": "https://pixabay.com/videos/id-67647/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "211573",
+     "title": "sky, mist, plane, air, travel, tourism, flight, destination, cloud, mountain, cold, snow, landscape, height, altitude, nature, weather, view, noise, motor, speed, emotion, fog, summit, smoke",
+     "page": "https://pixabay.com/videos/id-211573/",
+     "duration": 17.0
+    },
+    {
+     "n": 4,
+     "id": "67644",
+     "title": "mountains, snow, winter, road, bridge, kelp, plane, trees, high, trail, rock, cold, evening, alps, italy, landscape",
+     "page": "https://pixabay.com/videos/id-67644/",
+     "duration": 11.0
+    },
+    {
+     "n": 5,
+     "id": "67646",
+     "title": "mountains, snow, winter, road, bridge, kelp, plane, trees, high, trail, rock, cold, evening, alps, italy, landscape",
+     "page": "https://pixabay.com/videos/id-67646/",
+     "duration": 11.0
+    }
+   ]
+  },
+  {
+   "scene": "found",
+   "shot": 1,
+   "word": "so in 2019,",
+   "text": "Radar flights over the ice left gaps, so in 2019, a University of California team filled them with the physics of moving ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "antarctic",
+   "sheet": "found-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "94457",
+     "title": "penguin, beak, bird, antarctic, südpool, cold, swim",
+     "page": "https://pixabay.com/videos/id-94457/",
+     "duration": 11.0
+    },
+    {
+     "n": 1,
+     "id": "27983",
+     "title": "cold, antarctic, ice, arctic, polar, iceberg, winter, snow, wilderness, ocean",
+     "page": "https://pixabay.com/videos/id-27983/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "94458",
+     "title": "penguin, beak, bird, antarctic, südpool, cold, swim",
+     "page": "https://pixabay.com/videos/id-94458/",
+     "duration": 24.0
+    },
+    {
+     "n": 3,
+     "id": "53906",
+     "title": "icebergs, antarctica, ice, arctic, cold, glacier, sea, winter, frozen, landscape, ocean, water, travel, antarctic, icebreaker, berg",
+     "page": "https://pixabay.com/videos/id-53906/",
+     "duration": 63.0
+    },
+    {
+     "n": 4,
+     "id": "6641",
+     "title": "penguins, antarctic, zoo, water bird, animal, bird, penguin family, polar region, cold, beak, penguin pool, southern ocean, waterfowl",
+     "page": "https://pixabay.com/videos/id-6641/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "153923",
+     "title": "penguin, speed, ice, cold, snow, antarctic",
+     "page": "https://pixabay.com/videos/id-153923/",
+     "duration": 17.0
+    }
+   ]
+  },
+  {
+   "scene": "found",
+   "shot": 2,
+   "word": "the physics",
+   "text": "Radar flights over the ice left gaps, so in 2019, a University of California team filled them with the physics of moving ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "polar ice",
+   "sheet": "found-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "230003",
+     "title": "mountains, ice, iceberg, snow, cold, frozen, winter, antarctica, polar, nature, landscape",
+     "page": "https://pixabay.com/videos/id-230003/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "234081",
+     "title": "mountains, snowfield, permafrost, wintertime, winter, texture, snow covered, snow patches, scenic, rugged terrain, pristine nature, polar region, polar ice, plateau, nordic, iceland, ice field, landscape",
+     "page": "https://pixabay.com/videos/id-234081/",
+     "duration": 18.0
+    },
+    {
+     "n": 3,
+     "id": "27983",
+     "title": "cold, antarctic, ice, arctic, polar, iceberg, winter, snow, wilderness, ocean",
+     "page": "https://pixabay.com/videos/id-27983/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "213424",
+     "title": "iceberg, ice, water, antarctica, sea, cold, ocean, glacier, snow, arctic, winter, melting, iceland, frozen, polar, sky, floating, travel, reflection, nature, landscape",
+     "page": "https://pixabay.com/videos/id-213424/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "238346",
+     "title": "glacier, iceberg, ice, sea, arctic, greenland, fjord, mountains, polar, winter, birds, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238346/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "iceberg sunset",
+   "sheet": "payoff-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "53907",
+     "title": "sunset, antarctica, landscape, ocean, water, snow, clouds, ice, winter, cold, travel, arctic, scenic, iceberg, outside, boat, cruise, cruising, ship, sea",
+     "page": "https://pixabay.com/videos/id-53907/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "31122",
+     "title": "winter, clouds, snow, landscape, heaven, nature, cold, alps, scenic, winter landscape, iceberg, fog, mountain, forest, top, sunrise, weather, panorama, ice cream, sunset",
+     "page": "https://pixabay.com/videos/id-31122/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "387953",
+     "title": "polar bear, sea ice, iceberg, mist, twilight, wildlife, ice, cold",
+     "page": "https://pixabay.com/videos/id-387953/",
+     "duration": 7.0
+    },
+    {
+     "n": 3,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 4,
+     "id": "47614",
+     "title": "glacier, lagoon, iceland, iceberg, landscape, nature, cold, sky, icebergs, frozen, lake, jokulsarlon, vatnajokull, water, blue, glacial, travel, drone, areal",
+     "page": "https://pixabay.com/videos/id-47614/",
+     "duration": 23.0
+    },
+    {
+     "n": 5,
+     "id": "230003",
+     "title": "mountains, ice, iceberg, snow, cold, frozen, winter, antarctica, polar, nature, landscape",
+     "page": "https://pixabay.com/videos/id-230003/",
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 1,
+   "word": "It is a canyon",
+   "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "crevasse",
+   "sheet": null,
+   "candidates": []
+  }
+ ]
+}
