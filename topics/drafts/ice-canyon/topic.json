@@ -48,7 +48,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dead sea salt shore"
+            "query": "dead sea salt shore",
+            "id": "128259",
+            "start": 2
           },
           "graphics": [
             {
@@ -66,7 +68,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica ice sheet aerial"
+            "query": "antarctica ice sheet aerial",
+            "id": "213351",
+            "start": 1
           },
           "word": "But the lowest",
           "graphics": [
@@ -81,7 +85,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica glacier"
+            "query": "antarctica glacier",
+            "id": "53906",
+            "start": 20
           },
           "word": "and you could"
         }
@@ -102,7 +108,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica aerial"
+            "query": "antarctica aerial",
+            "id": "230003",
+            "start": 2
           },
           "graphics": [
             {
@@ -116,7 +124,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "glacier antarctica ice"
+            "query": "glacier antarctica ice",
+            "id": "213424",
+            "start": 1
           },
           "word": "under the"
         }
@@ -138,7 +148,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "glacier crevasse"
+            "query": "antarctica"
           },
           "graphics": [
             {
@@ -156,7 +166,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "glacier aerial ice"
+            "query": "ice sheet"
           },
           "word": "about 100",
           "graphics": [
@@ -187,14 +197,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "blue glacier ice close up"
+            "query": "iceberg drone"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ice wall glacier"
+            "query": "glacier ice blue"
           },
           "word": "All of it",
           "graphics": [
@@ -224,14 +234,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "airplane flying over snow"
+            "query": "airplane snow mountains"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica ice aerial"
+            "query": "antarctic"
           },
           "word": "so in 2019,",
           "graphics": [
@@ -246,7 +256,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "glacier flowing timelapse"
+            "query": "polar ice"
           },
           "word": "the physics"
         }
@@ -269,14 +279,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica sunset ice"
+            "query": "iceberg sunset"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ice canyon glacier"
+            "query": "crevasse"
           },
           "word": "It is a canyon"
         }
@@ -294,7 +304,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica landscape"
+            "query": "antarctica landscape",
+            "id": "53906",
+            "start": 45
           },
           "graphics": [
             {
