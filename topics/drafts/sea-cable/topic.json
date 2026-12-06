@@ -62,7 +62,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water hose"
+            "query": "seabed"
           },
           "word": "in cables",
           "graphics": [
@@ -110,14 +110,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fiber optics"
+            "query": "fibre optic"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "laser beam"
+            "query": "light tunnel"
           },
           "word": "Lasers fire"
         }
@@ -246,7 +246,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "anchor"
+            "query": "rusty anchor"
           },
           "word": "dragging anchors"
         }
