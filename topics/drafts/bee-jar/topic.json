@@ -39,7 +39,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "honey spoon"
+            "query": "honey bread",
+            "id": "142121",
+            "start": 1.0
           }
         },
         {
@@ -67,7 +69,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "honey food"
+            "query": "honey jar",
+            "id": "39117",
+            "start": 0.5
           },
           "word": "Now watch"
         }
@@ -154,7 +158,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "honey sweet"
+            "query": "bees honeycomb",
+            "id": "273480",
+            "start": 2.0
           },
           "word": "So 1 teaspoon",
           "graphics": [
@@ -187,8 +193,8 @@
             "provider": "pixabay",
             "kind": "video",
             "query": "honey pouring",
-            "id": "39117",
-            "start": 1.5
+            "id": "39123",
+            "start": 2.0
           },
           "graphics": [
             {
@@ -321,9 +327,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "liquid honey",
-            "id": "39123",
-            "start": 2.0
+            "query": "honey jar",
+            "id": "39117",
+            "start": 8.0
           }
         }
       ],
