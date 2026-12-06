@@ -88,9 +88,9 @@
       "shots": [
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "oil rig"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "North Sea"
           },
           "graphics": [
             {
@@ -102,17 +102,9 @@
         },
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "laser"
-          },
-          "word": "laser"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "offshore"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "oil platform"
           },
           "word": "gas platform"
         },
@@ -201,9 +193,9 @@
       "shots": [
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "drilling platform"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "offshore oil rig"
           },
           "graphics": [
             {
