@@ -39,7 +39,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "honey dipper"
+            "query": "honey spoon"
           }
         },
         {
@@ -67,7 +67,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "honey glass"
+            "query": "honey food"
           },
           "word": "Now watch"
         }
@@ -154,7 +154,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "honey drip"
+            "query": "honey sweet"
           },
           "word": "So 1 teaspoon",
           "graphics": [
@@ -186,7 +186,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "honey pouring"
+            "query": "honey pouring",
+            "id": "39117",
+            "start": 1.5
           },
           "graphics": [
             {
@@ -319,7 +321,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "liquid honey"
+            "query": "liquid honey",
+            "id": "39123",
+            "start": 2.0
           }
         }
       ],
