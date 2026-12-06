@@ -1,0 +1,16 @@
+{
+  "id": "sky-river",
+  "format": "footage",
+  "ending": "loop",
+  "title": "The Amazon's river in the sky",
+  "description": "Draft: the water Amazon trees release into the air each day, compared with the Amazon River.",
+  "overlay": "doc",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "The biggest river in the Amazon flows above the trees.",
+      "highlight": ["above"]
+    }
+  ],
+  "sources": []
+}
