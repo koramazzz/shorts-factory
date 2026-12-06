@@ -2,7 +2,320 @@
   "id": "proto-tower",
   "format": "ai",
   "ending": "loop",
-  "title": "",
-  "scenes": [],
-  "sources": []
+  "title": "An 8 m Giant Ruled Land Before Trees",
+  "description": "What was the tallest living thing on land before trees? Prototaxites: pale, trunk-like columns up to 8 meters tall and about 1 meter wide that stood over the land from about 420 to 370 million years ago, when most plants were bare stems a few centimeters tall.\nIn the 407-million-year-old Rhynie chert of Scotland, the plants around it rarely passed 20 centimeters. In 1859 Prototaxites was described as a rotting conifer; in 2001 it was argued to be a giant fungus. In 2026, a study led by researchers at the University of Edinburgh found that its fossils lack chitin and other fungal signatures, and proposed that it belonged to an entirely extinct branch of complex life. The debate is not closed: other scientists have challenged that reading.",
+  "hashtags": [
+    "#shorts",
+    "#prehistoric",
+    "#fossils",
+    "#evolution",
+    "#prototaxites"
+  ],
+  "tags": [
+    "prototaxites",
+    "prototaxites fungus",
+    "prehistoric life",
+    "devonian period",
+    "silurian period",
+    "rhynie chert",
+    "before trees",
+    "first giant on land",
+    "tallest organism",
+    "extinct lineage",
+    "ancient fungus",
+    "fossil mystery",
+    "paleontology",
+    "evolution shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Picture yourself 400 million years ago. Almost nothing reaches your knee, but one thing towers 8 meters over you. What was it?",
+      "highlight": [
+        "400",
+        "knee,",
+        "8",
+        "What"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/towers.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 400,
+              "suffix": " million",
+              "label": "years ago",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Ground-level macro close-up of a dense patch of tiny primitive plants: thin bare green stems a few centimeters tall that fork in two, with no leaves, some tipped with small round spore capsules, growing from wet grey sand beside a steaming shallow hot-spring pool, soft diffuse light, slow sideways slide. No grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/stems.mp4"
+          },
+          "word": "Almost nothing"
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/trunk.mp4"
+          },
+          "word": "but one thing",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 8,
+              "suffix": " meters",
+              "label": "tall",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "plants",
+      "text": "Fossils from Scotland, 407 million years old, show the plants around it: bare green stems, most under 20 centimeters.",
+      "highlight": [
+        "Scotland,",
+        "407",
+        "20"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow push-in on a large fossilized tree-like trunk lying half-buried in grey layered sandstone on a rocky sea shore, its broken end showing faint concentric rings in the stone, overcast light, small waves in the background. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/fossil.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Rhynie chert, Scotland",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Ground-level macro close-up of a dense patch of tiny primitive plants: thin bare green stems a few centimeters tall that fork in two, with no leaves, some tipped with small round spore capsules, growing from wet grey sand beside a steaming shallow hot-spring pool, soft diffuse light, slow sideways slide. No grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/stems.mp4",
+            "start": 3.0
+          },
+          "word": "bare green",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 20,
+              "suffix": " cm",
+              "label": "most plants",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8,
+              "prefix": "<"
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "tower",
+      "text": "Above them rose Prototaxites: trunks up to 1 meter wide, long before the first tree.",
+      "highlight": [
+        "Prototaxites:",
+        "1",
+        "first"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/trunk.mp4",
+            "start": 3.0
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Prototaxites",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/towers.mp4",
+            "start": 3.0
+          },
+          "word": "long before"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "history",
+      "text": "In 1859, it was named as a rotting conifer. In 2001, a giant fungus.",
+      "highlight": [
+        "1859,",
+        "conifer.",
+        "2001,",
+        "fungus."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow push-in on a large fossilized tree-like trunk lying half-buried in grey layered sandstone on a rocky sea shore, its broken end showing faint concentric rings in the stone, overcast light, small waves in the background. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/fossil.mp4",
+            "start": 3.5
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "1859: a rotting conifer?",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/towers.mp4",
+            "start": 5.5
+          },
+          "word": "In 2001",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "2001: a giant fungus?",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "twist",
+      "text": "Then, in 2026, a team in Edinburgh looked inside and found no chitin, the stuff fungus walls are made of. Their best answer: a branch of life that died out.",
+      "highlight": [
+        "2026,",
+        "chitin,",
+        "died"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "View through a light microscope of a thin, translucent golden-amber slice of fossil, backlit, showing a dense tangle of thin interwoven tubes of different widths running in all directions, slow drift across the slide and a gentle focus change. No scale bar, no labels. Vertical 9:16, realistic scientific microscopy look, no text, no logos, no people, no faces.",
+            "id": "proto-tower/tubes.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "2026: no chitin found",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/towers.mp4",
+            "start": 1.5
+          },
+          "word": "Their best answer"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "loop",
+      "text": "No camera ever filmed one. To see it, you can only",
+      "highlight": [
+        "camera"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/trunk.mp4",
+            "start": 4.5
+          }
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Prototaxites reached 8 m (26 ft) tall and up to 1 m wide and was 'by far the largest land-dwelling organism of its time' (Wikipedia); Loron et al. 2026: 'columnar fossils of up to eight meters', 'the largest terrestrial organism for much of this time', record spans 420 to 370 million years ago: 'one thing towers 8 meters over you', '400 million years ago', 'trunks up to 1 meter wide'; checked 2026-12-07",
+      "source": "Wikipedia, Prototaxites; Loron et al., Science Advances 12(4) eaec6277 (2026)",
+      "url": "https://en.wikipedia.org/wiki/Prototaxites"
+    },
+    {
+      "claim": "University of Aberdeen Rhynie chert resource: the Rhynie chert plants 'seldom exceed 20cm in height'; Rhynia about 20 cm, Aglaophyton about 15 cm, the largest, Asteroxylon, about 40 cm; Rhynia and Aglaophyton are leafless axes: 'Almost nothing reaches your knee', 'bare green stems, most under 20 centimeters'; checked 2026-12-07",
+      "source": "University of Aberdeen, The Rhynie Chert: Fossil flora",
+      "url": "https://abdn.ac.uk/rhynie/flora.htm"
+    },
+    {
+      "claim": "Loron et al. 2026 studied Prototaxites taiti from 'the 407-million-year-old Rhynie chert' in Scotland, 'the largest known contiguous organism in the Rhynie ecosystem': 'Fossils from Scotland, 407 million years old, show the plants around it'; checked 2026-12-07",
+      "source": "Loron, Cooper, McMahon et al., Prototaxites fossils are structurally and chemically distinct from extinct and extant Fungi, Science Advances (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12822639"
+    },
+    {
+      "claim": "Wattieza, 'about 385 million years ago', is 'described as the earliest known trees'; Prototaxites appears from about 420 million years ago and stood in the 407-million-year-old Rhynie ecosystem: 'long before the first tree'; checked 2026-12-07",
+      "source": "Wikipedia, Wattieza",
+      "url": "https://en.wikipedia.org/wiki/Wattieza"
+    },
+    {
+      "claim": "Dawson described Prototaxites logani in 1859 as partially rotten giant conifers (name loosely 'first yew'); Hueber's 2001 paper deduced from its morphology that Prototaxites was a fungus: 'In 1859, it was named as a rotting conifer. In 2001, a giant fungus.'; checked 2026-12-07",
+      "source": "Wikipedia, Prototaxites",
+      "url": "https://en.wikipedia.org/wiki/Prototaxites"
+    },
+    {
+      "claim": "Loron et al. (University of Edinburgh; Science Advances, published January 2026) found 'P. taiti lacked the typical fungal cell wall composition, including chitin' and proposed it 'is best assigned to an entirely extinct eukaryotic lineage'; chitin is 'a key structural element in extant fungi'; Smithsonian: 'Prototaxites must represent a newfound, separate lineage'; a later eLetter disputes the analysis, so the script says 'Their best answer': 'in 2026, a team in Edinburgh looked inside and found no chitin, the stuff fungus walls are made of. Their best answer: a branch of life that died out.'; checked 2026-12-07",
+      "source": "Loron et al., Science Advances (2026); Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/this-mysterious-407-million-year-old-fossil-may-represent-a-previously-unknown-branch-of-life-180988052/"
+    },
+    {
+      "claim": "Prototaxites lived 420 to 375-370 million years ago, long before cameras: 'No camera ever filmed one'; the clips are AI-generated reconstructions; checked 2026-12-07",
+      "source": "Smithsonian Magazine; Loron et al. (2026)",
+      "url": "https://www.smithsonianmag.com/smart-news/this-mysterious-407-million-year-old-fossil-may-represent-a-previously-unknown-branch-of-life-180988052/"
+    }
+  ]
 }
