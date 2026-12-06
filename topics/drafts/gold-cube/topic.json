@@ -58,7 +58,9 @@
         "name": "Other",
         "share": 0.17
       }
-    ]
+    ],
+    "courtServiceM": 6.4,
+    "courtNetM": 0.914
   },
   "scenes": [
     {
@@ -157,7 +159,7 @@
       "url": "https://periodic-table.rsc.org/element/79/gold"
     },
     {
-      "claim": "A tennis court is 23.77 m long, 10.97 m wide for doubles and 8.23 m for singles: the 22.6 m cube side is 'not even the length of a tennis court'; checked 2026-12-07",
+      "claim": "A tennis court is 23.77 m long, 10.97 m wide for doubles and 8.23 m for singles, with the service lines 6.40 m from the net and the net 0.914 m high at the centre (drawn on the overlay's court): the 22.6 m cube side is 'not even the length of a tennis court'; checked 2026-12-07",
       "source": "ITF, Rules of Tennis 2026, Rule 1 The Court",
       "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf"
     }
