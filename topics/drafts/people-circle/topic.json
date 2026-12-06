@@ -2,12 +2,129 @@
   "id": "people-circle",
   "format": "3d",
   "ending": "loop",
-  "title": "Placeholder",
-  "description": "Placeholder while the script is written.",
-  "overlay": "people-circle",
-  "textures": ["earth", "earth_night", "earth_clouds"],
-  "scenes": [
-    {"id": "hook", "text": "Placeholder while the script is written.", "highlight": []}
+  "title": "This Circle Holds 55% of Humanity",
+  "description": "More than half of the world's population lives inside one circle: 4,000 km around Yuxi, a city in southwest China. 4.32 billion people, about 55% of everyone on Earth, on less than 10% of the planet's surface.\nWhere do most people live? Inside are all of China and India, Bangladesh, the Philippines and most of Japan, yet the circle also holds the Tibetan Plateau, the Taklamakan Desert and a lot of open ocean. Europe, Africa, the Americas and Australia together still come up short.\nThis is the Yuxi Circle, mapped by Alasdair Rae from 2020 WorldPop data; the idea started as the Valeriepieris circle of Ken Myers, and Danny Quah found a tighter one of 3,300 km in 2015.",
+  "hashtags": [
+    "#shorts",
+    "#geography",
+    "#maps",
+    "#population",
+    "#asia"
   ],
-  "sources": []
+  "tags": [
+    "half the world population circle",
+    "valeriepieris circle",
+    "yuxi circle",
+    "where do most people live",
+    "world population map",
+    "more than half of humanity",
+    "asia population",
+    "china india population",
+    "population density",
+    "geography facts",
+    "map shorts"
+  ],
+  "overlay": "people-circle",
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "data": {
+    "center": { "name": "Yuxi", "lat": 24.347, "lon": 102.527 },
+    "radiusKm": 4000,
+    "earthRadiusKm": 6371,
+    "insideBillion": 4.32,
+    "worldBillion": 7.8,
+    "labels": {
+      "inside": "Inside the circle",
+      "outside": "Everyone else",
+      "people": "people",
+      "surface": "of Earth's surface",
+      "unit": "billion"
+    },
+    "places": [
+      { "id": "china", "name": "China", "word": "China", "lat": 34.5, "lon": 108.0 },
+      { "id": "india", "name": "India", "word": "India,", "lat": 21.5, "lon": 78.5 },
+      { "id": "bangladesh", "name": "Bangladesh", "word": "Bangladesh,", "lat": 23.8, "lon": 90.3 },
+      { "id": "japan", "name": "Japan", "word": "Japan,", "lat": 36.2, "lon": 138.3 },
+      { "id": "philippines", "name": "Philippines", "word": "Philippines.", "lat": 12.5, "lon": 122.5 },
+      { "id": "tibet", "name": "Tibetan Plateau", "word": "Tibetan", "lat": 33.0, "lon": 87.0 },
+      { "id": "taklamakan", "name": "Taklamakan Desert", "word": "Taklamakan", "lat": 38.9, "lon": 82.5 },
+      { "id": "ocean", "name": "Open ocean", "word": "ocean.", "lat": 13.0, "lon": 88.5 },
+      { "id": "europe", "name": "Europe", "word": "Europe,", "lat": 50.0, "lon": 15.0 },
+      { "id": "africa", "name": "Africa", "word": "Africa,", "lat": 5.0, "lon": 20.0 },
+      { "id": "americas", "name": "The Americas", "word": "Americas,", "lat": 15.0, "lon": -80.0 },
+      { "id": "australia", "name": "Australia", "word": "Australia.", "lat": -25.0, "lon": 134.0 }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "If you live outside this circle, you are in the minority, and you never knew it. 4.3 billion people live inside. But how small is it?",
+      "highlight": ["outside", "minority,", "4.3", "small"]
+    },
+    {
+      "id": "center",
+      "text": "Start in Yuxi, a city in southwest China, and reach out 4,000 kilometers in every direction.",
+      "highlight": ["yuxi,", "4,000"]
+    },
+    {
+      "id": "inside",
+      "text": "Inside are all of China and India, plus Bangladesh, most of Japan, and the Philippines.",
+      "highlight": ["china", "india,"]
+    },
+    {
+      "id": "empty",
+      "text": "But it also holds the Tibetan Plateau, the Taklamakan Desert, and a lot of open ocean.",
+      "highlight": ["tibetan", "taklamakan", "ocean."]
+    },
+    {
+      "id": "area",
+      "text": "All of that covers less than 10 percent of Earth's surface.",
+      "highlight": ["10", "percent"]
+    },
+    {
+      "id": "outside",
+      "text": "Now turn the globe. Europe, Africa, both Americas, Australia.",
+      "highlight": ["europe,", "africa,", "americas,", "australia."]
+    },
+    {
+      "id": "tally",
+      "text": "Add up everyone out here, and they still come up short, which means",
+      "highlight": ["everyone", "short,"]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Alasdair Rae's Yuxi Circle: a 4,000 km radius around Yuxi in Yunnan province, China, holds 4.32 billion people, over 55% of the world's population, from WorldPop 2020 data on a world population of 7.8 billion; it includes the Taklamakan Desert and the Tibetan Plateau: '4.3 billion people live inside', 'reach out 4,000 kilometers in every direction', the title's '55%'; checked 2026-12-06",
+      "source": "Visual Capitalist, The Yuxi Circle: The World's Most Densely Populated Area",
+      "url": "https://www.visualcapitalist.com/cp/the-yuxi-circle-the-worlds-most-densely-populated-area"
+    },
+    {
+      "claim": "Arithmetic: outside the circle 7.8 - 4.32 = 3.48 billion, fewer than the 4.32 billion inside: 'you are in the minority', 'add up everyone out here, and they still come up short'; checked 2026-12-06",
+      "source": "Calculation from the Visual Capitalist figures above",
+      "url": "https://www.visualcapitalist.com/cp/the-yuxi-circle-the-worlds-most-densely-populated-area"
+    },
+    {
+      "claim": "Yuxi lies at 24.347 N, 102.527 E in Yunnan province, southwest China: 'Yuxi, a city in southwest China'; checked 2026-12-06",
+      "source": "Wikipedia, Yuxi",
+      "url": "https://en.wikipedia.org/wiki/Yuxi"
+    },
+    {
+      "claim": "Spherical cap of angular radius 4,000 / 6,371 km = 0.628 rad covers (1 - cos 0.628) / 2 = 9.5% of a sphere's surface: 'less than 10 percent of Earth's surface'; agrees with Wikipedia's 'about 10% of the Earth's total surface area' for the 4,000 km Valeriepieris circle; checked 2026-12-06",
+      "source": "Calculation (Earth mean radius 6,371 km); Wikipedia, Valeriepieris circle",
+      "url": "https://en.wikipedia.org/wiki/Valeriepieris_circle"
+    },
+    {
+      "claim": "Great-circle distances from Yuxi (haversine, R = 6,371 km): Delhi 2,559 km, Mumbai 3,112 km, Karachi 3,582 km, Dhaka 1,232 km, Beijing 2,162 km, Harbin 3,207 km, Kashgar 2,999 km, Manila 2,214 km, Fukuoka 2,889 km, Osaka 3,373 km, Tokyo 3,767 km, Sapporo 4,099 km; every part of China and India lies within 4,000 km, as do Bangladesh and the Philippines, while Hokkaido does not: 'all of China and India, plus Bangladesh, most of Japan, and the Philippines'; checked 2026-12-06",
+      "source": "Calculation from city coordinates; Wikipedia, Valeriepieris circle (countries inside the circle)",
+      "url": "https://en.wikipedia.org/wiki/Valeriepieris_circle"
+    },
+    {
+      "claim": "The idea began with Ken Myers (Reddit user valeriepieris): a circle about 4,000 km in radius centred in the South China Sea, with more people inside than outside; Danny Quah found a tighter one in 2015, 3,300 km around Mong Khet, Myanmar (description only); checked 2026-12-06",
+      "source": "Danny Quah, LSE blog: The world's tightest cluster of people",
+      "url": "https://blogs.lse.ac.uk/maths/2015/12/16/the-worlds-tightest-cluster-of-people/"
+    }
+  ]
 }
