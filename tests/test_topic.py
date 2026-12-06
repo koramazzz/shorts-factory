@@ -33,7 +33,7 @@ def test_unknown_ending(topic):
 
 def test_generated_broll_is_a_known_provider(topic):
     topic["scenes"][1]["broll"] = {"provider": "generated", "kind": "video", "query": "a prompt",
-                                   "id": "clips-t/b.mp4"}
+                                   "id": "t/b.mp4"}
     assert validate(topic) is topic
 
 

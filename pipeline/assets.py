@@ -1,5 +1,5 @@
 """Footage and imagery: NASA's library (images and videos, no key), Pixabay videos (free key) and AI
-clips made in Flow for the "ai" format, uploaded as assets of a GitHub release.
+clips made in Flow for the "ai" format, kept on the repository's clips branch.
 
 A b-roll request names a provider, a kind ("image"/"video") and either the exact clip ("id", chosen
 from a scout sheet) or a search ("query" plus an optional "pick" index). Providers list candidates
@@ -141,8 +141,8 @@ class PixabayVideos:
 
 
 class GeneratedClips:
-    """AI clips generated outside the pipeline and uploaded as release assets. The request id is
-    "<release tag>/<file name>" and its query keeps the prompt the clip was generated from."""
+    """AI clips generated outside the pipeline and pushed to the clips branch. The request id is
+    "<topic id>/<file name>" and its query keeps the prompt the clip was generated from."""
     name = "generated"
 
     def __init__(self, cfg: dict):

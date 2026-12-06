@@ -197,13 +197,13 @@ def test_texture_downloads_then_prepares(cfg, monkeypatch):
     assert path.name == "earth.jpg" and path.exists()
 
 
-GEN_CFG = {"url": "https://example.org/releases/download/{id}"}
+GEN_CFG = {"url": "https://example.org/clips/{id}"}
 
 
-def test_generated_clip_is_fetched_from_its_release_asset():
-    c = GeneratedClips(GEN_CFG).by_id("clips-t/a.mp4", "video")
-    assert c.file_url == "https://example.org/releases/download/clips-t/a.mp4"
-    assert (c.id, c.kind) == ("clips-t/a.mp4", "video")
+def test_generated_clip_is_fetched_from_the_clips_branch():
+    c = GeneratedClips(GEN_CFG).by_id("t/a.mp4", "video")
+    assert c.file_url == "https://example.org/clips/t/a.mp4"
+    assert (c.id, c.kind) == ("t/a.mp4", "video")
 
 
 def test_generated_clips_cannot_be_searched():

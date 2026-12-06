@@ -61,6 +61,7 @@ renderer/scenes/<id>.js    one overlay module per topic
 .github/workflows/         render in CI, publish the video as an artifact
 latest-render (branch)     the newest video + metadata, force-pushed by every render
 scout-<id> (branches)      a topic's candidate footage sheets, force-pushed by its scout run
+clips (branch)             AI clips of "ai"-format topics, <id>/<shot>.mp4
 releases (one per topic)   every rendered video with its upload text (title, description, tags)
 ```
 
@@ -110,13 +111,13 @@ credits are limited, so make few, deliberate generations and never retry a clip 
 
 1. Write the topic as usual (script, sources, `format: "ai"`, `ending`), with one shot per clip. Each
    shot's broll is `{"provider": "generated", "kind": "video", "query": "<the exact Flow prompt>",
-   "id": "clips-<id>/<shot>.mp4"}`. Prompts ask for vertical 9:16, no text, no logos or brands, no
+   "id": "<id>/<shot>.mp4"}`. Prompts ask for vertical 9:16, no text, no logos or brands, no
    real or recognisable people, and show exactly what that line says; clips are at most 8 seconds.
 2. Generate each clip in Flow, download it, and look at it: reject clips with garbled shapes, text,
    faces or anything the line does not say.
-3. Upload the clips as assets of a pre-release named `clips-<id>`
-   (`gh release create clips-<id> --prerelease --title clips-<id> <files>`), then queue the topic.
-   The release notes of the video then start with an upload note to label it as AI-generated.
+3. Commit the clips as `<id>/<shot>.mp4` on the `clips` branch (clips only, never merged into
+   main, so main stays light) and push it, then queue the topic. The release notes of the video
+   then start with an upload note to label it as AI-generated.
 
 Run locally: `python -m pipeline build topics/queue/<id>` (needs ffmpeg, Chrome, `npm ci` in
 `renderer/`).

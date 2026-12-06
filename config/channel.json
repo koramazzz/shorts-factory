@@ -183,7 +183,7 @@
       "max_candidates": 6
     },
     "generated": {
-      "url": "https://github.com/koramazzz/shorts-factory/releases/download/{id}",
+      "url": "https://raw.githubusercontent.com/koramazzz/shorts-factory/clips/{id}",
       "credit": "Footage: AI-generated with Google Veo (Flow).",
       "upload_note": "AI-generated video: mark it as altered or synthetic content on YouTube and turn on the AI-generated label on TikTok, Instagram and Facebook."
     },
