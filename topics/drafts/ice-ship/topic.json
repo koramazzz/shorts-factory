@@ -1,0 +1,188 @@
+{
+  "id": "ice-ship",
+  "format": "ai",
+  "ending": "follow",
+  "title": "180 Tons of Ice Sailed to India in 1833",
+  "description": "",
+  "hashtags": [],
+  "tags": [],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Before your fridge, cold had to sail. In 1833, 180 tons of Boston ice spent 4 months crossing the tropics to India. How much was left?",
+      "highlight": [
+        "sail.",
+        "180",
+        "4",
+        "left?"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "A three-masted 1830s wooden merchant sailing ship with full white sails crossing a calm tropical ocean under a blazing sun, slow aerial drift alongside the ship, heat haze. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "id": "clips-ice-ship/ship.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 180,
+              "suffix": " tons",
+              "label": "of ice, 1833",
+              "decimals": 0,
+              "at": 2.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Close-up of large clear blocks of lake ice stacked in the dim wooden hold of an old sailing ship, meltwater droplets running down the blocks and dripping, warm lantern light, slow push-in. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "id": "clips-ice-ship/melt.mp4"
+          },
+          "word": "spent 4 months",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Boston to Calcutta: 4 months",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "pond",
+      "text": "The ice was cut from frozen ponds near Boston, scored into a grid of blocks by a blade pulled by horses.",
+      "highlight": [
+        "frozen",
+        "grid",
+        "horses."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Wide shot of a frozen pond in 1830s New England winter, two draft horses pulling a wooden ice-cutting blade that scores long straight grooves into the ice, a grid of cut lines on the surface, a few workers small in the distance seen from behind, snowy trees, overcast light. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "id": "clips-ice-ship/pond.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Winter, near Boston",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "sawdust",
+      "text": "The trick was sawdust. Packed tight between the blocks, it kept the warm air away from the ice.",
+      "highlight": [
+        "sawdust.",
+        "warm"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Close-up of large rectangular ice blocks packed tightly in pale sawdust inside a wooden ship hold, sawdust pouring from above into the gaps between the blocks, soft lantern light, slow push-in. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "id": "clips-ice-ship/sawdust.mp4"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "arrival",
+      "text": "On September 10th, the ship reached Calcutta. About 100 tons were still frozen.",
+      "highlight": [
+        "Calcutta.",
+        "100",
+        "frozen."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "A wooden 1830s sailing ship with furled sails anchored on a wide brown tropical river beside a 19th-century Indian port town, palm trees, small wooden boats, humid golden haze, slow drift. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "id": "clips-ice-ship/port.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Calcutta, 10 September 1833",
+              "at": 0.1
+            },
+            {
+              "kind": "stat",
+              "value": 100,
+              "suffix": " tons",
+              "label": "still frozen",
+              "decimals": 0,
+              "at": 2.6,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Long before electricity, a frozen pond could chill a drink on the other side of the world.",
+      "highlight": [
+        "frozen",
+        "drink",
+        "world."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Close-up of a glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation running down the glass, sunlight through shutters, slow push-in. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "id": "clips-ice-ship/glass.mp4"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Close-up of a glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation running down the glass, sunlight through shutters, slow push-in. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
+            "id": "clips-ice-ship/glass.mp4",
+            "start": 6.0
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": []
+}
