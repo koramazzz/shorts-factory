@@ -61,8 +61,8 @@
         {
           "broll": {
             "provider": "pixabay",
-            "kind": "image",
-            "query": "garden hose"
+            "kind": "video",
+            "query": "water hose"
           },
           "word": "in cables",
           "graphics": [
@@ -109,15 +109,15 @@
         {
           "broll": {
             "provider": "pixabay",
-            "kind": "image",
-            "query": "fiber optic cable"
+            "kind": "video",
+            "query": "fiber optics"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "optical fiber light"
+            "query": "laser beam"
           },
           "word": "Lasers fire"
         }
@@ -246,7 +246,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "anchor chain"
+            "query": "anchor"
           },
           "word": "dragging anchors"
         }
