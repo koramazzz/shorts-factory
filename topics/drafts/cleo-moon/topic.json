@@ -2,7 +2,157 @@
   "id": "cleo-moon",
   "format": "3d",
   "ending": "loop",
-  "title": "",
-  "scenes": [],
-  "sources": []
+  "title": "Cleopatra: 2,500 Years After the Pyramid",
+  "description": "Did Cleopatra live closer to the Moon landing than to the building of the Great Pyramid? Yes, and closer to you too: about 2,500 years separate the pyramid from her, and just over 2,000 separate her from today.\nOn a true-scale timeline, 1 tick per century: the Great Pyramid of Khufu, finished about 4,500 years ago (c. 2560 BC); the last woolly mammoths, still alive on Wrangel Island in the Arctic until about 4,000 years ago; Cleopatra's death in 30 BC; Apollo 11 on the Moon in 1969, 1,998 years after her; and today.\nDates for the pyramid differ between sources (c. 2560 BC, or the early 25th century BC); every comparison here holds either way.",
+  "hashtags": [
+    "#shorts",
+    "#history",
+    "#cleopatra",
+    "#ancientegypt",
+    "#pyramids"
+  ],
+  "tags": [
+    "cleopatra closer to moon landing than pyramids",
+    "cleopatra and the pyramids",
+    "how old were the pyramids when cleopatra was alive",
+    "when was the great pyramid built",
+    "how old is the great pyramid of giza",
+    "cleopatra timeline",
+    "history timeline to scale",
+    "woolly mammoths and the pyramids",
+    "mammoths alive when pyramids were built",
+    "apollo 11 1969",
+    "ancient egypt timeline",
+    "history shorts"
+  ],
+  "overlay": "cleo-moon",
+  "data": {
+    "years": {
+      "pyramid": -2560,
+      "cleopatra": -30,
+      "moon": 1969,
+      "today": 2026
+    },
+    "approx": [
+      "pyramid"
+    ],
+    "mammothYearsAgo": 4000,
+    "spanRound": 100,
+    "agoRound": 500,
+    "labels": {
+      "pyramid": "Great Pyramid",
+      "cleopatra": "Cleopatra dies",
+      "moon": "Apollo 11 on the Moon",
+      "today": "You, today",
+      "mammoth": "Last woolly mammoths",
+      "mammothNote": "Arctic island · until ~4,000 years ago",
+      "century": "1 tick = 1 century",
+      "oldBefore": "2,000+ years old at her birth",
+      "after": "years after her",
+      "ago": "years ago",
+      "years": "years",
+      "about": "~",
+      "circa": "c.",
+      "bc": "BC",
+      "ad": "AD",
+      "cleopatraName": "Cleopatra"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Cleopatra lived closer to you than to the building of the Great Pyramid. But how? It was over 2,000 years old before she was born.",
+      "highlight": [
+        "you",
+        "Pyramid.",
+        "how?",
+        "2,000"
+      ],
+      "fx": []
+    },
+    {
+      "id": "pyramid",
+      "text": "About 4,500 years ago, Egypt finishes the Great Pyramid.",
+      "highlight": [
+        "4,500",
+        "Pyramid."
+      ]
+    },
+    {
+      "id": "mammoth",
+      "text": "Woolly mammoths were still alive then, on an Arctic island.",
+      "highlight": [
+        "mammoths",
+        "alive"
+      ]
+    },
+    {
+      "id": "walk",
+      "text": "Each tick here is 1 century. Walk about 2,500 years, and Cleopatra dies, in 30 BC.",
+      "highlight": [
+        "century.",
+        "2,500",
+        "Cleopatra",
+        "30"
+      ]
+    },
+    {
+      "id": "moon",
+      "text": "Apollo 11 lands on the Moon in 1969: under 2,000 years after her.",
+      "highlight": [
+        "Moon",
+        "1969:",
+        "2,000"
+      ]
+    },
+    {
+      "id": "today",
+      "text": "Today, you are just over 2,000 years from her. She was about 2,500 from the pyramid.",
+      "highlight": [
+        "Today,",
+        "2,000",
+        "2,500"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "To her, the pyramid was already ancient. So ancient that",
+      "highlight": [
+        "ancient.",
+        "ancient"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The Great Pyramid was built for Khufu (Cheops) over about 20 years during his reign, 2589-2566 BCE; World History Encyclopedia dates the pyramid c. 2560 BCE, the date the overlay shows ('c. 2560 BC'). From 2560 BC to Cleopatra's death in 30 BC is 2,530 years: 'about 2,500'; to her birth in 69 BC 2,491 years: 'over 2,000 years old before she was born'; to 2026 is 4,585 years: 'about 4,500 years ago'; checked 2026-12-07",
+      "source": "World History Encyclopedia, Great Pyramid of Giza (and its image 'The Great Pyramid of Giza, c. 2560 BCE')",
+      "url": "https://www.worldhistory.org/Great_Pyramid_of_Giza/"
+    },
+    {
+      "claim": "Britannica: the Great Pyramid was built by Khufu, second king of the 4th dynasty, and 'completed in the early 25th century bce'. On that dating (about 2500-2470 BC) the gaps are about 2,440-2,470 years to Cleopatra's death and about 4,490-4,525 years to 2026, so 'about 2,500', 'about 4,500 years ago' and 'over 2,000 years old before she was born' still hold, and the pyramid is still further from her than today is (2,055 years); checked 2026-12-07",
+      "source": "Encyclopaedia Britannica, Great Pyramid of Giza",
+      "url": "https://www.britannica.com/place/Great-Pyramid-of-Giza"
+    },
+    {
+      "claim": "Cleopatra VII (69-30 BCE, reign 51-30 BCE) was the last ruler of Egypt before it was annexed by Rome; she died in 30 BCE: 'Cleopatra dies, in 30 BC'; Britannica gives born 70/69 BCE, died August 30 BCE; checked 2026-12-07",
+      "source": "World History Encyclopedia, Cleopatra VII; Encyclopaedia Britannica, Cleopatra",
+      "url": "https://www.worldhistory.org/Cleopatra_VII/"
+    },
+    {
+      "claim": "Apollo 11 launched July 16, 1969; on July 20 Armstrong and Aldrin landed the lunar module Eagle on the Moon: 'Apollo 11 lands on the Moon in 1969'. There is no year 0, so 30 BC to 1969 is 1,998 years: 'under 2,000 years after her'; checked 2026-12-07",
+      "source": "NASA, Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/"
+    },
+    {
+      "claim": "From 30 BC to 2026 is 2,055 years (no year 0): 'just over 2,000 years from her', fewer than the 2,440-2,530 years from the pyramid to her, so she lived closer in time to us than to the pyramid's building; arithmetic from the dates above; checked 2026-12-07",
+      "source": "Arithmetic from the dated sources above",
+      "url": "https://www.worldhistory.org/Cleopatra_VII/"
+    },
+    {
+      "claim": "The woolly mammoth population on Wrangel Island survived for about 6,000 years and went extinct 'some 4,000 years ago', i.e. after the Great Pyramid was finished (about 4,500 years ago): 'Woolly mammoths were still alive then, on an Arctic island'; the overlay ends the mammoth band 4,000 years before 2026; checked 2026-12-07",
+      "source": "Stockholm University, New genetic study reveals the woolly mammoths' journey towards extinction (2024, on Dalen et al., Cell)",
+      "url": "https://www.su.se/english/news/articles/2024-06-27-new-genetic-study-reveals-the-woolly-mammoths-journey-towards-extinction"
+    }
+  ]
 }
