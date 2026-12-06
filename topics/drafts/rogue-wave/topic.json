@@ -2,7 +2,305 @@
   "id": "rogue-wave",
   "format": "footage",
   "ending": "loop",
+  "title": "Rogue Waves Were a Myth Until 1995",
+  "description": "What is a rogue wave, and are they real? On 1 January 1995 a laser on the Draupner gas platform in the North Sea measured the first one: 25.6 meters, in a sea of 12 meter waves.\nWhy the platform was built for a 20 meter once-in-10,000-years wave, and what radar satellites found when they went looking for more.",
+  "hashtags": [
+    "#shorts",
+    "#ocean",
+    "#roguewave",
+    "#waves",
+    "#science"
+  ],
+  "tags": [
+    "rogue wave",
+    "rogue waves",
+    "draupner wave",
+    "freak wave",
+    "are rogue waves real",
+    "what is a rogue wave",
+    "biggest wave ever measured",
+    "north sea",
+    "ocean waves",
+    "ocean science",
+    "science shorts"
+  ],
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A wave you would never see coming, twice as tall as the waves around it. But for centuries, it was called a myth, until 1995.",
+      "highlight": [
+        "twice",
+        "myth,",
+        "1995."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "huge wave"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "stormy sea"
+          },
+          "word": "twice"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sailing ship storm"
+          },
+          "word": "But for centuries,"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "storm ocean waves"
+          },
+          "word": "until 1995."
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "laser",
+      "text": "On New Year's Day, a laser on a North Sea gas platform was measuring the waves below.",
+      "highlight": [
+        "laser",
+        "north"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "offshore platform"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "North Sea · 1 January 1995",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "laser beam"
+          },
+          "word": "laser"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oil rig sea"
+          },
+          "word": "gas platform"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ocean waves aerial"
+          },
+          "word": "measuring the waves"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "storm",
+      "text": "That day, the storm waves were about 12 meters tall.",
+      "highlight": [
+        "12"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rough sea waves"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 12,
+              "suffix": " m",
+              "label": "storm waves",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "spike",
+      "text": "Then one wave hit 25.6 meters.",
+      "highlight": [
+        "25.6"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "giant wave"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 25.6,
+              "from": 12,
+              "suffix": " m",
+              "label": "one wave",
+              "decimals": 1,
+              "at": 0.1,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "design",
+      "text": "The platform was built for the worst wave expected in 10,000 years: 20 meters. This one beat it by 5.6 meters.",
+      "highlight": [
+        "10,000",
+        "20",
+        "5.6"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oil platform"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Designed for a 1-in-10,000-year wave",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "waves crashing"
+          },
+          "word": "20 meters.",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 1,
+              "items": [
+                {
+                  "label": "Built for (1 in 10,000 years)",
+                  "value": 20,
+                  "text": "20 m"
+                },
+                {
+                  "label": "Measured",
+                  "value": 25.6,
+                  "text": "25.6 m"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "satellites",
+      "text": "Later, satellites went looking. In just 3 weeks of radar images, they found more than 10 waves over 25 meters.",
+      "highlight": [
+        "3",
+        "10",
+        "25"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "ocean from space"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ocean storm"
+          },
+          "word": "In just 3 weeks",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 10,
+              "suffix": "+",
+              "label": "waves over 25 m, in 3 weeks",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "loop",
+      "text": "So somewhere out on the ocean, right now, there could be",
+      "highlight": [
+        "right",
+        "now,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "open ocean"
+          }
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "A rogue wave is at least twice the significant wave height around it; mariners reported them for centuries but they were thought folklore; a laser on the Draupner gas platform in the North Sea",
+      "source": "Woods Hole Oceanographic Institution, What is a rogue wave?",
+      "url": "https://www.whoi.edu/know-your-ocean/did-you-know/what-is-a-rogue-wave"
+    },
+    {
+      "claim": "Draupner wave, 1 January 1995, North Sea: maximum wave height 25.6 m, significant wave height about 12 m, measured by a downward-pointing laser; first rogue wave detected by an instrument; platform built for a 1-in-10,000-year wave of 20 m (25.6 - 20 = 5.6 m)",
+      "source": "Wikipedia, Draupner wave (citing Haver 2004 and ECMWF)",
+      "url": "https://en.wikipedia.org/wiki/Draupner_wave"
+    },
+    {
+      "claim": "Once dismissed as a nautical myth; ERS-1 and ERS-2 radar images, 3 weeks of data, more than 10 individual waves above 25 m",
+      "source": "ESA, Ship-sinking monster waves revealed by ESA satellites (2004)",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/Ship-sinking_monster_waves_revealed_by_ESA_satellites"
+    }
+  ]
 }
