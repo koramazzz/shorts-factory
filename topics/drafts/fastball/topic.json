@@ -33,65 +33,100 @@
     "recordYear": 2010,
     "speedLoss": 0.095,
     "swingS": 0.15,
-    "blinkS": [0.1, 0.4],
+    "blinkS": [
+      0.1,
+      0.4
+    ],
     "releaseHeightM": 1.8,
     "plateHeightM": 0.75,
     "field": {
       "moundDiameterM": 5.49,
       "moundHeightM": 0.254,
-      "rubberM": [0.61, 0.15],
+      "rubberM": [
+        0.61,
+        0.15
+      ],
       "plateWidthM": 0.432,
       "ballDiameterM": 0.074,
-      "boxM": [1.22, 1.83],
-      "boxGapM": 0.15
+      "boxM": [
+        1.22,
+        1.83
+      ],
+      "boxGapM": 0.15,
+      "rubberBehindMoundM": 0.457
     }
   },
   "scenes": [
     {
       "id": "hook",
       "text": "Against the fastest pitch ever, your eyes stop helping 6 meters out. But a batter still has to hit it. Here is how.",
-      "highlight": ["fastest", "6", "how."],
+      "highlight": [
+        "fastest",
+        "6",
+        "how."
+      ],
       "fx": []
     },
     {
       "id": "distance",
-      "text": "Pitcher's mound to home plate: 18.4 meters. The ball leaves the hand 2 meters closer.",
-      "highlight": ["18.4", "2"]
+      "text": "Mound to home plate: 18.4 meters. The ball leaves the hand 2 meters closer.",
+      "highlight": [
+        "18.4",
+        "2"
+      ]
     },
     {
       "id": "speed",
-      "text": "The record pitch, thrown in 2010: 170 kilometers an hour.",
-      "highlight": ["record", "170"]
+      "text": "The record, from 2010: 170 kilometers an hour.",
+      "highlight": [
+        "record,",
+        "170"
+      ]
     },
     {
       "id": "flight",
       "text": "It crosses that gap in under 0.4 seconds, about one slow blink.",
-      "highlight": ["0.4", "blink."]
+      "highlight": [
+        "0.4",
+        "blink."
+      ]
     },
     {
       "id": "swing",
-      "text": "A swing takes about 0.15 seconds, so anything seen in that last stretch is too late to use.",
-      "highlight": ["0.15", "late"]
+      "text": "A swing takes about 0.15 seconds, and nothing seen after it starts can change it.",
+      "highlight": [
+        "0.15",
+        "nothing"
+      ]
     },
     {
       "id": "commit",
-      "text": "Which means the bat starts here, with the ball still over 6 meters out.",
-      "highlight": ["here,", "6"]
+      "text": "So the bat starts here, with the ball still over 6 meters out.",
+      "highlight": [
+        "here,",
+        "6"
+      ]
     },
     {
       "id": "decide",
       "text": "That leaves about 0.2 seconds to spot it, read it and choose.",
-      "highlight": ["0.2", "choose."]
+      "highlight": [
+        "0.2",
+        "choose."
+      ]
     },
     {
       "id": "follow",
       "text": "At that speed, hitting is not reacting. It is deciding early. Follow for more.",
-      "highlight": ["reacting.", "early."]
+      "highlight": [
+        "reacting.",
+        "early."
+      ]
     }
   ],
   "sources": [
     {
-      "claim": "Fastest baseball pitch (male): 105.8 mph (170.27 km/h) by Aroldis Chapman for the Cincinnati Reds, 24 September 2010 at PETCO Park: 'the fastest pitch ever', 'the record pitch, thrown in 2010: 170 kilometers an hour'; checked 2026-12-07",
+      "claim": "Fastest baseball pitch (male): 105.8 mph (170.27 km/h) by Aroldis Chapman for the Cincinnati Reds, 24 September 2010 at PETCO Park: 'the fastest pitch ever', 'the record, from 2010: 170 kilometers an hour'; checked 2026-12-07",
       "source": "Guinness World Records, Fastest baseball pitch (male)",
       "url": "https://guinnessworldrecords.com/world-records/fastest-baseball-pitch-male"
     },
@@ -101,7 +136,7 @@
       "url": "https://m.washingtontimes.com/news/2026/jun/13/brewers-misiorowski-sets-record-1045-mph-fastball/"
     },
     {
-      "claim": "The pitcher's rubber is 60 feet 6 inches (18.44 m) from home plate: 'Pitcher's mound to home plate: 18.4 meters' (the rubber sits on the mound); extension is how much closer the release point is to home plate; checked 2026-12-07",
+      "claim": "The pitcher's rubber is 60 feet 6 inches (18.44 m) from home plate: 'Mound to home plate: 18.4 meters' (the rubber sits on the mound); extension is how much closer the release point is to home plate; checked 2026-12-07",
       "source": "MLB.com Statcast glossary, Extension",
       "url": "https://www.mlb.com/glossary/statcast/extension"
     },
@@ -116,7 +151,7 @@
       "url": "https://www.baseballamerica.com/?p=43306"
     },
     {
-      "claim": "'Any new information obtained in the last 150 ms is useless. The body can't react.' (Alan Nathan); the whole flight takes about 400 ms: 'anything seen in that last stretch is too late to use'; checked 2026-12-07",
+      "claim": "'Any new information obtained in the last 150 ms is useless. The body can't react.' (Alan Nathan); the whole flight takes about 400 ms: 'nothing seen after it starts can change it'; checked 2026-12-07",
       "source": "Physics Today, Three baseball myths debunked by physics",
       "url": "https://physicstoday.aip.org/opinion/three-baseball-myths-debunked-by-physics"
     },
@@ -136,7 +171,7 @@
       "url": "https://physicstoday.aip.org/opinion/three-baseball-myths-debunked-by-physics"
     },
     {
-      "claim": "Field sizes for the 3D model only (not narrated): mound 18 ft (5.49 m) across and 10 in (0.254 m) high, rubber 24 x 6 in, home plate 17 in (43.2 cm) wide, batter's box 4 x 6 ft, ball 9 to 9.25 in around (about 7.4 cm across); checked 2026-12-07",
+      "claim": "Field sizes for the 3D model only (not narrated): mound 18 ft (5.49 m) across and 10 in (0.254 m) high with the rubber 18 in (0.457 m) behind its centre, rubber 24 x 6 in, home plate 17 in (43.2 cm) wide, batter's box 4 x 6 ft, ball 9 to 9.25 in around (about 7.4 cm across); checked 2026-12-07",
       "source": "Wikipedia, Baseball field (Official Baseball Rules dimensions)",
       "url": "https://en.wikipedia.org/wiki/Baseball_field"
     }
