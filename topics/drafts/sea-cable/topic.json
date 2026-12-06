@@ -62,7 +62,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "seabed"
+            "query": "seabed",
+            "id": "15333",
+            "start": 1
           },
           "word": "in cables",
           "graphics": [
@@ -110,14 +112,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fibre optic"
+            "query": "hair macro"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "light tunnel"
+            "query": "data light speed"
           },
           "word": "Lasers fire"
         }
@@ -246,7 +248,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rusty anchor"
+            "query": "cargo ship anchored"
           },
           "word": "dragging anchors"
         }
