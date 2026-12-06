@@ -1,0 +1,16 @@
+{
+  "id": "blind-spot",
+  "format": "3d",
+  "ending": "loop",
+  "title": "Your Eye's Blind Spot (Draft)",
+  "description": "Draft: the blind spot in each eye, shown with a test the viewer can try.",
+  "overlay": "blind-spot",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Close your left eye and stare at the cross. This dot is about to fall into 1 of 2 holes you never noticed. But where?",
+      "highlight": ["cross.", "1", "2", "where?"]
+    }
+  ],
+  "sources": []
+}
