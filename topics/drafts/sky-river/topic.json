@@ -107,7 +107,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "huge tree trunk jungle"
+            "query": "big tree",
+            "id": "90954",
+            "start": 1
           },
           "graphics": []
         },
@@ -157,7 +159,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "jungle canopy aerial"
+            "query": "amazon rainforest drone",
+            "id": "216060",
+            "start": 12
           },
           "graphics": [
             {
@@ -185,7 +189,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fog rising rainforest"
+            "query": "clouds rising timelapse",
+            "id": "13821",
+            "start": 2
           },
           "graphics": [
             {
