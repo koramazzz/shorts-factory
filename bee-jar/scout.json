@@ -1,0 +1,167 @@
+{
+ "topic": "bee-jar",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "The honey on your teaspoon cost 12 bees their whole lives. Now watch what your jar cost.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "honey spoon",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "178049",
+     "title": "bees, insects, beehive, honey bees, beekeeping, wildlife",
+     "page": "https://pixabay.com/videos/id-178049/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "30470",
+     "title": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "165065",
+     "title": "flower, peony, bee, insect, pollinate, nectar, honey bee, nature, slow motion",
+     "page": "https://pixabay.com/videos/id-165065/",
+     "duration": 40.0
+    },
+    {
+     "n": 3,
+     "id": "39116",
+     "title": "bee, honey, insect, beehive, nature, hive, close-up, honey bee, beeswax, macro, summer, flying, slowly, garden, world bee day, bee keeper, honeycomb, bee video, bee farming",
+     "page": "https://pixabay.com/videos/id-39116/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "37144",
+     "title": "bee, oilseed rape, blossom, bloom, field, agriculture, honey, insect, spring, pollination, beekeeping, close up, honey bee, colorful, heaven, pollen, flora, season, yellow, summer, colour, wing, macro",
+     "page": "https://pixabay.com/videos/id-37144/",
+     "duration": 24.0
+    },
+    {
+     "n": 5,
+     "id": "178826",
+     "title": "flower, bee, anemone, pink, insect, nectar, honey bee, blossom, bloom, nature, slow motion",
+     "page": "https://pixabay.com/videos/id-178826/",
+     "duration": 35.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "Now watch",
+   "text": "The honey on your teaspoon cost 12 bees their whole lives. Now watch what your jar cost.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "honey food",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "39117",
+     "title": "honey, sweet, food, nature, close-up, honey bee, macro, summer, liquid",
+     "page": "https://pixabay.com/videos/id-39117/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "142121",
+     "title": "bread, honey, fresh, healthy, food",
+     "page": "https://pixabay.com/videos/id-142121/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "170911",
+     "title": "eggs, cheese, honey, breakfast, food, bread, cuisine",
+     "page": "https://pixabay.com/videos/id-170911/",
+     "duration": 7.0
+    },
+    {
+     "n": 3,
+     "id": "1073",
+     "title": "honey, beekeeper, bees, production, taste, honey bee, sweet, honeycomb, yellow, nature, wax, insect, food, beehive, beeswax, healthy, organic, beekeeping, agriculture, golden, 142317357",
+     "page": "https://pixabay.com/videos/id-1073/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "6341",
+     "title": "bees, flight, beehive, spring, collect pollen, insect, pollen, nature, collective flight, move, food, summer, honey, landing, flying, land",
+     "page": "https://pixabay.com/videos/id-6341/",
+     "duration": 30.0
+    },
+    {
+     "n": 5,
+     "id": "11616",
+     "title": "cooking, honey, pork, meat, belly pork, food, sweet, kitchen, fresh, cuisine, homemade, ingredient, eating, meal, traditional, tasty, nutrition, cha",
+     "page": "https://pixabay.com/videos/id-11616/",
+     "duration": 55.0
+    }
+   ]
+  },
+  {
+   "scene": "gram",
+   "shot": 1,
+   "word": "So 1 teaspoon",
+   "text": "All that work makes less than 1 gram of honey. So 1 teaspoon takes 12 of her.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "honey sweet",
+   "sheet": "gram-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "39117",
+     "title": "honey, sweet, food, nature, close-up, honey bee, macro, summer, liquid",
+     "page": "https://pixabay.com/videos/id-39117/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "1073",
+     "title": "honey, beekeeper, bees, production, taste, honey bee, sweet, honeycomb, yellow, nature, wax, insect, food, beehive, beeswax, healthy, organic, beekeeping, agriculture, golden, 142317357",
+     "page": "https://pixabay.com/videos/id-1073/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "2825",
+     "title": "bee, insect, honey, nature, animal, macro, pollen, hive, yellow, bug, sweet, natural, apiary, honeycomb, wing, beeswax, beekeeping, wild, honey bee, healthy, fly, nectar, black, wildlife",
+     "page": "https://pixabay.com/videos/id-2825/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "68098",
+     "title": "bee, nectar, honey, pollinate, entomology, sweet, nature, insect, animal, outdoors",
+     "page": "https://pixabay.com/videos/id-68098/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "68095",
+     "title": "bee, nectar, honey, pollinate, entomology, sweet, nature, insect, animal, outdoors",
+     "page": "https://pixabay.com/videos/id-68095/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "11616",
+     "title": "cooking, honey, pork, meat, belly pork, food, sweet, kitchen, fresh, cuisine, homemade, ingredient, eating, meal, traditional, tasty, nutrition, cha",
+     "page": "https://pixabay.com/videos/id-11616/",
+     "duration": 55.0
+    }
+   ]
+  }
+ ]
+}
