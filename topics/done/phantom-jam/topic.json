@@ -43,7 +43,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "traffic jam"
+            "query": "traffic jam",
+            "id": "84970",
+            "start": 6
           }
         },
         {
@@ -157,9 +159,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "brake lights rain windshield",
-            "id": "28176",
-            "start": 1
+            "query": "brake lights traffic dusk",
+            "id": "12769",
+            "start": 6
           },
           "word": "Then one"
         },
@@ -189,7 +191,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "stuck in traffic"
+            "query": "brake lights rain windshield",
+            "id": "28177",
+            "start": 0.5
           },
           "graphics": [
             {
