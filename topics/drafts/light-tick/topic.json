@@ -1,0 +1,16 @@
+{
+  "id": "light-tick",
+  "format": "3d",
+  "ending": "loop",
+  "title": "Light vs your phone's chip",
+  "description": "Draft: how far light travels in 1 tick of a phone chip.",
+  "overlay": "light-tick",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Light is too slow to cross your phone in 1 tick of its chip.",
+      "highlight": ["slow", "1"]
+    }
+  ],
+  "sources": []
+}
