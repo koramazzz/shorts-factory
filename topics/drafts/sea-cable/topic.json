@@ -1,0 +1,99 @@
+{
+  "id": "sea-cable",
+  "format": "footage",
+  "ending": "loop",
+  "title": "The Internet Lives on the Sea Floor",
+  "description": "",
+  "hashtags": ["#shorts", "#internet", "#technology", "#ocean", "#science"],
+  "tags": [],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Your call overseas almost never goes to space. It dives to the sea floor, in cables as wide as a garden hose. But what breaks them 200 times a year?",
+      "highlight": ["never", "garden", "hose.", "200"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "starry night sky"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "underwater deep ocean"}, "word": "It dives"},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "garden hose"}, "word": "in cables",
+         "graphics": [{"kind": "tag", "text": "Undersea cable: about as wide as a garden hose", "at": 0.2}]},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "stormy sea ship"}, "word": "But what breaks",
+         "graphics": [{"kind": "stat", "value": 200, "suffix": "", "label": "cable faults a year", "decimals": 0, "at": 0.4, "count": 0.9}]}
+      ],
+      "fx": []
+    },
+    {
+      "id": "inside",
+      "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+      "highlight": ["glass", "hair.", "light"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "fiber optic"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "fiber optic light"}, "word": "Lasers fire"}
+      ],
+      "fx": []
+    },
+    {
+      "id": "length",
+      "text": "Over 1.5 million kilometers of these cables run under the sea: 37 times around the Earth.",
+      "highlight": ["1.5", "37"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ocean aerial"},
+         "graphics": [{"kind": "stat", "value": 1.5, "suffix": " million km", "label": "of cable under the sea", "decimals": 1, "at": 0.3, "count": 1.0}]},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "earth globe rotating"}, "word": "37 times",
+         "graphics": [{"kind": "stat", "value": 37, "suffix": "x", "label": "around the Earth", "decimals": 0, "at": 0.1, "count": 0.8}]}
+      ],
+      "fx": []
+    },
+    {
+      "id": "sharks",
+      "text": "Sharks get the blame. But from 2007 to 2014, fish bites caused 0 faults.",
+      "highlight": ["Sharks", "0"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "shark"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "shark swimming"}, "word": "But from 2007",
+         "graphics": [{"kind": "stat", "value": 0, "suffix": "", "label": "faults from fish bites, 2007 to 2014", "decimals": 0, "at": 0.3, "count": 0.3}]}
+      ],
+      "fx": []
+    },
+    {
+      "id": "ships",
+      "text": "2 in 3 faults come from ships: fishing gear and dragging anchors.",
+      "highlight": ["2", "3", "ships:"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "fishing boat sea"},
+         "graphics": [{"kind": "tag", "text": "2 in 3 faults: fishing and anchors", "at": 0.2}]},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ship anchor"}, "word": "dragging anchors"}
+      ],
+      "fx": []
+    },
+    {
+      "id": "loop",
+      "text": "Still, these hoses carry over 99 percent of the data between continents. So even with satellites overhead,",
+      "highlight": ["99", "satellites"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "earth night city lights"},
+         "graphics": [{"kind": "stat", "value": 99, "prefix": "over ", "suffix": "%", "label": "of data between continents", "decimals": 0, "at": 0.3, "count": 1.0}]},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "satellite night sky"}, "word": "So even with"}
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Deep-sea cables are typically as wide as a garden hose; the glass fibers inside are roughly the diameter of a human hair; lasers fire down the fibers; over 1.5 million km of submarine cable in service (early 2026); roughly 200 faults a year (ICPC data); fishing vessels and dragging anchors cause two-thirds of faults; fish bites, sharks included, caused zero faults from 2007 to 2014; satellites carry just 0.37% of US international capacity",
+      "source": "TeleGeography, Submarine Cable Frequently Asked Questions (2026)",
+      "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+    },
+    {
+      "claim": "Submarine cables carry over 99% of intercontinental data traffic: TeleGeography confirms the claim as true",
+      "source": "TeleGeography, 2023 Mythbusting part 3: Do submarine cables account for over 99% of intercontinental data traffic?",
+      "url": "https://resources.telegeography.com/2023-mythbusting-part-3"
+    },
+    {
+      "claim": "Earth's equatorial radius is 6,378.137 km, so its circumference is about 40,075 km; 1,500,000 / 40,075 = 37.4, so over 1.5 million km is 37 times around the Earth",
+      "source": "NASA NSSDCA, Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  ]
+}
