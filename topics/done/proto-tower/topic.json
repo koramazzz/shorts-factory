@@ -93,10 +93,10 @@
     },
     {
       "id": "plants",
-      "text": "Fossils from Scotland, 407 million years old, show the plants around it: bare green stems, most under 20 centimeters.",
+      "text": "Fossils from Scotland show the plants around it: bare stems, most under 20 centimeters.",
       "highlight": [
-        "Scotland,",
-        "407",
+        "Scotland",
+        "bare",
         "20"
       ],
       "shots": [
@@ -123,7 +123,7 @@
             "id": "proto-tower/stems.mp4",
             "start": 3.0
           },
-          "word": "bare green",
+          "word": "bare stems",
           "graphics": [
             {
               "kind": "stat",
@@ -226,7 +226,7 @@
     },
     {
       "id": "twist",
-      "text": "Then, in 2026, a team in Edinburgh looked inside and found no chitin, the stuff fungus walls are made of. Their best answer: a branch of life that died out.",
+      "text": "In 2026, an Edinburgh team looked inside and found no chitin, the stuff of fungal walls. Their best answer: a branch of life that died out.",
       "highlight": [
         "2026,",
         "chitin,",
@@ -288,12 +288,12 @@
       "url": "https://en.wikipedia.org/wiki/Prototaxites"
     },
     {
-      "claim": "University of Aberdeen Rhynie chert resource: the Rhynie chert plants 'seldom exceed 20cm in height'; Rhynia about 20 cm, Aglaophyton about 15 cm, the largest, Asteroxylon, about 40 cm; Rhynia and Aglaophyton are leafless axes: 'Almost nothing reaches your knee', 'bare green stems, most under 20 centimeters'; checked 2026-12-07",
+      "claim": "University of Aberdeen Rhynie chert resource: the Rhynie chert plants 'seldom exceed 20cm in height'; Rhynia about 20 cm, Aglaophyton about 15 cm, the largest, Asteroxylon, about 40 cm; Rhynia and Aglaophyton are leafless axes: 'Almost nothing reaches your knee', 'bare stems, most under 20 centimeters'; checked 2026-12-07",
       "source": "University of Aberdeen, The Rhynie Chert: Fossil flora",
       "url": "https://abdn.ac.uk/rhynie/flora.htm"
     },
     {
-      "claim": "Loron et al. 2026 studied Prototaxites taiti from 'the 407-million-year-old Rhynie chert' in Scotland, 'the largest known contiguous organism in the Rhynie ecosystem': 'Fossils from Scotland, 407 million years old, show the plants around it'; checked 2026-12-07",
+      "claim": "Loron et al. 2026 studied Prototaxites taiti from 'the 407-million-year-old Rhynie chert' in Scotland, 'the largest known contiguous organism in the Rhynie ecosystem': 'Fossils from Scotland show the plants around it'; checked 2026-12-07",
       "source": "Loron, Cooper, McMahon et al., Prototaxites fossils are structurally and chemically distinct from extinct and extant Fungi, Science Advances (2026)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12822639"
     },
@@ -308,7 +308,7 @@
       "url": "https://en.wikipedia.org/wiki/Prototaxites"
     },
     {
-      "claim": "Loron et al. (University of Edinburgh; Science Advances, published January 2026) found 'P. taiti lacked the typical fungal cell wall composition, including chitin' and proposed it 'is best assigned to an entirely extinct eukaryotic lineage'; chitin is 'a key structural element in extant fungi'; Smithsonian: 'Prototaxites must represent a newfound, separate lineage'; a later eLetter disputes the analysis, so the script says 'Their best answer': 'in 2026, a team in Edinburgh looked inside and found no chitin, the stuff fungus walls are made of. Their best answer: a branch of life that died out.'; checked 2026-12-07",
+      "claim": "Loron et al. (University of Edinburgh; Science Advances, published January 2026) found 'P. taiti lacked the typical fungal cell wall composition, including chitin' and proposed it 'is best assigned to an entirely extinct eukaryotic lineage'; chitin is 'a key structural element in extant fungi'; Smithsonian: 'Prototaxites must represent a newfound, separate lineage'; a later eLetter disputes the analysis, so the script says 'Their best answer': 'In 2026, an Edinburgh team looked inside and found no chitin, the stuff of fungal walls. Their best answer: a branch of life that died out.'; checked 2026-12-07",
       "source": "Loron et al., Science Advances (2026); Smithsonian Magazine",
       "url": "https://www.smithsonianmag.com/smart-news/this-mysterious-407-million-year-old-fossil-may-represent-a-previously-unknown-branch-of-life-180988052/"
     },
