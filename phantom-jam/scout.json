@@ -1,0 +1,59 @@
+{
+ "topic": "phantom-jam",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "That jam you lose your evening in may have nothing at the front. But in 2008, 22 cars in Japan showed how it starts.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "rush hour traffic",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "254449",
+     "title": "highway, traffic, light traces, rush hour traffic, highway bridge, urban, car traffic",
+     "page": "https://pixabay.com/videos/id-254449/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "88921",
+     "title": "traffic, city, cityscape, urban, night, illuminated, eve, rush hour, automobile, bus, main road, road, traffic jam, highway, asphalt, taiwan, taipei",
+     "page": "https://pixabay.com/videos/id-88921/",
+     "duration": 21.0
+    },
+    {
+     "n": 2,
+     "id": "47339",
+     "title": "airport, planes, departure, traffic, runway, rush hour, stuttgart, traffic volume, airliner, passenger aircraft, aircraft, airbus, boeing, airline, air traffic",
+     "page": "https://pixabay.com/videos/id-47339/",
+     "duration": 44.0
+    },
+    {
+     "n": 3,
+     "id": "88922",
+     "title": "traffic, city, cityscape, urban, night, illuminated, eve, rush hour, automobile, bus, main road, road, traffic jam, highway, asphalt, taiwan, taipei",
+     "page": "https://pixabay.com/videos/id-88922/",
+     "duration": 24.0
+    },
+    {
+     "n": 4,
+     "id": "2347",
+     "title": "sidewalk, traffic jam, cars, traffic, road, jam, city, street, urban, busy, rush hour, parking, rainy",
+     "page": "https://pixabay.com/videos/id-2347/",
+     "duration": 43.0
+    },
+    {
+     "n": 5,
+     "id": "120546",
+     "title": "traffic, city, tram, train, ice, rush hour, rails, railroad, mannheim",
+     "page": "https://pixabay.com/videos/id-120546/",
+     "duration": 35.0
+    }
+   ]
+  }
+ ]
+}
