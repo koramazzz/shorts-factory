@@ -88,9 +88,11 @@
       "shots": [
         {
           "broll": {
-            "provider": "nasa",
-            "kind": "image",
-            "query": "North Sea"
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ocean horizon",
+            "id": "233772",
+            "start": 4
           },
           "graphics": [
             {
@@ -102,9 +104,11 @@
         },
         {
           "broll": {
-            "provider": "nasa",
-            "kind": "image",
-            "query": "oil platform"
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "stormy sea aerial",
+            "id": "19368",
+            "start": 5
           },
           "word": "gas platform"
         },
@@ -193,9 +197,11 @@
       "shots": [
         {
           "broll": {
-            "provider": "nasa",
-            "kind": "image",
-            "query": "offshore oil rig"
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "storm pier waves",
+            "id": "191093",
+            "start": 6
           },
           "graphics": [
             {
@@ -250,8 +256,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "ocean from space",
-            "id": "S44-79-077"
+            "query": "North Sea",
+            "id": "PIA01748"
           }
         },
         {
