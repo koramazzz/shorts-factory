@@ -1,0 +1,16 @@
+{
+  "id": "cash-stack",
+  "format": "3d",
+  "ending": "follow",
+  "title": "A Trillion Dollars Stacked in 100s",
+  "description": "",
+  "overlay": "cash-stack",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Placeholder while the script is written.",
+      "highlight": []
+    }
+  ],
+  "sources": []
+}
