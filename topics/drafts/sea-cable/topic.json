@@ -43,21 +43,25 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "starry night sky"
+            "query": "starry night sky",
+            "id": "232408",
+            "start": 1
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "underwater deep ocean"
+            "query": "underwater deep ocean",
+            "id": "797",
+            "start": 19
           },
           "word": "It dives"
         },
         {
           "broll": {
             "provider": "pixabay",
-            "kind": "video",
+            "kind": "image",
             "query": "garden hose"
           },
           "word": "in cables",
@@ -73,7 +77,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "stormy sea ship"
+            "query": "stormy sea ship",
+            "id": "237249",
+            "start": 1
           },
           "word": "But what breaks",
           "graphics": [
@@ -103,15 +109,15 @@
         {
           "broll": {
             "provider": "pixabay",
-            "kind": "video",
-            "query": "fiber optic"
+            "kind": "image",
+            "query": "fiber optic cable"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fiber optic light"
+            "query": "optical fiber light"
           },
           "word": "Lasers fire"
         }
@@ -130,7 +136,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ocean aerial"
+            "query": "ocean aerial",
+            "id": "186115",
+            "start": 3
           },
           "graphics": [
             {
@@ -148,7 +156,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "earth globe rotating"
+            "query": "earth globe rotating",
+            "id": "55990",
+            "start": 30
           },
           "word": "37 times",
           "graphics": [
@@ -178,14 +188,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "shark"
+            "query": "shark",
+            "id": "182914",
+            "start": 3
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "shark swimming"
+            "query": "shark swimming",
+            "id": "114099",
+            "start": 2
           },
           "word": "But from 2007",
           "graphics": [
@@ -216,7 +230,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fishing boat sea"
+            "query": "fishing boat sea",
+            "id": "182082",
+            "start": 1
           },
           "graphics": [
             {
@@ -230,7 +246,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ship anchor"
+            "query": "anchor chain"
           },
           "word": "dragging anchors"
         }
@@ -249,7 +265,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "earth night city lights"
+            "query": "earth from space night lights",
+            "id": "24072",
+            "start": 3
           },
           "graphics": [
             {
@@ -268,7 +286,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "satellite night sky"
+            "query": "starry night sky",
+            "id": "10339",
+            "start": 5.5
           },
           "word": "So even with"
         }
