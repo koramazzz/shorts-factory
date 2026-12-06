@@ -1,0 +1,13 @@
+{
+  "id": "people-circle",
+  "format": "3d",
+  "ending": "loop",
+  "title": "Placeholder",
+  "description": "Placeholder while the script is written.",
+  "overlay": "people-circle",
+  "textures": ["earth", "earth_night", "earth_clouds"],
+  "scenes": [
+    {"id": "hook", "text": "Placeholder while the script is written.", "highlight": []}
+  ],
+  "sources": []
+}
