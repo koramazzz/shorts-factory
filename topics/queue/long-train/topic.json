@@ -149,11 +149,11 @@
     },
     {
       "id": "length",
-      "text": "682 wagons, stretching 7.3 kilometers from end to end.",
+      "text": "682 wagons, stretching 7.3 kilometers.",
       "highlight": [
         "682",
         "7.3",
-        "kilometers"
+        "kilometers."
       ],
       "shots": [
         {
