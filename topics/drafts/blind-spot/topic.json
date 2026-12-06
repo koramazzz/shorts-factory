@@ -2,15 +2,146 @@
   "id": "blind-spot",
   "format": "3d",
   "ending": "loop",
-  "title": "Your Eye's Blind Spot (Draft)",
-  "description": "Draft: the blind spot in each eye, shown with a test the viewer can try.",
+  "title": "Blind Spot Test: 10 Moons You Never See",
+  "description": "Blind spot test: close your left eye, stare at the cross with your right eye and move your phone slowly closer. At the right distance the yellow dot vanishes, and the stripes seem to run straight through where it was.\nEvery eye has a blind spot: the optic disc, where over 1 million nerve fibres leave the eye on their way to the brain. There are no rods or cones there, so light that lands on it is never seen.\nIn your view, the hole sits about 15 degrees to the side of where you look and is about 7.5 degrees tall, tall enough to stack 10 full moons. You never notice it because your other eye covers it and your brain fills in the rest.",
+  "hashtags": [
+    "#shorts",
+    "#blindspot",
+    "#opticalillusion",
+    "#brain",
+    "#science"
+  ],
+  "tags": [
+    "blind spot test",
+    "blind spot eye test",
+    "how to find your blind spot",
+    "why can't we see our blind spot",
+    "optic disc",
+    "optic nerve",
+    "filling in",
+    "how the brain fills in the blind spot",
+    "eye illusion",
+    "perception",
+    "how your eyes work",
+    "brain tricks",
+    "science shorts"
+  ],
   "overlay": "blind-spot",
+  "data": {
+    "blindSpot": {
+      "offDeg": 15,
+      "belowDeg": 1.5,
+      "widthDeg": 5.5,
+      "heightDeg": 7.5
+    },
+    "moonDeg": 0.527,
+    "moons": 10,
+    "labels": {
+      "off": "15°",
+      "hole": "the hole",
+      "moons": "10 full moons",
+      "nerve": "optic nerve",
+      "fibres": "over 1 million fibres",
+      "sensors": "no light sensors",
+      "right": "right eye's hole",
+      "left": "left eye's hole"
+    }
+  },
   "scenes": [
     {
       "id": "hook",
       "text": "Close your left eye and stare at the cross. This dot is about to fall into 1 of 2 holes you never noticed. But where?",
-      "highlight": ["cross.", "1", "2", "where?"]
+      "highlight": [
+        "cross.",
+        "1",
+        "2",
+        "where?"
+      ]
+    },
+    {
+      "id": "closer",
+      "text": "Keep staring, and slowly move your phone closer. Closer. There. Gone.",
+      "highlight": [
+        "closer.",
+        "gone."
+      ]
+    },
+    {
+      "id": "fill",
+      "text": "No black gap. Your brain paints the stripes straight through.",
+      "highlight": [
+        "black",
+        "paints"
+      ]
+    },
+    {
+      "id": "eye",
+      "text": "The hole is at the back of your eye, where the dot's light lands.",
+      "highlight": [
+        "back",
+        "lands."
+      ]
+    },
+    {
+      "id": "nerve",
+      "text": "Over 1 million nerve fibres leave the eye here. Not one light sensor.",
+      "highlight": [
+        "1",
+        "million",
+        "not"
+      ]
+    },
+    {
+      "id": "size",
+      "text": "It sits 15 degrees to the side, tall enough to hide 10 full moons.",
+      "highlight": [
+        "15",
+        "10",
+        "moons."
+      ]
+    },
+    {
+      "id": "other",
+      "text": "Your other eye covers it, and your brain fills in the rest.",
+      "highlight": [
+        "other",
+        "fills"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "It is there right now, in both eyes. Try again.",
+      "highlight": [
+        "now,",
+        "again."
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "Each eye has a blind spot at the optic disc, the start of the optic nerve, with no photoreceptors (rods or cones); axons of over one million retinal ganglion cells converge there; the two eyes' visual fields overlap so the other eye covers the gap, and with one eye closed the brain fills in the missing part: '1 of 2 holes', 'over 1 million nerve fibres leave the eye here', 'no light sensors at all', 'your other eye covers it, and your brain fills in the rest'; checked 2026-12-07",
+      "source": "Encyclopaedia Britannica, Blind spot",
+      "url": "https://www.britannica.com/science/blind-spot"
+    },
+    {
+      "claim": "Mean count of 16 normal human optic nerves: 1,244,005 fibres (99% CI 1,192,400 to 1,295,610): 'over 1 million nerve fibres'; checked 2026-12-07",
+      "source": "Balazsi et al. 1984, The effect of age on the nerve fiber population of the human optic nerve, American Journal of Ophthalmology 97(6): 760-766",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6731540/"
+    },
+    {
+      "claim": "The blind spot lies about 15 degrees from the centre of gaze and about 2 degrees below the horizontal, a vertically elongated region about 4 x 6 degrees (centres measured at 14.9 to 16.8 degrees, radius about 2.8 degrees); filling-in completes uniform colours and geometric patterns across it: '15 degrees off to the side', 'paints the stripes straight through'; checked 2026-12-07",
+      "source": "Awater, Kerlin, Evans and Tong 2005, Cortical Representation of Space Around the Blind Spot, Journal of Neurophysiology 94(5): 3314-3324",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1401501/"
+    },
+    {
+      "claim": "The blind spot is about 12 to 15 degrees temporal and 1.5 degrees below the horizontal, roughly 7.5 degrees high and 5.5 degrees wide; it is interpolated from surrounding detail and the other eye; first documented by Edme Mariotte in the 1660s; the overlay draws it at 15 degrees, 1.5 degrees down, 5.5 x 7.5 degrees; checked 2026-12-07",
+      "source": "Wikipedia, Blind spot (vision)",
+      "url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
+    },
+    {
+      "claim": "The Moon's mean apparent diameter is 1896 arcseconds (0.527 degrees); 10 moons stacked = 5.3 degrees (5.6 degrees even at the Moon's largest, about 0.56 degrees), inside both the 6 degree (Awater et al.) and 7.5 degree (Wikipedia) heights: 'tall enough to hide 10 full moons'; checked 2026-12-07",
+      "source": "NASA Space Science Data Coordinated Archive, Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    }
+  ]
 }
