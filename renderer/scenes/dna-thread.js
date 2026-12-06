@@ -38,6 +38,7 @@
       foldGlobe: { at: [0, 0, 0], dist: 5.6, yaw: 0.7, pitch: 0.2 },
       speck: { at: [0, 0, 0], dist: 700, yaw: 0.9, pitch: 0.25 },
     },
+    zoomToCell: 1.0,                              // longest the camera takes to reach the cell (s)
     reel: 0.82,                                   // how far the hook pulls the helix back into the cell
     lineCell: 1.2,                                // the cell's radius (world units) at the foot of the helix
     statY: 330, labelGap: 60, edge: 150,
@@ -376,7 +377,7 @@
       const tc = at(sc, "1", 1.6), tst = at(sc, "stretched", 2.7);
       const stretch = K.ease(K.seg(t, tst - 0.2, sc.duration - 0.2));
       lineScene(T, CFG.reel * (1 - stretch));
-      view(mix(mix(P.helixWide, P.cellSpeck, K.ease(K.seg(t, 0, tc))), P.helixWide, K.ease(K.seg(t, tst - 0.3, sc.duration - 0.2))));
+      view(mix(mix(P.helixWide, P.cellSpeck, K.ease(K.seg(t, 0, Math.min(tc, CFG.zoomToCell)))), P.helixWide, K.ease(K.seg(t, tst - 0.3, sc.duration - 0.2))));
       frame(T);
       const cellAlpha = K.seg(t, tc - 0.2, tc + 0.2) * (1 - K.seg(t, tst, tst + 0.4));
       tag("1 cell", null, V([0, 0, 0]), SPACE.screenRadius(K, camera, V([0, 0, 0]), CFG.lineCell), cellAlpha);
