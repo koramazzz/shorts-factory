@@ -2,7 +2,415 @@
   "id": "long-train",
   "format": "footage",
   "ending": "follow",
-  "title": "The Longest Train Ever (Draft)",
-  "scenes": [],
-  "sources": []
+  "title": "Longest Train Ever: 682 Wagons, 1 Driver",
+  "description": "The longest train ever ran in 2001 in Western Australia: 682 wagons, 7.3 km long, almost 100,000 tonnes, and only 1 driver. Walking from one end to the other would take almost 90 minutes.\nThe record iron ore train ran 275 km from BHP's mines to Port Hedland, carrying 82,000 tonnes of ore. 8 locomotives were spread along it, nearly 1 km apart, and the driver in the front engine ran the other 7 by remote control. It still holds the Guinness World Record for the longest and heaviest freight train.",
+  "hashtags": [
+    "#shorts",
+    "#trains",
+    "#railway",
+    "#engineering",
+    "#australia"
+  ],
+  "tags": [
+    "longest train",
+    "longest train ever",
+    "longest train in the world",
+    "world's longest train",
+    "longest freight train",
+    "heaviest train",
+    "BHP iron ore train",
+    "682 wagons",
+    "Port Hedland train",
+    "Western Australia railway",
+    "iron ore train",
+    "freight train",
+    "distributed power locomotives",
+    "train facts",
+    "engineering shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Almost 90 minutes is what you would lose walking past the longest train ever. Yet 1 man drove it.",
+      "highlight": [
+        "90",
+        "minutes",
+        "longest",
+        "1",
+        "man"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "long freight train aerial desert"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 90,
+              "suffix": " min",
+              "label": "almost: on foot, end to end",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "walking on railway tracks feet"
+          },
+          "word": "walking past"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "train cab view railway"
+          },
+          "word": "Yet 1 man"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "route",
+      "text": "It ran in 2001, hauling iron ore 275 kilometers across Western Australia, from the mines to Port Hedland.",
+      "highlight": [
+        "2001,",
+        "iron",
+        "ore",
+        "275",
+        "Western",
+        "Australia,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "freight train desert"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Western Australia, 2001",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iron ore"
+          },
+          "word": "hauling iron ore"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "australia outback aerial"
+          },
+          "word": "275 kilometers",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 275,
+              "suffix": " km",
+              "label": "from the mines to Port Hedland",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "open pit mine aerial"
+          },
+          "word": "from the mines"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "length",
+      "text": "682 wagons, stretching 7.3 kilometers from end to end.",
+      "highlight": [
+        "682",
+        "7.3",
+        "kilometers"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "freight train wagons"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 682,
+              "suffix": "",
+              "label": "wagons",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "long train aerial"
+          },
+          "word": "stretching",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 7.3,
+              "suffix": " km",
+              "label": "from end to end",
+              "decimals": 1,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "weight",
+      "text": "Loaded, it weighed almost 100,000 tonnes, and 82,000 of those were iron ore.",
+      "highlight": [
+        "100,000",
+        "tonnes,",
+        "82,000",
+        "iron",
+        "ore."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "loaded ore train wagons"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 100000,
+              "suffix": " t",
+              "label": "almost: the loaded train",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iron ore pile"
+          },
+          "word": "and 82,000",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 82000,
+              "suffix": " t",
+              "label": "of it iron ore",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "engines",
+      "text": "8 locomotives moved it, spread along the train, nearly 1 kilometer apart.",
+      "highlight": [
+        "8",
+        "locomotives",
+        "1",
+        "kilometer"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "diesel locomotive"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 8,
+              "suffix": "",
+              "label": "locomotives",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "freight train curve aerial"
+          },
+          "word": "spread along",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Nearly 1 km between engines",
+              "at": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "driver",
+      "text": "Only the front one had a driver. He ran the other 7 by remote control.",
+      "highlight": [
+        "front",
+        "driver.",
+        "7",
+        "remote",
+        "control."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "train driver cab window"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "1 driver, in the front engine",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "train control lever"
+          },
+          "word": "He ran",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "The other 7: by remote control",
+              "at": 0.4
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So the longest train in history ran on 8 engines and 1 pair of hands.",
+      "highlight": [
+        "longest",
+        "8",
+        "engines",
+        "1",
+        "hands."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "freight train sunset"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hand on lever"
+          },
+          "word": "1 pair"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "railway tracks sunset"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Guinness World Records, longest freight train: 7.353 km long, 682 ore cars pushed by 8 GE AC6000CW diesel-electric locomotives, 99,732.1 tonnes, on 21 June 2001, 275 km from BHP Iron Ore's Newman and Yandi mines to Port Hedland, Western Australia; a control system let the driver in the front locomotive control the other 7 engines, spaced nearly a kilometre apart; the same train also holds the Guinness record for the heaviest freight train (99,732.1 tonnes), https://www.guinnessworldrecords.com/world-records/62967-heaviest-freight-train",
+      "source": "Guinness World Records, 'Longest freight train'",
+      "url": "https://www.guinnessworldrecords.com/world-records/62961-longest-freight-train"
+    },
+    {
+      "claim": "On 21 June 2001 BHP ran a record ore train on the 275 km line to Port Hedland, Western Australia: 682 wagons, 7.352 km long, 99,734 tonnes in total, carrying 82,000 tonnes of iron ore, 8 GE AC6000CW locomotives distributed along the train, one driver controlling the whole train; the longest train to date",
+      "source": "Wikipedia, 'Longest trains' (and 'Mount Newman railway line' for the 82,000 tonnes of ore)",
+      "url": "https://en.wikipedia.org/wiki/Longest_trains"
+    },
+    {
+      "claim": "Record train of 21 June 2001, Yandi mine to Nelson Point, Port Hedland: 682 wagons, 7.353 km, 99,732 tonnes, all 8 AC6000CW locomotives with Locotrol remote control spreading power along the train; driver Tom Forrest (1 man)",
+      "source": "Rail Tram (railtram.com.au), 'On this day: 21 June'",
+      "url": "https://www.railtram.com.au/21-june"
+    },
+    {
+      "claim": "682 ore cars, 7.3 km long, almost 100,000 tons, over 82,000 tonnes of ore, 275 km from Newman to Port Hedland, 8 GE AC6000 engines, only one driver used to operate the train",
+      "source": "Toronto Railway Historical Association, 'The world's longest and heaviest train'",
+      "url": "https://www.trha.ca/the-worlds-longest-and-heaviest-train/"
+    },
+    {
+      "claim": "Typical walking speed is 1.4 m/s (5.0 km/h). Walking the 7,353 m length at 1.4 m/s takes 5,252 s, about 87.5 minutes, so 'almost 90 minutes' to walk past the whole train (own calculation from the two sources)",
+      "source": "Wikipedia, 'Preferred walking speed'",
+      "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed"
+    }
+  ]
 }
