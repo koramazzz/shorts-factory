@@ -1,0 +1,106 @@
+{
+  "id": "phantom-jam",
+  "format": "footage",
+  "ending": "follow",
+  "title": "Phantom Traffic Jams: 22 Cars, No Cause",
+  "description": "",
+  "hashtags": [],
+  "tags": [],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "That jam you lose your evening in may have nothing at the front. But in 2008, 22 cars in Japan showed how it starts.",
+      "highlight": ["nothing", "front.", "2008,", "22"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "traffic jam highway aerial"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "empty road aerial"}, "word": "nothing at"},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "roundabout aerial traffic"}, "word": "But in 2008",
+         "graphics": [{"kind": "stat", "value": 22, "suffix": " cars", "label": "Japan, 2008", "decimals": 0, "at": 0.3, "count": 0.8}]}
+      ],
+      "fx": []
+    },
+    {
+      "id": "setup",
+      "text": "On a circle 230 meters around, every driver was asked to hold a steady 30 kilometers an hour.",
+      "highlight": ["circle", "230", "steady", "30"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "circular road aerial"},
+         "graphics": [{"kind": "stat", "value": 230, "suffix": " m", "label": "around the circle", "decimals": 0, "at": 0.2, "count": 0.9}]},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "speedometer car"}, "word": "every driver",
+         "graphics": [{"kind": "stat", "value": 30, "suffix": " km/h", "label": "the same steady speed for every car", "decimals": 0, "at": 0.6, "count": 0.8}]}
+      ],
+      "fx": []
+    },
+    {
+      "id": "ripple",
+      "text": "At first, it flowed. Then one driver slowed a little. The next braked a bit harder, and the next, harder still.",
+      "highlight": ["flowed.", "little.", "harder,", "still."],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "cars driving road aerial"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "car brake lights"}, "word": "Then one"},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "brake lights traffic night"}, "word": "The next braked"}
+      ],
+      "fx": []
+    },
+    {
+      "id": "stop",
+      "text": "Soon, cars came to a brief stop, with no crash and no bottleneck anywhere.",
+      "highlight": ["stop,", "crash", "bottleneck"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "traffic jam stopped cars"},
+         "graphics": [{"kind": "tag", "text": "No crash. No narrowing. Still a jam.", "at": 0.8}]}
+      ],
+      "fx": []
+    },
+    {
+      "id": "wave",
+      "text": "And the jam itself moved backward, against the traffic, at roughly 20 kilometers an hour.",
+      "highlight": ["backward,", "against", "20"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "highway traffic timelapse"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "highway traffic night aerial"}, "word": "at roughly",
+         "graphics": [{"kind": "stat", "value": 20, "prefix": "about ", "suffix": " km/h", "label": "the jam, rolling backward", "decimals": 0, "at": 0.2, "count": 0.8}]}
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So a jam is not always a place. It is a wave of brakes, rolling back toward you.",
+      "highlight": ["place.", "wave", "brakes,"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "city traffic night timelapse"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "red tail lights traffic"}, "word": "It is a wave"}
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": ["follow"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "highway night timelapse"},
+         "graphics": [{"kind": "follow", "text": "Follow for more", "at": 0.1}]}
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "In a 2008 experiment by a Japanese group (Yuki Sugiyama, Nagoya University), 22 cars drove on a circular track 230 m around; drivers were asked to go steadily at 30 km/h; at first the flow was free, then tiny speed fluctuations had a cumulative effect and led to brief standstills, with no bottleneck; published in New Journal of Physics on 4 March 2008",
+      "source": "EurekAlert! / Institute of Physics news release, 'Scientists reveal what causes traffic jams' (4 March 2008)",
+      "url": "https://www.eurekalert.org/news-releases/677375"
+    },
+    {
+      "claim": "Same experiment: 22 vehicles on a 230 m single-lane circuit, cruising at 30 km/h; cars were forced to stop completely for a moment; the shockwave jam travelled backwards through the ring of vehicles at roughly 20 km/h",
+      "source": "OneIndia (New Scientist report), 'Shockwave traffic jam recreated on test track' (4 March 2008)",
+      "url": "https://www.oneindia.com/2008/03/04/shockwave-traffic-jam-recreated-test-track-1204625520.html"
+    },
+    {
+      "claim": "Paper: Sugiyama et al., 'Traffic jams without bottlenecks: experimental evidence for the physical mechanism of the formation of a jam', New J. Phys. 10 033001 (2008): a jam cluster appears without a bottleneck and propagates backward like a solitary wave, at the same speed as a jam cluster on a highway",
+      "source": "New Journal of Physics 10 033001 (2008)",
+      "url": "https://iopscience.iop.org/article/10.1088/1367-2630/10/3/033001"
+    }
+  ]
+}
