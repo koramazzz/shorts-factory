@@ -63,7 +63,7 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Close-up of a worn iron pickaxe and an old leather bag lying in dusty earth beside the round opening of a deep hand-dug well shaft in a desert, a simple wooden windlass with a rope above the hole, warm late-afternoon light, slow push-in. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "query": "Close-up of an old iron digging hoe and a worn leather bucket resting on dusty earth beside the round opening of a deep hand-dug well shaft in a desert, a simple wooden windlass with a rope above the hole, warm late-afternoon light, slow push-in. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
             "id": "qanat/tools.mp4"
           },
           "word": "long before"
@@ -219,7 +219,7 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Wide golden-hour aerial shot of bright green fields and orchards in a dry desert valley, fed by one thin straight irrigation channel, bare beige mountains behind, slow forward drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "query": "Wide golden-hour aerial shot of small bright green fields and orchards of an old oasis in a dry desert valley, narrow earthen irrigation channels lined with trees running between the fields, bare beige mountains behind, slow forward drift. No roads, no cars, no power lines, no modern buildings. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
             "id": "qanat/fields.mp4"
           }
         }
@@ -235,7 +235,7 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Wide golden-hour aerial shot of bright green fields and orchards in a dry desert valley, fed by one thin straight irrigation channel, bare beige mountains behind, slow forward drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "query": "Wide golden-hour aerial shot of small bright green fields and orchards of an old oasis in a dry desert valley, narrow earthen irrigation channels lined with trees running between the fields, bare beige mountains behind, slow forward drift. No roads, no cars, no power lines, no modern buildings. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
             "id": "qanat/fields.mp4",
             "start": 5.0
           },
