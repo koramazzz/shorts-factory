@@ -2,7 +2,145 @@
   "id": "dna-thread",
   "format": "3d",
   "ending": "follow",
+  "title": "How Long Is Your DNA? 2 Meters Per Cell",
+  "description": "How long is your DNA? Stretch out the DNA from one of your cells and it is about 2 meters long, yet it fits inside a nucleus about 10 micrometers wide.\nBlow that nucleus up to a tennis ball and the DNA becomes a 13 km thread, thinner than a human hair, wound around about 30 million tiny spools (nucleosomes) and folded again and again until it fits.",
+  "hashtags": [
+    "#shorts",
+    "#dna",
+    "#humanbody",
+    "#biology",
+    "#science"
+  ],
+  "tags": [
+    "how long is your dna",
+    "how does dna fit in a cell",
+    "dna length in one cell",
+    "dna packaging",
+    "nucleosome",
+    "chromatin",
+    "cell nucleus size",
+    "human body to scale",
+    "biology shorts"
+  ],
   "overlay": "dna-thread",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "dnaMeters": 2,
+    "nucleusMicrometers": 10,
+    "ballCentimeters": 6.7,
+    "helixNanometers": 2,
+    "thinnestHairMicrometers": 17,
+    "spools": 30000000
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Your DNA is 2 meters long. The space it lives in, you will never see. Watch how it fits.",
+      "highlight": [
+        "2",
+        "never",
+        "fits."
+      ],
+      "fx": []
+    },
+    {
+      "id": "unwound",
+      "text": "That is the DNA from just 1 of your cells, stretched end to end.",
+      "highlight": [
+        "1",
+        "stretched"
+      ]
+    },
+    {
+      "id": "nucleus",
+      "text": "It is packed into the nucleus, typically about 10 micrometers wide.",
+      "highlight": [
+        "nucleus,",
+        "10"
+      ]
+    },
+    {
+      "id": "blowup",
+      "text": "Now blow that nucleus up to the size of a tennis ball.",
+      "highlight": [
+        "tennis",
+        "ball."
+      ]
+    },
+    {
+      "id": "thread",
+      "text": "The DNA inside becomes a thread 13 kilometers long, and still thinner than a human hair.",
+      "highlight": [
+        "13",
+        "thinner"
+      ]
+    },
+    {
+      "id": "spools",
+      "text": "It is not just stuffed in. It is wound around about 30 million tiny spools.",
+      "highlight": [
+        "wound",
+        "30"
+      ]
+    },
+    {
+      "id": "fold",
+      "text": "Then the spools coil and fold, again and again, until it all fits.",
+      "highlight": [
+        "coil",
+        "fold,"
+      ]
+    },
+    {
+      "id": "remember",
+      "text": "2 meters of you, folded into a speck you will never see.",
+      "highlight": [
+        "2",
+        "speck"
+      ]
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Each diploid human cell contains about 2 meters of DNA (about 6 billion base pairs at about 0.34 nm each); checked 2026-12-06",
+      "source": "Nature Education Scitable, DNA Packaging: Nucleosomes and Chromatin",
+      "url": "https://www.nature.com/scitable/topicpage/dna-packaging-nucleosomes-and-chromatin-310"
+    },
+    {
+      "claim": "Length of DNA in a mammalian nucleus: 2 meters; nucleus diameter typically about 10 micrometers (Scitable gives 10 to 20 microns, so 10 is the conservative small end); checked 2026-12-06",
+      "source": "BioNumbers (Harvard), BNID 104208: Length of DNA in nucleus",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=104208"
+    },
+    {
+      "claim": "Tennis ball diameter 6.54 to 6.86 cm (type 1 and 2 balls); the video uses 6.7 cm, the middle of the range; checked 2026-12-06",
+      "source": "ITF Rules of Tennis 2026, Appendix I",
+      "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf"
+    },
+    {
+      "claim": "Scale check: a 10 micrometer nucleus as a 6.7 cm ball is a 6,700 times enlargement, so 2 m of DNA becomes 13.4 km (13.1 to 13.7 km over the whole legal ball range): '13 kilometers'",
+      "source": "Arithmetic from the sources above",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=104208"
+    },
+    {
+      "claim": "DNA double helix (B-DNA) is about 2.0 nm wide (the article's text also gives 2.37 nm); 6,700 times wider is 13.4 to 15.9 micrometers; checked 2026-12-06",
+      "source": "Wikipedia, Nucleic acid double helix (B-DNA)",
+      "url": "https://en.wikipedia.org/wiki/B-DNA"
+    },
+    {
+      "claim": "Human hair is 17 to 181 micrometers in diameter, so even the thinnest hair (17) is wider than the 13 to 16 micrometer scaled thread: 'thinner than a human hair'; checked 2026-12-06",
+      "source": "The Physics Factbook, Diameter of a Human Hair (Brian Ley, 1999)",
+      "url": "https://hypertextbook.com/facts/1999/BrianLey.shtml"
+    },
+    {
+      "claim": "Each human cell contains about 30 million nucleosomes, the histone 'spools' DNA wraps about 1.7 times around (cross-check: about 6 billion base pairs over a repeat of 150 to 230 bp gives 26 to 40 million); the spools are then coiled and folded into higher-order chromatin; checked 2026-12-06",
+      "source": "Wikipedia, Nucleosome; Nature Education Scitable, DNA Packaging",
+      "url": "https://en.wikipedia.org/wiki/Nucleosome"
+    }
+  ]
 }
