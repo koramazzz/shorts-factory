@@ -70,7 +70,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ripe bananas"
+            "query": "bananas market",
+            "id": "18091",
+            "start": 3.6
           },
           "word": "and yours",
           "graphics": []
@@ -90,7 +92,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "peeled banana"
+            "query": "banana flower young fruit",
+            "id": "28255",
+            "start": 1
           },
           "graphics": []
         },
@@ -296,7 +300,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tractor spraying"
+            "query": "tractor spraying",
+            "id": "10176",
+            "start": 0.5
           },
           "word": "and no spray",
           "graphics": []
@@ -315,7 +321,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana fruit"
+            "query": "banana flower",
+            "id": "259063",
+            "start": 2
           },
           "graphics": []
         }
