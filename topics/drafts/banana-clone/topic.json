@@ -43,7 +43,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bananas market stall"
+            "query": "bananas market",
+            "id": "18091",
+            "start": 0.3
           },
           "graphics": []
         },
@@ -51,7 +53,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana plantation"
+            "query": "banana bunch black and white",
+            "id": "73976",
+            "start": 2
           },
           "word": "We lost",
           "graphics": [
@@ -66,7 +70,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana bunch kitchen"
+            "query": "banana"
           },
           "word": "and yours",
           "graphics": []
@@ -86,7 +90,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sliced banana"
+            "query": "banana slices"
           },
           "graphics": []
         },
@@ -94,7 +98,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "young banana plant"
+            "query": "banana plantation stumps",
+            "id": "136466",
+            "start": 16
           },
           "word": "Each plant",
           "graphics": []
@@ -115,7 +121,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana plantation aerial"
+            "query": "banana farm"
           },
           "graphics": [
             {
@@ -142,7 +148,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dry banana leaves"
+            "query": "banana plantation dead stem",
+            "id": "136466",
+            "start": 3
           },
           "graphics": [
             {
@@ -156,7 +164,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "soil close up"
+            "query": "soil in hands",
+            "id": "186512",
+            "start": 1
           },
           "word": "a soil fungus",
           "graphics": [
@@ -176,7 +186,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana trees rows"
+            "query": "banana plantation walk",
+            "id": "136467",
+            "start": 38
           },
           "word": "What killed",
           "graphics": []
@@ -196,7 +208,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "green bananas tree"
+            "query": "green bananas"
           },
           "graphics": [
             {
@@ -210,7 +222,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana harvest"
+            "query": "bananas"
           },
           "word": "About 50",
           "graphics": [
@@ -241,7 +253,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dying banana plant"
+            "query": "banana plantation walk",
+            "id": "136467",
+            "start": 24
           },
           "graphics": [
             {
@@ -255,7 +269,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana farm drone"
+            "query": "banana tree"
           },
           "word": "It is in",
           "graphics": [
@@ -274,7 +288,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "spraying crops"
+            "query": "crop sprayer"
           },
           "word": "and no spray",
           "graphics": []
@@ -293,7 +307,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bananas close up"
+            "query": "yellow bananas"
           },
           "graphics": []
         }
