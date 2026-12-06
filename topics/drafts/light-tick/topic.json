@@ -2,15 +2,161 @@
   "id": "light-tick",
   "format": "3d",
   "ending": "loop",
-  "title": "Light vs your phone's chip",
-  "description": "Draft: how far light travels in 1 tick of a phone chip.",
+  "title": "Light Can't Cross Your Phone in 1 Tick",
+  "description": "How far does light travel in 1 nanosecond? About 30 cm, the length of a ruler. And a phone chip ticks over 3 billion times a second, so in 1 tick light gets under 10 cm: less than the length of the phone.\nStep by step: in 1 second light covers 299,792 km, 7.5 laps of the Earth. Cut that second into 1 billion slices and each nanosecond is worth just 30 cm of light.\nComputer pioneer Grace Hopper handed out 30 cm wires, 1 nanosecond each, to show that smaller parts make faster computers.",
+  "hashtags": [
+    "#shorts",
+    "#physics",
+    "#speedoflight",
+    "#science",
+    "#gracehopper"
+  ],
+  "tags": [
+    "speed of light",
+    "how far does light travel in a nanosecond",
+    "light in one nanosecond",
+    "nanosecond 30 cm",
+    "grace hopper nanosecond",
+    "grace hopper wire",
+    "speed of light vs computer chip",
+    "phone processor clock speed",
+    "how fast is light",
+    "light around the earth in one second",
+    "what is a nanosecond",
+    "physics shorts"
+  ],
   "overlay": "light-tick",
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "data": {
+    "lightKmPerSecond": 299792.458,
+    "earthRadiusKm": 6378.137,
+    "rulerCm": 30,
+    "phoneCm": [
+      7.16,
+      14.76,
+      0.78
+    ],
+    "clockGHz": 3.4,
+    "labels": {
+      "second": "1 second",
+      "laps": "laps",
+      "slice": "1 / 1,000,000,000 s",
+      "nanosecond": "1 nanosecond",
+      "wire": "1 wire = 1 nanosecond",
+      "ticks": "3,000,000,000+ ticks a second",
+      "tick": "1 tick",
+      "under": "under 10 cm",
+      "hopper": "Grace Hopper, computer pioneer",
+      "slices": "slices"
+    }
+  },
   "scenes": [
     {
       "id": "hook",
-      "text": "Light is too slow to cross your phone in 1 tick of its chip.",
-      "highlight": ["slow", "1"]
+      "text": "Light is too slow for your phone. Before it crosses 15 centimeters, your chip has ticked again, and the reason fits on a ruler.",
+      "highlight": [
+        "slow",
+        "15",
+        "ruler."
+      ],
+      "fx": []
+    },
+    {
+      "id": "second",
+      "text": "1 second: light covers almost 300,000 kilometers, 7.5 laps of the Earth.",
+      "highlight": [
+        "300,000",
+        "7.5"
+      ]
+    },
+    {
+      "id": "slice",
+      "text": "Cut that second into 1 billion slices: 1 nanosecond each.",
+      "highlight": [
+        "billion",
+        "nanosecond"
+      ]
+    },
+    {
+      "id": "ruler",
+      "text": "In 1 nanosecond, light gets only 30 centimeters: about a ruler.",
+      "highlight": [
+        "30",
+        "ruler."
+      ]
+    },
+    {
+      "id": "hopper",
+      "text": "Grace Hopper handed out wires this long, to show that smaller parts make faster computers.",
+      "highlight": [
+        "wires",
+        "smaller"
+      ]
+    },
+    {
+      "id": "chip",
+      "text": "Your phone's chip ticks over 3 billion times every second.",
+      "highlight": [
+        "3",
+        "billion"
+      ]
+    },
+    {
+      "id": "tick",
+      "text": "So in 1 tick, light gets under 10 centimeters. Your phone is about 15 centimeters.",
+      "highlight": [
+        "10",
+        "15"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "7.5 laps of Earth a second, and still,",
+      "highlight": [
+        "7.5",
+        "still,"
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "The speed of light in vacuum is exactly 299,792,458 m/s (exact by definition of the metre): 'almost 300,000 kilometers' in 1 second; in 1 nanosecond light travels 29.98 cm: '30 centimeters: about a ruler' (a common ruler is 30 cm); checked 2026-12-06",
+      "source": "NIST Reference on Constants, Units and Uncertainty: speed of light in vacuum",
+      "url": "https://physics.nist.gov/cuu/Constants/Value/c.html"
+    },
+    {
+      "claim": "Earth's equatorial radius is 6,378.137 km, so its equator is 2 x pi x 6,378.137 = 40,075 km; 299,792 / 40,075 = 7.48 laps a second: '7.5 laps of the Earth'; checked 2026-12-06",
+      "source": "NASA NSSDCA, Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    {
+      "claim": "A nanosecond is one billionth of a second: '1 billion slices, 1 nanosecond each'; Grace Hopper's wires are each about 30 cm (11.8 in) long, the distance an electrical signal travels in a nanosecond; she began handing them out in the late 1960s to show that smaller components would produce faster computers: 'wires this long, to show that smaller parts make faster computers'; checked 2026-12-06",
+      "source": "Smithsonian National Museum of American History, Nanoseconds Associated with Grace Hopper",
+      "url": "https://si.edu/es/object/nanoseconds-associated-grace-hopper%3Anmah_692464"
+    },
+    {
+      "claim": "In her own words, 'a nanosecond is 11.8 inches long', the distance a signal could travel in a nanosecond at the velocity of light; she used the wires in lectures (1983 clip, 1985 museum lecture); checked 2026-12-06",
+      "source": "Open Culture, Grace Hopper Shows Us How to Visualize a Nanosecond (1983)",
+      "url": "https://openculture.com/2019/05/pioneering-computer-scientist-grace-hopper-shows-us-how-to-visualize-a-nanosecond-1983.html"
+    },
+    {
+      "claim": "Snapdragon 8 Gen 3 CPU clock speed up to 3.4 GHz (also sold as 3.0 GHz and 3.3 GHz versions): 'ticks over 3 billion times every second'; the overlay uses 3.4 GHz; checked 2026-12-06",
+      "source": "Qualcomm, Snapdragon 8 Gen 3 Mobile Platform specifications",
+      "url": "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-3-mobile-platform"
+    },
+    {
+      "claim": "iPhone 16 CPU listed as hexa-core 2 x 4.04 GHz + 4 x 2.20 GHz, so flagship phone chips run above 3 GHz; at 3.0 GHz one tick lasts 0.333 ns and light travels 9.99 cm, at 3.4 GHz 8.8 cm, at 4.04 GHz 7.4 cm: 'under 10 centimeters' in 1 tick; checked 2026-12-06",
+      "source": "GSMArena, Apple iPhone 16 full specifications",
+      "url": "https://m.gsmarena.com/apple_iphone_16-13317.php"
+    },
+    {
+      "claim": "iPhone 16 height 147.6 mm, width 71.6 mm, depth 7.80 mm: 'your phone is about 15 centimeters'; since light gets under 10 cm in 1 tick, the chip ticks again before light crosses 15 cm; the overlay uses these dimensions for a plain, unbranded phone; checked 2026-12-06",
+      "source": "Apple Support, iPhone 16 Technical Specifications",
+      "url": "https://support.apple.com/en-in/121029"
+    }
+  ]
 }
