@@ -2,15 +2,164 @@
   "id": "gold-cube",
   "format": "3d",
   "ending": "loop",
-  "title": "All the Gold Ever Mined (Draft)",
-  "description": "Draft: every tonne of gold ever mined, shown as one cube at true scale.",
+  "title": "All the Gold Ever Mined: 1 Cube, 23 m",
+  "description": "How much gold has ever been mined? About 224,000 tonnes, and almost all of it still exists. Melted into one cube, each side is only about 23 meters: shorter than a tennis court.\nShown to scale: 1 liter of gold (over 19 kg), the full cube next to a tennis court and a person, what it is used for (nearly half jewelry, less than a fifth held by central banks), the 2 thirds dug up since 1950, and the 37 cm layer the world's mines add each year.\nWhy is it all still here? Gold barely reacts with anything: it does not rust or corrode, so rings, coins and bars are melted down and reused instead of lost.",
+  "hashtags": [
+    "#shorts",
+    "#gold",
+    "#chemistry",
+    "#science",
+    "#scale"
+  ],
+  "tags": [
+    "all the gold ever mined",
+    "how much gold has been mined",
+    "how much gold is in the world",
+    "gold cube",
+    "all the gold in the world in one cube",
+    "above ground gold stocks",
+    "gold density",
+    "1 liter of gold weight",
+    "gold mined since 1950",
+    "gold mine production per year",
+    "why gold does not rust",
+    "chemistry shorts",
+    "science to scale"
+  ],
   "overlay": "gold-cube",
+  "data": {
+    "tonnes": 224200,
+    "densityTPerM3": 19.32,
+    "annualTonnes": 3672,
+    "since1950": 0.667,
+    "courtM": [
+      23.77,
+      10.97
+    ],
+    "courtSinglesM": 8.23,
+    "uses": [
+      {
+        "id": "jewelry",
+        "name": "Jewelry",
+        "share": 0.44
+      },
+      {
+        "id": "bars",
+        "name": "Bars and coins",
+        "share": 0.21
+      },
+      {
+        "id": "banks",
+        "name": "Central banks",
+        "share": 0.18
+      },
+      {
+        "id": "other",
+        "name": "Other",
+        "share": 0.17
+      }
+    ]
+  },
   "scenes": [
     {
       "id": "hook",
-      "text": "Every gold ring, coin and bar ever made fits in one cube.",
-      "highlight": ["one", "cube."]
+      "text": "Gold never dies. You could still hold almost every gram ever mined, over 220,000 tonnes in 1 cube. But how big?",
+      "highlight": [
+        "never",
+        "220,000",
+        "cube.",
+        "big?"
+      ]
+    },
+    {
+      "id": "liter",
+      "text": "Here is 1 liter of gold. It already weighs over 19 kilograms.",
+      "highlight": [
+        "liter",
+        "19"
+      ]
+    },
+    {
+      "id": "cube",
+      "text": "Now melt down all of it. Each side of the cube: about 23 meters.",
+      "highlight": [
+        "all",
+        "23"
+      ]
+    },
+    {
+      "id": "court",
+      "text": "Not even the length of a tennis court.",
+      "highlight": [
+        "tennis"
+      ]
+    },
+    {
+      "id": "uses",
+      "text": "Nearly half of it is jewelry. Central banks hold less than a fifth.",
+      "highlight": [
+        "half",
+        "jewelry.",
+        "fifth."
+      ]
+    },
+    {
+      "id": "recent",
+      "text": "And 2 thirds of the cube was dug up since 1950.",
+      "highlight": [
+        "2",
+        "1950."
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Each year, mines add a layer just 37 centimeters thick. And it stays, because",
+      "highlight": [
+        "37",
+        "stays,"
+      ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "Total above-ground gold stock about 224,200 tonnes at end-Q3 2026 (around 222,600 tonnes mined throughout history): 'over 220,000 tonnes'; melted into one cube it would measure around 22.6 meters on each side: 'about 23 meters'; checked 2026-12-07",
+      "source": "World Gold Council, How much gold has been mined?",
+      "url": "https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold-has-been-mined"
+    },
+    {
+      "claim": "Since gold is virtually indestructible, almost all of the metal ever mined is still around in one form or another: 'gold never dies', 'you could still hold almost every gram ever mined'; checked 2026-12-07",
+      "source": "World Gold Council, How much gold has been mined?",
+      "url": "https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold-has-been-mined"
+    },
+    {
+      "claim": "Around two-thirds of all gold mined in history has been mined since 1950: '2 thirds of the cube was dug up since 1950'; checked 2026-12-07",
+      "source": "World Gold Council, How much gold has been mined?",
+      "url": "https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold-has-been-mined"
+    },
+    {
+      "claim": "Above-ground stock by use (end-Q3 2026): jewellery ~98,700 t (44%): 'nearly half is jewelry'; central banks ~39,300 t (18%): 'less than a fifth'; bars and coins ~48,100 t (21%); ETFs 2%, OTC 4% and other 11% shown together as 'Other 17%'; checked 2026-12-07",
+      "source": "World Gold Council, Above-ground stocks",
+      "url": "https://www.gold.org/goldhub/data/how-much-gold"
+    },
+    {
+      "claim": "Gold density 19.32 g/cm3 at room temperature, so 1 liter (1,000 cm3) weighs 19.32 kg: 'over 19 kilograms'; the cube's side from 224,200 t / 19.32 t per m3 = 11,605 m3 is 22.6 m, matching the World Gold Council figure; checked 2026-12-07",
+      "source": "LBMA, Wonders of Gold: Density of gold",
+      "url": "https://www.lbma.org.uk/wonders-of-gold/items/density-of-gold"
+    },
+    {
+      "claim": "World gold mine production 3,672 tonnes in 2025, a record (3,650 t in 2024): 3,672 t / 19.32 t per m3 = 190 m3, spread over the cube's 22.6 m x 22.6 m top (511 m2) is a layer 0.37 m thick: 'a layer just 37 centimeters thick'; checked 2026-12-07",
+      "source": "World Gold Council, You asked, we answered: are we running out of gold? (2026)",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/03/you-asked-we-answered-are-we-running-out-gold"
+    },
+    {
+      "claim": "Gold is chemically unreactive and does not corrode (it dissolves only in aqua regia): 'it stays'; checked 2026-12-07",
+      "source": "Royal Society of Chemistry, Periodic Table: Gold",
+      "url": "https://periodic-table.rsc.org/element/79/gold"
+    },
+    {
+      "claim": "A tennis court is 23.77 m long, 10.97 m wide for doubles and 8.23 m for singles: the 22.6 m cube side is 'not even the length of a tennis court'; checked 2026-12-07",
+      "source": "ITF, Rules of Tennis 2026, Rule 1 The Court",
+      "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf"
+    }
+  ]
 }
