@@ -43,7 +43,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "traffic jam aerial drone"
+            "query": "brake lights traffic night",
+            "id": "12769",
+            "start": 6
           }
         },
         {
@@ -114,7 +116,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "speedometer needle"
+            "query": "speedometer car",
+            "id": "336253",
+            "start": 3
           },
           "word": "every driver",
           "graphics": [
