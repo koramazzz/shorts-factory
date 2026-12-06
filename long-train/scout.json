@@ -1,0 +1,221 @@
+{
+ "topic": "long-train",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "walking past",
+   "text": "Almost 90 minutes is what you would lose walking past the longest train ever. Yet 1 man drove it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "walking on tracks",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "152798",
+     "title": "couple, lovers, hands, love, street, walking",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0
+    },
+    {
+     "n": 1,
+     "id": "6387",
+     "title": "people, commerce, shop, busy, mall, walking",
+     "page": "https://pixabay.com/videos/id-6387/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "192357",
+     "title": "trees, forest, snow, track, winter, dji, drone, sky, nature, countryside, landscape",
+     "page": "https://pixabay.com/videos/id-192357/",
+     "duration": 35.0
+    },
+    {
+     "n": 3,
+     "id": "3627",
+     "title": "shoes, walking, feet, legs, many, crowd, people, city, town",
+     "page": "https://pixabay.com/videos/id-3627/",
+     "duration": 16.0
+    },
+    {
+     "n": 4,
+     "id": "21782",
+     "title": "walking, busy, people, pace, step, bike, way, street, legs, live wallpaper",
+     "page": "https://pixabay.com/videos/id-21782/",
+     "duration": 44.0
+    },
+    {
+     "n": 5,
+     "id": "329674",
+     "title": "snow, winter, nature, river, wharf, dock, girl, walking, snowy, cold, landscape",
+     "page": "https://pixabay.com/videos/id-329674/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the longest train in history ran on 8 engines and 1 pair of hands.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "train sunset",
+   "sheet": "payoff-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "26209",
+     "title": "mexico, architecture, city, metro, train, sunset, transport, people, construction, works",
+     "page": "https://pixabay.com/videos/id-26209/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "202761",
+     "title": "train tracks, tracks, sunset, forest, afternoon, netherlands, drenthe, agriculture",
+     "page": "https://pixabay.com/videos/id-202761/",
+     "duration": 28.0
+    },
+    {
+     "n": 2,
+     "id": "202751",
+     "title": "train tracks, tracks, sunset, forest, agriculture, netherlands, drenthe, afternoon",
+     "page": "https://pixabay.com/videos/id-202751/",
+     "duration": 24.0
+    },
+    {
+     "n": 3,
+     "id": "202762",
+     "title": "train tracks, tracks, sunset, forest, afternoon, netherlands, drenthe, agriculture",
+     "page": "https://pixabay.com/videos/id-202762/",
+     "duration": 23.0
+    },
+    {
+     "n": 4,
+     "id": "32750",
+     "title": "sunset, evening sky, clouds, light, train, power generation, renewable energy, wind power, heaven, sun",
+     "page": "https://pixabay.com/videos/id-32750/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "202750",
+     "title": "train tracks, tracks, sunset, forest, agriculture, netherlands, drenthe, afternoon",
+     "page": "https://pixabay.com/videos/id-202750/",
+     "duration": 28.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 1,
+   "word": "1 pair",
+   "text": "So the longest train in history ran on 8 engines and 1 pair of hands.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "railway sunset",
+   "sheet": "payoff-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "145827",
+     "title": "traffic, lights, dawn, morning, fog, city, urban, building, railway lines",
+     "page": "https://pixabay.com/videos/id-145827/",
+     "duration": 22.0
+    },
+    {
+     "n": 1,
+     "id": "29594",
+     "title": "early morning, train, city, downtown, golden hour, railway, sky, drone footage, drone shot, tucson, arizona, sunrise, morning, delivery, drone",
+     "page": "https://pixabay.com/videos/id-29594/",
+     "duration": 26.0
+    },
+    {
+     "n": 2,
+     "id": "223076",
+     "title": "railroad bridge, subway, city, traffic, han river, seoul, commuting, passage, sunset, bridge, cars, intersection",
+     "page": "https://pixabay.com/videos/id-223076/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "28672",
+     "title": "winery, railroad, almond, almond farm, almond tree, farm, farming, green, summer, windmill, sunset, road, highway",
+     "page": "https://pixabay.com/videos/id-28672/",
+     "duration": 8.0
+    },
+    {
+     "n": 4,
+     "id": "28666",
+     "title": "train, california, winery, railroad, almond, almond farm, almond tree, farm, farming, green, summer, windmill, sunset, road, highway",
+     "page": "https://pixabay.com/videos/id-28666/",
+     "duration": 7.0
+    },
+    {
+     "n": 5,
+     "id": "28667",
+     "title": "winery, railroad, almond, almond farm, almond tree, farm, farming, green, summer, windmill, sunset, road, california, countryside, scenic, landscape, sky, trees",
+     "page": "https://pixabay.com/videos/id-28667/",
+     "duration": 11.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "railroad",
+   "sheet": "close-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "9005",
+     "title": "tube, metro, subway, underground, transport, transportation, urban, city, train, public, travel, railway, station, railroad, tunnel, traffic, speed, fast, rail",
+     "page": "https://pixabay.com/videos/id-9005/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "1003",
+     "title": "subway, metro, train, urban, city, public transport, new york, underground, transportation, station, transport, travel, railway, transit, railroad, technology, platform, motion",
+     "page": "https://pixabay.com/videos/id-1003/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "2213",
+     "title": "train, rail, weather, railroad, transport, engine, transportation, railway, travel, speed, journey, locomotive, rain, time lapse, time, lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-2213/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "32000",
+     "title": "western railway, west railway station, railroad, station, train, traffic, architecture, to travel, platform, rails, route, track, railroad tracks, railway tracks, railroad track, track bed, railway line, empty, lonely",
+     "page": "https://pixabay.com/videos/id-32000/",
+     "duration": 34.0
+    },
+    {
+     "n": 4,
+     "id": "137023",
+     "title": "han river, seoul, magok bridge, airport railroad, railroad tracks, korea",
+     "page": "https://pixabay.com/videos/id-137023/",
+     "duration": 56.0
+    },
+    {
+     "n": 5,
+     "id": "3639",
+     "title": "rails, drive train, train, track, railroads, railroad, rail, transport, station, platform, rail transport, railroad track, locomotive, traffic, trains, 60fps",
+     "page": "https://pixabay.com/videos/id-3639/",
+     "duration": 6.0
+    }
+   ]
+  }
+ ]
+}
