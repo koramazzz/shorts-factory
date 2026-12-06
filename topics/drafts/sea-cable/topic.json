@@ -112,14 +112,25 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hair macro"
-          }
+            "query": "light tunnel",
+            "id": "68978",
+            "start": 0.5
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Each glass fiber: about as thin as a hair",
+              "at": 0.3
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "data light speed"
+            "query": "light tunnel",
+            "id": "68978",
+            "start": 5
           },
           "word": "Lasers fire"
         }
@@ -248,7 +259,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cargo ship anchored"
+            "query": "anchor",
+            "id": "91783",
+            "start": 3
           },
           "word": "dragging anchors"
         }
