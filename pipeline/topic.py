@@ -9,6 +9,7 @@ REQUIRED_TOPIC = ("id", "title", "description", "overlay", "scenes", "sources")
 REQUIRED_SCENE = ("id", "text", "highlight")
 BROLL_PROVIDERS = ("nasa", "pixabay")
 BROLL_KINDS = ("image", "video")
+ENDINGS = ("loop", "follow")
 
 
 class TopicError(ValueError):
@@ -33,6 +34,8 @@ def validate(topic: dict) -> dict:
         raise TopicError(f"topic is missing {missing}")
     if not isinstance(topic.get("overrides", {}), dict):
         raise TopicError("overrides must be an object")
+    if topic.get("ending", ENDINGS[0]) not in ENDINGS:
+        raise TopicError(f"unknown ending {topic['ending']!r}; use one of {ENDINGS}")
     if not topic["scenes"]:
         raise TopicError("topic has no scenes")
     seen = set()

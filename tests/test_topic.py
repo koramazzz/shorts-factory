@@ -18,6 +18,18 @@ def test_missing_topic_key(topic, key):
         validate(topic)
 
 
+@pytest.mark.parametrize("ending", ["loop", "follow"])
+def test_known_ending_passes(topic, ending):
+    topic["ending"] = ending
+    assert validate(topic) is topic
+
+
+def test_unknown_ending(topic):
+    topic["ending"] = "Loop"
+    with pytest.raises(TopicError, match="ending"):
+        validate(topic)
+
+
 def test_no_scenes(topic):
     topic["scenes"] = []
     with pytest.raises(TopicError):
