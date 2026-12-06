@@ -8,6 +8,298 @@
   "tags": [],
   "overlay": "doc",
   "textures": [],
-  "scenes": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Imagine your field cracking open, and before a day has passed, a volcano 50 meters tall stands on your corn. But that was only the start.",
+      "highlight": [
+        "cracking",
+        "50",
+        "start."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "corn field"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "volcano eruption night"
+          },
+          "word": "a volcano",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 50,
+              "suffix": " m",
+              "label": "tall, in 1 day",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "erupting volcano ash"
+          },
+          "word": "But that"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "farmer",
+      "text": "Mexico, 1943. A farmer was burning weeds in his field when the ground split.",
+      "highlight": [
+        "1943.",
+        "split."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "farm field smoke"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Michoacán, Mexico, 1943",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ground crack steam"
+          },
+          "word": "when the ground"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "week",
+      "text": "In 1 week, the new cone was 100 meters tall.",
+      "highlight": [
+        "1",
+        "100"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cinder cone eruption"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 100,
+              "suffix": " m",
+              "label": "after 1 week",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "lava",
+      "text": "Then came the lava, for 9 years. It buried 2 towns.",
+      "highlight": [
+        "lava,",
+        "9",
+        "2"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lava flow"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cooled lava field"
+          },
+          "word": "It buried"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "church",
+      "text": "Today, only a church tower still rises out of the black rock.",
+      "highlight": [
+        "church",
+        "black"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "church ruins lava"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "height",
+      "text": "When it went quiet in 1952, it stood 424 meters tall. Taller than the Eiffel Tower.",
+      "highlight": [
+        "1952,",
+        "424",
+        "taller"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Paricutin"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 424,
+              "suffix": " m",
+              "label": "tall when it stopped",
+              "decimals": 0,
+              "at": 1.0,
+              "count": 1.0
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "volcano crater aerial"
+          },
+          "word": "Taller than",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 1,
+              "scale": "linear",
+              "items": [
+                {
+                  "label": "Eiffel Tower",
+                  "value": 330,
+                  "text": "330 m"
+                },
+                {
+                  "label": "The cornfield volcano",
+                  "value": 424,
+                  "text": "424 m"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "field",
+      "text": "And it is 1 of over 1,000 volcanoes in that part of Mexico.",
+      "highlight": [
+        "1,000",
+        "volcanoes"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "volcanic landscape mexico"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1148,
+              "suffix": "",
+              "label": "volcanoes in this field",
+              "decimals": 0,
+              "at": 0.8,
+              "count": 1.0
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So the quiet ground under a field can become a mountain in one lifetime.",
+      "highlight": [
+        "quiet",
+        "mountain",
+        "lifetime."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "green field wind"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "volcano mountain clouds"
+          },
+          "word": "can become"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "volcano sunset"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
   "sources": []
 }
