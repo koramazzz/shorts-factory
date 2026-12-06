@@ -1,0 +1,232 @@
+{
+ "topic": "cornfield-volcano",
+ "shots": [
+  {
+   "scene": "farmer",
+   "shot": 1,
+   "word": "when his field",
+   "text": "Mexico, 1943. A farmer was burning weeds when his field split.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "lava fissure",
+   "sheet": "farmer-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "378988",
+     "title": "lava, volcano, fire, iceland, nature, landscape, smoke, hot, heat, fissure, geology, volcanology, eruption, crater, magma, hazard, debris, icelandic",
+     "page": "https://pixabay.com/videos/id-378988/",
+     "duration": 16.0
+    },
+    {
+     "n": 1,
+     "id": "253436",
+     "title": "volcano, nature, iceland, landscape, fire, mountain, lava, smoke, animals, bird, wildlife",
+     "page": "https://pixabay.com/videos/id-253436/",
+     "duration": 9.0
+    },
+    {
+     "n": 2,
+     "id": "152085",
+     "title": "volcano, iceland, icelandic, eruption, smoking, fire, lava, glow, drone, nature, pollution",
+     "page": "https://pixabay.com/videos/id-152085/",
+     "duration": 15.0
+    },
+    {
+     "n": 3,
+     "id": "130156",
+     "title": "volcano, eruption, fire, heat, burn, volcanic, iceland, nature, magma, cone, fissure, vent",
+     "page": "https://pixabay.com/videos/id-130156/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "152174",
+     "title": "volcano, smoke, fire, heat, flame, burn, geology, volcanology, spatter, splash, iceland, nature, lava, magma, eruption",
+     "page": "https://pixabay.com/videos/id-152174/",
+     "duration": 22.0
+    },
+    {
+     "n": 5,
+     "id": "144678",
+     "title": "volcano lava, explosion, volcano, lava, volcanic, hot, nature",
+     "page": "https://pixabay.com/videos/id-144678/",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "scene": "week",
+   "shot": 0,
+   "word": "(start)",
+   "text": "In 1 week, the new cone was 100 meters tall.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "cinder cone",
+   "sheet": "week-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "129678",
+     "title": "butterfly, comma, insect, flower, pollination, feeding, cone flower, animal",
+     "page": "https://pixabay.com/videos/id-129678/",
+     "duration": 42.0
+    },
+    {
+     "n": 1,
+     "id": "130156",
+     "title": "volcano, eruption, fire, heat, burn, volcanic, iceland, nature, magma, cone, fissure, vent",
+     "page": "https://pixabay.com/videos/id-130156/",
+     "duration": 19.0
+    },
+    {
+     "n": 2,
+     "id": "42333",
+     "title": "king lily, cone and, wildflower, plant, wind",
+     "page": "https://pixabay.com/videos/id-42333/",
+     "duration": 58.0
+    },
+    {
+     "n": 3,
+     "id": "138565",
+     "title": "cone flower, butterfly, bee, insect, feeding, pollination, summer, growth, garden, nature",
+     "page": "https://pixabay.com/videos/id-138565/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "160630",
+     "title": "moon, crater, volcano, geology, volcanology, unusual, unearthly, fantasy, cone, dessert, iceland, lava, landscape",
+     "page": "https://pixabay.com/videos/id-160630/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "129915",
+     "title": "hop, tap, field, hop cones, hop field, climber plant, cone-shaped ears of corn, hop blossoms, crop, agriculture, nature",
+     "page": "https://pixabay.com/videos/id-129915/",
+     "duration": 17.0
+    }
+   ]
+  },
+  {
+   "scene": "lava",
+   "shot": 1,
+   "word": "It buried",
+   "text": "Then came the lava, for 9 years. It buried 2 towns.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "black lava rock",
+   "sheet": "lava-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "253436",
+     "title": "volcano, nature, iceland, landscape, fire, mountain, lava, smoke, animals, bird, wildlife",
+     "page": "https://pixabay.com/videos/id-253436/",
+     "duration": 9.0
+    },
+    {
+     "n": 1,
+     "id": "152085",
+     "title": "volcano, iceland, icelandic, eruption, smoking, fire, lava, glow, drone, nature, pollution",
+     "page": "https://pixabay.com/videos/id-152085/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "152174",
+     "title": "volcano, smoke, fire, heat, flame, burn, geology, volcanology, spatter, splash, iceland, nature, lava, magma, eruption",
+     "page": "https://pixabay.com/videos/id-152174/",
+     "duration": 22.0
+    },
+    {
+     "n": 3,
+     "id": "144678",
+     "title": "volcano lava, explosion, volcano, lava, volcanic, hot, nature",
+     "page": "https://pixabay.com/videos/id-144678/",
+     "duration": 6.0
+    },
+    {
+     "n": 4,
+     "id": "262905",
+     "title": "mountain, volcano, lava",
+     "page": "https://pixabay.com/videos/id-262905/",
+     "duration": 11.0
+    },
+    {
+     "n": 5,
+     "id": "204899",
+     "title": "ocean, road, beach, sand, black lava, aerial, beautiful, nature, holiday, travel, 4k, landscape",
+     "page": "https://pixabay.com/videos/id-204899/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "church",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Only a church tower still rises from the black rock.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "Paricutin",
+   "sheet": null,
+   "candidates": []
+  },
+  {
+   "scene": "field",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It is 1 of over 1,000 volcanoes in that region.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "volcanic cones aerial",
+   "sheet": "field-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "130156",
+     "title": "volcano, eruption, fire, heat, burn, volcanic, iceland, nature, magma, cone, fissure, vent",
+     "page": "https://pixabay.com/videos/id-130156/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "344380",
+     "title": "aerial view, beach, blue water, carbon, clean, destination, drone, golden, hike, island, madeira, nature, ocean, paradise, porto santo, portugal, portuguese, sand, sustainability, sustainable, transparent, tropical, holidays, mountains, volcanic",
+     "page": "https://pixabay.com/videos/id-344380/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "216058",
+     "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+     "page": "https://pixabay.com/videos/id-216058/",
+     "duration": 33.0
+    },
+    {
+     "n": 3,
+     "id": "307130",
+     "title": "geology, nature, landscape, canyon, cliff, volcano, travel, iceland, river, sky, clouds, glacier, green, volcanism, volcanic, icelandic nature",
+     "page": "https://pixabay.com/videos/id-307130/",
+     "duration": 17.0
+    },
+    {
+     "n": 4,
+     "id": "18390",
+     "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+     "page": "https://pixabay.com/videos/id-18390/",
+     "duration": 11.0
+    },
+    {
+     "n": 5,
+     "id": "37079",
+     "title": "ijen, crater, indonesia, mine, volcano, fog, java, miners, dangerous, landscape, nature, volcanic, sulfur, mountains, smoke",
+     "page": "https://pixabay.com/videos/id-37079/",
+     "duration": 22.0
+    }
+   ]
+  }
+ ]
+}
