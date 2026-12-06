@@ -1,0 +1,19 @@
+{
+  "report_date": "2026-12-06",
+  "timezone": "Europe/Istanbul",
+  "read_at": "2026-12-07T00:30+03:00",
+  "followers": {"youtube": 0, "instagram": 0, "facebook": 0, "tiktok": 0},
+  "videos": {
+    "lightning-sun": {
+      "youtube": {"views": 101, "likes": 0, "comments": 0, "stayed_pct": 9.8},
+      "facebook_instagram_crosspost": {"views": 305, "likes": 0, "comments": 0},
+      "tiktok": {"views": 0, "likes": 0, "comments": 0}
+    },
+    "sun-scale": {
+      "youtube": {"views": 62, "likes": 0, "comments": 0, "stayed_pct": 6.8, "avg_pct_viewed": 27.0},
+      "instagram": {"views": 253, "likes": 4, "comments": 0},
+      "facebook": {"views": 246, "likes": 0, "comments": 0},
+      "tiktok": {"views": 0, "likes": 0, "comments": 0}
+    }
+  }
+}
