@@ -46,7 +46,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "freight train"
+            "query": "freight train jungle aerial",
+            "id": "200571",
+            "start": 3
           },
           "graphics": [
             {
@@ -64,9 +66,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "walking on railway tracks feet",
-            "id": "3171",
-            "start": 4
+            "query": "walking on tracks"
           },
           "word": "walking past"
         },
@@ -74,9 +74,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train cab view railway",
-            "id": "9005",
-            "start": 1
+            "query": "railroad tracks train view",
+            "id": "142723",
+            "start": 2
           },
           "word": "Yet 1 man"
         }
@@ -99,7 +99,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cargo train"
+            "query": "australia outback aerial",
+            "id": "316435",
+            "start": 3
           },
           "graphics": [
             {
@@ -108,14 +110,6 @@
               "at": 0.3
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "mining"
-          },
-          "word": "hauling iron ore"
         },
         {
           "broll": {
@@ -142,7 +136,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "quarry aerial"
+            "query": "australia outback plateau aerial",
+            "id": "318341",
+            "start": 2
           },
           "word": "from the mines"
         }
@@ -162,7 +158,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train wagons"
+            "query": "cargo train wagons",
+            "id": "7728",
+            "start": 9
           },
           "graphics": [
             {
@@ -215,7 +213,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "coal train"
+            "query": "freight depot aerial",
+            "id": "120547",
+            "start": 30
           },
           "graphics": [
             {
@@ -233,7 +233,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ore"
+            "query": "train tracks aerial",
+            "id": "151439",
+            "start": 4
           },
           "word": "and 82,000",
           "graphics": [
@@ -265,7 +267,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "locomotive"
+            "query": "locomotives row",
+            "id": "90789",
+            "start": 4
           },
           "graphics": [
             {
@@ -283,7 +287,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train aerial"
+            "query": "freight train aerial",
+            "id": "120548",
+            "start": 17
           },
           "word": "spread along",
           "graphics": [
@@ -312,7 +318,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train cockpit"
+            "query": "train cab view tunnel",
+            "id": "9005",
+            "start": 1
           },
           "graphics": [
             {
@@ -326,7 +334,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train driver"
+            "query": "long freight train desert aerial",
+            "id": "53787",
+            "start": 36
           },
           "word": "He ran",
           "graphics": [
@@ -355,14 +365,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train desert"
+            "query": "train sunset"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "train controls"
+            "query": "railway sunset"
           },
           "word": "1 pair"
         }
@@ -380,9 +390,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "railway tracks sunset",
-            "id": "4745",
-            "start": 2
+            "query": "railroad"
           },
           "graphics": [
             {
