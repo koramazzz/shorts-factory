@@ -43,9 +43,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "traffic jam",
-            "id": "84970",
-            "start": 6
+            "query": "rush hour traffic"
           }
         },
         {
