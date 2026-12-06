@@ -9,14 +9,14 @@
   const CFG = {
     fov: 35, exposure: 1.0,
     earth: { segments: 192, atmosphere: 1.022 },
-    look: { nightGain: 2.2, oceanShine: 0.55, rim: 0.85, cloudOpacity: 0.3, haze: [0.025, 0.06, 0.15] },
+    look: { nightGain: 2.2, oceanShine: 0.55, rim: 0.85, cloudOpacity: 0.06, haze: [0.01, 0.025, 0.06] },
     stars: { count: 1400, seed: 33, radius: 40, size: 0.05, brightness: 0.5 },
     // sun direction in camera space (right, up, toward the camera): day keeps the facing side lit,
     // night turns it away so the city lights show
     sun: { day: [-0.45, 0.4, 0.8], night: [-0.3, 0.3, -0.9] },
     cap: {
       lift: 1.003,                                // the cap's shell sits just above the ground
-      color: [1.0, 0.85, 0.3], fill: 0.16, ring: 0.95, ringPx: 7, glowPx: 26, dimOutside: 0.45,
+      color: [1.0, 0.85, 0.3], fill: 0.1, ring: 0.95, ringPx: 7, glowPx: 26, dimOutside: 0.45,
     },
     // camera poses: where it looks from (lat, lon), distance in Earth radii, and how far (pixels) the
     // globe is lifted above the frame's centre to keep it clear of the captions
