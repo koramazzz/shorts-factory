@@ -35,7 +35,8 @@ first, motion graphics on top, narration and captions generated, rendered in Git
 ## Content rules (these protect the channel)
 
 - Real footage and imagery first (NASA, Pixabay). Code-drawn graphics explain; they do not replace
-  real images. No AI-generated video or images.
+  real images. No AI-generated video or images, except in topics of the "ai" format (an owner-approved
+  test, see "AI-format videos" below).
 - Every number in a script is checked against a source, and the check is written down in the topic's
   `sources` list. No invented facts.
 - NASA material: never use the NASA logo, never imply NASA endorses the channel, avoid footage that
@@ -80,7 +81,7 @@ The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skil
 
 ## Making a video
 
-1. Write `topics/drafts/<id>/topic.json`: script, sources, `format` ("footage" or "3d", kept in the
+1. Write `topics/drafts/<id>/topic.json`: script, sources, `format` ("footage", "3d" or "ai", kept in the
    metadata so the formats can be compared), `ending` (see below), and shots (each shot starts on
    a word of its scene's text and asks for footage with a provider, kind and query).
 
@@ -100,6 +101,22 @@ The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skil
    the queue is empty. Check frames from the topic's release before handing the video over. The
    owner uploads from the releases with each platform's own scheduler (API uploads from unaudited
    apps are locked to private on YouTube and TikTok).
+
+## AI-format videos
+
+A test the owner approved: every shot is a clip generated in Flow (labs.google/fx/tools/flow, Google
+Veo) on the owner's Google AI Pro account, through Claude in Chrome on his Mac. His monthly Flow
+credits are limited, so make few, deliberate generations and never retry a clip more than twice.
+
+1. Write the topic as usual (script, sources, `format: "ai"`, `ending`), with one shot per clip. Each
+   shot's broll is `{"provider": "generated", "kind": "video", "query": "<the exact Flow prompt>",
+   "id": "clips-<id>/<shot>.mp4"}`. Prompts ask for vertical 9:16, no text, no logos or brands, no
+   real or recognisable people, and show exactly what that line says; clips are at most 8 seconds.
+2. Generate each clip in Flow, download it, and look at it: reject clips with garbled shapes, text,
+   faces or anything the line does not say.
+3. Upload the clips as assets of a pre-release named `clips-<id>`
+   (`gh release create clips-<id> --prerelease --title clips-<id> <files>`), then queue the topic.
+   The release notes of the video then start with an upload note to label it as AI-generated.
 
 Run locally: `python -m pipeline build topics/queue/<id>` (needs ffmpeg, Chrome, `npm ci` in
 `renderer/`).
