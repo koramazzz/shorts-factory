@@ -2,6 +2,334 @@
   "id": "cloud-weight",
   "format": "footage",
   "ending": "follow",
-  "scenes": [],
-  "sources": []
+  "title": "How Much Does a Cloud Weigh? 500 Tonnes",
+  "description": "How much does a cloud weigh? A puffy cumulus cloud about 1 kilometer across holds about 500,000 kilograms (500 tonnes) of water, about as much as 100 elephants.\nSo why do clouds float? The water is spread thin, split into tiny droplets that fall about 1 centimeter a second, and rising air holds them up until millions merge into a raindrop.",
+  "hashtags": [
+    "#shorts",
+    "#clouds",
+    "#weather",
+    "#rain",
+    "#science"
+  ],
+  "tags": [
+    "how much does a cloud weigh",
+    "cloud weight",
+    "why do clouds float",
+    "how do clouds stay up",
+    "cloud droplets",
+    "how does rain form",
+    "cumulus cloud",
+    "weather",
+    "science shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "The cloud above you weighs 500 tonnes. So what holds it up, and why does it never fall on you?",
+      "highlight": [
+        "500",
+        "tonnes.",
+        "never"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cumulus clouds timelapse"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "white clouds blue sky"
+          },
+          "word": "So what holds"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "weight",
+      "text": "A puffy cloud 1 kilometer across holds about 500,000 kilograms of water. As heavy as 100 elephants.",
+      "highlight": [
+        "500,000",
+        "100",
+        "elephants."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cumulus cloud"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 500000,
+              "suffix": " kg",
+              "label": "of water in one puffy cloud",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 1.0
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "elephants herd savanna"
+          },
+          "word": "As heavy",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 100,
+              "suffix": "",
+              "label": "elephants",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "spread",
+      "text": "But it is spread out: just 0.5 grams in each cubic meter.",
+      "highlight": [
+        "spread",
+        "0.5"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "flying through clouds"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fog mist drifting"
+          },
+          "word": "just 0.5 grams",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0.5,
+              "suffix": " g",
+              "label": "of water per cubic meter",
+              "decimals": 1,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "droplets",
+      "text": "Split into droplets 0.02 millimeters wide, each falls just 1 centimeter a second.",
+      "highlight": [
+        "0.02",
+        "1"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mist droplets macro"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0.02,
+              "suffix": " mm",
+              "label": "one cloud droplet",
+              "decimals": 2,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clouds slow motion"
+          },
+          "word": "each falls",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1,
+              "suffix": " cm/s",
+              "label": "how fast it falls",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "lift",
+      "text": "Warm air rising inside the cloud is faster, and carries them back up.",
+      "highlight": [
+        "rising",
+        "up."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cumulus clouds growing timelapse"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Rising warm air",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "rain",
+      "text": "Rain starts only when millions merge into one drop that falls 1,000 times faster.",
+      "highlight": [
+        "millions",
+        "1,000"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rain drops falling"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "heavy rain"
+          },
+          "word": "that falls",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 1,
+              "scale": "linear",
+              "items": [
+                {
+                  "label": "Cloud droplet",
+                  "value": 1,
+                  "text": "1 cm/s"
+                },
+                {
+                  "label": "Big raindrop",
+                  "value": 1000,
+                  "text": "10 m/s"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So a cloud is not light. Its water is just too tiny to fall.",
+      "highlight": [
+        "not",
+        "tiny"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "big white cloud sky"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clouds sunset timelapse"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "A cumulus cloud of 1 cubic kilometer holds about 0.5 g of water per cubic meter, about 500,000 kg (1.1 million pounds) of water in all",
+      "source": "USGS Water Science School, How much does a cloud weigh?",
+      "url": "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh"
+    },
+    {
+      "claim": "A cloud about a kilometer on a side: 0.5 g of water per cubic meter, 500,000 kg in all (same calculation)",
+      "source": "GLOBE Program scientists' blog (Peggy LeMone, NCAR)",
+      "url": "https://www.globe.gov/explore-science/scientists-blog/archived-posts/sciblog/index.html_p=121.html"
+    },
+    {
+      "claim": "Such a cloud weighs about as much as 100 elephants (Peggy LeMone, NCAR)",
+      "source": "Mental Floss, How Much Does a Cloud Weigh?",
+      "url": "https://www.mentalfloss.com/article/49786/how-much-does-cloud-weigh"
+    },
+    {
+      "claim": "Cloud droplets are typically about 10 microns in radius (0.02 mm across) and fall about 1 centimeter per second; a large raindrop falls about 10 meters per second (1,000 times faster)",
+      "source": "UW-Madison SSEC, The Weather Guys: How fast do raindrops fall?",
+      "url": "https://wxguys.ssec.wisc.edu/2018/07/16/raindrop-speed"
+    },
+    {
+      "claim": "Cloud droplets do not fall because their fall speed cannot overcome the updrafts that support the cloud; millions of cloud droplets are needed to make a single raindrop",
+      "source": "USGS Water Science School, Precipitation and the Water Cycle",
+      "url": "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"
+    },
+    {
+      "claim": "Updrafts in convective (heap) clouds exceed a few meters per second, faster than droplets fall",
+      "source": "Scientific American, Why do clouds float when they weigh so much?",
+      "url": "https://www.scientificamerican.com/article/why-do-clouds-float-when/"
+    }
+  ]
 }
