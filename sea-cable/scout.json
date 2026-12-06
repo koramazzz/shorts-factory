@@ -1,0 +1,167 @@
+{
+ "topic": "sea-cable",
+ "shots": [
+  {
+   "scene": "inside",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "hair macro",
+   "sheet": "inside-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "34855",
+     "title": "macro, clock, glitter, mechanism, time",
+     "page": "https://pixabay.com/videos/id-34855/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "43633",
+     "title": "hair, wind, girl, woman, people, person, model, young, dream, human, sunlight, passion, alone, aesthetics",
+     "page": "https://pixabay.com/videos/id-43633/",
+     "duration": 17.0
+    },
+    {
+     "n": 2,
+     "id": "164215",
+     "title": "flower, poppy, wind, wildflower, plant, macro, affix, red",
+     "page": "https://pixabay.com/videos/id-164215/",
+     "duration": 37.0
+    },
+    {
+     "n": 3,
+     "id": "14815",
+     "title": "macro, insect, yard, wasp, colombia",
+     "page": "https://pixabay.com/videos/id-14815/",
+     "duration": 27.0
+    },
+    {
+     "n": 4,
+     "id": "26493",
+     "title": "colours, pattern, texture, abstract, macro, close-up",
+     "page": "https://pixabay.com/videos/id-26493/",
+     "duration": 74.0
+    },
+    {
+     "n": 5,
+     "id": "38909",
+     "title": "woman, sunset, nature, sunrise, wind, hair",
+     "page": "https://pixabay.com/videos/id-38909/",
+     "duration": 29.0
+    }
+   ]
+  },
+  {
+   "scene": "inside",
+   "shot": 1,
+   "word": "Lasers fire",
+   "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "data light speed",
+   "sheet": "inside-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "267745",
+     "title": "hong kong, china, transportation, work smart, transportation timelapse, transport, traffic circle drive, traffic, time lapse exterior, telecommunication forward, telecom electronic electric, system advance connect, sustainable energy power, structural landscape background, street travel, rush hour fast speed, roundabout road intersection, round cross bridge, public transport, path way direction, night time commute, neon light illuminated, metro junction center, logistics big data",
+     "page": "https://pixabay.com/videos/id-267745/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "3735",
+     "title": "elevator, shopping center, gold, yellow, the shops, light, speed, clients",
+     "page": "https://pixabay.com/videos/id-3735/",
+     "duration": 46.0
+    },
+    {
+     "n": 2,
+     "id": "21118",
+     "title": "seoul, traffic, cars, city, speed, lights, south korea, night, outdoor, street, live wallpaper",
+     "page": "https://pixabay.com/videos/id-21118/",
+     "duration": 6.0
+    },
+    {
+     "n": 3,
+     "id": "21115",
+     "title": "seoul, street, traffic, cars, speed, motorcycle, people, movement",
+     "page": "https://pixabay.com/videos/id-21115/",
+     "duration": 6.0
+    },
+    {
+     "n": 4,
+     "id": "19627",
+     "title": "street, traffic, cars, city, night, view, car, skyscrapers, quick, vehicle, dynamics, transport, technology, speed, modern, luxury",
+     "page": "https://pixabay.com/videos/id-19627/",
+     "duration": 17.0
+    },
+    {
+     "n": 5,
+     "id": "14900",
+     "title": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology",
+     "page": "https://pixabay.com/videos/id-14900/",
+     "duration": 24.0
+    }
+   ]
+  },
+  {
+   "scene": "ships",
+   "shot": 1,
+   "word": "dragging anchors",
+   "text": "2 in 3 faults come from ships: fishing gear and dragging anchors.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "cargo ship anchored",
+   "sheet": "ships-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "23544",
+     "title": "bridge, terminal, architecture, traffic, cargo, lights, city, container, evening, port, shipping, ship, sea, aeral",
+     "page": "https://pixabay.com/videos/id-23544/",
+     "duration": 32.0
+    },
+    {
+     "n": 1,
+     "id": "374656",
+     "title": "ship, sailing ship, anchored, port, sky, cloud, nippon maru, training ship, japan",
+     "page": "https://pixabay.com/videos/id-374656/",
+     "duration": 11.0
+    },
+    {
+     "n": 2,
+     "id": "1103",
+     "title": "buoy, harbor, port, water, ocean, nautical, float, marine, sailing, maritime, safety, navigation, equipment, marker, ship, yacht, sea, boat, logistics, cargo, vessel, 132543586",
+     "page": "https://pixabay.com/videos/id-1103/",
+     "duration": 54.0
+    },
+    {
+     "n": 3,
+     "id": "141045",
+     "title": "container, ship, cargo, logistics",
+     "page": "https://pixabay.com/videos/id-141045/",
+     "duration": 59.0
+    },
+    {
+     "n": 4,
+     "id": "23215",
+     "title": "container ship, transport, logistics, cargo, container, shipping, export, ship, trade, port, import, industry, transportation, logistic, terminal",
+     "page": "https://pixabay.com/videos/id-23215/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "222294",
+     "title": "ship, cargo ships, barge, waterway, channel, water, nature, landscape",
+     "page": "https://pixabay.com/videos/id-222294/",
+     "duration": 15.0
+    }
+   ]
+  }
+ ]
+}
