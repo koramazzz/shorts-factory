@@ -1,0 +1,291 @@
+{
+  "id": "qanat",
+  "format": "ai",
+  "ending": "follow",
+  "title": "This 2,000-Year-Old Tunnel Still Flows",
+  "description": "How did ancient Persia bring water across the desert with no pumps? With a qanat: a gently sloping tunnel, dug by hand, that lets gravity carry groundwater from under the hills out to the fields.\nA line of vertical shafts runs above each qanat; they let air in and carried the dug earth out in leather bags, and from the air they look like a string of craters. At Gonabad in Iran, the Qasabeh qanat is more than 2,000 years old, its deepest shaft drops 300 meters, more than 30 kilometers of tunnel still carry water, and it supplies nearly 40,000 people. The Persian Qanat has been a UNESCO World Heritage Site since 2016.",
+  "hashtags": [
+    "#shorts",
+    "#history",
+    "#engineering",
+    "#ancientpersia",
+    "#qanat"
+  ],
+  "tags": [
+    "qanat",
+    "persian qanat",
+    "qasabeh qanat",
+    "gonabad qanat",
+    "kariz",
+    "ancient engineering",
+    "ancient irrigation",
+    "how did ancient people get water",
+    "water without pumps",
+    "underground aqueduct",
+    "ancient persia",
+    "iran history",
+    "unesco world heritage",
+    "history shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Under this desert, water you will never see has flowed for over 2,000 years, long before any pump existed. And nobody used a machine to dig it.",
+      "highlight": [
+        "never",
+        "2,000",
+        "pump",
+        "machine"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow aerial drone shot gliding along a long straight line of round crater-like mounds of dug earth, each with a dark hole in its centre, stretching across a dry beige desert plain toward distant brown mountains, early morning low sun, long shadows. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/craters.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 2000,
+              "suffix": "+ years",
+              "label": "and still flowing",
+              "decimals": 0,
+              "at": 2.4,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Close-up of a worn iron pickaxe and an old leather bag lying in dusty earth beside the round opening of a deep hand-dug well shaft in a desert, a simple wooden windlass with a rope above the hole, warm late-afternoon light, slow push-in. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/tools.mp4"
+          },
+          "word": "long before"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "tunnel",
+      "text": "It is a qanat, from ancient Persia: a tunnel that slopes so gently, gravity alone carries the water out from under the hills.",
+      "highlight": [
+        "qanat,",
+        "gently,",
+        "gravity"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Inside a narrow hand-carved underground tunnel of packed earth and rock, a shallow stream of clear water flowing steadily along the floor toward the camera, a single small oil lamp on a ledge giving warm light, slow push forward along the tunnel. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/tunnel.mp4"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Qanat: ancient Persia",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Clear water pouring out of the arched mouth of an ancient underground tunnel into an open earthen irrigation channel that runs between green pomegranate orchards and mud-brick walls in a desert village, soft morning light, slow drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/outlet.mp4"
+          },
+          "word": "gravity alone"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "shafts",
+      "text": "The craters are shafts. Each one let air in and carried the dirt out, one leather bag at a time.",
+      "highlight": [
+        "shafts.",
+        "air",
+        "dirt"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Looking straight up from the bottom of a deep, narrow, round hand-dug earthen well shaft toward a small bright circle of blue sky, an old rope hanging down the centre, dust drifting in the beam of light, very slow upward push. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/shaft.mp4",
+            "start": 0.3
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "gonabad",
+      "text": "At Gonabad, the deepest shaft drops 300 meters. More than 30 kilometers of tunnel still carry water to nearly 40,000 people.",
+      "highlight": [
+        "300",
+        "30",
+        "40,000"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Slow aerial drone shot gliding along a long straight line of round crater-like mounds of dug earth, each with a dark hole in its centre, stretching across a dry beige desert plain toward distant brown mountains, early morning low sun, long shadows. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/craters.mp4",
+            "start": 5.0
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Gonabad, Iran",
+              "at": 0.1
+            },
+            {
+              "kind": "stat",
+              "value": 300,
+              "suffix": " meters",
+              "label": "deepest shaft",
+              "decimals": 0,
+              "at": 1.0,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Inside a narrow hand-carved underground tunnel of packed earth and rock, a shallow stream of clear water flowing steadily along the floor toward the camera, a single small oil lamp on a ledge giving warm light, slow push forward along the tunnel. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/tunnel.mp4",
+            "start": 5.2
+          },
+          "word": "More than 30",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 30,
+              "suffix": "+ km",
+              "label": "of tunnel",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Clear water pouring out of the arched mouth of an ancient underground tunnel into an open earthen irrigation channel that runs between green pomegranate orchards and mud-brick walls in a desert village, soft morning light, slow drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/outlet.mp4",
+            "start": 4.5
+          },
+          "word": "still carry",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 40000,
+              "prefix": "~",
+              "label": "people supplied",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Long before engines, the only pump was a gentle slope.",
+      "highlight": [
+        "engines,",
+        "slope."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Wide golden-hour aerial shot of bright green fields and orchards in a dry desert valley, fed by one thin straight irrigation channel, bare beige mountains behind, slow forward drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/fields.mp4"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [],
+      "shots": [
+        {
+          "broll": {
+            "provider": "generated",
+            "kind": "video",
+            "query": "Wide golden-hour aerial shot of bright green fields and orchards in a dry desert valley, fed by one thin straight irrigation channel, bare beige mountains behind, slow forward drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/fields.mp4",
+            "start": 5.0
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The Qasabeh (Ghasabeh) qanat of Gonabad dates from the 3rd-4th centuries BCE (UNESCO nomination); Wikipedia dates it to 700-500 BCE and lists it as 'In use'; Encyclopedia ECI puts it at 2,500-2,700 years and says it 'remains fully functional today': 'water ... has flowed for over 2,000 years'; checked 2026-12-06",
+      "source": "UNESCO World Heritage Centre, The Persian Qanat nomination file; Wikipedia, Qanats of Ghasabeh",
+      "url": "https://whc.unesco.org/document/152821"
+    },
+    {
+      "claim": "Qanats bring water from an underground source 'via gravity, therefore eliminating the need for pumping', through 'a gently sloping tunnel accessed by a series of well-like vertical shafts'; UNESCO: 'The water is conducted by gravity due to the gentle slope of the tunnel to the exit', the mother well being sunk into the aquifer of an alluvial fan at the foot of the hills: 'a tunnel that slopes so gently, gravity alone carries the water out from under the hills', 'long before any pump existed' (UNESCO: pumped wells reached Iran in the early 1950s); checked 2026-12-06",
+      "source": "Wikipedia, Qanat; UNESCO, The Persian Qanat nomination file",
+      "url": "https://en.wikipedia.org/wiki/Qanat"
+    },
+    {
+      "claim": "The vertical shafts 'support construction and maintenance of the underground channel as well as air interchange'; 'The excavated material is usually transported by means of leather bags up the vertical shafts'; 'From the air, these shafts look like a string of bomb craters': 'The craters are shafts. Each one let air in and carried the dirt out, one leather bag at a time'; qanats were dug by hand ('nobody used a machine to dig it'); checked 2026-12-06",
+      "source": "Wikipedia, Qanat",
+      "url": "https://en.wikipedia.org/wiki/Qanat"
+    },
+    {
+      "claim": "UNESCO nomination: the Doolab-e branch of the Qasabeh qanat has a 300 m deep mother well (main branch 200 m); Encyclopedia ECI: the mother well reaches 'between 300 and 340 meters': 'the deepest shaft drops 300 meters'; checked 2026-12-06",
+      "source": "UNESCO, The Persian Qanat nomination file; ECI, Qasabeh Qanat of Gonabad",
+      "url": "https://www.ecieco.org/en/article/211/Qasabeh-Qanat-of-Gonabad-The-World-s-Deepest-Water-Supply"
+    },
+    {
+      "claim": "Wikipedia: total length 33,113 m with 427 wells; ECI: main channel 'extends over 33 kilometers'; UNESCO: main qanat over 13 km plus the Doolab-e branch over 29 km: 'More than 30 kilometers of tunnel'; checked 2026-12-06",
+      "source": "Wikipedia, Qanats of Ghasabeh; UNESCO nomination file",
+      "url": "https://en.wikipedia.org/wiki/Qanats_of_Ghasabeh"
+    },
+    {
+      "claim": "Gonabad's qanat 'still provides drinking and agricultural water to nearly 40,000 people': 'still carry water to nearly 40,000 people'; ECI: 'continuously discharging fresh water to sections of Gonabad and its surrounding agricultural greenbelts'; checked 2026-12-06",
+      "source": "Wikipedia, Qanat",
+      "url": "https://en.wikipedia.org/wiki/Qanat"
+    },
+    {
+      "claim": "The Persian Qanat, including the Qasabeh qanat, was inscribed as a UNESCO World Heritage Site in 2016 (description only); checked 2026-12-06",
+      "source": "Wikipedia, Qanats of Ghasabeh",
+      "url": "https://en.wikipedia.org/wiki/Qanats_of_Ghasabeh"
+    }
+  ]
+}
