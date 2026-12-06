@@ -38,7 +38,11 @@
       "value": 100
     },
     "bundleNotes": 100,
-    "millionNotes": 10000,
+    "amounts": {
+      "million": 1000000,
+      "billion": 1000000000,
+      "trillion": 1000000000000
+    },
     "buildingM": 828,
     "spaceKm": 100,
     "stationKm": 400,
@@ -82,7 +86,7 @@
     },
     {
       "id": "trillion",
-      "text": "Now a trillion. It passes the edge of space at 100 kilometers, then the space station at 400, and stops at about 1,100 kilometers.",
+      "text": "Now a trillion. It passes the edge of space at 100 kilometers, the space station at 400, and stops near 1,100 kilometers.",
       "highlight": [
         "trillion.",
         "100",
