@@ -60,7 +60,8 @@ def build(topic_dir: Path) -> Path:
     video = compose.finish(scene_files, mix_path, out_dir / f"{topic['id']}.mp4", cfg)
     used = [name for name, path in textures.items() if path]
     all_assets = [a for found in assets for a in found]
-    meta = metadata.describe(topic, metadata.credits(all_assets, cfg["assets"], used, cfg["assets"]["textures"]))
+    meta = metadata.describe(topic, metadata.credits(all_assets, cfg["assets"], used, cfg["assets"]["textures"]),
+                             metadata.upload_notes(all_assets, cfg["assets"]))
     (out_dir / f"{topic['id']}.json").write_text(json.dumps(meta, indent=1))
     (out_dir / f"{topic['id']}.txt").write_text(metadata.notes(meta))
     log.info("done: %s (%.1fs)", video, tl["total"])

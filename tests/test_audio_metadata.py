@@ -75,3 +75,19 @@ def test_notes_put_title_description_and_tags_in_order(topic):
     topic["tags"] = ["earth", "space"]
     text = metadata.notes(metadata.describe(topic, []))
     assert text.startswith("T\n\nD") and text.endswith("Tags: earth, space")
+
+
+def test_upload_notes_come_once_per_provider_that_has_one(cfg):
+    a = cfg["assets"]
+    used = [Asset("video", "x", "t", "u", "generated"), Asset("video", "y", "t", "u", "generated"),
+            Asset("video", "z", "t", "u", "pixabay"), None]
+    assert metadata.upload_notes(used, a) == [a["generated"]["upload_note"]]
+
+
+def test_notes_put_upload_notes_first(topic):
+    text = metadata.notes(metadata.describe(topic, [], ["Label it as AI."]))
+    assert text.startswith("UPLOAD NOTE: Label it as AI.\n\nT\n")
+
+
+def test_notes_without_upload_notes_start_with_the_title(topic):
+    assert metadata.notes(metadata.describe(topic, [])).startswith("T\n")

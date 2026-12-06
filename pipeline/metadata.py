@@ -11,7 +11,13 @@ def credits(assets: list, providers_cfg: dict, textures_used: list, textures_cfg
     return lines
 
 
-def describe(topic: dict, credit_lines: list) -> dict:
+def upload_notes(assets: list, providers_cfg: dict) -> list:
+    """Things to do by hand when uploading, such as an AI-content label, one per provider used."""
+    providers = dict.fromkeys(a.provider for a in assets if a)
+    return [providers_cfg[p]["upload_note"] for p in providers if providers_cfg[p].get("upload_note")]
+
+
+def describe(topic: dict, credit_lines: list, notes_for_upload: list = ()) -> dict:
     sources = [f"- {s['claim']}: {s['source']} ({s['url']})" for s in topic["sources"]]
     body = [topic["description"], "", "Sources:", *sources]
     if credit_lines:
@@ -20,9 +26,12 @@ def describe(topic: dict, credit_lines: list) -> dict:
         body += ["", " ".join(topic["hashtags"])]
     return {"id": topic["id"], "format": topic.get("format"),
             "ending": topic.get("ending"), "title": topic["title"],
-            "description": "\n".join(body), "tags": topic.get("tags", [])}
+            "description": "\n".join(body), "tags": topic.get("tags", []),
+            "upload_notes": list(notes_for_upload)}
 
 
 def notes(meta: dict) -> str:
-    """The text to copy into an upload form: title, description and tags."""
-    return "\n".join([meta["title"], "", meta["description"], "", "Tags: " + ", ".join(meta["tags"])])
+    """The text to copy into an upload form: title, description and tags, after anything to do by hand."""
+    todo = [f"UPLOAD NOTE: {n}" for n in meta.get("upload_notes", [])]
+    return "\n".join([*todo, *([""] if todo else []), meta["title"], "", meta["description"], "",
+                      "Tags: " + ", ".join(meta["tags"])])
