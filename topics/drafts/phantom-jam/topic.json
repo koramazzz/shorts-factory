@@ -2,86 +2,303 @@
   "id": "phantom-jam",
   "format": "footage",
   "ending": "follow",
-  "title": "Phantom Traffic Jams: 22 Cars, No Cause",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "Phantom Traffic Jams: 22 Cars, No Crash",
+  "description": "Why does traffic stop for no reason? A phantom traffic jam needs no crash and no roadwork. In the 2008 traffic jam experiment in Japan, 22 cars drove around a circle 230 meters long at a steady 30 km/h, and a jam still formed.\nTiny changes in speed added up: one driver slowed a little, the next braked harder, until cars briefly stood still. The jam then rolled backward against the traffic at roughly 20 km/h, like a wave. Study: Sugiyama et al., New Journal of Physics, 2008.",
+  "hashtags": [
+    "#shorts",
+    "#traffic",
+    "#cities",
+    "#physics",
+    "#science"
+  ],
+  "tags": [
+    "phantom traffic jam",
+    "phantom traffic jams",
+    "why traffic stops for no reason",
+    "traffic jam experiment",
+    "traffic jam without bottleneck",
+    "traffic waves",
+    "shockwave traffic jam",
+    "stop and go traffic",
+    "Sugiyama traffic experiment",
+    "how traffic jams form",
+    "traffic physics",
+    "city traffic",
+    "science shorts"
+  ],
   "overlay": "doc",
   "textures": [],
   "scenes": [
     {
       "id": "hook",
       "text": "That jam you lose your evening in may have nothing at the front. But in 2008, 22 cars in Japan showed how it starts.",
-      "highlight": ["nothing", "front.", "2008,", "22"],
+      "highlight": [
+        "nothing",
+        "front.",
+        "2008,",
+        "22"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "traffic jam highway aerial"}},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "empty road aerial"}, "word": "nothing at"},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "roundabout aerial traffic"}, "word": "But in 2008",
-         "graphics": [{"kind": "stat", "value": 22, "suffix": " cars", "label": "Japan, 2008", "decimals": 0, "at": 0.3, "count": 0.8}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "traffic jam aerial drone"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "empty road aerial",
+            "id": "266987",
+            "start": 3
+          },
+          "word": "nothing at"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "roundabout aerial traffic",
+            "id": "168811",
+            "start": 2
+          },
+          "word": "But in 2008",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 22,
+              "suffix": " cars",
+              "label": "Japan, 2008",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "setup",
       "text": "On a circle 230 meters around, every driver was asked to hold a steady 30 kilometers an hour.",
-      "highlight": ["circle", "230", "steady", "30"],
+      "highlight": [
+        "circle",
+        "230",
+        "steady",
+        "30"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "circular road aerial"},
-         "graphics": [{"kind": "stat", "value": 230, "suffix": " m", "label": "around the circle", "decimals": 0, "at": 0.2, "count": 0.9}]},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "speedometer car"}, "word": "every driver",
-         "graphics": [{"kind": "stat", "value": 30, "suffix": " km/h", "label": "the same steady speed for every car", "decimals": 0, "at": 0.6, "count": 0.8}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "highway loop ramp night",
+            "id": "174319",
+            "start": 20
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 230,
+              "suffix": " m",
+              "label": "around the circle",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.9
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "speedometer needle"
+          },
+          "word": "every driver",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 30,
+              "suffix": " km/h",
+              "label": "the same steady speed for every car",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "ripple",
       "text": "At first, it flowed. Then one driver slowed a little. The next braked a bit harder, and the next, harder still.",
-      "highlight": ["flowed.", "little.", "harder,", "still."],
+      "highlight": [
+        "flowed.",
+        "little.",
+        "harder,",
+        "still."
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "cars driving road aerial"}},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "car brake lights"}, "word": "Then one"},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "brake lights traffic night"}, "word": "The next braked"}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "highway traffic flowing",
+            "id": "20581",
+            "start": 2
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "brake lights rain windshield",
+            "id": "28176",
+            "start": 1
+          },
+          "word": "Then one"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "city traffic night aerial red lights",
+            "id": "21118",
+            "start": 0.5
+          },
+          "word": "The next braked"
+        }
       ],
       "fx": []
     },
     {
       "id": "stop",
       "text": "Soon, cars came to a brief stop, with no crash and no bottleneck anywhere.",
-      "highlight": ["stop,", "crash", "bottleneck"],
+      "highlight": [
+        "stop,",
+        "crash",
+        "bottleneck"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "traffic jam stopped cars"},
-         "graphics": [{"kind": "tag", "text": "No crash. No narrowing. Still a jam.", "at": 0.8}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "traffic jam stopped cars",
+            "id": "23712",
+            "start": 3
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "No crash. No narrowing. Still a jam.",
+              "at": 0.8
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "wave",
       "text": "And the jam itself moved backward, against the traffic, at roughly 20 kilometers an hour.",
-      "highlight": ["backward,", "against", "20"],
+      "highlight": [
+        "backward,",
+        "against",
+        "20"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "highway traffic timelapse"}},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "highway traffic night aerial"}, "word": "at roughly",
-         "graphics": [{"kind": "stat", "value": 20, "prefix": "about ", "suffix": " km/h", "label": "the jam, rolling backward", "decimals": 0, "at": 0.2, "count": 0.8}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "highway traffic dusk",
+            "id": "18082",
+            "start": 0.5
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "highway traffic night aerial",
+            "id": "360754",
+            "start": 3
+          },
+          "word": "at roughly",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 20,
+              "prefix": "about ",
+              "suffix": " km/h",
+              "label": "the jam, rolling backward",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "payoff",
       "text": "So a jam is not always a place. It is a wave of brakes, rolling back toward you.",
-      "highlight": ["place.", "wave", "brakes,"],
+      "highlight": [
+        "place.",
+        "wave",
+        "brakes,"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "city traffic night timelapse"}},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "red tail lights traffic"}, "word": "It is a wave"}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "city traffic night timelapse",
+            "id": "303794",
+            "start": 4
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "red tail lights traffic",
+            "id": "188016",
+            "start": 0.5
+          },
+          "word": "It is a wave"
+        }
       ],
       "fx": []
     },
     {
       "id": "close",
       "text": "Follow for more.",
-      "highlight": ["follow"],
+      "highlight": [
+        "follow"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "highway night timelapse"},
-         "graphics": [{"kind": "follow", "text": "Follow for more", "at": 0.1}]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "valley traffic lights night",
+            "id": "21770",
+            "start": 3
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
       ],
       "fx": []
     }
