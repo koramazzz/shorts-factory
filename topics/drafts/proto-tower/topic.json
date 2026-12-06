@@ -155,7 +155,7 @@
             "kind": "video",
             "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
             "id": "proto-tower/trunk.mp4",
-            "start": 3.0
+            "start": 1.0
           },
           "graphics": [
             {
@@ -237,7 +237,7 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "View through a light microscope of a thin, translucent golden-amber slice of fossil, backlit, showing a dense tangle of thin interwoven tubes of different widths running in all directions, slow drift across the slide and a gentle focus change. No scale bar, no labels. Vertical 9:16, realistic scientific microscopy look, no text, no logos, no people, no faces.",
+            "query": "Full-frame extreme close-up through a light microscope of a thin, translucent golden-amber slice of fossil, backlit, filling the whole frame edge to edge: a dense tangle of thin interwoven tubes of different widths running in all directions, sharp focus throughout, very slow steady drift across the slide. No circular eyepiece border, no pointer, no numbers, no scale bar, no labels, no overlays. Vertical 9:16, realistic scientific microscopy look, no text, no logos, no people, no faces.",
             "id": "proto-tower/tubes.mp4"
           },
           "graphics": [
