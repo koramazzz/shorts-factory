@@ -70,7 +70,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana"
+            "query": "ripe bananas"
           },
           "word": "and yours",
           "graphics": []
@@ -90,7 +90,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana slices"
+            "query": "peeled banana"
           },
           "graphics": []
         },
@@ -121,7 +121,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana farm"
+            "query": "banana plantation aerial",
+            "id": "300448",
+            "start": 5
           },
           "graphics": [
             {
@@ -208,7 +210,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "green bananas"
+            "query": "green bananas",
+            "id": "47004",
+            "start": 1
           },
           "graphics": [
             {
@@ -222,7 +226,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bananas"
+            "query": "banana plantation aerial road",
+            "id": "300453",
+            "start": 2
           },
           "word": "About 50",
           "graphics": [
@@ -269,7 +275,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana tree"
+            "query": "banana tree sky",
+            "id": "339311",
+            "start": 3
           },
           "word": "It is in",
           "graphics": [
@@ -288,7 +296,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "crop sprayer"
+            "query": "tractor spraying"
           },
           "word": "and no spray",
           "graphics": []
@@ -307,7 +315,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "yellow bananas"
+            "query": "banana fruit"
           },
           "graphics": []
         }
