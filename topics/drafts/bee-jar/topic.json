@@ -1,0 +1,192 @@
+{
+  "id": "bee-jar",
+  "format": "footage",
+  "ending": "follow",
+  "title": "1 Jar of Honey: Nearly 800 Bee Lifetimes",
+  "description": "How much honey does one bee make? In her whole life, a worker honeybee makes about 1/12 of a teaspoon, less than 1 gram, so 1 teaspoon of honey is the life's work of 12 bees.\nA 1 pound (450 gram) jar takes nearly 800 bee lifetimes, visits to 2 million flowers and over 88,000 kilometers (55,000 miles) of flying, more than twice around the Earth.",
+  "hashtags": [
+    "#shorts",
+    "#bees",
+    "#honey",
+    "#insects",
+    "#nature"
+  ],
+  "tags": [
+    "how much honey does a bee make",
+    "how much honey does one bee make in its lifetime",
+    "how many bees make a jar of honey",
+    "how many flowers to make honey",
+    "honeybee lifespan",
+    "worker bee",
+    "how is honey made",
+    "bees",
+    "honey",
+    "nature shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "The honey on your teaspoon cost 12 bees their whole lives. Now watch what your jar cost.",
+      "highlight": ["12", "whole", "jar"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "honey spoon dripping"}},
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "honeybees honeycomb"},
+          "word": "12 bees",
+          "graphics": [{"kind": "stat", "value": 12, "suffix": "", "label": "bees for 1 teaspoon", "decimals": 0, "at": 0.1, "count": 0.6}]
+        },
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "honey jar"}, "word": "Now watch"}
+      ],
+      "fx": []
+    },
+    {
+      "id": "life",
+      "text": "In summer, a worker bee lives just 5 to 6 weeks. On every trip out, she visits 50 to 100 flowers.",
+      "highlight": ["5", "6", "weeks.", "100"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "bee flying"},
+          "graphics": [{"kind": "tag", "text": "Summer lifespan: 5 to 6 weeks", "at": 0.6}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "bee pollen flower"},
+          "word": "On every trip",
+          "graphics": [{"kind": "tag", "text": "50 to 100 flowers per trip", "at": 0.3}]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "gram",
+      "text": "All that work makes less than 1 gram of honey. So 1 teaspoon takes 12 of her.",
+      "highlight": ["1", "gram", "12"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "bees honeycomb hive"},
+          "graphics": [{"kind": "stat", "value": 1, "prefix": "< ", "suffix": " g", "label": "of honey in one bee's life", "decimals": 0, "at": 0.6, "count": 0.6}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "honey teaspoon"},
+          "word": "So 1 teaspoon",
+          "graphics": [{"kind": "stat", "value": 12, "suffix": " bees", "label": "per teaspoon", "decimals": 0, "at": 0.2, "count": 0.6}]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "jar",
+      "text": "Now fill a 450 gram jar. That takes nearly 800 bees, and 2 million flowers.",
+      "highlight": ["450", "800", "2", "million"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "honey pouring jar"},
+          "graphics": [{"kind": "stat", "value": 450, "suffix": " g", "label": "one jar of honey", "decimals": 0, "at": 0.4, "count": 0.8}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "beehive frame bees"},
+          "word": "That takes",
+          "graphics": [{"kind": "stat", "value": 800, "prefix": "~", "suffix": "", "label": "bee lifetimes", "decimals": 0, "at": 0.3, "count": 0.8}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "flower meadow"},
+          "word": "2 million",
+          "graphics": [{"kind": "stat", "value": 2, "suffix": " million", "label": "flowers", "decimals": 0, "at": 0.1, "count": 0.5}]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "flight",
+      "text": "Together, they fly over 88,000 kilometers. More than twice around the Earth.",
+      "highlight": ["88,000", "twice"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "bee flying slow motion"},
+          "graphics": [{"kind": "stat", "value": 88000, "suffix": " km", "label": "of flying for 1 jar", "decimals": 0, "at": 0.6, "count": 1.0}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "bees hive entrance"},
+          "word": "More than twice",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 1,
+              "scale": "linear",
+              "items": [
+                {"label": "Once around the Earth", "value": 40075, "text": "40,075 km"},
+                {"label": "Bees, for 1 jar", "value": 88000, "text": "88,000 km"}
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So a jar of honey is more than food. It is nearly 800 lifetimes, sealed in glass.",
+      "highlight": ["800", "lifetimes,"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "honey jar golden"}}
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": ["follow"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "bee on flower"},
+          "graphics": [{"kind": "follow", "text": "Follow for more", "at": 0.1}]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The average worker honey bee makes 1/12 teaspoon of honey in her lifetime; so 12 bees' lifetimes fill 1 teaspoon",
+      "source": "National Honey Board, Honey Trivia",
+      "url": "https://honey.com/newsroom/presskit/honey-trivia"
+    },
+    {
+      "claim": "Same figure: the average worker bee produces about 1/12th teaspoon of honey in her lifetime; a colony visits more than 2 million flowers and may travel 55,000 miles for 1 pound of honey",
+      "source": "UC Agriculture and Natural Resources, Bug Squad: Honey Day",
+      "url": "https://ucanr.edu/blog/bug-squad/article/honey-day"
+    },
+    {
+      "claim": "Bees tap 2 million flowers and fly over 55,000 miles (over 88,500 km at 1.609 km per mile; said as 'over 88,000 kilometers') to make 1 pound of honey (453.6 g; said as 'a 450 gram jar')",
+      "source": "National Honey Board, Honey Trivia",
+      "url": "https://honey.com/newsroom/presskit/honey-trivia"
+    },
+    {
+      "claim": "A honey bee visits 50 to 100 flowers during one collection trip",
+      "source": "National Honey Board, Honey Trivia",
+      "url": "https://honey.com/newsroom/presskit/honey-trivia"
+    },
+    {
+      "claim": "During the active season, the lifetime of a worker is 5 to 6 weeks",
+      "source": "Bee Health (eXtension), How long do worker honey bees live?",
+      "url": "https://bee-health.extension.org/how-long-do-worker-honey-bees-live"
+    },
+    {
+      "claim": "Worker bees live about 5 to 6 weeks in spring and summer (Norman Gary)",
+      "source": "UC Agriculture and Natural Resources, Bug Squad: Laborious Honey Bee",
+      "url": "https://ucanr.edu/blog/bug-squad/article/laborious-honey-bee"
+    },
+    {
+      "claim": "1 tablespoon of honey weighs 21 g, so 1 teaspoon weighs 7 g and 1/12 teaspoon about 0.58 g ('less than 1 gram'); 453.6 g / 0.58 g = about 778 bee lifetimes per pound ('nearly 800')",
+      "source": "USDA FoodData Central, Honey (FDC 169640), via getfoodfacts.com",
+      "url": "https://getfoodfacts.com/food/honey-169640"
+    },
+    {
+      "claim": "Earth's equatorial circumference is 40,075 km; 88,500 km / 40,075 km = 2.2 ('more than twice around the Earth')",
+      "source": "Space.com, How big is Earth?",
+      "url": "https://www.space.com/17638-how-big-is-earth.html"
+    }
+  ]
+}
