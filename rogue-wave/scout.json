@@ -1,0 +1,124 @@
+{
+ "topic": "rogue-wave",
+ "shots": [
+  {
+   "scene": "laser",
+   "shot": 0,
+   "word": "(start)",
+   "text": "On New Year's Day, a laser on a North Sea gas platform was measuring the waves below.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "North Sea",
+   "sheet": "laser-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss072e007018",
+     "title": "Kazakhstan's North Aral Sea",
+     "page": "https://images.nasa.gov/details/iss072e007018",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "PIA01748",
+     "title": "Space Radar Image of North Sea, Germany",
+     "page": "https://images.nasa.gov/details/PIA01748",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "sl4-141-4340",
+     "title": "Southern part of the Sea of Okhotsk, north of Japan",
+     "page": "https://images.nasa.gov/details/sl4-141-4340",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "iss071e046021",
+     "title": "Sea ice swirls in the North Atlantic Ocean",
+     "page": "https://images.nasa.gov/details/iss071e046021",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "iss073e0134286",
+     "title": "The north central Vietnamese coast on the South China Sea",
+     "page": "https://images.nasa.gov/details/iss073e0134286",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "PIA04300",
+     "title": "Ice Types in the Beaufort Sea, Alaska",
+     "page": "https://images.nasa.gov/details/PIA04300",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "laser",
+   "shot": 1,
+   "word": "gas platform",
+   "text": "On New Year's Day, a laser on a North Sea gas platform was measuring the waves below.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "oil platform",
+   "sheet": "laser-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "PIA13099",
+     "title": "NASA MISR Images Gulf of Mexico Oil Slick",
+     "page": "https://images.nasa.gov/details/PIA13099",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "PIA13091",
+     "title": "ASTER Views the Gulf of Mexico Oil Spill in Infrared May 1",
+     "page": "https://images.nasa.gov/details/PIA13091",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "PIA13085",
+     "title": "ASTER Images Gulf of Mexico Oil Spill",
+     "page": "https://images.nasa.gov/details/PIA13085",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "PIA01803",
+     "title": "Space Radar Image of Oil Slicks",
+     "page": "https://images.nasa.gov/details/PIA01803",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "9906257",
+     "title": "Benefit from NASA",
+     "page": "https://images.nasa.gov/details/9906257",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "KSC-98pc1044",
+     "title": "KSC-98pc1044",
+     "page": "https://images.nasa.gov/details/KSC-98pc1044",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "design",
+   "shot": 0,
+   "word": "(start)",
+   "text": "The platform was built for the worst wave expected in 10,000 years: 20 meters. This one beat it by 5.6 meters.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "offshore oil rig",
+   "sheet": null,
+   "candidates": []
+  }
+ ]
+}
