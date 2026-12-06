@@ -2,7 +2,337 @@
   "id": "ice-canyon",
   "format": "footage",
   "ending": "follow",
-  "title": "The Lowest Land on Earth (Draft)",
-  "scenes": [],
-  "sources": []
+  "title": "Lowest Land on Earth: 3,500 m Under Ice",
+  "description": "The lowest land on Earth is not the Dead Sea. It is a canyon under Antarctica's Denman Glacier, more than 3,500 meters below sea level, about 8 times deeper than the Dead Sea shore, and it is completely filled with ice.\nThe Dead Sea shore, about 430 meters below sea level, is the lowest land you can stand on. In 2019 the BedMachine Antarctica map, led by Mathieu Morlighem at the University of California, Irvine, filled the gaps between radar flights with the physics of how ice flows, and found the Denman canyon: about 100 km long and over 3,500 m deep below sea level. Guinness World Records lists it as the deepest point on land.",
+  "hashtags": [
+    "#shorts",
+    "#antarctica",
+    "#geography",
+    "#deadsea",
+    "#earth"
+  ],
+  "tags": [
+    "lowest point on land",
+    "lowest land on earth",
+    "deepest point on land",
+    "Denman Glacier",
+    "Denman canyon",
+    "Antarctica",
+    "East Antarctica",
+    "deepest canyon on land",
+    "Dead Sea",
+    "lowest place on earth",
+    "BedMachine Antarctica",
+    "below sea level",
+    "Antarctic ice sheet",
+    "geography facts",
+    "earth science shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Stand at the Dead Sea and you are 430 meters below sea level. But the lowest land is 8 times deeper, and you could never stand on it.",
+      "highlight": [
+        "Dead",
+        "Sea",
+        "430",
+        "meters",
+        "lowest",
+        "8",
+        "never"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "dead sea salt shore"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 430,
+              "suffix": " m",
+              "label": "below sea level: the Dead Sea shore",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "antarctica ice sheet aerial"
+          },
+          "word": "But the lowest",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "8 times deeper",
+              "at": 0.4
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "antarctica glacier"
+          },
+          "word": "and you could"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "where",
+      "text": "It lies in East Antarctica, under the Denman Glacier.",
+      "highlight": [
+        "East",
+        "Antarctica,",
+        "Denman",
+        "Glacier."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "antarctica aerial"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "East Antarctica",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "glacier antarctica ice"
+          },
+          "word": "under the"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "depth",
+      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+      "highlight": [
+        "canyon",
+        "3,500",
+        "meters",
+        "100",
+        "kilometers"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "glacier crevasse"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 3500,
+              "suffix": " m",
+              "label": "below sea level: the canyon floor",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "glacier aerial ice"
+          },
+          "word": "about 100",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 100,
+              "suffix": " km",
+              "label": "about: the canyon's length",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "filled",
+      "text": "And it is not empty. All of it is filled with ice.",
+      "highlight": [
+        "not",
+        "empty.",
+        "ice."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "blue glacier ice close up"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ice wall glacier"
+          },
+          "word": "All of it",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Filled with ice",
+              "at": 0.4
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "found",
+      "text": "Radar flights over the ice left gaps, so in 2019, a University of California team filled them with the physics of moving ice.",
+      "highlight": [
+        "Radar",
+        "gaps,",
+        "2019,",
+        "physics",
+        "moving",
+        "ice."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "airplane flying over snow"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "antarctica ice aerial"
+          },
+          "word": "so in 2019,",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "2019: BedMachine Antarctica map",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "glacier flowing timelapse"
+          },
+          "word": "the physics"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+      "highlight": [
+        "lowest",
+        "land",
+        "not",
+        "dry",
+        "canyon",
+        "ice."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "antarctica sunset ice"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "ice canyon glacier"
+          },
+          "word": "It is a canyon"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "antarctica landscape"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The deepest point on continental Earth is in East Antarctica, under Denman Glacier: the ice-filled canyon reaches 3.5 km (11,500 ft) below sea level, ice descending to over 3,500 m below sea level; the trough is 20 km wide and 100 km long, all filled with ice; the lowest exposed land, at the Dead Sea shore, is 413 m below sea level; for decades radar instruments have crisscrossed Antarctica but left vast areas with little or no data, and Dr Mathieu Morlighem (University of California, Irvine) used physics (mass conservation, how much ice enters a valley and how fast it moves) to plug the holes; the BedMachine Antarctica map, Nature Geoscience, 12 December 2019",
+      "source": "UC Irvine School of Physical Sciences, 'Denman Glacier: Deepest point on land found in Antarctica' (2019)",
+      "url": "https://webapps.ps.uci.edu/news/112"
+    },
+    {
+      "claim": "Deepest point on land: Denman Glacier canyon, Antarctica, 3,500 m; the trench reaches more than 3,500 metres (11,500 ft) below sea level, some 2,000 m deeper than previously estimated; record date 12 December 2019",
+      "source": "Guinness World Records, 'Deepest point on land'",
+      "url": "https://www.guinnessworldrecords.com/world-records/605292-deepest-point-on-land"
+    },
+    {
+      "claim": "Denman Glacier's bedrock lies 3,500 m (11,500 ft) below sea level; the canyon is 11 to 16 km wide and descends some 110 km (so 'about 100 kilometers long', matching UC Irvine's 100 km)",
+      "source": "Wikipedia, 'Denman Glacier'",
+      "url": "https://en.wikipedia.org/wiki/Denman_Glacier"
+    },
+    {
+      "claim": "The Dead Sea shores lie about 1,300 feet (430 m) below sea level (NOAA), the lowest point on land that is not under ice or water; used for 'the Dead Sea, 430 meters below sea level' (the level keeps falling: 413 m in UC Irvine's 2019 figure)",
+      "source": "Live Science, 'What's Earth's lowest point on land?'",
+      "url": "https://www.livescience.com/planet-earth/geology/whats-earths-lowest-point-on-land"
+    },
+    {
+      "claim": "'8 times deeper': more than 3,500 m / 430 m = 8.1 (own calculation from the two figures above; with UC Irvine's 413 m it is 8.5)",
+      "source": "Own calculation from UC Irvine / Guinness (3,500 m) and Live Science / NOAA (430 m)",
+      "url": "https://www.guinnessworldrecords.com/world-records/605292-deepest-point-on-land"
+    }
+  ]
 }
