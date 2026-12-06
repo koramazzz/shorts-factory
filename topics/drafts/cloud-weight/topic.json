@@ -38,14 +38,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cumulus clouds timelapse"
+            "query": "cumulus clouds timelapse",
+            "id": "92442",
+            "start": 1.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "white clouds blue sky"
+            "query": "white clouds blue sky",
+            "id": "111179",
+            "start": 0.5
           },
           "word": "So what holds"
         }
@@ -65,7 +69,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cumulus cloud"
+            "query": "cumulus cloud",
+            "id": "130409",
+            "start": 5.0
           },
           "graphics": [
             {
@@ -83,7 +89,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "elephants herd savanna"
+            "query": "elephants herd savanna",
+            "id": "219323",
+            "start": 1.0
           },
           "word": "As heavy",
           "graphics": [
@@ -113,14 +121,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "flying through clouds"
+            "query": "flying through clouds",
+            "id": "8884",
+            "start": 2.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fog mist drifting"
+            "query": "fog mist drifting",
+            "id": "386675",
+            "start": 1.0
           },
           "word": "just 0.5 grams",
           "graphics": [
@@ -150,7 +162,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mist droplets macro"
+            "query": "fog mist forest",
+            "id": "111101",
+            "start": 8.0
           },
           "graphics": [
             {
@@ -168,7 +182,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clouds slow motion"
+            "query": "white clouds blue sky",
+            "id": "2099",
+            "start": 25.0
           },
           "word": "each falls",
           "graphics": [
@@ -198,7 +214,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cumulus clouds growing timelapse"
+            "query": "cumulus clouds growing timelapse",
+            "id": "64767",
+            "start": 2.0
           },
           "graphics": [
             {
@@ -223,14 +241,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rain drops falling"
+            "query": "heavy rain",
+            "id": "26369",
+            "start": 1.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "heavy rain"
+            "query": "heavy rain",
+            "id": "151744",
+            "start": 3.0
           },
           "word": "that falls",
           "graphics": [
@@ -269,7 +291,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "big white cloud sky"
+            "query": "white clouds blue sky",
+            "id": "2142",
+            "start": 5.0
           }
         }
       ],
@@ -286,7 +310,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clouds sunset timelapse"
+            "query": "clouds sunset timelapse",
+            "id": "190335",
+            "start": 4.0
           },
           "graphics": [
             {
