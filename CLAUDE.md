@@ -59,6 +59,7 @@ renderer/                  Node + headless Chrome: draws the transparent overlay
 renderer/scenes/<id>.js    one overlay module per topic
 .github/workflows/         render in CI, publish the video as an artifact
 latest-render (branch)     the newest video + metadata, force-pushed by every render
+scout-<id> (branches)      a topic's candidate footage sheets, force-pushed by its scout run
 releases (one per topic)   every rendered video with its upload text (title, description, tags)
 ```
 
@@ -91,7 +92,8 @@ The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skil
    - "loop": no call to follow, in the narration or the overlay. The last line is written so it
      runs straight back into the hook: when the video restarts, the first line completes it.
 2. Scout: run the Render workflow by hand with mode=scout and topic=topics/drafts/<id>. Fetch the
-   `scout` branch and look at every sheet; copy the chosen candidate's id (and a "start" second
+   topic's own `scout-<id>` branch (each topic's scout runs separately, so several topics can be
+   scouted at once) and look at every sheet; copy the chosen candidate's id (and a "start" second
    for clips) into each shot. Never pick a clip with an identifiable person, a logo, or a subject
    that is not what the narration says.
 3. Move the topic to `topics/queue/`; the push renders it, and each run starts the next one until

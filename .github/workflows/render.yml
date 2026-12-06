@@ -25,8 +25,10 @@ permissions:
   contents: write
   actions: write
 
+# Renders wait for each other; each topic's scout runs on its own, so several topics can be scouted
+# at the same time.
 concurrency:
-  group: render
+  group: ${{ github.event.inputs.mode == 'scout' && format('scout-{0}', github.event.inputs.topic) || 'render' }}
   cancel-in-progress: false
 
 jobs:
@@ -58,21 +60,24 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -r requirements.txt
       - name: Scout
+        id: scout
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           topic="${{ github.event.inputs.topic }}"
           if [ -z "$topic" ]; then topic="$(python -m pipeline next)"; fi
           python -m pipeline scout "$topic"
-      - name: Publish sheets to the scout branch
+          echo "branch=scout-$(basename "$topic")" >> "$GITHUB_OUTPUT"
+      - name: Publish sheets to the topic's scout branch
         working-directory: scout
         run: |
-          git init -q -b scout
+          branch="${{ steps.scout.outputs.branch }}"
+          git init -q -b "$branch"
           git config user.name "shorts-factory bot"
           git config user.email "actions@users.noreply.github.com"
           git add .
           git commit -q -m "Scout sheets"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" scout
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$branch"
 
   render:
     needs: test
