@@ -2,9 +2,335 @@
   "id": "banana-clone",
   "format": "footage",
   "ending": "loop",
-  "title": "Your Banana Is a Clone",
-  "description": "",
+  "title": "Banana Clones: We Lost 1 in the 1950s",
+  "description": "Why are bananas clones? Almost every banana sold around the world is a Cavendish, a seedless banana grown from pieces of other plants, so every plant has the same genes.\nThe banana before it, the Gros Michel, was lost to Panama disease, a soil fungus, in the 1950s. Now a new strain, Tropical Race 4, kills the Cavendish too.",
+  "hashtags": [
+    "#shorts",
+    "#bananas",
+    "#food",
+    "#foodhistory",
+    "#science"
+  ],
+  "tags": [
+    "bananas are clones",
+    "why are bananas clones",
+    "cavendish banana",
+    "gros michel banana",
+    "gros michel vs cavendish",
+    "panama disease",
+    "tropical race 4",
+    "tr4 banana",
+    "banana extinction",
+    "are bananas going extinct",
+    "fusarium wilt",
+    "food history",
+    "where bananas come from",
+    "food shorts"
+  ],
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Almost every banana you buy is a clone. We lost the one before it in the 1950s, and yours could be next.",
+      "highlight": [
+        "clone.",
+        "1950s,",
+        "next."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bananas market stall"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "banana plantation"
+          },
+          "word": "We lost",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "1950s",
+              "at": 1.6
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "banana bunch kitchen"
+          },
+          "word": "and yours",
+          "graphics": []
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "seeds",
+      "text": "No seeds. Each plant grows from a piece of an old one, with the same genes.",
+      "highlight": [
+        "seeds.",
+        "same"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sliced banana"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "young banana plant"
+          },
+          "word": "Each plant",
+          "graphics": []
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "gros",
+      "text": "Until the 1950s, the world's export banana was another clone: the Gros Michel.",
+      "highlight": [
+        "1950s,",
+        "Gros",
+        "Michel."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "banana plantation aerial"
+          },
+          "graphics": [
+            {
+              "kind": "title",
+              "kicker": "Until the 1950s",
+              "headline": "Gros Michel",
+              "at": 1.2
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "fungus",
+      "text": "Then Panama disease hit, a soil fungus that lives up to 30 years. What killed one plant killed them all.",
+      "highlight": [
+        "Panama",
+        "30",
+        "all."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "dry banana leaves"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Panama disease",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "soil close up"
+          },
+          "word": "a soil fungus",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 30,
+              "prefix": "up to ",
+              "suffix": " years",
+              "label": "alive in the soil",
+              "decimals": 0,
+              "at": 0.8,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "banana trees rows"
+          },
+          "word": "What killed",
+          "graphics": []
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "cavendish",
+      "text": "Growers switched to a clone it could not kill: the Cavendish. About 50 million tonnes a year.",
+      "highlight": [
+        "Cavendish.",
+        "50"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "green bananas tree"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Cavendish",
+              "at": 1.6
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "banana harvest"
+          },
+          "word": "About 50",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 50,
+              "suffix": " million t",
+              "label": "Cavendish bananas a year",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "tr4",
+      "text": "Now a new strain kills Cavendish too. It is in 21 countries, and no spray stops it.",
+      "highlight": [
+        "new",
+        "21",
+        "spray"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "dying banana plant"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Tropical Race 4",
+              "at": 0.6
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "banana farm drone"
+          },
+          "word": "It is in",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 21,
+              "suffix": " countries",
+              "label": "with Tropical Race 4",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "spraying crops"
+          },
+          "word": "and no spray",
+          "graphics": []
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "loop",
+      "text": "Which is a problem, because",
+      "highlight": [
+        "problem,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bananas close up"
+          },
+          "graphics": []
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Almost all bananas traded worldwide are Cavendish; the Cavendish replaced the Gros Michel as the banana in international trade because it resisted Panama disease; Panama disease race 4 cannot be controlled by chemicals",
+      "source": "FAO, The World Banana Economy 1985-2002, chapter 1",
+      "url": "https://www.fao.org/4/y5102e/y5102e04.htm"
+    },
+    {
+      "claim": "Cavendish accounts for just under half of global banana production, an estimated 50 million tonnes a year; Tropical Race 4 is confirmed in 21 banana-producing countries",
+      "source": "FAO, Markets and Trade, Commodity in focus: Bananas",
+      "url": "https://www.fao.org/markets-and-trade/commodities-overview/bananas-tropical-fruits/bananas/"
+    },
+    {
+      "claim": "Domesticated bananas have no seeds and can only be propagated as clones (by transferring a corm), so plantations are clones of each other: 'if a stressor is lethal to one banana, it is lethal to them all'; Fusarium wilt (Panama disease) made the Gros Michel commercially extinct in the 1950s; the fungus survives in soil as chlamydospores, resists fungicides and has no effective treatment",
+      "source": "American Society for Microbiology, Clone Wars: How Fusarium Fungi Control the Banana Industry (June 2021)",
+      "url": "https://asm.org/articles/2021/june/clone-wars-how-fusarium-fungi-control-the-banana-i"
+    },
+    {
+      "claim": "Gros Michel was the dominant export banana to Europe and North America and the main variety until the 1950s, when Panama disease wiped out vast tracts of Gros Michel plantations in Central America",
+      "source": "Wikipedia, Gros Michel banana",
+      "url": "https://en.wikipedia.org/wiki/Gros_Michel_banana"
+    },
+    {
+      "claim": "Panama disease chlamydospores can survive in the soil for up to 30 years; fungicides are largely ineffective",
+      "source": "Wikipedia, Panama disease",
+      "url": "https://en.wikipedia.org/wiki/Panama_disease"
+    },
+    {
+      "claim": "Cavendish bananas cannot reproduce sexually and are propagated as identical clones; with no fungicide effective against TR4, the Cavendish may meet the same fate as the Gros Michel ('yours could be next')",
+      "source": "Wikipedia, Cavendish banana",
+      "url": "https://en.wikipedia.org/wiki/Cavendish_banana"
+    }
+  ]
 }
