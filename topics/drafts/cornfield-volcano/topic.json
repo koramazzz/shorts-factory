@@ -22,14 +22,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "corn field"
+            "query": "corn field",
+            "id": "123289",
+            "start": 1.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "volcano eruption night"
+            "query": "volcano eruption night",
+            "id": "97289",
+            "start": 4.0
           },
           "word": "a volcano",
           "graphics": [
@@ -48,7 +52,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "erupting volcano ash"
+            "query": "erupting volcano ash",
+            "id": "92312",
+            "start": 4.0
           },
           "word": "But that"
         }
@@ -57,7 +63,7 @@
     },
     {
       "id": "farmer",
-      "text": "Mexico, 1943. A farmer was burning weeds in his field when the ground split.",
+      "text": "Mexico, 1943. A farmer was burning weeds when his field split.",
       "highlight": [
         "1943.",
         "split."
@@ -67,7 +73,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "farm field smoke"
+            "query": "farm field smoke",
+            "id": "199788",
+            "start": 2.0
           },
           "graphics": [
             {
@@ -81,9 +89,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ground crack steam"
+            "query": "lava fissure"
           },
-          "word": "when the ground"
+          "word": "when his field"
         }
       ],
       "fx": []
@@ -100,7 +108,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cinder cone eruption"
+            "query": "cinder cone"
           },
           "graphics": [
             {
@@ -130,14 +138,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lava flow"
+            "query": "lava flow",
+            "id": "152085",
+            "start": 2.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cooled lava field"
+            "query": "black lava rock"
           },
           "word": "It buried"
         }
@@ -146,7 +156,7 @@
     },
     {
       "id": "church",
-      "text": "Today, only a church tower still rises out of the black rock.",
+      "text": "Only a church tower still rises from the black rock.",
       "highlight": [
         "church",
         "black"
@@ -156,7 +166,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "church ruins lava"
+            "query": "Paricutin"
           }
         }
       ],
@@ -164,18 +174,20 @@
     },
     {
       "id": "height",
-      "text": "When it went quiet in 1952, it stood 424 meters tall. Taller than the Eiffel Tower.",
+      "text": "It went quiet in 1952 at 424 meters. Taller than the Eiffel Tower.",
       "highlight": [
-        "1952,",
+        "1952",
         "424",
         "taller"
       ],
       "shots": [
         {
           "broll": {
-            "provider": "nasa",
-            "kind": "image",
-            "query": "Paricutin"
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "volcanic cone plain",
+            "id": "244134",
+            "start": 2.0
           },
           "graphics": [
             {
@@ -193,7 +205,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "volcano crater aerial"
+            "query": "volcano crater aerial",
+            "id": "237116",
+            "start": 2.0
           },
           "word": "Taller than",
           "graphics": [
@@ -222,7 +236,7 @@
     },
     {
       "id": "field",
-      "text": "And it is 1 of over 1,000 volcanoes in that part of Mexico.",
+      "text": "It is 1 of over 1,000 volcanoes in that region.",
       "highlight": [
         "1,000",
         "volcanoes"
@@ -232,7 +246,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "volcanic landscape mexico"
+            "query": "volcanic cones aerial"
           },
           "graphics": [
             {
@@ -251,7 +265,7 @@
     },
     {
       "id": "payoff",
-      "text": "So the quiet ground under a field can become a mountain in one lifetime.",
+      "text": "So a quiet field can become a mountain in one lifetime.",
       "highlight": [
         "quiet",
         "mountain",
@@ -262,14 +276,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "green field wind"
+            "query": "green field wind",
+            "id": "134106",
+            "start": 2.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "volcano mountain clouds"
+            "query": "volcano mountain clouds",
+            "id": "249479",
+            "start": 0.5
           },
           "word": "can become"
         }
@@ -287,7 +305,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "volcano sunset"
+            "query": "volcano sunset",
+            "id": "44278",
+            "start": 6.0
           },
           "graphics": [
             {
