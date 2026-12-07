@@ -33,73 +33,13 @@
   "format": "footage",
   "scenes": [
     {
-      "id": "depth-0-q0",
-      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "ice crevasse"
-      }
-    },
-    {
-      "id": "depth-0-q1",
-      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
-      "highlight": [],
-      "broll": {
-        "provider": "nasa",
-        "kind": "image",
-        "query": "Antarctica crevasse"
-      }
-    },
-    {
-      "id": "depth-0-q2",
-      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
-      "highlight": [],
-      "broll": {
-        "provider": "nasa",
-        "kind": "image",
-        "query": "Denman Glacier"
-      }
-    },
-    {
-      "id": "depth-1-q0",
-      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "glacier aerial"
-      }
-    },
-    {
-      "id": "depth-1-q1",
-      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
-      "highlight": [],
-      "broll": {
-        "provider": "nasa",
-        "kind": "image",
-        "query": "East Antarctica glacier"
-      }
-    },
-    {
-      "id": "depth-1-q2",
-      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
-      "highlight": [],
-      "broll": {
-        "provider": "nasa",
-        "kind": "image",
-        "query": "Antarctica IceBridge"
-      }
-    },
-    {
       "id": "filled-0-q0",
       "text": "And it is not empty. All of it is filled with ice.",
       "highlight": [],
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "ice sheet"
+        "query": "antarctica aerial"
       }
     },
     {
@@ -109,7 +49,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "antarctic ice"
+        "query": "antarctica drone"
       }
     },
     {
@@ -117,39 +57,9 @@
       "text": "And it is not empty. All of it is filled with ice.",
       "highlight": [],
       "broll": {
-        "provider": "nasa",
-        "kind": "image",
-        "query": "Antarctic ice sheet"
-      }
-    },
-    {
-      "id": "filled-1-q0",
-      "text": "And it is not empty. All of it is filled with ice.",
-      "highlight": [],
-      "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "blue ice"
-      }
-    },
-    {
-      "id": "filled-1-q1",
-      "text": "And it is not empty. All of it is filled with ice.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "glacier ice closeup"
-      }
-    },
-    {
-      "id": "filled-1-q2",
-      "text": "And it is not empty. All of it is filled with ice.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "iceberg"
+        "query": "ice shelf"
       }
     },
     {
@@ -159,7 +69,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "ice canyon"
+        "query": "antarctic glacier"
       }
     },
     {
@@ -169,7 +79,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "antarctica"
+        "query": "polar ice"
       }
     },
     {
@@ -179,7 +89,17 @@
       "broll": {
         "provider": "nasa",
         "kind": "image",
-        "query": "Antarctica ice"
+        "query": "Antarctica glacier crevasses"
+      }
+    },
+    {
+      "id": "payoff-1-q3",
+      "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Operation IceBridge"
       }
     }
   ]

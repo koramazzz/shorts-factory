@@ -38,43 +38,13 @@
   "format": "footage",
   "scenes": [
     {
-      "id": "hook-2-q0",
-      "text": "Almost every banana you buy is a clone. We lost the one before it in the 1950s, and yours could be next.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "yellow bananas"
-      }
-    },
-    {
-      "id": "hook-2-q1",
-      "text": "Almost every banana you buy is a clone. We lost the one before it in the 1950s, and yours could be next.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "banana bunch closeup"
-      }
-    },
-    {
-      "id": "hook-2-q2",
-      "text": "Almost every banana you buy is a clone. We lost the one before it in the 1950s, and yours could be next.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "bananas fruit stand"
-      }
-    },
-    {
       "id": "fungus-0-q0",
       "text": "Then Panama disease hit, a soil fungus that lives up to 30 years. What killed one plant killed them all.",
       "highlight": [],
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "banana leaves dry"
+        "query": "banana plant"
       }
     },
     {
@@ -84,7 +54,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "dead banana tree"
+        "query": "yellow leaves plant"
       }
     },
     {
@@ -94,7 +64,17 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "withered plant"
+        "query": "rotten banana"
+      }
+    },
+    {
+      "id": "fungus-0-q3",
+      "text": "Then Panama disease hit, a soil fungus that lives up to 30 years. What killed one plant killed them all.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "banana stem"
       }
     },
     {
@@ -104,7 +84,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "banana plantation"
+        "query": "banana farm"
       }
     },
     {
@@ -114,7 +94,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "banana trees"
+        "query": "green bananas tree"
       }
     },
     {
@@ -124,7 +104,17 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "banana leaf"
+        "query": "banana harvest"
+      }
+    },
+    {
+      "id": "tr4-0-q3",
+      "text": "Now a new strain kills Cavendish too. It is in 21 countries, and no spray stops it.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "banana tree"
       }
     }
   ]

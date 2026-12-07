@@ -54,7 +54,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "jar of honey"
+        "query": "honey"
       }
     },
     {
@@ -64,7 +64,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "honey glass jar"
+        "query": "honey dripping"
       }
     },
     {
@@ -74,7 +74,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "honey jars"
+        "query": "jar"
       }
     },
     {
@@ -84,7 +84,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "honey spoon"
+        "query": "beeswax honeycomb"
       }
     }
   ]

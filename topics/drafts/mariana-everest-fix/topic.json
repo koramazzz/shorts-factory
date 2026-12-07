@@ -39,7 +39,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "deep ocean"
+        "query": "deep sea"
       }
     },
     {
@@ -49,7 +49,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "underwater dark blue"
+        "query": "abyss"
       }
     },
     {
@@ -59,7 +59,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "ocean depth"
+        "query": "blue water underwater"
       }
     },
     {
@@ -69,7 +69,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "open ocean"
+        "query": "ocean aerial"
       }
     },
     {
@@ -79,7 +79,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "ocean waves aerial"
+        "query": "ocean horizon"
       }
     },
     {
@@ -89,37 +89,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "sea surface"
-      }
-    },
-    {
-      "id": "payoff-0-q0",
-      "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "underwater surface"
-      }
-    },
-    {
-      "id": "payoff-0-q1",
-      "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "waves from below"
-      }
-    },
-    {
-      "id": "payoff-0-q2",
-      "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
-      "highlight": [],
-      "broll": {
-        "provider": "pixabay",
-        "kind": "video",
-        "query": "underwater light rays"
+        "query": "pacific ocean"
       }
     },
     {
@@ -129,7 +99,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "dark water"
+        "query": "marine snow"
       }
     },
     {
@@ -139,7 +109,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "deep sea dark"
+        "query": "night dive"
       }
     },
     {
@@ -149,7 +119,17 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "dark ocean"
+        "query": "underwater particles"
+      }
+    },
+    {
+      "id": "payoff-1-q3",
+      "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "darkness"
       }
     }
   ]

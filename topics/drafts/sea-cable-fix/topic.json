@@ -29,7 +29,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "fiber optic"
+        "query": "fibre optic"
       }
     },
     {
@@ -39,7 +39,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "optical fiber light"
+        "query": "glass fiber"
       }
     },
     {
@@ -49,7 +49,7 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "laser light"
+        "query": "optical fibers"
       }
     },
     {
@@ -59,7 +59,17 @@
       "broll": {
         "provider": "pixabay",
         "kind": "video",
-        "query": "laser beam"
+        "query": "fiber optic cable"
+      }
+    },
+    {
+      "id": "inside-1-q4",
+      "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "data cable light"
       }
     }
   ]
