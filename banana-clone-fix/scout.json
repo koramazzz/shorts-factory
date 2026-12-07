@@ -1,0 +1,437 @@
+{
+ "topic": "banana-clone-fix",
+ "shots": [
+  {
+   "scene": "fungus-0-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Then Panama disease hit, a soil fungus that lives up to 30 years. What killed one plant killed them all.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "banana plant",
+   "sheet": "fungus-0-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 1,
+     "id": "102668",
+     "title": "nature, plant, banana, sheets, colombia",
+     "page": "https://pixabay.com/videos/id-102668/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "136466",
+     "title": "farm, fruit, agriculture, harvest, banana, trees, plants, flora, leaves",
+     "page": "https://pixabay.com/videos/id-136466/",
+     "duration": 37.0
+    },
+    {
+     "n": 3,
+     "id": "73976",
+     "title": "leaves, banana, tree, plants, foliage, rain, drops, wind, weather",
+     "page": "https://pixabay.com/videos/id-73976/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "99080",
+     "title": "nature, plant, bananas, bogota",
+     "page": "https://pixabay.com/videos/id-99080/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "47004",
+     "title": "plant, banana, fruit, green, leaf, exotic, tropical",
+     "page": "https://pixabay.com/videos/id-47004/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "fungus-0-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Then Panama disease hit, a soil fungus that lives up to 30 years. What killed one plant killed them all.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "yellow leaves plant",
+   "sheet": "fungus-0-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "119729",
+     "title": "yellow iris, flower, plant, marsh, wetland, shore vegetation, petal, stem, leaf, budding, spring",
+     "page": "https://pixabay.com/videos/id-119729/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "68564",
+     "title": "leaf, plant, green, nature, foliage, garden, flower, grass, flowers, flora, botany, yellow, decorative",
+     "page": "https://pixabay.com/videos/id-68564/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "4451",
+     "title": "spring, autumn, trees, nature, autumn forest, landscape, tree, forest, golden autumn, autumn leaf, yellow leaves autumn, plant, two trees, weather, autumn leaves, water",
+     "page": "https://pixabay.com/videos/id-4451/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "225427",
+     "title": "flowers, daisies, yellow, meadow, summer, spring, grass, flora, green, leaves, plants, forest, nature",
+     "page": "https://pixabay.com/videos/id-225427/",
+     "duration": 60.0
+    },
+    {
+     "n": 4,
+     "id": "214453",
+     "title": "leaves, trees, beautiful wallpaper, branches, view, forest, autumn, spring, summer, season, botanical, garden, plants, rural, sky, wind, beautiful, yellow, sunny, park, nature, background",
+     "page": "https://pixabay.com/videos/id-214453/",
+     "duration": 52.0
+    },
+    {
+     "n": 5,
+     "id": "17423",
+     "title": "sunflower, yellow, plant, nature, petals, leaves",
+     "page": "https://pixabay.com/videos/id-17423/",
+     "duration": 27.0
+    }
+   ]
+  },
+  {
+   "scene": "fungus-0-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Then Panama disease hit, a soil fungus that lives up to 30 years. What killed one plant killed them all.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "rotten banana",
+   "sheet": "fungus-0-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 2,
+     "id": "87068",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87068/",
+     "duration": 15.0
+    },
+    {
+     "n": 3,
+     "id": "119283",
+     "title": "turtle, wild, jungle, lake, look back, sunbathing, green, looking at me, watching, rotten tree, hungary",
+     "page": "https://pixabay.com/videos/id-119283/",
+     "duration": 11.0
+    },
+    {
+     "n": 4,
+     "id": "87069",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87069/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "28255",
+     "title": "banana, flower, drops, insects",
+     "page": "https://pixabay.com/videos/id-28255/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "fungus-0-q3",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Then Panama disease hit, a soil fungus that lives up to 30 years. What killed one plant killed them all.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "banana stem",
+   "sheet": "fungus-0-q3-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 2,
+     "id": "7924",
+     "title": "flowers, nature, time, blossom, leaf, petal, plant, summer, green, lapse, blooming, growth, botany, gardening, season, stem, head, new, garden, bud, floral, single, stamen, life, springtime",
+     "page": "https://pixabay.com/videos/id-7924/",
+     "duration": 10.0
+    },
+    {
+     "n": 3,
+     "id": "87068",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87068/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "200741",
+     "title": "kingfisher, bird, scalpel, pond, flying, foraging, withered lotus stem, nature",
+     "page": "https://pixabay.com/videos/id-200741/",
+     "duration": 18.0
+    },
+    {
+     "n": 5,
+     "id": "87069",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87069/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "tr4-0-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Now a new strain kills Cavendish too. It is in 21 countries, and no spray stops it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "banana farm",
+   "sheet": "tr4-0-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 1,
+     "id": "136466",
+     "title": "farm, fruit, agriculture, harvest, banana, trees, plants, flora, leaves",
+     "page": "https://pixabay.com/videos/id-136466/",
+     "duration": 37.0
+    },
+    {
+     "n": 2,
+     "id": "367347",
+     "title": "goats, animal, box, banana, green, blue, white, spring, farm, agriculture, landscape",
+     "page": "https://pixabay.com/videos/id-367347/",
+     "duration": 27.0
+    },
+    {
+     "n": 3,
+     "id": "174452",
+     "title": "cow herd, cows, farm, animals, drone, vietnam",
+     "page": "https://pixabay.com/videos/id-174452/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    },
+    {
+     "n": 5,
+     "id": "66810",
+     "title": "grass, dew, field, fog, morning, nature, sunshine, green, grassland, farm, sunlight, sunrise, sun",
+     "page": "https://pixabay.com/videos/id-66810/",
+     "duration": 28.0
+    }
+   ]
+  },
+  {
+   "scene": "tr4-0-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Now a new strain kills Cavendish too. It is in 21 countries, and no spray stops it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "green bananas tree",
+   "sheet": "tr4-0-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "296093",
+     "title": "palm, tropical, beach, coast, tree, nature, leaf, forest, beautiful, branch, green, view, botanical, background, daytime, sunny, season, climate, summer, spring, herb, park, holiday, sea, banana",
+     "page": "https://pixabay.com/videos/id-296093/",
+     "duration": 44.0
+    },
+    {
+     "n": 1,
+     "id": "339311",
+     "title": "tree, forest, view, nature, branches, meadow, herb, park, trees, garden, spring, green, summer, season, climate, palm, hot, holiday, gezi, beautiful, sky, tropical, banana, leaves, botanical",
+     "page": "https://pixabay.com/videos/id-339311/",
+     "duration": 31.0
+    },
+    {
+     "n": 2,
+     "id": "87068",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87068/",
+     "duration": 15.0
+    },
+    {
+     "n": 3,
+     "id": "1019",
+     "title": "fruit salad, bowl, fruits, fruit, healthy, food, fresh, kiwi, strawberry, diet, dessert, orange, tropical, breakfast, juicy, nutrition, organic, delicious, variety, banana, ripe, peach, vitamins, appetizer, green, fresh fruit, apple, vegetarian, citrus, colorful, red, sweet",
+     "page": "https://pixabay.com/videos/id-1019/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "87069",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87069/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    }
+   ]
+  },
+  {
+   "scene": "tr4-0-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Now a new strain kills Cavendish too. It is in 21 countries, and no spray stops it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "banana harvest",
+   "sheet": "tr4-0-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "136466",
+     "title": "farm, fruit, agriculture, harvest, banana, trees, plants, flora, leaves",
+     "page": "https://pixabay.com/videos/id-136466/",
+     "duration": 37.0
+    },
+    {
+     "n": 1,
+     "id": "16685",
+     "title": "field, cornfield, agriculture, cereals, nature, summer, harvest, barley, spike, food, scenic, clouds",
+     "page": "https://pixabay.com/videos/id-16685/",
+     "duration": 28.0
+    },
+    {
+     "n": 2,
+     "id": "149478",
+     "title": "woman, banana, fruit, joy",
+     "page": "https://pixabay.com/videos/id-149478/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "232561",
+     "title": "tractor, field, wheat, harvest, combine, agriculture, grain, farming, summer, machine, technology, equipment, landscape",
+     "page": "https://pixabay.com/videos/id-232561/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "136467",
+     "title": "plants, banana, banana plant, food, fruit, farm, agriculture",
+     "page": "https://pixabay.com/videos/id-136467/",
+     "duration": 54.0
+    },
+    {
+     "n": 5,
+     "id": "87068",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87068/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "tr4-0-q3",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Now a new strain kills Cavendish too. It is in 21 countries, and no spray stops it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "banana tree",
+   "sheet": "tr4-0-q3-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "87068",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87068/",
+     "duration": 15.0
+    },
+    {
+     "n": 1,
+     "id": "87069",
+     "title": "parrot, bird, banana, tree, avian, ornithology",
+     "page": "https://pixabay.com/videos/id-87069/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "75203",
+     "title": "bird, banana, tree, branch, feathers, plumage, colorful, nature",
+     "page": "https://pixabay.com/videos/id-75203/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "73976",
+     "title": "leaves, banana, tree, plants, foliage, rain, drops, wind, weather",
+     "page": "https://pixabay.com/videos/id-73976/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "154567",
+     "title": "bird, tree, banana, food, eat, nature",
+     "page": "https://pixabay.com/videos/id-154567/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "136466",
+     "title": "farm, fruit, agriculture, harvest, banana, trees, plants, flora, leaves",
+     "page": "https://pixabay.com/videos/id-136466/",
+     "duration": 37.0
+    }
+   ]
+  }
+ ]
+}
