@@ -294,9 +294,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "browned beef pan",
-            "id": "15737",
-            "start": 32
+            "query": "browned beef",
+            "id": "11663",
+            "start": 18
           },
           "word": "hundreds of",
           "graphics": [
