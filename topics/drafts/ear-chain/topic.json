@@ -2,11 +2,167 @@
   "id": "ear-chain",
   "format": "3d",
   "ending": "loop",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "How Hearing Works: 3 Bones, 1 Snail",
+  "description": "How does hearing work? How does your ear turn sound into a signal your brain can hear? Sound runs down your ear canal and shakes your eardrum, about 1 cm across. At the quietest sound you can hear, the eardrum moves less than the width of an atom.\nShown step by step in 3D: 3 of the smallest bones in your body (the hammer, anvil and stirrup) pass the shake to a window about 15 times smaller than the eardrum, which concentrates the push into about 15 times the pressure. Behind that window is the cochlea, a fluid-filled snail about 3 cm long if you unrolled it. A wave travels along the membrane inside: high notes peak near the start, low notes near the far end. There, about 3,500 inner hair cells ride the wave; as their tiny hairs (stereocilia) bend, channels at their tips open and the auditory nerve carries the signal to your brain.",
+  "hashtags": [
+    "#shorts",
+    "#hearing",
+    "#humanbody",
+    "#biology",
+    "#science"
+  ],
+  "tags": [
+    "how does hearing work",
+    "how does the ear work",
+    "how do we hear",
+    "how the ear turns sound into signals",
+    "ear anatomy",
+    "eardrum",
+    "hammer anvil stirrup",
+    "ossicles",
+    "cochlea explained",
+    "basilar membrane",
+    "hair cells",
+    "human body explained",
+    "biology shorts"
+  ],
   "overlay": "ear-chain",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "eardrumCm": 1,
+    "stapesMm": 3,
+    "windowRatio": 15,
+    "cochleaCm": 3,
+    "innerHairCells": 3500,
+    "highHz": 20000,
+    "lowHz": 20
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "The quietest sound you can hear moves your eardrum less than the width of 1 atom. But 3 tiny bones never miss it. Watch how.",
+      "highlight": [
+        "quietest",
+        "1",
+        "atom.",
+        "3"
+      ],
+      "fx": []
+    },
+    {
+      "id": "canal",
+      "text": "Sound funnels in and shakes your eardrum, about 1 centimeter wide.",
+      "highlight": [
+        "eardrum,",
+        "1"
+      ]
+    },
+    {
+      "id": "bones",
+      "text": "Then 3 of your smallest bones pass the shake along.",
+      "highlight": [
+        "3",
+        "smallest"
+      ]
+    },
+    {
+      "id": "squeeze",
+      "text": "The stirrup pushes on a window 15 times smaller. Same push, 15 times the pressure.",
+      "highlight": [
+        "window",
+        "15",
+        "pressure."
+      ]
+    },
+    {
+      "id": "snail",
+      "text": "Behind it: the cochlea, a snail full of fluid. Unrolled, about 3 centimeters.",
+      "highlight": [
+        "cochlea,",
+        "snail",
+        "3"
+      ]
+    },
+    {
+      "id": "map",
+      "text": "A wave rolls along it. High notes peak near the start, low notes near the end.",
+      "highlight": [
+        "wave",
+        "high",
+        "low"
+      ]
+    },
+    {
+      "id": "hairs",
+      "text": "About 3,500 inner hair cells ride it. Their hairs bend, gates open, a nerve fires.",
+      "highlight": [
+        "3,500",
+        "bend,",
+        "fires."
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Your brain hears it, even though",
+      "highlight": [
+        "brain"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "At the threshold of hearing the eardrum vibrates by 'less than the radius of an atom', so less than the width of 1 atom; checked 2026-12-07",
+      "source": "Encyclopaedia Britannica, Sound (physics): Noise",
+      "url": "https://www.britannica.com/science/sound-physics/Noise"
+    },
+    {
+      "claim": "Cross-check: 'The threshold of hearing corresponds to air vibrations on the order of a tenth of an atomic diameter'; the ear detects pressure changes under one billionth of an atmosphere; checked 2026-12-07",
+      "source": "HyperPhysics (Georgia State University), Sensitivity of Human Ear",
+      "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/earsens.html"
+    },
+    {
+      "claim": "Arithmetic check of the threshold: 20 micropascals RMS (the standard threshold reference) at 1 kHz moves air by p/(rho c omega) = 2e-5 / (1.2 x 343 x 6,283), about 8 picometers RMS (11 pm peak), against about 106 pm for the diameter of a hydrogen atom (2 Bohr radii) and more for any other atom",
+      "source": "Wikipedia, Absolute threshold of hearing (20 micropascals reference)",
+      "url": "https://en.wikipedia.org/wiki/Absolute_threshold_of_hearing"
+    },
+    {
+      "claim": "Eardrum (tympanic membrane) maximum diameter 9 to 10 mm: 'about 1 centimeter wide'; the adult ear canal is about 3.5 cm long (drawn shorter, not narrated); checked 2026-12-07",
+      "source": "University of Nebraska Medical Center, Heywood Otology, Unit 1: Normal Anatomy",
+      "url": "https://app1.unmc.edu/medicine/heywood/otology/unit1-normal-anatomy.cfm"
+    },
+    {
+      "claim": "Sound travels down the ear canal to the eardrum, which passes the vibration to three middle-ear bones (malleus, incus, stapes); the bones send it to the fluid-filled cochlea; a traveling wave forms along the basilar membrane; hair cells near the wide end (the start) detect higher pitches and those near the center (the far end) lower pitches; stereocilia bend, pore-like channels at their tips open, and the auditory nerve carries the electrical signal to the brain; checked 2026-12-07",
+      "source": "NIDCD (US National Institutes of Health), How Do We Hear?",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+    },
+    {
+      "claim": "The ossicles (malleus, incus and stapes: 'hammer, anvil, and stirrup') are 'among the smallest bones in the human body'; the stapes is the smallest: '3 of the smallest bones in your body'; checked 2026-12-07",
+      "source": "Wikipedia, Ossicles",
+      "url": "https://en.wikipedia.org/wiki/Ossicles"
+    },
+    {
+      "claim": "The stapes, the smallest and lightest bone in the human body, measures roughly 2 to 3 mm (overlay label 'about 3 mm'); checked 2026-12-07",
+      "source": "Wikipedia, Stapes",
+      "url": "https://en.wikipedia.org/wiki/Stapes"
+    },
+    {
+      "claim": "The eardrum 'has some 15x area of oval window contributing an area amplification': the same push on a 15 times smaller area is 15 times the pressure (pressure = force / area); Wikipedia gives 14 times for the eardrum's effective vibrating area and 20 times for its full area, and the ossicles' lever adds about 1.3 times on top; checked 2026-12-07",
+      "source": "HyperPhysics, Sensitivity of Human Ear; Wikipedia, Middle ear",
+      "url": "https://en.wikipedia.org/wiki/Middle_ear"
+    },
+    {
+      "claim": "The cochlea is approximately 30 mm long uncoiled and makes 2.75 turns (HyperPhysics gives about 3.2 cm): 'about 3 centimeters'; checked 2026-12-07",
+      "source": "Wikipedia, Cochlea; HyperPhysics, Sensitivity of Human Ear",
+      "url": "https://en.wikipedia.org/wiki/Cochlea"
+    },
+    {
+      "claim": "Human hearing spans roughly 20 Hz to 20 kHz (overlay labels for the high and low ends of the cochlea); checked 2026-12-07",
+      "source": "HyperPhysics, Sensitivity of Human Ear",
+      "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/earsens.html"
+    },
+    {
+      "claim": "'The human cochlea contains on the order of 3,500 inner hair cells and 12,000 outer hair cells at birth'; each has 50 to 100 stereocilia, and their deflection opens mechanically gated ion channels; checked 2026-12-07",
+      "source": "Wikipedia, Hair cell",
+      "url": "https://en.wikipedia.org/wiki/Hair_cell"
+    }
+  ]
 }
