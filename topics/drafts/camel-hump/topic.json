@@ -5,6 +5,14 @@
   "title": "Do Camels Store Water in Their Humps?",
   "description": "Draft",
   "overlay": "doc",
+  "overrides": {
+    "assets": {
+      "pixabay": {
+        "per_page": 60,
+        "max_candidates": 12
+      }
+    }
+  },
   "scenes": [
     {
       "id": "hook",
@@ -22,7 +30,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel hump close up"
+            "query": "camel"
           },
           "graphics": [
             {
@@ -37,7 +45,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dromedary camel desert"
+            "query": "camels"
           },
           "word": "never stores"
         },
@@ -45,7 +53,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel drinking water"
+            "query": "camel water"
           },
           "word": "But a thirsty",
           "graphics": [
@@ -64,7 +72,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel back hump"
+            "query": "dromedary"
           },
           "word": "and almost none"
         }
@@ -86,7 +94,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel walking side view"
+            "query": "camel desert"
           },
           "graphics": [
             {
@@ -104,7 +112,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel eating"
+            "query": "camel herd"
           },
           "word": "When food runs"
         },
@@ -112,7 +120,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bactrian camel"
+            "query": "two humped camel"
           },
           "word": "and an empty"
         }
@@ -133,7 +141,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "red blood cells"
+            "query": "blood cells"
           },
           "graphics": [
             {
@@ -147,7 +155,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "blood cells flowing"
+            "query": "blood vessel"
           },
           "word": "In most mammals,"
         },
@@ -155,7 +163,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel head close up"
+            "query": "camel face"
           },
           "word": "A camel's can",
           "graphics": [
@@ -188,7 +196,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel caravan desert"
+            "query": "camel caravan"
           },
           "graphics": [
             {
@@ -207,7 +215,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hot desert sun"
+            "query": "sahara desert"
           },
           "word": "For you,",
           "graphics": [
@@ -247,7 +255,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "desert heat haze"
+            "query": "hot sun"
           },
           "graphics": [
             {
@@ -261,7 +269,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel sand dunes"
+            "query": "camel sahara"
           },
           "word": "and even its"
         }
@@ -280,7 +288,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel hump"
+            "query": "camel zoo"
           },
           "graphics": [
             {
