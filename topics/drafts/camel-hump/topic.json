@@ -2,21 +2,37 @@
   "id": "camel-hump",
   "format": "footage",
   "ending": "loop",
-  "title": "Do Camels Store Water in Their Humps?",
-  "description": "Draft",
+  "title": "Camel Hump Myth: Up to 36 kg of Fat",
+  "description": "Do camels store water in their humps? No. A camel's hump is fat, up to 36 kilograms (80 pounds) of it, and the water goes into its blood.\nWhat is in a camel's hump, and where does the water go? A thirsty camel can drink 113 liters (30 gallons) in 13 minutes. The hump stores fat the camel lives off when food runs out, and an empty hump can flop over. The water floods its blood: a camel's oval red blood cells can swell to about twice their volume without bursting, while most mammals' red cells burst well before that. A camel can lose over 30 percent of its body weight in water and survive; for a human, losing 15 percent is usually fatal. It holds off sweating until its body hits 41 degrees Celsius (about 106 °F), and its dung comes out dry. Verdict: myth.",
+  "hashtags": [
+    "#shorts",
+    "#camel",
+    "#animalfacts",
+    "#mythbusting",
+    "#desert"
+  ],
+  "tags": [
+    "do camels store water in their humps",
+    "camel hump",
+    "what is in a camel's hump",
+    "camel hump fat",
+    "camel hump myth",
+    "camel water",
+    "how do camels survive without water",
+    "how much water can a camel drink",
+    "camel red blood cells",
+    "dromedary",
+    "camel facts",
+    "desert animals",
+    "animal myths",
+    "myth or fact",
+    "animal facts"
+  ],
   "overlay": "doc",
-  "overrides": {
-    "assets": {
-      "pixabay": {
-        "per_page": 60,
-        "max_candidates": 12
-      }
-    }
-  },
   "scenes": [
     {
       "id": "hook",
-      "text": "That hump you picture full of water never stores a drop. But a thirsty camel can drink 113 liters in 13 minutes, and almost none of it goes up there.",
+      "text": "That hump you picture full of water never stores a drop. But a thirsty camel can drink 113 liters in 13 minutes, and almost none goes up there.",
       "highlight": [
         "hump",
         "never",
@@ -30,7 +46,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel"
+            "query": "dromedary hump desert",
+            "id": "7326",
+            "start": 0.5
           },
           "graphics": [
             {
@@ -45,15 +63,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camels"
-          },
-          "word": "never stores"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "camel water"
+            "query": "camel face close up",
+            "id": "7387",
+            "start": 0.5
           },
           "word": "But a thirsty",
           "graphics": [
@@ -63,7 +75,7 @@
               "suffix": " liters",
               "label": "in 13 minutes",
               "decimals": 0,
-              "at": 0.3,
+              "at": 1.0,
               "count": 0.9
             }
           ]
@@ -72,7 +84,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dromedary"
+            "query": "camel head and hump",
+            "id": "112039",
+            "start": 1
           },
           "word": "and almost none"
         }
@@ -94,7 +108,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel desert"
+            "query": "camels grazing desert",
+            "id": "7612",
+            "start": 2
           },
           "graphics": [
             {
@@ -112,7 +128,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel herd"
+            "query": "camels resting in dunes",
+            "id": "112043",
+            "start": 0.3
           },
           "word": "When food runs"
         },
@@ -120,7 +138,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "two humped camel"
+            "query": "bactrian camel floppy humps",
+            "id": "112038",
+            "start": 0.3
           },
           "word": "and an empty"
         }
@@ -141,7 +161,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "blood cells"
+            "query": "red blood cells",
+            "id": "21617",
+            "start": 2
           },
           "graphics": [
             {
@@ -155,15 +177,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "blood vessel"
-          },
-          "word": "In most mammals,"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "camel face"
+            "query": "bactrian camel face",
+            "id": "108076",
+            "start": 1
           },
           "word": "A camel's can",
           "graphics": [
@@ -196,7 +212,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel caravan"
+            "query": "camel caravan dunes aerial",
+            "id": "240800",
+            "start": 3
           },
           "graphics": [
             {
@@ -215,7 +233,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sahara desert"
+            "query": "footprints on sand dune",
+            "id": "16139",
+            "start": 3
           },
           "word": "For you,",
           "graphics": [
@@ -243,7 +263,7 @@
     },
     {
       "id": "heat",
-      "text": "It holds off sweating until its body reaches 41 degrees Celsius, and even its dung comes out dry.",
+      "text": "It holds off sweating until its body hits 41 degrees Celsius, and its dung comes out dry.",
       "highlight": [
         "sweating",
         "41",
@@ -255,12 +275,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hot sun"
+            "query": "camel silhouette sun",
+            "id": "26994",
+            "start": 4.5
           },
           "graphics": [
             {
               "kind": "tag",
-              "text": "Sweats only at 41 °C body heat",
+              "text": "No sweat until its body hits 41 °C",
               "at": 0.2
             }
           ]
@@ -269,9 +291,11 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel sahara"
+            "query": "camels walking on sand",
+            "id": "112040",
+            "start": 2
           },
-          "word": "and even its"
+          "word": "and its dung"
         }
       ],
       "fx": []
@@ -288,7 +312,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "camel zoo"
+            "query": "dromedary hump desert",
+            "id": "7326",
+            "start": 6
           },
           "graphics": [
             {
@@ -304,7 +330,7 @@
   ],
   "sources": [
     {
-      "claim": "Camels' humps store fatty tissue, not water; the body metabolizes the hump fat for nutrition: 'That hump you picture full of water never stores a drop', 'almost none of it goes up there', overlay 'A camel's hump holds water' and 'Verdict: myth'; checked 2026-12-08",
+      "claim": "Camels' humps store fatty tissue, not water; the body metabolizes the hump fat for nutrition: 'That hump you picture full of water never stores a drop', 'almost none goes up there', overlay 'A camel's hump holds water' and 'Verdict: myth'; checked 2026-12-08",
       "source": "Encyclopaedia Britannica, Do Camels Store Water in Their Humps?",
       "url": "https://www.britannica.com/story/do-camels-store-water-in-their-humps"
     },
@@ -329,7 +355,7 @@
       "url": "https://www.livescience.com/32366-why-do-camels-have-humps.html"
     },
     {
-      "claim": "Camels tolerate a loss of water equal to over 30% of body weight (Franklin, 2011), while most mammals die if they lose 15%; camels only sweat when body temperatures reach 41-42 C; dung is dry; red blood cells are oval; the domestic Bactrian hump may become flaccid and flop to one side: 'over 30 percent of its body weight in water and survive', 'until its body reaches 41 degrees Celsius', 'even its dung comes out dry', overlays 'Over 30% of its weight in water, lost', 'Sweats only at 41 C body heat'; checked 2026-12-08",
+      "claim": "Camels tolerate a loss of water equal to over 30% of body weight (Franklin, 2011), while most mammals die if they lose 15%; camels only sweat when body temperatures reach 41-42 C; dung is dry; red blood cells are oval; the domestic Bactrian hump may become flaccid and flop to one side: 'over 30 percent of its body weight in water and survive', 'until its body hits 41 degrees Celsius', 'its dung comes out dry', overlays 'Over 30% of its weight in water, lost', 'Camel: survives over 30%' and 'No sweat until its body hits 41 °C'; checked 2026-12-08",
       "source": "San Diego Zoo Wildlife Alliance Library, Camels (Extant) Fact Sheet: Physical Characteristics",
       "url": "https://ielc.libguides.com/sdzg/factsheets/extantcamels/characteristics"
     },
