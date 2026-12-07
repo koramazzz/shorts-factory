@@ -1,6 +1,6 @@
 // Shared 3D kit for the WebGL overlays: the renderer and camera, a NASA-mapped planet shader with
-// its atmosphere, procedural planets painted from a palette, a basketball, glows, stars, and
-// projection back to screen pixels for 2D labels. Scene files keep their layout and look in their
+// its atmosphere, procedural planets painted from a palette, a basketball, glows, stars, a faceless
+// mannequin for scale, and projection back to screen pixels for 2D labels. Scene files keep their layout and look in their
 // own CFG and pass it in; nothing here is tuned for one video.
 "use strict";
 (() => {
@@ -260,6 +260,41 @@
     camera.lookAt(pose.target); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
   }
 
+  // a faceless mannequin 1 unit tall, standing on the origin and facing +z. B gives the parts:
+  // { head: { r, y }, torso: { r, len, y }, arm and leg: { r, len, x, at } } with limbs hanging
+  // from pivots at height `at`, `x` off centre. pose(arm, leg) spreads the limbs sideways (radians);
+  // inflate(pad) thickens every part by pad units, so a copy in another material can coat the first.
+  function mannequin(material, B) {
+    const root = new THREE.Group(), parts = [];
+    const part = (parent, r, len, x, y) => {
+      const m = new THREE.Mesh(len ? new THREE.CapsuleGeometry(r, len, 8, 24) : new THREE.SphereGeometry(r, 32, 24), material);
+      m.position.set(x, y, 0); m.userData.size = [r, len];
+      parent.add(m); parts.push(m);
+    };
+    const limbs = L => [-1, 1].map(side => {
+      const pivot = new THREE.Group(); pivot.position.set(side * L.x, L.at, 0); pivot.userData.side = side;
+      root.add(pivot); part(pivot, L.r, L.len, 0, -(L.len / 2 + L.r));
+      return pivot;
+    });
+    part(root, B.head.r, 0, 0, B.head.y);
+    part(root, B.torso.r, B.torso.len, 0, B.torso.y);
+    const arms = limbs(B.arm), legs = limbs(B.leg);
+    return {
+      root, parts,
+      pose(arm, leg) {
+        for (const p of arms) p.rotation.z = p.userData.side * arm;
+        for (const p of legs) p.rotation.z = p.userData.side * leg;
+      },
+      inflate(pad) {
+        for (const m of parts) {
+          const [r, len] = m.userData.size, k = (r + pad) / r;
+          m.scale.set(k, len ? (len + 2 * r + 2 * pad) / (len + 2 * r) : k, k);
+        }
+      },
+    };
+  }
+
   window.SPACE = { V, world, clip, texture, earthMaterial, atmosphereMaterial, planetWithAir, paintedPlanet,
-                   basketball, glow, starField, project, screenRadius, at, palettes, surface, blendPose, aimCamera };
+                   basketball, glow, starField, project, screenRadius, at, palettes, surface, blendPose, aimCamera,
+                   mannequin };
 })();
