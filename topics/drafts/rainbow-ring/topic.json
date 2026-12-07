@@ -77,9 +77,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rainbow over lake horizon",
-            "id": "366944",
-            "start": 0.3
+            "query": "rainbow hills sunset",
+            "id": "75970",
+            "start": 1.2
           },
           "word": "you never see",
           "graphics": []
@@ -109,7 +109,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "prism rainbow sunlight"
+            "query": "sun clouds",
+            "id": "4753",
+            "start": 24
           },
           "word": "every color mixed",
           "graphics": []
@@ -118,7 +120,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "raindrops falling close up"
+            "query": "raindrops falling close up",
+            "id": "151629",
+            "start": 4
           },
           "word": "hits a falling",
           "graphics": []
@@ -138,7 +142,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water droplet macro"
+            "query": "water droplet macro",
+            "id": "268484",
+            "start": 2
           },
           "graphics": []
         },
@@ -146,7 +152,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "glass prism light spectrum"
+            "query": "rainbow appearing",
+            "id": "372048",
+            "start": 12
           },
           "word": "Violet bends",
           "graphics": [
@@ -173,7 +181,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water drops backlit sun"
+            "query": "water drop on leaf macro",
+            "id": "11421",
+            "start": 5
           },
           "graphics": []
         },
@@ -235,7 +245,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "human shadow on ground"
+            "query": "shadow silhouette"
           },
           "graphics": []
         },
@@ -243,7 +253,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sun shower rain"
+            "query": "rain falling field",
+            "id": "26369",
+            "start": 1
           },
           "word": "Every drop 42",
           "graphics": [
@@ -258,7 +270,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "complete rainbow arc"
+            "query": "full rainbow over lake",
+            "id": "366944",
+            "start": 0.3
           },
           "word": "together they draw",
           "graphics": []
@@ -278,7 +292,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rainbow mountains landscape"
+            "query": "rainbow plains clouds",
+            "id": "207618",
+            "start": 2
           },
           "graphics": []
         },
@@ -318,7 +334,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "storm clouds aerial view"
+            "query": "aerial rain shower",
+            "id": "170226",
+            "start": 2
           },
           "word": "and rain below,",
           "graphics": []
