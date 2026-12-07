@@ -2,9 +2,163 @@
   "id": "gps-dark",
   "format": "footage",
   "ending": "follow",
-  "title": "What If GPS Switched Off for 1 Day?",
-  "description": "Draft: what-if video, the GPS satellites going dark for one day, worked out from published economic and timing data.",
+  "title": "What If GPS Went Dark for 30 Days?",
+  "description": "Draft: what-if video, the GPS satellites going dark for 30 days, worked out from published economic and timing data.",
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Your map is the cheap part. Lose GPS for 30 days and the US loses about 1 billion dollars a day, but almost nobody sees why.",
+      "highlight": ["cheap", "30", "1", "billion", "nobody"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "smartphone map navigation"},
+          "graphics": [{"kind": "title", "kicker": "What if", "headline": "GPS went dark for 30 days", "at": 0.15}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "satellite orbit earth"},
+          "word": "Lose GPS"
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "dollar bills money"},
+          "word": "the US loses",
+          "graphics": [{"kind": "stat", "value": 1, "prefix": "$", "suffix": " billion", "label": "lost per day, US alone", "decimals": 0, "at": 0.1, "count": 0.6}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "city night aerial traffic"},
+          "word": "but almost nobody"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "clock",
+      "text": "Here is why: GPS is really a clock. Each satellite carries atomic clocks, and your phone finds you by timing their signals.",
+      "highlight": ["clock.", "atomic", "timing"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "clock ticking close up"}
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "satellite space"},
+          "word": "Each satellite",
+          "graphics": [{"kind": "tag", "text": "Every GPS satellite: several atomic clocks", "at": 0.2}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "smartphone in hand street"},
+          "word": "your phone finds",
+          "graphics": [{"kind": "tag", "text": "Timing signals from at least 4 satellites", "at": 0.2}]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "towers",
+      "text": "Cell towers set their clocks by them too. Without GPS, most run on backup clocks for about 24 hours. After that, service starts to slip.",
+      "highlight": ["Cell", "towers", "backup", "24", "hours.", "slip."],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "cell tower"},
+          "graphics": [{"kind": "tag", "text": "Cell networks sync to GPS time", "at": 0.2}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "circuit board electronics"},
+          "word": "most run on",
+          "graphics": [{"kind": "stat", "value": 24, "prefix": "about ", "suffix": " hours", "label": "on backup clocks", "decimals": 0, "at": 0.2, "count": 0.8}]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "radio antenna"},
+          "word": "After that,"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "bill",
+      "text": "Over the month, phone networks lose almost 10 billion dollars. Ships and ports, over 10 billion. In planting season, farms add 15 billion more.",
+      "highlight": ["10", "Ships", "ports,", "planting", "15"],
+      "graphics": [
+        {"kind": "tag", "text": "US losses over 30 days without GPS", "at": 0.1},
+        {"kind": "bars", "at": 0.3, "highlight": 3, "scale": "linear", "items": [
+          {"label": "Phone networks", "value": 9.8, "text": "$9.8B"},
+          {"label": "Ships and ports", "value": 10.4, "text": "$10.4B"},
+          {"label": "Farms, in planting season", "value": 15.1, "text": "$15.1B"},
+          {"label": "Map and location apps", "value": 2.9, "text": "$2.9B"}
+        ]}
+      ],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "telecommunication tower aerial"}
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "container ship port aerial"},
+          "word": "Ships and"
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "tractor sowing field"},
+          "word": "In planting"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Lose GPS, and you lose more than where you are. You lose what time it is.",
+      "highlight": ["where", "time"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "city lights night timelapse"}
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "clock hands time lapse"},
+          "word": "You lose what"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": ["follow"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "satellite earth night"},
+          "graphics": [{"kind": "follow", "text": "Follow for more", "at": 0.1}]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "A 30-day loss of GPS would cost the US about $1 billion a day on average (before agriculture); 30-day losses by sector: telecommunications $9,816 million (almost $10 billion), maritime (ships and ports) $10,411 million (over $10 billion), location-based services (map and location apps) $2,859 million, agriculture $15,122 million if the outage falls in the planting season (about $15 billion more); total $30,298 million before agriculture, $45,420 million with it",
+      "source": "RTI International for NIST, Economic Benefits of the Global Positioning System (GPS), Final Report (2019), ES.4 and Table 14-2",
+      "url": "https://www.nist.gov/system/files/documents/2020/02/06/gps_finalreport618.pdf"
+    },
+    {
+      "claim": "Without GPS, most wireless infrastructure has oscillators with enough holdover (backup timekeeping) to run for about 24 hours; wireless service quality is kept for 24 to 48 hours, then begins to steadily degrade",
+      "source": "RTI International for NIST, Economic Benefits of the Global Positioning System (GPS), Final Report (2019), Sections 4.2.3 and 4.4",
+      "url": "https://www.nist.gov/system/files/documents/2020/02/06/gps_finalreport618.pdf"
+    },
+    {
+      "claim": "The study's headline: the loss of GPS service would average a $1 billion per-day impact to the US",
+      "source": "NIST news, Economic Benefits of the Global Positioning System to the U.S. Private Sector Study (October 2019)",
+      "url": "https://www.nist.gov/news-events/news/2019/10/economic-benefits-global-positioning-system-us-private-sector-study"
+    },
+    {
+      "claim": "Each GPS satellite contains multiple atomic clocks; wireless telephone and data networks use GPS time to keep all their base stations (cell towers) in synchronization; GPS gives users the time to within 100 billionths of a second",
+      "source": "GPS.gov, Timing Applications",
+      "url": "https://www.gps.gov/applications/timing"
+    },
+    {
+      "claim": "A phone's GPS receiver compares the time signals from the satellites with its own clock and, from the speed of light, works out its distance from each satellite: accurate time is the basis of GPS location",
+      "source": "NIST, How Do You Measure Your Location Using GPS? (2025)",
+      "url": "https://www.nist.gov/node/1875741"
+    },
+    {
+      "claim": "A satellite navigation receiver finds its position from signals of at least four satellites",
+      "source": "ESA, The importance of measuring time",
+      "url": "https://www.esa.int/Applications/Satellite_navigation/The_importance_of_measuring_time"
+    }
+  ]
 }
