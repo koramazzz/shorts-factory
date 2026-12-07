@@ -66,8 +66,9 @@
       "s": "s",
       "yearsOld": "years old",
       "moreMonths": "more months",
-      "perYear": "a year",
-      "about": "about"
+      "perYear": "pacemakers a year",
+      "approx": "~",
+      "pacemaker": "pacemaker"
     }
   },
   "scenes": [
@@ -85,7 +86,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "resistor"
+            "query": "breadboard"
           }
         },
         {
@@ -93,7 +94,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "electronic components"
+            "query": "electronic parts"
           }
         },
         {
@@ -101,7 +102,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "circuit board"
+            "query": "transistor"
           }
         },
         {
@@ -109,7 +110,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "electronics repair"
+            "query": "electronics workbench"
           }
         },
         {
@@ -183,7 +184,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "heart monitor"
+            "query": "capacitor"
           }
         },
         {
@@ -191,7 +192,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "heartbeat"
+            "query": "diode"
           }
         },
         {
@@ -199,7 +200,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oscilloscope"
+            "query": "electronic circuit"
           }
         },
         {
@@ -207,7 +208,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "soldering"
+            "query": "printed circuit board"
           }
         }
       ]
