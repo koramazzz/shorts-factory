@@ -82,7 +82,7 @@
     },
     {
       "id": "count",
-      "text": "Here is the count: about 4.5 billion eggs a day, or 52,000 every second.",
+      "text": "That is about 4.5 billion eggs, 52,000 every second.",
       "highlight": [
         "4.5",
         "billion",
@@ -105,7 +105,7 @@
               "suffix": " billion",
               "label": "eggs laid every day",
               "decimals": 1,
-              "at": 0.7,
+              "at": 0.5,
               "count": 0.8
             }
           ]
@@ -136,7 +136,7 @@
     },
     {
       "id": "length",
-      "text": "Each one is about 5 centimeters long. Line them up, and the row runs over 200,000 kilometers.",
+      "text": "Each is about 5 centimeters long, so the row runs over 200,000 kilometers.",
       "highlight": [
         "5",
         "centimeters",
@@ -161,7 +161,8 @@
               "decimals": 0,
               "at": 0.5,
               "count": 0.5,
-              "prefix": "~"
+              "prefix": "~",
+              "from": 5
             }
           ]
         },
@@ -173,7 +174,7 @@
             "id": "65734",
             "start": 3.0
           },
-          "word": "Line them up",
+          "word": "so the row",
           "graphics": [
             {
               "kind": "stat",
@@ -181,7 +182,7 @@
               "suffix": "+",
               "label": "km of eggs, from 1 day",
               "decimals": 0,
-              "at": 0.9,
+              "at": 0.7,
               "count": 0.9
             }
           ]
@@ -295,7 +296,7 @@
     },
     {
       "id": "weight",
-      "text": "Together, 1 day of eggs weighs about 237,000 tonnes, more than 23 Eiffel Towers.",
+      "text": "1 day of eggs weighs about 237,000 tonnes, more than 23 Eiffel Towers.",
       "highlight": [
         "237,000",
         "tonnes,",
@@ -318,7 +319,7 @@
               "suffix": "",
               "label": "tonnes of eggs, every day",
               "decimals": 0,
-              "at": 1.0,
+              "at": 0.9,
               "count": 0.8
             }
           ]
