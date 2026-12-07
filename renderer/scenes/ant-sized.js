@@ -21,7 +21,7 @@
       grit: { tileM: 0.006, px: 512, grains: 1600, size: [3, 12], base: [156, 149, 140], vary: 70, seed: 9 },
       gritNear: 0.03, gritFar: 0.15, shade: 0.92,   // grit shows on ground closer than gritNear..gritFar m
     },
-    tower: { width: 40, height: 240, depth: 30, front: -4, bay: [3, 3.6], px: 256, wall: "#c4c8ce",
+    tower: { width: 40, height: 340, depth: 30, front: -4, bay: [3, 3.6], px: 256, wall: "#c4c8ce",
              glass: ["#4f6a86", "#a7c1d6"], frame: "#3b4048", window: [0.74, 0.64], rough: 0.55, metal: 0.15 },
     person: {
       color: 0x9aa3ad, rough: 0.6,
@@ -48,7 +48,8 @@
             wobble: { amp: 0.07, rate: 17, decay: 3.2 }, fallS: 0.35, growS: 0.5 },
     puddle: { radius: 0.32, lift: 0.002 },           // m, under the wet full-size figure
     decal: { px: 128, size: 0.6, antSize: 1.5, opacity: 0.45 },
-    fall: { x: 17, z: -1.5, hookY: 170, airY: 150, fullY: 185, steps: 240 },   // falling column (m) and start heights
+    fall: { x: 17, z: -1.5, hookY: 170, airY: 200, fullY: 320, steps: 240 },   // falling column (m) and start heights, high
+                                                                               // enough that no shot reaches the ground, and the loop's lead-in stays below the roof
     land: { from: 2.6, arms: 0.5 },                    // the hook's landing: start height in body heights, seconds to lower the arms
     antLand: 0.25,                                   // the ant lands this long after "walk"
     tau: 0.3,                                       // seconds a sudden drag takes to bleed off the extra speed
