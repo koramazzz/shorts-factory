@@ -1,0 +1,545 @@
+{
+ "topic": "mariana-everest-fix",
+ "shots": [
+  {
+   "scene": "hook-3-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "You could drop Mount Everest here and never see it again. But where is here, and how deep does it go?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "deep sea",
+   "sheet": "hook-3-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "304019",
+     "title": "water, dark, background, sea, deep, blue, wave, liquid, seascape, ocean, surface, beautiful wallpaper, aquatic, flowing, water surface, wave - water, looping",
+     "page": "https://pixabay.com/videos/id-304019/",
+     "duration": 16.0
+    },
+    {
+     "n": 1,
+     "id": "85674",
+     "title": "fish, aquarium, underwater, ocean, marine, coral, dive, reef, deep, sea, water",
+     "page": "https://pixabay.com/videos/id-85674/",
+     "duration": 48.0
+    },
+    {
+     "n": 2,
+     "id": "312",
+     "title": "scuba diving, divers, underwater, corals, fish, ocean, sea, activity, outdoors, water, blue, swimming, dive, depth, deep, deep blue, maritime, marine life, sea life",
+     "page": "https://pixabay.com/videos/id-312/",
+     "duration": 35.0
+    },
+    {
+     "n": 3,
+     "id": "26572",
+     "title": "underwater, dive, diving, aquatic, coral, blue, swimming, ocean, sea, wildlife, scuba, deep",
+     "page": "https://pixabay.com/videos/id-26572/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "90544",
+     "title": "landscape, sea, rocks, nature, waves, blue, deep",
+     "page": "https://pixabay.com/videos/id-90544/",
+     "duration": 46.0
+    },
+    {
+     "n": 5,
+     "id": "797",
+     "title": "ocean turtle, scuba diving, sea turtle, green sea turtle, scuba, diving, ocean, sea, blue, deep blue, depth, underwater marine life, swimming, 101867705",
+     "page": "https://pixabay.com/videos/id-797/",
+     "duration": 27.0
+    }
+   ]
+  },
+  {
+   "scene": "hook-3-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "You could drop Mount Everest here and never see it again. But where is here, and how deep does it go?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "abyss",
+   "sheet": "hook-3-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "123981",
+     "title": "cliff, beach, coast, coastal, aquatic, abyss, atlantic, bluff, calm, calm down, daylight, foundation, landscape, natural light, nature",
+     "page": "https://pixabay.com/videos/id-123981/",
+     "duration": 24.0
+    },
+    {
+     "n": 1,
+     "id": "209485",
+     "title": "trees, forest, road, mountains, abyss, houses, valley, outlook, multicoloured, sunbeams, italy, winter, nature, landscape",
+     "page": "https://pixabay.com/videos/id-209485/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "364189",
+     "title": "canyon, ravine, steep cliffs, karst, rocky mountains, abyss, valley, dramatic, epic, travel, adventure, ha giang, vietnam, drone, aerial, 4k",
+     "page": "https://pixabay.com/videos/id-364189/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "123985",
+     "title": "cliff, coast, coastal, abyss, aquatic, atlantic, beach, blow, calm, calm down, daylight, foundation, lagos, natural light, nature, landscape",
+     "page": "https://pixabay.com/videos/id-123985/",
+     "duration": 27.0
+    },
+    {
+     "n": 4,
+     "id": "123980",
+     "title": "cliff, beach, coast, coastal, aquatic, abyss, atlantic, bluff, calm, calm down, daylight, foundation, landscape, natural light, nature",
+     "page": "https://pixabay.com/videos/id-123980/",
+     "duration": 18.0
+    },
+    {
+     "n": 5,
+     "id": "123983",
+     "title": "beach, cliff, coast, coastal, abyss, aquatic, atlantic, attempt, bluff, calm, calm down, cancellation, daylight, natural light, nature, landscape",
+     "page": "https://pixabay.com/videos/id-123983/",
+     "duration": 24.0
+    }
+   ]
+  },
+  {
+   "scene": "hook-3-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "You could drop Mount Everest here and never see it again. But where is here, and how deep does it go?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "blue water underwater",
+   "sheet": "hook-3-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "10480",
+     "title": "jellyfish, tank, water, life, marine, blue, aquarium, sea, transparent, underwater, nature, swimming, animal, wildlife, sting, exotic, jelly, glowing, tentacles",
+     "page": "https://pixabay.com/videos/id-10480/",
+     "duration": 112.0
+    },
+    {
+     "n": 1,
+     "id": "15333",
+     "title": "sea, fish, underwater, seabed, immersion, algae, blue, water",
+     "page": "https://pixabay.com/videos/id-15333/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "10360",
+     "title": "aquarium, bubble, water, underwater, blue, tank, life, bright, colorful, slow, motion, happy, box, holiday",
+     "page": "https://pixabay.com/videos/id-10360/",
+     "duration": 29.0
+    },
+    {
+     "n": 3,
+     "id": "2277",
+     "title": "fish tank, fish, swarm, many, small, water, animal, life, blue, aquarium, freshwater, aquatic, underwater",
+     "page": "https://pixabay.com/videos/id-2277/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "248",
+     "title": "scuba diving, diving, cave, underwater, marine life, people, action, fun dive, fun, divers, bubbles, blue water, ocean, sea, open water, padi, 135575408",
+     "page": "https://pixabay.com/videos/id-248/",
+     "duration": 70.0
+    },
+    {
+     "n": 5,
+     "id": "312",
+     "title": "scuba diving, divers, underwater, corals, fish, ocean, sea, activity, outdoors, water, blue, swimming, dive, depth, deep, deep blue, maritime, marine life, sea life",
+     "page": "https://pixabay.com/videos/id-312/",
+     "duration": 35.0
+    }
+   ]
+  },
+  {
+   "scene": "depth-1-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It goes down 10,935 meters. The average ocean is 3,688 meters deep. This is nearly 3 times deeper.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ocean aerial",
+   "sheet": "depth-1-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1890",
+     "title": "cliff, island, aerial view, nature, landscape, ocean, sea, waves",
+     "page": "https://pixabay.com/videos/id-1890/",
+     "duration": 34.0
+    },
+    {
+     "n": 1,
+     "id": "184069",
+     "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+     "page": "https://pixabay.com/videos/id-184069/",
+     "duration": 26.0
+    },
+    {
+     "n": 2,
+     "id": "2946",
+     "title": "island, motorboat, sea, ocean, aerial video, landscape, speedboat, boat",
+     "page": "https://pixabay.com/videos/id-2946/",
+     "duration": 14.0
+    },
+    {
+     "n": 3,
+     "id": "2849",
+     "title": "hong kong, cruise, harbour, transport, aerial video, ocean, ship",
+     "page": "https://pixabay.com/videos/id-2849/",
+     "duration": 76.0
+    },
+    {
+     "n": 4,
+     "id": "186115",
+     "title": "beach, sea, ocean, sand, drone, aerial, coast, water, vietnam, travel, outdoors, nature",
+     "page": "https://pixabay.com/videos/id-186115/",
+     "duration": 32.0
+    },
+    {
+     "n": 5,
+     "id": "24216",
+     "title": "sea, ocean, wave, beach, blue, nature, pacific, sand, water, seashore, guatemala, shore, aerial, live wallpaper",
+     "page": "https://pixabay.com/videos/id-24216/",
+     "duration": 31.0
+    }
+   ]
+  },
+  {
+   "scene": "depth-1-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It goes down 10,935 meters. The average ocean is 3,688 meters deep. This is nearly 3 times deeper.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ocean horizon",
+   "sheet": "depth-1-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "21528",
+     "title": "ocean, sailing, blue, waves, horizon, water, sea",
+     "page": "https://pixabay.com/videos/id-21528/",
+     "duration": 30.0
+    },
+    {
+     "n": 1,
+     "id": "21175",
+     "title": "ocean, horizon, yellow clouds, waves, sunset, sea, calm",
+     "page": "https://pixabay.com/videos/id-21175/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "223459",
+     "title": "sunset, boat, sea, ocean, dusk, twilight, sky, water, clouds, beach, horizon, sun, silhouette, nature, landscape",
+     "page": "https://pixabay.com/videos/id-223459/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "306155",
+     "title": "sun, seascape, water, sunset, sea, horizon, red, ocean, reflection, calm, tranquil scene, peaceful, calmness, calming, peace",
+     "page": "https://pixabay.com/videos/id-306155/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "286278",
+     "title": "waves, water, sea, seascape, ocean, horizon, peaceful, tranquil, water surface, calmness, liquid, surface, dreamy, vibrant, mood",
+     "page": "https://pixabay.com/videos/id-286278/",
+     "duration": 30.0
+    },
+    {
+     "n": 5,
+     "id": "206272",
+     "title": "beach, sunset, sky, sea, dusk, ocean, sun, twilight, horizon, water, silhouette, seascape, scenic, boat, clouds, orange, nature",
+     "page": "https://pixabay.com/videos/id-206272/",
+     "duration": 35.0
+    }
+   ]
+  },
+  {
+   "scene": "depth-1-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It goes down 10,935 meters. The average ocean is 3,688 meters deep. This is nearly 3 times deeper.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "pacific ocean",
+   "sheet": "depth-1-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "24216",
+     "title": "sea, ocean, wave, beach, blue, nature, pacific, sand, water, seashore, guatemala, shore, aerial, live wallpaper",
+     "page": "https://pixabay.com/videos/id-24216/",
+     "duration": 31.0
+    },
+    {
+     "n": 1,
+     "id": "217115",
+     "title": "ocean, sea, waves, rocks, pacific, coast, colorful",
+     "page": "https://pixabay.com/videos/id-217115/",
+     "duration": 39.0
+    },
+    {
+     "n": 2,
+     "id": "201415",
+     "title": "sea, ocean, beach, wave, aerial view, aerial shot, drone, seascape, sea view, summer, coastline, travel, pacific ocean, sunlight, splashing, nature",
+     "page": "https://pixabay.com/videos/id-201415/",
+     "duration": 9.0
+    },
+    {
+     "n": 3,
+     "id": "201422",
+     "title": "ocean, beach, cliff, aerial view, sea, waves, aerial video, summer, pacific ocean, sunlight, nature, marine landscape",
+     "page": "https://pixabay.com/videos/id-201422/",
+     "duration": 25.0
+    },
+    {
+     "n": 4,
+     "id": "163525",
+     "title": "beach, ocean, waves, cannonbeach, pacific ocean, water, nature, oregon, landscape",
+     "page": "https://pixabay.com/videos/id-163525/",
+     "duration": 40.0
+    },
+    {
+     "n": 5,
+     "id": "309911",
+     "title": "landscape, coast, rock, sea, pacific ocean, wave, natural, evening, japan",
+     "page": "https://pixabay.com/videos/id-309911/",
+     "duration": 36.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "marine snow",
+   "sheet": "payoff-1-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "57669",
+     "title": "mountains, marine, ocean, lake, water, waves, taylor, kennedy, travel, landscape, beautiful wallpaper, background, beautiful, nature, sky, clouds, tourism, blue, winter, snowy, snow, cold",
+     "page": "https://pixabay.com/videos/id-57669/",
+     "duration": 49.0
+    },
+    {
+     "n": 1,
+     "id": "244754",
+     "title": "turtle, ocean, tortoise, wildlife, underwater, snorkeling, marine life, sea life",
+     "page": "https://pixabay.com/videos/id-244754/",
+     "duration": 30.0
+    },
+    {
+     "n": 2,
+     "id": "264272",
+     "title": "jellyfish, tentacles, nature, ocean, sea, underwater, aquarium, creature, marine, Gdynia, Pomeranian Voivodeship, Poland",
+     "page": "https://pixabay.com/videos/id-264272/",
+     "duration": 30.0
+    },
+    {
+     "n": 3,
+     "id": "110877",
+     "title": "jellyfish, underwater, ocean, water, nature, aquarium, tentacles, beautiful, swim, marine life, animal, wild, live wallpaper",
+     "page": "https://pixabay.com/videos/id-110877/",
+     "duration": 9.0
+    },
+    {
+     "n": 4,
+     "id": "10480",
+     "title": "jellyfish, tank, water, life, marine, blue, aquarium, sea, transparent, underwater, nature, swimming, animal, wildlife, sting, exotic, jelly, glowing, tentacles",
+     "page": "https://pixabay.com/videos/id-10480/",
+     "duration": 112.0
+    },
+    {
+     "n": 5,
+     "id": "188778",
+     "title": "winter, snow, people, walk, to stroll, landscape, winter landscape, covered in snow, trees, nature",
+     "page": "https://pixabay.com/videos/id-188778/",
+     "duration": 23.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "night dive",
+   "sheet": "payoff-1-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "115427",
+     "title": "glow, light, dark, abstract, space, stars, art, weather, bubble, tissue, pattern, macro, dip, flow, wave, beautiful wallpaper, dive, nature, goal, river, night, astronomy, sky, background",
+     "page": "https://pixabay.com/videos/id-115427/",
+     "duration": 60.0
+    },
+    {
+     "n": 1,
+     "id": "338283",
+     "title": "whale shark, nature, sea, ocean, night snorkeling, night diving, water, indian ocean, underwater photography, maldives, shark, fishes, fish, mystical, underwater, dive, animal, underwater world",
+     "page": "https://pixabay.com/videos/id-338283/",
+     "duration": 67.0
+    },
+    {
+     "n": 2,
+     "id": "364463",
+     "title": "sea, dive, swim, swimming, center, quite",
+     "page": "https://pixabay.com/videos/id-364463/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "123272",
+     "title": "underwater, dive, snorkeling, fishes, corals, reef, sea",
+     "page": "https://pixabay.com/videos/id-123272/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "85674",
+     "title": "fish, aquarium, underwater, ocean, marine, coral, dive, reef, deep, sea, water",
+     "page": "https://pixabay.com/videos/id-85674/",
+     "duration": 48.0
+    },
+    {
+     "n": 5,
+     "id": "212404",
+     "title": "shanghai, tall buildings, the bund, night view, city, lights, night, landscape",
+     "page": "https://pixabay.com/videos/id-212404/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "underwater particles",
+   "sheet": "payoff-1-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "26007",
+     "title": "night scene, underwater, particles, abstract, abstract background, motion background, bright, celebrate, river, background loop, nature, lake, scenery, flowing, background video, underwater background, liquid, blue, ocean, ripple, light rays, ripples, waves, sea",
+     "page": "https://pixabay.com/videos/id-26007/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "336799",
+     "title": "underwater background 4k, ocean light rays, deep sea animation, blue water particles, relaxing ocean ambience, meditation background video, sleep music background, underwater bubbles 4k, cinematic ocean scene, marine light beams, calming water animation, ambient nature background, peaceful ocean visual, blue abstract water, deep ocean particles, ai generated",
+     "page": "https://pixabay.com/videos/id-336799/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "26818",
+     "title": "jellyfish, sea, dangerous, underwater, tentacle, live wallpaper",
+     "page": "https://pixabay.com/videos/id-26818/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "110879",
+     "title": "fish, underwater, aquarium, swim, school, circle, round, pattern",
+     "page": "https://pixabay.com/videos/id-110879/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "244754",
+     "title": "turtle, ocean, tortoise, wildlife, underwater, snorkeling, marine life, sea life",
+     "page": "https://pixabay.com/videos/id-244754/",
+     "duration": 30.0
+    },
+    {
+     "n": 5,
+     "id": "16166",
+     "title": "fishes, small, aquarium, small fish, sea creatures, underwater, hover, weightlessness",
+     "page": "https://pixabay.com/videos/id-16166/",
+     "duration": 8.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q3",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Its peak would still sit 2 kilometers below the waves, in total darkness.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "darkness",
+   "sheet": "payoff-1-q3-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11721",
+     "title": "full moon, night, spooky, woods, forest, moon, moonlight, dark, darkness, ghosts",
+     "page": "https://pixabay.com/videos/id-11721/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "244839",
+     "title": "waves, lake, darkness, water, nature",
+     "page": "https://pixabay.com/videos/id-244839/",
+     "duration": 46.0
+    },
+    {
+     "n": 2,
+     "id": "7558",
+     "title": "soap bubble, freeze, frost, night, cold, darkness, ice cream, icy",
+     "page": "https://pixabay.com/videos/id-7558/",
+     "duration": 32.0
+    },
+    {
+     "n": 3,
+     "id": "16160",
+     "title": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+     "page": "https://pixabay.com/videos/id-16160/",
+     "duration": 40.0
+    },
+    {
+     "n": 4,
+     "id": "7093",
+     "title": "moon, moonlight, night, full moon, heaven, darkness, night shot, mystical, gespentisch, ghostly, clouds, gruesome, horror mood, grim, dark, cloud passage, cloud pre-accession train, night sky",
+     "page": "https://pixabay.com/videos/id-7093/",
+     "duration": 30.0
+    },
+    {
+     "n": 5,
+     "id": "117690",
+     "title": "clouds, cumulus, heaven, sinister, mood, fall, bottomless, lost, hopeless, cold, alone, confused, upset, darkness, afraid, dark, grim",
+     "page": "https://pixabay.com/videos/id-117690/",
+     "duration": 15.0
+    }
+   ]
+  }
+ ]
+}
