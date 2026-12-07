@@ -55,7 +55,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bare tree branches sky"
+            "query": "bare tree branches sky",
+            "id": "381757",
+            "start": 1
           },
           "word": "vanished?"
         },
@@ -63,7 +65,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tropical rainforest canopy"
+            "query": "forest canopy sunlight",
+            "id": "43561",
+            "start": 3
           },
           "word": "One island",
           "graphics": [
@@ -120,7 +124,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "brown snake branch"
+            "query": "brown snake branch",
+            "id": "220923",
+            "start": 4
           },
           "word": "Snakes"
         },
@@ -128,7 +134,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "empty bird nest"
+            "query": "bird tree hole nest",
+            "id": "45259",
+            "start": 15
           },
           "word": "ate its"
         }
@@ -148,7 +156,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird insect beak"
+            "query": "bee eater bird"
           },
           "graphics": [
             {
@@ -166,7 +174,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird feeding chicks worm"
+            "query": "swallow feeding chicks"
           },
           "word": "of insects"
         }
@@ -244,14 +252,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rainforest trees"
+            "query": "rainforest aerial river",
+            "id": "214622",
+            "start": 5
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird berries branch"
+            "query": "blackbird berries",
+            "id": "92856",
+            "start": 10
           },
           "word": "Most relied",
           "graphics": [
@@ -266,7 +278,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fallen berries ground"
+            "query": "fruit falling from tree"
           },
           "word": "Now the"
         },
