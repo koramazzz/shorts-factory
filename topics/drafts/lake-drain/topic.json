@@ -85,7 +85,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil rig"
+            "query": "oil platform"
           },
           "word": "But before"
         }
@@ -104,7 +104,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bayou"
+            "query": "cypress swamp"
           },
           "graphics": [
             {
@@ -118,7 +118,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "drilling rig"
+            "query": "offshore drilling"
           },
           "word": "A rig"
         },
@@ -158,14 +158,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mine tunnel"
+            "query": "salt cave"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "salt crystals"
+            "query": "rock salt"
           },
           "word": "in a salt",
           "graphics": [
@@ -195,7 +195,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil well drilling"
+            "query": "drilling"
           }
         }
       ],
@@ -214,14 +214,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water flowing into hole"
+            "query": "water flowing into hole",
+            "id": "64167",
+            "start": 3.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "salt water dissolve"
+            "query": "salt in water"
           },
           "word": "dissolved the salt"
         },
@@ -229,7 +231,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "whirlpool"
+            "query": "vortex"
           },
           "word": "and a whirlpool"
         },
@@ -279,7 +281,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "canal drone"
+            "query": "swamp river aerial"
           }
         },
         {
@@ -325,7 +327,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "wetland lake aerial"
+            "query": "louisiana"
           },
           "word": "In 2 days",
           "graphics": [
@@ -377,7 +379,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "crater water"
+            "query": "hole in the ground"
           }
         },
         {
