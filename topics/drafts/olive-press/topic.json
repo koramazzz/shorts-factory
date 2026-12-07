@@ -18,97 +18,84 @@
   "scenes": [
     {
       "id": "hook",
-      "text": "Olive oil is squeezed from a fruit, pit and all, and the best kind never gets hot. Here is how 5 kilograms of olives become 1 liter.",
+      "text": "Every liter of olive oil you pour cost about 5 kilograms of olives, crushed pits and all. But how does the oil get out?",
       "highlight": [
-        "fruit,",
-        "pit",
+        "liter",
         "5",
-        "1",
-        "liter."
+        "kilograms",
+        "pits",
+        "how"
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive oil"
+            "query": "olive oil pouring",
+            "id": "248804"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olives"
+            "query": "olives close up"
           },
-          "word": "squeezed from"
+          "word": "about 5 kilograms"
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive branch"
+            "query": "ripe olives"
           },
-          "word": "pit and all"
+          "word": "crushed pits"
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive oil pouring"
+            "query": "olive grove aerial",
+            "id": "223276"
           },
-          "word": "never gets"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "green olives"
-          },
-          "word": "Here is how"
+          "word": "But how"
         }
       ],
       "fx": []
     },
     {
       "id": "tree",
-      "text": "It starts on the tree. Olives turn from green to black as they ripen.",
+      "text": "It starts as a fruit, ripening on the tree from green to black.",
       "highlight": [
-        "tree.",
+        "fruit,",
         "green",
-        "black"
+        "black."
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive tree"
+            "query": "olive branch",
+            "id": "216471"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "black olives"
+            "query": "olive fruit"
           },
-          "word": "Olives turn"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "olive grove"
-          },
-          "word": "as they ripen"
+          "word": "to black"
         }
       ],
       "fx": []
     },
     {
       "id": "harvest",
-      "text": "Machines shake the trees, and nets catch the falling fruit.",
+      "text": "Shakers rattle the branches, and nets catch the falling olives.",
       "highlight": [
-        "shake",
+        "shakers",
         "nets"
       ],
       "shots": [
@@ -116,34 +103,20 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive harvest"
+            "query": "olive harvest",
+            "id": "249577"
           }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "olive picking"
-          },
-          "word": "and nets"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "harvest nets"
-          },
-          "word": "falling fruit"
         }
       ],
       "fx": []
     },
     {
       "id": "crush",
-      "text": "Within hours, the olives are washed and crushed whole into a paste.",
+      "text": "Within a day, they are crushed whole into a paste.",
       "highlight": [
-        "hours,",
+        "day,",
         "crushed",
+        "whole",
         "paste."
       ],
       "shots": [
@@ -151,100 +124,94 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive mill"
+            "query": "millstone",
+            "id": "138461"
           }
-        },
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "stir",
+      "text": "Slow stirring lets tiny drops of oil merge into bigger ones.",
+      "highlight": [
+        "tiny",
+        "drops",
+        "merge"
+      ],
+      "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "millstone"
-          },
-          "word": "washed and"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "olive press"
-          },
-          "word": "into a paste"
+            "query": "oil drops"
+          }
         }
       ],
       "fx": []
     },
     {
       "id": "spin",
-      "text": "Then a centrifuge spins it thousands of times a minute. Heavy water flies outward, and the lighter oil stays in the middle.",
+      "text": "Here is the thing: oil is lighter than water. Spun about 3,000 times a minute, the heavy pulp and water are flung outward, and the oil comes away clean.",
       "highlight": [
-        "centrifuge",
-        "water",
-        "oil"
+        "lighter",
+        "water.",
+        "3,000",
+        "outward,",
+        "clean."
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil production"
+            "query": "oil water"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "centrifuge"
+            "query": "oil bubbles"
           },
-          "word": "thousands of"
+          "word": "Spun about"
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "factory machine"
+            "query": "golden oil"
           },
-          "word": "Heavy water"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "oil bottle filling"
-          },
-          "word": "lighter oil"
+          "word": "and the oil"
         }
       ],
       "fx": []
     },
     {
-      "id": "bottle",
-      "text": "No chemicals, no heat: that is extra virgin.",
+      "id": "payoff",
+      "text": "No chemicals, just crushing and spinning. Extra virgin olive oil is fruit juice.",
       "highlight": [
-        "virgin."
+        "chemicals,",
+        "fruit",
+        "juice."
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive oil bottle"
+            "query": "olive oil bread",
+            "id": "251115"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive grove aerial"
+            "query": "olive trees",
+            "id": "37646"
           },
-          "word": "that is"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "olives bowl"
-          },
-          "word": "extra virgin"
+          "word": "Extra virgin"
         }
       ],
       "fx": []
@@ -260,7 +227,8 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive trees sunset"
+            "query": "olive trees sunset",
+            "id": "369943"
           }
         }
       ],
