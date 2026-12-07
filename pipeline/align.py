@@ -3,11 +3,14 @@
 Kokoro gives no timings, so a speech recogniser (faster-whisper) listens to each clip and the words
 it hears are matched back to the script. Script words it heard differently ("twenty-four" heard as
 "24") are placed between their matched neighbours, so every script word gets a time and cuts and
-captions land on the spoken word.
+captions land on the spoken word. When words do not fit between their neighbours at a speakable
+rate, the recogniser missed them, its times around them are wrong, and the clip falls back to
+estimated timings.
 """
 import logging
 import re
 from difflib import SequenceMatcher
+from itertools import groupby
 
 import numpy as np
 
@@ -18,35 +21,9 @@ def normalize(word: str) -> str:
     return re.sub(r"[^a-z0-9]", "", word.lower())
 
 
-def _fill(times: list, words: list, duration: float) -> list:
-    """Give unmatched words times between their matched neighbours, weighted by word length."""
-    out, i, n = list(times), 0, len(times)
-    while i < n:
-        if out[i] is not None:
-            i += 1
-            continue
-        j = i
-        while j < n and out[j] is None:
-            j += 1
-        left = out[i - 1][1] if i > 0 else 0.0
-        right = out[j][0] if j < n else duration
-        right = max(right, left)
-        weights = np.array([len(w) + 2 for w in words[i:j]], dtype=float)
-        edges = left + np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * (right - left)
-        for k in range(i, j):
-            out[k] = (float(edges[k - i]), float(edges[k - i + 1]))
-        i = j
-    return out
-
-
-def plausible(times: list, max_words_per_second: float) -> bool:
-    """False when the timings squeeze the words faster than anyone speaks (a recogniser misfire)."""
-    span = times[-1][1] - times[0][0] if times else 0.0
-    return bool(times) and len(times) <= max_words_per_second * span
-
-
-def assign_times(script_words: list, heard: list, duration: float) -> list:
-    """heard: [(word, t0, t1)] from the recogniser. Returns one (t0, t1) per script word, in order."""
+def match_heard(script_words: list, heard: list) -> list:
+    """heard: [(word, t0, t1)] from the recogniser. Returns per script word its heard (t0, t1), or
+    None where the recogniser did not hear that word."""
     a = [normalize(w) for w in script_words]
     b = [normalize(h[0]) for h in heard]
     times = [None] * len(a)
@@ -54,7 +31,39 @@ def assign_times(script_words: list, heard: list, duration: float) -> list:
         for k in range(block.size):
             _, t0, t1 = heard[block.b + k]
             times[block.a + k] = (float(t0), float(t1))
-    return _fill(times, script_words, duration)
+    return times
+
+
+def unheard_runs(times: list) -> list:
+    """[(first, end)] index ranges of consecutive words without a heard time."""
+    runs, i = [], 0
+    for unheard, group in groupby(times, key=lambda t: t is None):
+        n = len(list(group))
+        if unheard:
+            runs.append((i, i + n))
+        i += n
+    return runs
+
+
+def fill_unheard(times: list, words: list, duration: float) -> list:
+    """Give unheard words times between their heard neighbours, weighted by word length."""
+    out = list(times)
+    for i, j in unheard_runs(times):
+        left = out[i - 1][1] if i > 0 else 0.0
+        right = max(out[j][0] if j < len(out) else duration, left)
+        weights = np.array([len(w) + 2 for w in words[i:j]], dtype=float)
+        edges = left + np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * (right - left)
+        for k in range(i, j):
+            out[k] = (float(edges[k - i]), float(edges[k - i + 1]))
+    return out
+
+
+def plausible(times: list, max_words_per_second: float, stretches: list = ()) -> bool:
+    """False when the timings squeeze words faster than anyone speaks (a recogniser misfire), over
+    the whole clip or within any of the stretches ([(first, end)] word index ranges)."""
+    def fits(i, j):
+        return j - i <= max_words_per_second * (times[j - 1][1] - times[i][0])
+    return bool(times) and all(fits(i, j) for i, j in [(0, len(times)), *stretches])
 
 
 class WhisperAligner:
@@ -74,9 +83,13 @@ class WhisperAligner:
                                             beam_size=self.cfg["beam_size"], vad_filter=False,
                                             initial_prompt=" ".join(script_words))
         heard = [(w.word, w.start, w.end) for s in segments for w in (s.words or [])]
-        times = assign_times(script_words, heard, len(audio) / rate)
-        if not plausible(times, self.cfg["max_words_per_second"]):
-            raise ValueError(f"heard timings put {len(times)} words in {times[-1][1] - times[0][0]:.2f}s")
+        known = match_heard(script_words, heard)
+        times = fill_unheard(known, script_words, len(audio) / rate)
+        unheard = unheard_runs(known)
+        limit = self.cfg["max_words_per_second"]
+        if not plausible(times, limit, unheard):
+            missed = [" ".join(script_words[i:j]) for i, j in unheard]
+            raise ValueError(f"heard timings exceed {limit} words a second (not heard: {missed})")
         return times
 
 

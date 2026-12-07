@@ -1,8 +1,15 @@
 import numpy as np
 import pytest
 
-from pipeline.align import assign_times, make_aligner, normalize, plausible
+from types import SimpleNamespace
+
+from pipeline.align import (WhisperAligner, fill_unheard, make_aligner, match_heard, normalize, plausible,
+                            unheard_runs)
 from pipeline.tts import narrate
+
+
+def assign_times(script, heard, duration):
+    return fill_unheard(match_heard(script, heard), script, duration)
 
 
 def test_normalize():
@@ -52,6 +59,72 @@ def test_plausible_rejects_words_squeezed_together():
 def test_plausible_rejects_no_words_or_no_time():
     assert not plausible([], 6)
     assert not plausible([(1.0, 1.0)], 6)
+
+
+def test_unheard_runs_mark_consecutive_missing_words():
+    t = (0.0, 0.1)
+    assert unheard_runs([None, None, t, None, t, None]) == [(0, 2), (3, 4), (5, 6)]
+    assert unheard_runs([t, t]) == []
+
+
+def test_match_heard_leaves_missed_words_empty():
+    script = "And it is not empty. All of it is filled with ice.".split()
+    heard = [("All", 0.0, 0.3), ("of", 0.3, 0.4), ("it", 0.4, 0.5), ("is", 0.5, 0.6), ("filled", 0.6, 1.2),
+             ("with", 1.2, 1.4), ("ice.", 1.4, 3.0)]
+    known = match_heard(script, heard)
+    assert known[:5] == [None] * 5 and known[5] == (0.0, 0.3)
+    assert unheard_runs(known) == [(0, 5)]
+
+
+def test_plausible_rejects_a_missed_sentence_squeezed_before_the_next():
+    # ice-canyon: the recogniser skipped "And it is not empty." and put "All" at the clip start, so
+    # those five words got no time while the clip as a whole looked like normal speech.
+    script = "And it is not empty. All of it is filled with ice.".split()
+    heard = [("All", 0.0, 0.3), ("of", 0.3, 0.4), ("it", 0.4, 0.5), ("is", 0.5, 0.6), ("filled", 0.6, 1.2),
+             ("with", 1.2, 1.4), ("ice.", 1.4, 3.0)]
+    known = match_heard(script, heard)
+    times = fill_unheard(known, script, 3.04)
+    assert plausible(times, 6)
+    assert not plausible(times, 6, unheard_runs(known))
+
+
+class HeardModel:
+    """Stands in for faster-whisper: hears the given (word, start, end) list."""
+
+    def __init__(self, heard):
+        self.heard = heard
+
+    def transcribe(self, audio, **kwargs):
+        words = [SimpleNamespace(word=w, start=t0, end=t1) for w, t0, t1 in self.heard]
+        return [SimpleNamespace(words=words)], None
+
+
+def whisper_aligner(cfg, heard):
+    aligner = WhisperAligner.__new__(WhisperAligner)
+    aligner.cfg, aligner.model = cfg["align"], HeardModel(heard)
+    return aligner
+
+
+def test_whisper_aligner_rejects_a_missed_sentence(cfg):
+    script = "And it is not empty. All of it is filled with ice.".split()
+    heard = [("All", 0.0, 0.3), ("of", 0.3, 0.4), ("it", 0.4, 0.5), ("is", 0.5, 0.6), ("filled", 0.6, 1.2),
+             ("with", 1.2, 1.4), ("ice.", 1.4, 3.0)]
+    with pytest.raises(ValueError, match="And it is not empty."):
+        whisper_aligner(cfg, heard)(np.zeros(3000, dtype=np.float32), 1000, script)
+
+
+def test_whisper_aligner_returns_heard_times(cfg):
+    script = "Mount Everest is tall.".split()
+    heard = [("Mount", 0.1, 0.4), (" Everest", 0.4, 0.9), ("is", 0.95, 1.1), ("tall.", 1.1, 1.5)]
+    times = whisper_aligner(cfg, heard)(np.zeros(2000, dtype=np.float32), 1000, script)
+    assert times == [(0.1, 0.4), (0.4, 0.9), (0.95, 1.1), (1.1, 1.5)]
+
+
+def test_plausible_accepts_a_misheard_word_with_room():
+    script = "squeezed into twenty-four centimeters".split()
+    heard = [("squeezed", 0.0, 0.5), ("into", 0.5, 0.7), ("24", 0.7, 1.3), ("centimeters", 1.3, 2.0)]
+    known = match_heard(script, heard)
+    assert plausible(fill_unheard(known, script, 2.5), 6, unheard_runs(known))
 
 
 def test_make_aligner_disabled(tmp_path):
