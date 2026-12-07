@@ -2,9 +2,131 @@
   "id": "toilet-swirl",
   "format": "3d",
   "ending": "follow",
-  "title": "Do Toilets Swirl the Other Way Down Under?",
-  "description": "Draft: myth or fact, does crossing the equator flip the way a toilet or drain swirls?",
+  "title": "Toilet Swirl Myth: 24 Hours, 1 Drain",
+  "description": "Draft",
   "overlay": "toilet-swirl",
-  "scenes": [],
+  "textures": [
+    "earth",
+    "earth_clouds"
+  ],
+  "data": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Crossing the equator never flips your toilet's swirl. But Earth's spin can turn 1 drain, if you wait 24 hours before you pull the plug.",
+      "highlight": [
+        "equator",
+        "never",
+        "1",
+        "24"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "toilet flush"
+          }
+        },
+        {
+          "word": "flips",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "water drain swirl"
+          }
+        },
+        {
+          "word": "But Earth's spin"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "spin",
+      "text": "Earth's spin does curve anything that travels far, so hurricanes turn opposite ways, north and south.",
+      "highlight": [
+        "curve",
+        "far,",
+        "hurricanes",
+        "opposite"
+      ],
+      "shots": [
+        {},
+        {
+          "word": "hurricanes",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hurricane from space"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bowl",
+      "text": "In your toilet, that pull is 10 million times weaker than gravity. Rim jets, angled by the maker, decide.",
+      "highlight": [
+        "10",
+        "weaker",
+        "jets,",
+        "maker,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "flushing toilet water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tank",
+      "text": "In 1962, an MIT professor let water rest in a covered tank for 24 hours, then pulled the plug.",
+      "highlight": [
+        "1962,",
+        "24",
+        "plug."
+      ]
+    },
+    {
+      "id": "turn",
+      "text": "For 12 minutes, nothing. Then it turned counterclockwise. In Sydney, the same test: clockwise.",
+      "highlight": [
+        "12",
+        "counterclockwise.",
+        "sydney,",
+        "clockwise."
+      ]
+    },
+    {
+      "id": "follow",
+      "text": "Earth spins the storms, and your toilet spins the way it was built. Follow for more.",
+      "highlight": [
+        "storms,",
+        "built.",
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hurricane satellite"
+          }
+        },
+        {
+          "word": "and your toilet",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "typhoon satellite"
+          }
+        }
+      ]
+    }
+  ],
   "sources": []
 }
