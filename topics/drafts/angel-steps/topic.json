@@ -107,14 +107,16 @@
       "shots": [
         {
           "broll": {
-            "provider": "nasa",
-            "kind": "image",
-            "query": "Lake Texcoco"
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lake reeds aerial",
+            "id": "174046",
+            "start": 3.0
           },
           "graphics": [
             {
               "kind": "tag",
-              "text": "Tenochtitlan, 1325",
+              "text": "1325: Tenochtitlan is founded",
               "at": 0.8
             }
           ]
@@ -204,7 +206,7 @@
     },
     {
       "id": "rate",
-      "text": "Parts of the city now drop over 2 centimeters a month, fast enough to see from space.",
+      "text": "Parts of it now drop over 2 centimeters a month, fast enough to see from space.",
       "highlight": [
         "2",
         "space."
@@ -245,7 +247,7 @@
     },
     {
       "id": "steps",
-      "text": "So the street kept falling away from the monument, and the city kept adding steps.",
+      "text": "So the street fell away from the monument, and the city kept adding steps.",
       "highlight": [
         "falling",
         "steps."
