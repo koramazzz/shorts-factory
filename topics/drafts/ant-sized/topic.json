@@ -2,11 +2,180 @@
   "id": "ant-sized",
   "format": "3d",
   "ending": "loop",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "If You Were Ant-Sized, 1 Drop Could Kill",
+  "description": "What if you were the size of an ant? A thought experiment worked out from real physics: shrink yourself 1,000 times and no fall can hurt you, but a single drop of water becomes a trap.\nWhy: shrink every length 1,000 times and your skin area drops 1 million times, but your weight drops 1 billion times (the square-cube law). Air pushes on your skin while gravity pulls on your weight, so the smaller you are, the more the air slows your fall. A skydiver falls at about 200 km/h. A tiny ant, timed in a column of rising air by ant biologist Walter Tschinkel, falls at about 2 km/h, slower than walking. As J. B. S. Haldane put it in 1926, you can drop a mouse down a mine shaft and it walks away.\nWater works the other way. Step out of a bath and a film of water weighing roughly a pound (about half a kilo) clings to you. At ant size, the water that clings would weigh many times more than you, and surface tension holds on: in Haldane's words, an insect that gets wet is likely to stay wet until it drowns.",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#physics",
+    "#ants",
+    "#science"
+  ],
+  "tags": [
+    "what if you were the size of an ant",
+    "what if you shrank",
+    "ant sized human",
+    "square cube law",
+    "why ants survive falls",
+    "terminal velocity of an ant",
+    "can an ant survive any fall",
+    "surface tension",
+    "why insects drown in water drops",
+    "on being the right size haldane",
+    "physics of size",
+    "what if physics",
+    "physics shorts"
+  ],
   "overlay": "ant-sized",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "personM": 1.7,
+    "shrink": 1000,
+    "antMm": 2.2,
+    "fallKmh": {
+      "you": 200,
+      "ant": 1.9
+    },
+    "walkKmh": 5,
+    "bathKg": 0.45,
+    "filmMm": 0.5
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Shrink yourself 1,000 times, and falling from any height would never hurt you. But 1 drop of water could hold you until you die.",
+      "highlight": [
+        "1,000",
+        "never",
+        "drop",
+        "die."
+      ],
+      "fx": []
+    },
+    {
+      "id": "shrink",
+      "text": "Watch. At under 2 millimeters, you are ant-sized.",
+      "highlight": [
+        "2",
+        "ant-sized."
+      ]
+    },
+    {
+      "id": "scale",
+      "text": "Your skin area shrinks 1 million times. Your weight, 1 billion.",
+      "highlight": [
+        "skin",
+        "million",
+        "weight,",
+        "billion."
+      ]
+    },
+    {
+      "id": "air",
+      "text": "Gravity pulls on weight. Air pushes on skin. Now the air wins.",
+      "highlight": [
+        "gravity",
+        "air",
+        "wins."
+      ]
+    },
+    {
+      "id": "fall",
+      "text": "Full size, you fall at about 200 kilometers an hour. An ant that small, about 2. Slower than you walk.",
+      "highlight": [
+        "200",
+        "2.",
+        "walk."
+      ]
+    },
+    {
+      "id": "bath",
+      "text": "But water grabs skin too. Out of a bath, about half a kilo clings to you.",
+      "highlight": [
+        "water",
+        "half",
+        "kilo"
+      ]
+    },
+    {
+      "id": "trap",
+      "text": "Ant-sized, the water that clings outweighs you many times over. Stuck in 1 drop, you could drown.",
+      "highlight": [
+        "outweighs",
+        "many",
+        "drop,",
+        "drown."
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Size decides what can kill you. It flips the moment you",
+      "highlight": [
+        "size",
+        "kill",
+        "flips"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Small animals are not hurt by falls: 'You can drop a mouse down a thousand-yard mine shaft; and, on arriving at the bottom, it gets a slight shock and walks away... A rat is killed, a man is broken, a horse splashes'; 'To the mouse and any smaller animal it presents practically no dangers'; air resistance is proportional to surface, so for a smaller animal it is relatively larger than the driving force (weight): 'falling from any height would never hurt you', 'Gravity pulls on weight. Air pushes on skin. Now the air wins.'; checked 2026-12-07",
+      "source": "J. B. S. Haldane, On Being the Right Size, Harper's Magazine, March 1926 (text hosted by the University of Texas at Austin)",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html"
+    },
+    {
+      "claim": "Square-cube law, as Haldane states it: 'Divide an animal's length, breadth, and height each by ten; its weight is reduced to a thousandth, but its surface only to a hundredth.' Dividing every length by 1,000 instead divides the surface by 1,000 x 1,000 = 1 million and the weight by 1,000 x 1,000 x 1,000 = 1 billion: 'Your skin area shrinks 1 million times. Your weight, 1 billion.'; terminal velocity grows with size because weight goes with the cube of length and air resistance with the cross-section area; checked 2026-12-07",
+      "source": "J. B. S. Haldane, On Being the Right Size (1926), as cited in Wikipedia, Terminal velocity",
+      "url": "https://en.wikipedia.org/wiki/Terminal_velocity"
+    },
+    {
+      "claim": "The global mean height of adult men born in 1996 is 171 cm (women 159 cm): the overlay's example person is 1.7 m tall, and 1.7 m / 1,000 = 1.7 mm: 'At under 2 millimeters'; checked 2026-12-07",
+      "source": "Our World in Data, Human Height",
+      "url": "https://ourworldindata.org/human-height"
+    },
+    {
+      "claim": "Ants range in size from 0.75 to 52 millimetres, so a 1.7 mm person is ant-sized; the overlay draws a small ant about 2.2 mm long: 'you are ant-sized'; checked 2026-12-07",
+      "source": "Wikipedia, Ant",
+      "url": "https://en.wikipedia.org/wiki/Ant"
+    },
+    {
+      "claim": "Terminal velocity of a falling human: 'about 120 miles per hour (192 km per hour)' with arms and legs outstretched (Exploratorium); 'about 200 km/h' for a skydiver with parachute closed (Tipler, College Physics, 1987); 'about 124 mph (200 kph)' (Ardley, Dictionary of Science, 1994): 'Full size, you fall at about 200 kilometers an hour'; checked 2026-12-07",
+      "source": "The Physics Factbook (ed. Glenn Elert), Speed of a Skydiver (Terminal Velocity), Jian Huang 1998",
+      "url": "https://hypertextbook.com/facts/1998/JianHuang.shtml"
+    },
+    {
+      "claim": "Belly-to-earth skydiver terminal speed is about 55 m/s (198 km/h); supports 'about 200 kilometers an hour'; checked 2026-12-07",
+      "source": "Wikipedia, Terminal velocity",
+      "url": "https://en.wikipedia.org/wiki/Terminal_velocity"
+    },
+    {
+      "claim": "Ant biologist Walter Tschinkel held dead Pheidole adrianoi workers (about 40 micrograms each) in a rising column of air in a tapered flow meter: the ant hovered at an air speed of about 52 to 54 cm per second, about 0.53 m/s, its terminal velocity; 0.53 m/s x 3.6 = 1.9 km/h: 'An ant that small, about 2'; the person shrunk 1,000 times would weigh 62 kg / 1 billion = 62 micrograms, the same order as this 40 microgram ant: 'that small'; he notes a human falls more than 100 times as fast; checked 2026-12-07",
+      "source": "Walter R. Tschinkel (Florida State University myrmecologist), Falling while small, Walter's Essays, 8 Dec 2023",
+      "url": "https://waltertschinkel.substack.com/p/falling-while-small"
+    },
+    {
+      "claim": "Walter R. Tschinkel is an American myrmecologist and professor at Florida State University (who the falling-ant measurement comes from); checked 2026-12-07",
+      "source": "Wikipedia, Walter R. Tschinkel",
+      "url": "https://en.wikipedia.org/wiki/Walter_R._Tschinkel"
+    },
+    {
+      "claim": "Human preferred walking speed varies by culture between about 1.22 m/s (4.4 km/h) and 1.65 m/s (5.9 km/h): the overlay's 'walking about 5 km/h' and 1.9 km/h is 'slower than you walk'; checked 2026-12-07",
+      "source": "Wikipedia, Preferred walking speed (citing Browning et al. 2006, Mohler et al. 2007, Levine and Norenzayan 1999)",
+      "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed"
+    },
+    {
+      "claim": "'A man coming out of a bath carries with him a film of water of about one-fiftieth of an inch in thickness. This weighs roughly a pound.' One-fiftieth of an inch is 0.5 mm and a pound is 0.45 kg: 'about half a kilo clings to you', the overlay's '0.5 mm film'; 'A wet mouse has to carry about its own weight of water. A wet fly has to lift many times its own weight': at ant size, 'the water that clings outweighs you many times over' (scaled the same way: 0.45 kg / 1 million = 0.45 mg of water against 62 kg / 1 billion = 0.062 mg of you, about 7 times); checked 2026-12-07",
+      "source": "J. B. S. Haldane, On Being the Right Size, Harper's Magazine, March 1926 (text hosted by the University of Texas at Austin)",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html"
+    },
+    {
+      "claim": "'An insect going for a drink is in as great danger as a man leaning out over a precipice in search of food. If it once falls into the grip of the surface tension of the water, that is to say, gets wet, it is likely to remain so until it drowns': '1 drop of water could hold you until you die', 'Stuck in 1 drop, you could drown'; checked 2026-12-07",
+      "source": "J. B. S. Haldane, On Being the Right Size (1926), Marxists Internet Archive transcription",
+      "url": "https://www.marxists.org/archive/haldane/works/1920s/right-size.htm"
+    },
+    {
+      "claim": "Global average adult body mass in 2005 was 62 kg (used only for the 62 microgram and 'many times over' checks above); checked 2026-12-07",
+      "source": "Walpole et al., The weight of nations: an estimation of adult human biomass, BMC Public Health 12:439 (2012)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408371"
+    }
+  ]
 }
