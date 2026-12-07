@@ -46,14 +46,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "flock of birds flying sky"
+            "query": "flock of birds flying sky",
+            "id": "180667",
+            "start": 3
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "empty bird nest branch"
+            "query": "bare tree branches sky"
           },
           "word": "vanished?"
         },
@@ -61,7 +63,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "jungle canopy mist"
+            "query": "tropical rainforest canopy"
           },
           "word": "One island",
           "graphics": [
@@ -80,7 +82,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "caterpillar leaf macro"
+            "query": "caterpillar leaf macro",
+            "id": "211585",
+            "start": 5
           },
           "word": "but the bugs"
         }
@@ -100,7 +104,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "Guam"
+            "query": "Guam",
+            "id": "114166",
+            "start": 2
           },
           "graphics": [
             {
@@ -114,7 +120,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "snake tree branch"
+            "query": "brown snake branch"
           },
           "word": "Snakes"
         },
@@ -122,7 +128,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird nest eggs"
+            "query": "empty bird nest"
           },
           "word": "ate its"
         }
@@ -142,7 +148,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird catching insect"
+            "query": "bird insect beak"
           },
           "graphics": [
             {
@@ -160,7 +166,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird feeding chicks insects"
+            "query": "bird feeding chicks worm"
           },
           "word": "of insects"
         }
@@ -180,14 +186,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "spider web forest dew"
+            "query": "spider web forest dew",
+            "id": "133476",
+            "start": 18
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "spider web sunlight"
+            "query": "spider web sunlight",
+            "id": "296647",
+            "start": 0.5
           },
           "word": "up to 40",
           "graphics": [
@@ -234,14 +244,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tropical forest trees"
+            "query": "rainforest trees"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird eating berries"
+            "query": "bird berries branch"
           },
           "word": "Most relied",
           "graphics": [
@@ -256,7 +266,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fallen fruit forest floor"
+            "query": "fallen berries ground"
           },
           "word": "Now the"
         },
@@ -264,7 +274,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "seedling forest floor"
+            "query": "seedling forest floor",
+            "id": "22983",
+            "start": 4
           },
           "word": "where fewer"
         }
@@ -284,7 +296,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "seedling sprouting timelapse"
+            "query": "seedling sprouting timelapse",
+            "id": "260395",
+            "start": 14
           },
           "graphics": [
             {
@@ -314,14 +328,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bird in forest tree"
+            "query": "bird in forest tree",
+            "id": "110740",
+            "start": 2
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "forest canopy aerial sunrise"
+            "query": "forest canopy aerial",
+            "id": "9797",
+            "start": 4
           },
           "word": "They plant"
         }
@@ -339,7 +357,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "birds flying sunset"
+            "query": "birds flying sunset",
+            "id": "375658",
+            "start": 0.5
           },
           "graphics": [
             {
