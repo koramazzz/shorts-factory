@@ -2,7 +2,161 @@
   "id": "gravity-tunnel",
   "format": "3d",
   "ending": "loop",
-  "title": "What If You Fell Through the Earth (Draft)",
-  "scenes": [],
-  "sources": []
+  "title": "A Hole Through Earth: 38 Minutes to Fall",
+  "description": "What if you fell through a hole in the Earth? In a tunnel straight through the center, with no air and no heat, the fall to the other side takes about 38 minutes (Klotz, 2015), not the 42 minutes long taught from a uniform-density Earth.\nA thought experiment worked out from real numbers: the deepest hole ever drilled, the Kola Superdeep Borehole, stops at about 12 km, while Earth is 12,742 km across. On the way down, gravity does not fade: it grows about 10 percent down to the core, about 2,900 km deep. At the center it pulls from every side and cancels out, yet that is where you move fastest, over 8 km per second. Then the far side slows you to a stop right at the opposite surface, and with nothing to grab, you would swing back and forth forever.\nWhy no real tunnel? The center of the Earth is about 6,000 degrees Celsius.",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#physics",
+    "#earth",
+    "#science"
+  ],
+  "tags": [
+    "what if you fell through the earth",
+    "hole through the earth",
+    "how long to fall through the earth",
+    "falling through the earth 38 minutes",
+    "gravity tunnel",
+    "gravity train",
+    "tunnel through the center of the earth",
+    "gravity at the center of the earth",
+    "deepest hole ever drilled",
+    "kola superdeep borehole",
+    "what if physics",
+    "earth's core",
+    "physics shorts"
+  ],
+  "overlay": "gravity-tunnel",
+  "textures": [
+    "earth",
+    "earth_clouds"
+  ],
+  "data": {
+    "earthKm": 12742,
+    "holeKm": 12.262,
+    "fall": {
+      "minutes": 38,
+      "seconds": 11
+    },
+    "crustKm": 30,
+    "coreDepthKm": 2900,
+    "innerCoreKm": 1250,
+    "gCore": 1.09,
+    "coreC": 6000,
+    "speedKms": 8
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "38 minutes is all a fall through the whole Earth would take. But you never hit the bottom, until the far side catches you.",
+      "highlight": [
+        "38",
+        "bottom,",
+        "catches"
+      ]
+    },
+    {
+      "id": "drill",
+      "text": "The deepest hole ever drilled stops at 12 kilometers. Earth is 12,742 kilometers across.",
+      "highlight": [
+        "12",
+        "12,742"
+      ]
+    },
+    {
+      "id": "imagine",
+      "text": "So imagine a tunnel straight through. No air, no heat.",
+      "highlight": [
+        "imagine",
+        "air,",
+        "heat."
+      ]
+    },
+    {
+      "id": "sink",
+      "text": "Step in. Gravity does not fade as you sink. It grows about 10 percent, all the way to the core.",
+      "highlight": [
+        "fade",
+        "10",
+        "core."
+      ]
+    },
+    {
+      "id": "center",
+      "text": "At the center, it pulls from every side and cancels out. Yet this is where you move fastest, over 8 kilometers a second.",
+      "highlight": [
+        "cancels",
+        "fastest,",
+        "8"
+      ]
+    },
+    {
+      "id": "far",
+      "text": "Then the far side slows you, to a stop right at the other surface.",
+      "highlight": [
+        "slows",
+        "stop"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Miss the edge, and you drop back in, and swing forever. Each way, just",
+      "highlight": [
+        "forever.",
+        "just"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "With Earth's real density profile (PREM, from seismic data) a fall straight through the center takes 38 minutes 11 seconds, against 42 minutes 12 seconds for a uniform-density Earth: '38 minutes is all a fall through the whole Earth would take', 'each way, just 38 minutes', the overlay clock runs to 38:11; checked 2026-12-07",
+      "source": "Alexander R. Klotz, The Gravity Tunnel in a Non-Uniform Earth, American Journal of Physics 83, 231 (2015), doi:10.1119/1.4898780",
+      "url": "https://arxiv.org/abs/1308.1342"
+    },
+    {
+      "claim": "Same result reported for a general audience: 'about 38 minutes and 11 seconds' instead of 'about 42 minutes and 12 seconds'; the fall reaches speeds over 8 kilometers per second: 'over 8 kilometers a second'; the tunnel is about 12,742 kilometers long: 'Earth is 12,742 kilometers across'; gravity only changes by about 10 percent over roughly the first 3,000 km and the mantle-core boundary is about 2,900 km down; checked 2026-12-07",
+      "source": "Live Science, How Long Would It Take to Fall Through the Earth? (2015)",
+      "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html"
+    },
+    {
+      "claim": "Below the surface the gravitational field strength increases, reaching a maximum of about 1.09 g, tied to the density jump at the boundary of the outer core: 'gravity does not fade as you sink', 'it grows about 10 percent, all the way to the core', the overlay shows 1 g at the surface and 1.09 g at the core; checked 2026-12-07",
+      "source": "Klotz (2015), arXiv:1308.1342, full text",
+      "url": "https://arxiv.org/pdf/1308.1342"
+    },
+    {
+      "claim": "Inside the Earth, gravity peaks at the meeting point of the lower mantle and the outer core, at about 10.8 m/s2 (about 10 percent above the 9.8 m/s2 at the surface): 'about 10 percent, all the way to the core'; checked 2026-12-07",
+      "source": "Physics Special Topics (University of Leicester), P4_7 Greatest Gravity",
+      "url": "https://journals.le.ac.uk/index.php/pst/article/view/2174"
+    },
+    {
+      "claim": "At the center of the Earth the pulls from all the surrounding mass are equal in every direction and counteract one another, so you would be weightless (Geza Gyuk, Adler Planetarium): 'at the center, it pulls from every side and cancels out'; the overlay shows 0 g; checked 2026-12-07",
+      "source": "Popular Science, FYI: If I Fell Through Earth, What Would Happen In The Center? (2011)",
+      "url": "https://www.popsci.com/science/article/2011-02/fyi-if-i-fell-through-earth-what-would-happen-center/"
+    },
+    {
+      "claim": "Any spherically symmetric density gives zero gravitational field at the center (physics department Q&A): supports 'cancels out'; checked 2026-12-07",
+      "source": "University of Illinois Physics Van, Is There a net Gravitational Force at the Center of the Earth?",
+      "url": "https://van.physics.illinois.edu/ask/listing/246858"
+    },
+    {
+      "claim": "In a gravity tunnel without friction the maximum speed is reached at the middle point, the speed reaches zero at the destination, and the body oscillates back and forth forever: 'this is where you move fastest', 'slows you, to a stop right at the other surface', 'you drop back in, and swing forever'; checked 2026-12-07",
+      "source": "Wikipedia, Gravity train",
+      "url": "https://en.wikipedia.org/wiki/Gravity_train"
+    },
+    {
+      "claim": "The Kola Superdeep Borehole reaches 12,262 meters and holds the record for the deepest artificial point on Earth: 'the deepest hole ever drilled stops at 12 kilometers' (12,262 m of 12,742 km is about 0.1 percent of the way through); checked 2026-12-07",
+      "source": "Scientific American, How Deep Is the Deepest Hole in the World?",
+      "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+    },
+    {
+      "claim": "Layer sizes drawn in the cutaway: continental crust averages about 30 km, the mantle is about 2,900 km thick, the liquid outer core about 2,200 km and the solid inner core about 1,250 km: the core boundary label '2,900 km down'; checked 2026-12-07",
+      "source": "USGS, This Dynamic Earth: Inside the Earth",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    },
+    {
+      "claim": "The temperature near the Earth's centre is about 6,000 degrees Celsius (6,000 +/- 500 at the inner core boundary): the overlay's 'no heat' note 'core: about 6,000 °C' and the description; checked 2026-12-07",
+      "source": "ESRF, The Earth's centre is 1000 degrees hotter than previously thought (2013, published in Science)",
+      "url": "https://www.esrf.fr/news/general/Earth-Center-Hotter"
+    }
+  ]
 }
