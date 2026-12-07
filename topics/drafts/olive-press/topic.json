@@ -1,0 +1,271 @@
+{
+  "id": "olive-press",
+  "format": "footage",
+  "ending": "follow",
+  "title": "",
+  "description": "",
+  "hashtags": [],
+  "tags": [],
+  "overlay": "doc",
+  "textures": [],
+  "overrides": {
+    "assets": {
+      "pixabay": {
+        "max_candidates": 12
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Olive oil is squeezed from a fruit, pit and all, and the best kind never gets hot. Here is how 5 kilograms of olives become 1 liter.",
+      "highlight": [
+        "fruit,",
+        "pit",
+        "5",
+        "1",
+        "liter."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive oil"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olives"
+          },
+          "word": "squeezed from"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive branch"
+          },
+          "word": "pit and all"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive oil pouring"
+          },
+          "word": "never gets"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "green olives"
+          },
+          "word": "Here is how"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "tree",
+      "text": "It starts on the tree. Olives turn from green to black as they ripen.",
+      "highlight": [
+        "tree.",
+        "green",
+        "black"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive tree"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "black olives"
+          },
+          "word": "Olives turn"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive grove"
+          },
+          "word": "as they ripen"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "harvest",
+      "text": "Machines shake the trees, and nets catch the falling fruit.",
+      "highlight": [
+        "shake",
+        "nets"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive harvest"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive picking"
+          },
+          "word": "and nets"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "harvest nets"
+          },
+          "word": "falling fruit"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "crush",
+      "text": "Within hours, the olives are washed and crushed whole into a paste.",
+      "highlight": [
+        "hours,",
+        "crushed",
+        "paste."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive mill"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "millstone"
+          },
+          "word": "washed and"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive press"
+          },
+          "word": "into a paste"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "spin",
+      "text": "Then a centrifuge spins it thousands of times a minute. Heavy water flies outward, and the lighter oil stays in the middle.",
+      "highlight": [
+        "centrifuge",
+        "water",
+        "oil"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oil production"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "centrifuge"
+          },
+          "word": "thousands of"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "factory machine"
+          },
+          "word": "Heavy water"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oil bottle filling"
+          },
+          "word": "lighter oil"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "bottle",
+      "text": "No chemicals, no heat: that is extra virgin.",
+      "highlight": [
+        "virgin."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive oil bottle"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive grove aerial"
+          },
+          "word": "that is"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olives bowl"
+          },
+          "word": "extra virgin"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "olive trees sunset"
+          }
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": []
+}
