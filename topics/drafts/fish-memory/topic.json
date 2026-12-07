@@ -2,7 +2,224 @@
   "id": "fish-memory",
   "format": "footage",
   "ending": "follow",
-  "title": "Goldfish 3-Second Memory: Myth or Fact (Draft)",
-  "scenes": [],
-  "sources": []
+  "title": "Goldfish Memory: 3 Seconds or Months?",
+  "description": "Do goldfish really have a 3 second memory? No. The goldfish memory myth falls apart the moment someone tests it.\nIn 1994 at the University of Plymouth, 8 goldfish learned to press a lever for food, then learned the 1 hour a day when the lever worked. In Adelaide, a 15-year-old student fed his fish beside a marker: after 3 weeks they reached it in under 5 seconds, and after 6 days with the marker hidden they still swam to it in 4.4 seconds. Fish cognition researcher Culum Brown (Macquarie University) says goldfish remember for weeks, months, or even years. Study: Gee, Stephenson & Wright, Journal of the Experimental Analysis of Behavior, 1994.",
+  "hashtags": [
+    "#shorts",
+    "#goldfish",
+    "#mythbusting",
+    "#animals",
+    "#science"
+  ],
+  "tags": [
+    "goldfish memory",
+    "goldfish 3 second memory",
+    "do goldfish have a 3 second memory",
+    "goldfish memory myth",
+    "how long is a goldfish memory",
+    "goldfish memory span",
+    "fish memory",
+    "can goldfish remember",
+    "goldfish intelligence",
+    "goldfish experiment",
+    "Plymouth goldfish study",
+    "animal myths",
+    "myth or fact",
+    "pet goldfish",
+    "science shorts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Everyone says your goldfish forgets you in 3 seconds. But 8 goldfish in England learned when dinner was served. How?",
+      "highlight": ["forgets", "3", "seconds.", "8", "dinner"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish close up"},
+          "graphics": [
+            {"kind": "stat", "value": 3, "suffix": " s", "label": "a goldfish's memory, they say", "decimals": 0, "at": 0.9, "count": 0.6}
+          ]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish aquarium"},
+          "word": "But 8",
+          "graphics": [
+            {"kind": "stat", "value": 8, "suffix": " goldfish", "label": "England, 1994", "decimals": 0, "at": 0.2, "count": 0.6}
+          ]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "fish food feeding aquarium"},
+          "word": "learned when dinner"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "lever",
+      "text": "In 1994, at Plymouth University, they learned to press a lever for food.",
+      "highlight": ["1994,", "Plymouth", "lever"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "plymouth england"},
+          "graphics": [
+            {"kind": "tag", "text": "University of Plymouth, 1994", "at": 0.3}
+          ]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish swimming tank"},
+          "word": "they learned"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "hour",
+      "text": "Then the lever worked for just 1 hour a day, and the fish learned to be ready for it.",
+      "highlight": ["1", "hour", "ready"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "clock ticking"},
+          "graphics": [
+            {"kind": "stat", "value": 1, "suffix": " hour", "label": "out of every 24: the only food", "decimals": 0, "at": 0.6, "count": 0.5}
+          ]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish eating"},
+          "word": "and the fish"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "marker",
+      "text": "Later, a 15-year-old in Australia fed his fish beside a marker in the water. In 3 weeks, they reached it in under 5 seconds.",
+      "highlight": ["15-year-old", "Australia", "marker", "5", "seconds."],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "feeding fish tank"},
+          "graphics": [
+            {"kind": "tag", "text": "Adelaide, Australia: a school experiment", "at": 0.4}
+          ]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish swimming"},
+          "word": "In 3 weeks,",
+          "graphics": [
+            {"kind": "stat", "value": 5, "prefix": "< ", "suffix": " s", "label": "to reach the marker, after 3 weeks", "decimals": 0, "at": 0.6, "count": 0.6}
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "test",
+      "text": "Then he hid it for 6 days. When it came back, they swam to it in 4.4 seconds.",
+      "highlight": ["hid", "6", "days.", "4.4"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "fish tank aquarium plants"},
+          "graphics": [
+            {"kind": "stat", "value": 6, "suffix": " days", "label": "with the marker hidden", "decimals": 0, "at": 0.4, "count": 0.6}
+          ]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish group"},
+          "word": "When it came",
+          "graphics": [
+            {"kind": "stat", "value": 4.4, "suffix": " s", "label": "straight back to the marker", "decimals": 1, "at": 0.8, "count": 0.8}
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "verdict",
+      "text": "So the 3 second memory is a myth. Goldfish can remember for months.",
+      "highlight": ["myth.", "months."],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish bowl"},
+          "graphics": [
+            {"kind": "tag", "text": "Verdict: myth", "at": 0.6}
+          ]
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish pond"},
+          "word": "Goldfish can",
+          "graphics": [
+            {"kind": "tag", "text": "Memory: months, not seconds", "at": 0.3}
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Your goldfish is not forgetting you. It is waiting for dinner.",
+      "highlight": ["not", "waiting", "dinner."],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish face"}
+        },
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish water surface"},
+          "word": "It is waiting"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": ["follow"],
+      "shots": [
+        {
+          "broll": {"provider": "pixabay", "kind": "video", "query": "orange fish aquarium"},
+          "graphics": [
+            {"kind": "follow", "text": "Follow for more", "at": 0.1}
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Eight goldfish were trained to press a lever that delivered food; the period in which lever presses were rewarded was cut down until it was 1 hour in every 24; the final 1-hour schedule ran for 4 weeks, and the pattern of responding showed temporal discrimination in anticipation of feeding time (University of Plymouth, 1994)",
+      "source": "Gee, Stephenson & Wright, 'Temporal discrimination learning of operant feeding in goldfish (Carassius auratus)', Journal of the Experimental Analysis of Behavior 62(1):1-13 (1994)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334363/"
+    },
+    {
+      "claim": "Phil Gee of Plymouth University trained goldfish to push a lever that gave a reward only during a window of 1 hour a day, and the fish learned to use that window; goldfish can remember things for 3 months",
+      "source": "BBC Earth, Sarah Griffiths, 'Why fish do not deserve their reputation for forgetfulness' (27 April 2017), repost",
+      "url": "https://groups.google.com/d/msg/rael-science/AX__EZ2T5ck/AzVncVrZAgAJ"
+    },
+    {
+      "claim": "Goldfish retain memories for at least 3 months; at Plymouth University fish learned to push a lever for food, and when it worked only 1 hour a day they learned to nudge it at the right time",
+      "source": "BBC Wildlife (Discover Wildlife), 'Do goldfish really only have a 3 second memory?'",
+      "url": "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory"
+    },
+    {
+      "claim": "Rory Stokes, 15, of the Australian Science and Mathematics School in Adelaide, placed a beacon in the water at each feeding for 3 weeks; the time for the fish to reach it fell from more than 1 minute to less than 5 seconds; after the beacon was kept out of the water for 6 days, the fish swam to it in 4.4 seconds when it returned",
+      "source": "OneIndia (ANI), 'Aussie teen busts fish memory myth' (18 February 2008)",
+      "url": "https://www.oneindia.com/2008/02/18/aussie-teen-busts-fish-memory-myth-1203330600.html"
+    },
+    {
+      "claim": "Same experiment: a 15-year-old student in Adelaide; over 3 weeks the time fell from a minute to a few seconds; 6 days later the beacon was put back and the fish reached it in 4.4 seconds",
+      "source": "Neatorama, 'Beacon experiment busts goldfish memory myth' (17 February 2008)",
+      "url": "https://www.neatorama.com/2008/02/17/beacon-experiment-busts-goldish-memory-myth"
+    },
+    {
+      "claim": "Rory Stokes paired a red block with feeding; after 3 weeks the time to reach it fell from over a minute to under 5 seconds; after 6 days without it, the fish reached it in 4.4 seconds; University of Plymouth, 2003 report: fish used a lever that worked only 1 hour a day at the right time",
+      "source": "Mental Floss, 'Do Fish Really Have a Three-Second Memory?'",
+      "url": "https://www.mentalfloss.com/animals/fish/do-fish-really-have-three-second-memory"
+    },
+    {
+      "claim": "Culum Brown, fish cognition researcher at Macquarie University: goldfish remember things for weeks, months, or even years; goldfish trained on nets and mazes can repeat the task weeks or even months later",
+      "source": "Live Science, 'Do goldfish really have a 3-second memory?'",
+      "url": "https://livescience.com/goldfish-memory.html"
+    }
+  ]
 }
