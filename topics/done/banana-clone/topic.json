@@ -70,9 +70,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bananas market",
-            "id": "18091",
-            "start": 3.6
+            "query": "ripe banana",
+            "id": "146742",
+            "start": 3.0
           },
           "word": "and yours",
           "graphics": []
@@ -154,9 +154,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana plantation dead stem",
-            "id": "136466",
-            "start": 3
+            "query": "withered banana stem",
+            "id": "87069",
+            "start": 1.5
           },
           "graphics": [
             {
@@ -263,9 +263,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "banana plantation walk",
-            "id": "136467",
-            "start": 24
+            "query": "green bananas",
+            "id": "99080",
+            "start": 2.0
           },
           "graphics": [
             {
