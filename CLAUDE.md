@@ -43,6 +43,9 @@ first, motion graphics on top, narration and captions generated, rendered in Git
   shows identifiable people.
 - Pixabay: avoid identifiable people and brands/logos.
 - Credit the sources in the video description (the pipeline writes this into the metadata).
+- Never show the same clip twice in one video, not even from a different second, and avoid clips
+  earlier videos already used: repeated pictures look lazy. If the footage library has too few
+  clips for an idea, change the idea or the shots, not the rule.
 - Vary format, structure and wording between videos. Mass-produced, near-identical videos are not
   monetisable on YouTube ("inauthentic content") and lose reach on Meta.
 
