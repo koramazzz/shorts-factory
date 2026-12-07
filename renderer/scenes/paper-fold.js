@@ -15,6 +15,7 @@
     paper: { color: 0xf7f5ef, edge: [240, 238, 230], seam: [196, 194, 186], rough: 0.85, px: [16, 8], maxLines: 160 },
     footFolds: 3,                                 // after this many folds the block keeps its footprint
     foldTime: 0.42,                               // seconds for one animated fold
+    cutLead: 0.15,                                // the cut from the sheet's edge comes this long before the fold
     column: { minPx: 12 },                         // a tall stack is drawn at least this wide on screen
     tower: { x: -260, color: 0xb9cad8, metal: 0.1, rough: 0.35, window: [40, 52, 66],
              tiers: [[0.22, 74], [0.4, 58], [0.55, 44], [0.67, 32], [0.76, 22], [0.83, 12], [1.0, 3]], rise: 0.9 },
@@ -410,12 +411,12 @@
     sheet(t, sc, T) {
       reset();
       const tv = at(sc, "0.1", 1.0), tf = at(sc, "fold", 2.8), td = at(sc, "doubles", 3.4);
-      glide(S.edge, S.edgeOut, K.seg(t, tv + 0.8, tf + 0.2));
+      view(t < tf - CFG.cutLead ? S.edge : S.edgeOut);          // a cut: a pull-back would fill the frame with the sheet
       const F = CFG.foldTime;
       folded(K.seg(t, tf, tf + F) + K.seg(t, td, td + F) + K.seg(t, td + F + 0.15, td + 2 * F + 0.15));
       groundFrame();
       const [a] = footprint(0), edge = V([a / 2, thickM(0), CFG.shot.edge.look[2]]), [ex, ey] = project(edge);
-      const av = K.seg(t, tv - 0.15, tv + 0.15) * (1 - K.seg(t, tf - 0.4, tf - 0.1));
+      const av = K.seg(t, tv - 0.15, tv + 0.15) * (1 - K.seg(t, tf - CFG.cutLead - 0.2, tf - CFG.cutLead));
       K.leader(ex, ey, ex, ey - 260, av);
       K.text(mm(thickM(0)), ex, ey - 260 - CFG.labelGap, { font: "stat", color: "highlight", alpha: av });
       const done = [tf + F, td + F, td + 2 * F + 0.15].filter(e => t >= e).length;
