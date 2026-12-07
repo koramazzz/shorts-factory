@@ -1,0 +1,348 @@
+{
+ "topic": "ice-canyon-fix",
+ "shots": [
+  {
+   "scene": "filled-0-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "And it is not empty. All of it is filled with ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "antarctica aerial",
+   "sheet": "filled-0-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "327101",
+     "title": "penguin, nature, animal, wildlife, fauna, winter, birds, snow, cold, antarctica",
+     "page": "https://pixabay.com/videos/id-327101/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "216058",
+     "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+     "page": "https://pixabay.com/videos/id-216058/",
+     "duration": 33.0
+    },
+    {
+     "n": 2,
+     "id": "18390",
+     "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+     "page": "https://pixabay.com/videos/id-18390/",
+     "duration": 11.0
+    },
+    {
+     "n": 3,
+     "id": "14205",
+     "title": "river, mountains, bridge, nature, water, ireland, iceland, europe, london, norway, clouds, environment, drone, aerial, aerial video, green, blue",
+     "page": "https://pixabay.com/videos/id-14205/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "168811",
+     "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+     "page": "https://pixabay.com/videos/id-168811/",
+     "duration": 17.0
+    },
+    {
+     "n": 5,
+     "id": "371424",
+     "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+     "page": "https://pixabay.com/videos/id-371424/",
+     "duration": 14.0
+    }
+   ]
+  },
+  {
+   "scene": "filled-0-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "And it is not empty. All of it is filled with ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "antarctica drone",
+   "sheet": "filled-0-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "327101",
+     "title": "penguin, nature, animal, wildlife, fauna, winter, birds, snow, cold, antarctica",
+     "page": "https://pixabay.com/videos/id-327101/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "216058",
+     "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+     "page": "https://pixabay.com/videos/id-216058/",
+     "duration": 33.0
+    },
+    {
+     "n": 2,
+     "id": "293788",
+     "title": "ocean, sea, water, coastline, beach, shoreline, turquoise water, blue sea, aerial view, drone, drone shot, 4k drone, cinematic drone, drone footage, drone over ocean, remote island, clear water, ocean view, peaceful, relaxing, natural beauty, calm, travel, vacation, bali",
+     "page": "https://pixabay.com/videos/id-293788/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "199294",
+     "title": "forest, drone, autumn, lake, holland",
+     "page": "https://pixabay.com/videos/id-199294/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "284566",
+     "title": "desert, dunes, sand, namibia, nature, africa, drone",
+     "page": "https://pixabay.com/videos/id-284566/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "284568",
+     "title": "namibia, nature, africa, drone, desert, sand, dunes",
+     "page": "https://pixabay.com/videos/id-284568/",
+     "duration": 17.0
+    }
+   ]
+  },
+  {
+   "scene": "filled-0-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "And it is not empty. All of it is filled with ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ice shelf",
+   "sheet": "filled-0-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1409",
+     "title": "mountaineering, ice climbing, ice climber, ice, himalaya, clouds, mountain, ice pick, ice axe, falling, shock, adventure, climbing, extreme, mountain range, sports, cold, altitude, height, crampons, spurs, 145271222",
+     "page": "https://pixabay.com/videos/id-1409/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "206294",
+     "title": "horses, animals, wildlife, running, ice, nature",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "21",
+     "title": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice floes, sheets of ice, floating, freezing, romantic, sunset, beautiful, atmosphere, setting sun, evening, outdoors",
+     "page": "https://pixabay.com/videos/id-21/",
+     "duration": 45.0
+    },
+    {
+     "n": 3,
+     "id": "7141",
+     "title": "soap bubble, freeze, winter, cold, freezing, ice cream, frozen, frozen soap bubble, blue, wintry, ice crystals",
+     "page": "https://pixabay.com/videos/id-7141/",
+     "duration": 40.0
+    },
+    {
+     "n": 4,
+     "id": "154726",
+     "title": "waterfall, ice, water, melting, cold, spring, landscape, nature",
+     "page": "https://pixabay.com/videos/id-154726/",
+     "duration": 8.0
+    },
+    {
+     "n": 5,
+     "id": "7105",
+     "title": "soap bubble, freeze, crystal formation, crystals, ice crystals, cold, bubble, backlighting, winter, bullet, wintry, frozen, frost, spherical shape, spherical, icy, icy cold, ice flowers, crystal growth, crystalline, snow, ice cream, the winter's tale, winter magic, fairytale, magical, magic, frozen bubble, double bubble",
+     "page": "https://pixabay.com/videos/id-7105/",
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "antarctic glacier",
+   "sheet": "payoff-1-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "53906",
+     "title": "icebergs, antarctica, ice, arctic, cold, glacier, sea, winter, frozen, landscape, ocean, water, travel, antarctic, icebreaker, berg",
+     "page": "https://pixabay.com/videos/id-53906/",
+     "duration": 63.0
+    },
+    {
+     "n": 1,
+     "id": "212133",
+     "title": "man, lake, frozen, antarctic, arctic, drone view, fog, frost, frozen lake, frozen sea, glacier, gloomy sky, ice, icy, loneliness, mist, ocean, sea, snow, winter, foggy landscape, drone",
+     "page": "https://pixabay.com/videos/id-212133/",
+     "duration": 37.0
+    },
+    {
+     "n": 2,
+     "id": "22512",
+     "title": "mountain, mount, drone, glacier, alpine, landscape, nature, panorama, mountaineering, chamonix, high, europe",
+     "page": "https://pixabay.com/videos/id-22512/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "307130",
+     "title": "geology, nature, landscape, canyon, cliff, volcano, travel, iceland, river, sky, clouds, glacier, green, volcanism, volcanic, icelandic nature",
+     "page": "https://pixabay.com/videos/id-307130/",
+     "duration": 17.0
+    },
+    {
+     "n": 5,
+     "id": "45569",
+     "title": "glacier express, bernina express, rhb, lake, lago bianco, bernina, pass, switzerland, engadin, mountains, train, green, alpine, landscape, tourism, live wallpaper",
+     "page": "https://pixabay.com/videos/id-45569/",
+     "duration": 22.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "polar ice",
+   "sheet": "payoff-1-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "230003",
+     "title": "mountains, ice, iceberg, snow, cold, frozen, winter, antarctica, polar, nature, landscape",
+     "page": "https://pixabay.com/videos/id-230003/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "234081",
+     "title": "mountains, snowfield, permafrost, wintertime, winter, texture, snow covered, snow patches, scenic, rugged terrain, pristine nature, polar region, polar ice, plateau, nordic, iceland, ice field, landscape",
+     "page": "https://pixabay.com/videos/id-234081/",
+     "duration": 18.0
+    },
+    {
+     "n": 3,
+     "id": "27983",
+     "title": "cold, antarctic, ice, arctic, polar, iceberg, winter, snow, wilderness, ocean",
+     "page": "https://pixabay.com/videos/id-27983/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "213424",
+     "title": "iceberg, ice, water, antarctica, sea, cold, ocean, glacier, snow, arctic, winter, melting, iceland, frozen, polar, sky, floating, travel, reflection, nature, landscape",
+     "page": "https://pixabay.com/videos/id-213424/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "238346",
+     "title": "glacier, iceberg, ice, sea, arctic, greenland, fjord, mountains, polar, winter, birds, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238346/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "Antarctica glacier crevasses",
+   "sheet": "payoff-1-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "GSFC_20171208_Archive_e001938",
+     "title": "Matusevich Glacier",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001938",
+     "duration": 0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-1-q3",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "Operation IceBridge",
+   "sheet": "payoff-1-q3-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "GSFC_20171208_Archive_e000945",
+     "title": "Operation IceBridge Turns Five",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000945",
+     "duration": 0
+    },
+    {
+     "n": 1,
+     "id": "GSFC_20171208_Archive_e000502",
+     "title": "NASA’s Operation IceBridge Completes Twin Polar Campaigns",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000502",
+     "duration": 0
+    },
+    {
+     "n": 2,
+     "id": "GSFC_20171208_Archive_e001527",
+     "title": "Blue Beaufort Sea Ice from Operation IceBridge",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001527",
+     "duration": 0
+    },
+    {
+     "n": 3,
+     "id": "GSFC_20171208_Archive_e000943",
+     "title": "NASA's DC-8 Desert Shadow",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000943",
+     "duration": 0
+    },
+    {
+     "n": 4,
+     "id": "GSFC_20171208_Archive_e000361",
+     "title": "View of the North Pole",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000361",
+     "duration": 0
+    },
+    {
+     "n": 5,
+     "id": "GSFC_20171208_Archive_e001611",
+     "title": "Pensacola Mountains",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001611",
+     "duration": 0
+    }
+   ]
+  }
+ ]
+}
