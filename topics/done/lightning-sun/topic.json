@@ -54,9 +54,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "thunderstorm",
-            "id": "16160",
-            "start": 32
+            "query": "thunderstorm night",
+            "id": "82743",
+            "start": 12.8
           },
           "word": "How?"
         }
@@ -151,9 +151,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "storm clouds",
-            "id": "16160",
-            "start": 10
+            "query": "dark storm clouds",
+            "id": "267960",
+            "start": 3.0
           },
           "word": "That blast"
         }
@@ -201,9 +201,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lightning",
-            "id": "222308",
-            "start": 1.8
+            "query": "lightning city",
+            "id": "41713",
+            "start": 1.5
           }
         },
         {
