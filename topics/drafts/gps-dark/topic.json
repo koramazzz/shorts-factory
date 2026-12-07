@@ -200,9 +200,8 @@
             {
               "kind": "stat",
               "value": 24,
-              "prefix": "about ",
               "suffix": " hours",
-              "label": "on backup clocks",
+              "label": "most cell towers, on backup clocks",
               "decimals": 0,
               "at": 0.2,
               "count": 0.8
