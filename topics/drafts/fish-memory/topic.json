@@ -82,14 +82,6 @@
               "count": 0.6
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "fish food"
-          },
-          "word": "learned when dinner"
         }
       ],
       "fx": []
@@ -107,7 +99,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "laboratory glassware"
+            "query": "microscope laboratory",
+            "id": "262189",
+            "start": 10
           },
           "graphics": [
             {
@@ -121,7 +115,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lever"
+            "query": "goldfish pond",
+            "id": "98",
+            "start": 1
           },
           "word": "they learned"
         }
@@ -185,7 +181,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "adelaide"
+            "query": "feeding fish tank",
+            "id": "313856",
+            "start": 0
           },
           "graphics": [
             {
@@ -194,16 +192,6 @@
               "at": 0.4
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "feeding fish tank",
-            "id": "313856",
-            "start": 0.5
-          },
-          "word": "fed his fish"
         },
         {
           "broll": {
@@ -296,7 +284,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fishbowl"
+            "query": "aquarium fish school",
+            "id": "32391",
+            "start": 3
           },
           "graphics": [
             {
@@ -420,12 +410,5 @@
       "source": "Live Science, 'Do goldfish really have a 3-second memory?'",
       "url": "https://livescience.com/goldfish-memory.html"
     }
-  ],
-  "overrides": {
-    "assets": {
-      "pixabay": {
-        "max_candidates": 10
-      }
-    }
-  }
+  ]
 }
