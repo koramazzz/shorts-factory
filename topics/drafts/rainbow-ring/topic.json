@@ -234,9 +234,9 @@
     },
     {
       "id": "ring",
-      "text": "Now find the shadow of your head. Every drop 42 degrees from it sends you red, and together they draw a ring.",
+      "text": "Now draw a line from the sun, through your eyes. Every drop 42 degrees off that line sends you red, and together they make a ring.",
       "highlight": [
-        "shadow",
+        "line",
         "42",
         "ring."
       ],
@@ -245,7 +245,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "long shadow sunset"
+            "query": "sun rays fog valley",
+            "id": "59291",
+            "start": 2
           },
           "graphics": []
         },
@@ -261,7 +263,7 @@
           "graphics": [
             {
               "kind": "tag",
-              "text": "42° from the shadow of your head",
+              "text": "42° off that line, all the way around",
               "at": 0.2
             }
           ]
@@ -274,7 +276,7 @@
             "id": "366944",
             "start": 0.3
           },
-          "word": "together they draw",
+          "word": "together they make",
           "graphics": []
         }
       ],
@@ -352,7 +354,7 @@
       "url": "https://cloudatlas.wmo.int/en/primary-rainbow.html"
     },
     {
-      "claim": "The rainbow forms a circular arc around the anti-solar point, which is located at the shadow of your head; the entire circle can be seen from an airplane, where there are falling droplets below you; the primary bow comes from refraction plus one reflection from the back of the droplet",
+      "claim": "The rainbow forms a circular arc around the anti-solar point, which is located at the shadow of your head (so on the line from the sun through the observer's eyes); the entire circle can be seen from an airplane, where there are falling droplets below you; the primary bow comes from refraction plus one reflection from the back of the droplet",
       "source": "HyperPhysics (Georgia State University), Primary rainbow",
       "url": "https://hyperphysics.gsu.edu/hbase/atmos/rbowpri.html"
     },
