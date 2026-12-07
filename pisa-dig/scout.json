@@ -1,0 +1,275 @@
+{
+ "topic": "pisa-dig",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "To stop a falling tower, you would never dig under it. But in 1999, that is exactly what engineers did in Pisa.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "leaning tower of pisa",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "114507",
+     "title": "pisa, leaning tower, walking people, close-up, italy, cloud, tower, architecture, landmark, tuscany",
+     "page": "https://pixabay.com/videos/id-114507/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "116700",
+     "title": "cup, reading, book, food, relax, study, mug, drink, relaxing, leaning tower of pisa, wine, sofa, leather sofa, glass, anonymous, man, read, book reading, red wine",
+     "page": "https://pixabay.com/videos/id-116700/",
+     "duration": 28.0
+    },
+    {
+     "n": 2,
+     "id": "157188",
+     "title": "leaning tower, building, architecture, pisa, italy",
+     "page": "https://pixabay.com/videos/id-157188/",
+     "duration": 8.0
+    },
+    {
+     "n": 3,
+     "id": "118178",
+     "title": "candle flame, candlelight, candles, contemplation, daydreaming, leaning tower of pisa, memory, mockup, paper images, paper photo, pisa, leaning tower",
+     "page": "https://pixabay.com/videos/id-118178/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "18386",
+     "title": "ferris wheel, architecture, cityscape, district, downtown, dusk, evening, financial district, landmark, tourism, tower, travel, square, live wallpaper",
+     "page": "https://pixabay.com/videos/id-18386/",
+     "duration": 10.0
+    },
+    {
+     "n": 5,
+     "id": "320787",
+     "title": "moonrise, full moon, radio tower, tower, silhouette",
+     "page": "https://pixabay.com/videos/id-320787/",
+     "duration": 28.0
+    }
+   ]
+  },
+  {
+   "scene": "lean",
+   "shot": 0,
+   "word": "(start)",
+   "text": "By 1990, it leaned 5.5 degrees. Its top hung 4.5 meters out, and it was still moving.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "pisa drone",
+   "sheet": "lean-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "327125",
+     "title": "drone, nature, landscape, pisa, italy, contest, see the world",
+     "page": "https://pixabay.com/videos/id-327125/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "216058",
+     "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+     "page": "https://pixabay.com/videos/id-216058/",
+     "duration": 33.0
+    },
+    {
+     "n": 2,
+     "id": "293788",
+     "title": "ocean, sea, water, coastline, beach, shoreline, turquoise water, blue sea, aerial view, drone, drone shot, 4k drone, cinematic drone, drone footage, drone over ocean, remote island, clear water, ocean view, peaceful, relaxing, natural beauty, calm, travel, vacation, bali",
+     "page": "https://pixabay.com/videos/id-293788/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "199294",
+     "title": "forest, drone, autumn, lake, holland",
+     "page": "https://pixabay.com/videos/id-199294/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "284566",
+     "title": "desert, dunes, sand, namibia, nature, africa, drone",
+     "page": "https://pixabay.com/videos/id-284566/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "184734",
+     "title": "car, desert, driving, drone, sand, arial, tajikistan",
+     "page": "https://pixabay.com/videos/id-184734/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "settle",
+   "shot": 0,
+   "word": "(start)",
+   "text": "38 cubic meters in all. The high side settled into the gaps, and the top swung back 45 centimeters.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "piazza dei miracoli",
+   "sheet": "settle-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "111616",
+     "title": "rome, piazza navona, fountain, tourism",
+     "page": "https://pixabay.com/videos/id-111616/",
+     "duration": 26.0
+    },
+    {
+     "n": 1,
+     "id": "111618",
+     "title": "rome, monument, piazza venezia, tourism",
+     "page": "https://pixabay.com/videos/id-111618/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "114408",
+     "title": "rome, architecture, fountain, piazza navona, fountain of neptune",
+     "page": "https://pixabay.com/videos/id-114408/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "27061",
+     "title": "piazza barberini, fontana, italy, rome, attractiveness, sculpture, gian lorenzo bernini, statue",
+     "page": "https://pixabay.com/videos/id-27061/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "18190",
+     "title": "sunny, image motion, venice, piazza, st mark's, duomo, domes, italy, gondola, campanile, basilica, fog",
+     "page": "https://pixabay.com/videos/id-18190/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "113807",
+     "title": "piazza plebiscito, naples, italy, sea, city, vesuvius, water, capri, ischia",
+     "page": "https://pixabay.com/videos/id-113807/",
+     "duration": 18.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It still leans, safe for at least 200 years. Strange, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "pisa tower",
+   "sheet": "loop-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "114507",
+     "title": "pisa, leaning tower, walking people, close-up, italy, cloud, tower, architecture, landmark, tuscany",
+     "page": "https://pixabay.com/videos/id-114507/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "116700",
+     "title": "cup, reading, book, food, relax, study, mug, drink, relaxing, leaning tower of pisa, wine, sofa, leather sofa, glass, anonymous, man, read, book reading, red wine",
+     "page": "https://pixabay.com/videos/id-116700/",
+     "duration": 28.0
+    },
+    {
+     "n": 2,
+     "id": "33263",
+     "title": "pisa, tower, italy, architecture, landmark, tuscany, europe, building, monument, italian, history, famous, italia",
+     "page": "https://pixabay.com/videos/id-33263/",
+     "duration": 15.0
+    },
+    {
+     "n": 3,
+     "id": "157188",
+     "title": "leaning tower, building, architecture, pisa, italy",
+     "page": "https://pixabay.com/videos/id-157188/",
+     "duration": 8.0
+    },
+    {
+     "n": 4,
+     "id": "327126",
+     "title": "pisa, italy, architecture, history, tower, church, tuscany, landmark, monument, nature",
+     "page": "https://pixabay.com/videos/id-327126/",
+     "duration": 33.0
+    },
+    {
+     "n": 5,
+     "id": "118178",
+     "title": "candle flame, candlelight, candles, contemplation, daydreaming, leaning tower of pisa, memory, mockup, paper images, paper photo, pisa, leaning tower",
+     "page": "https://pixabay.com/videos/id-118178/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 1,
+   "word": "Strange,",
+   "text": "It still leans, safe for at least 200 years. Strange, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "pisa italy",
+   "sheet": "loop-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "114507",
+     "title": "pisa, leaning tower, walking people, close-up, italy, cloud, tower, architecture, landmark, tuscany",
+     "page": "https://pixabay.com/videos/id-114507/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "33263",
+     "title": "pisa, tower, italy, architecture, landmark, tuscany, europe, building, monument, italian, history, famous, italia",
+     "page": "https://pixabay.com/videos/id-33263/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "327125",
+     "title": "drone, nature, landscape, pisa, italy, contest, see the world",
+     "page": "https://pixabay.com/videos/id-327125/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "157188",
+     "title": "leaning tower, building, architecture, pisa, italy",
+     "page": "https://pixabay.com/videos/id-157188/",
+     "duration": 8.0
+    },
+    {
+     "n": 4,
+     "id": "327126",
+     "title": "pisa, italy, architecture, history, tower, church, tuscany, landmark, monument, nature",
+     "page": "https://pixabay.com/videos/id-327126/",
+     "duration": 33.0
+    },
+    {
+     "n": 5,
+     "id": "305657",
+     "title": "mountain, nature, landscape, austria, hiking, italy, alps, switzerland, path, snow, alpine, panorama, peak, sky, clouds",
+     "page": "https://pixabay.com/videos/id-305657/",
+     "duration": 14.0
+    }
+   ]
+  }
+ ]
+}
