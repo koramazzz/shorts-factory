@@ -1,0 +1,59 @@
+{
+ "topic": "no-birds",
+ "shots": [
+  {
+   "scene": "drop",
+   "shot": 0,
+   "word": "(start)",
+   "text": "For 2 native trees, new seedlings fell an estimated 61 to 92 percent.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "tree sapling forest floor",
+   "sheet": "drop-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "23",
+     "title": "forest, trees, nature, ants, bugs, insect, leaves, foliage, green, jungle, bark, earth, crust, forest floor, environment, ecology, soil, plants, seedling, saplings, rainforest, autumn, fall",
+     "page": "https://pixabay.com/videos/id-23/",
+     "duration": 42.0
+    },
+    {
+     "n": 1,
+     "id": "27113",
+     "title": "moss, wood, old, dead, tree stump, nature, forest floor, weathered",
+     "page": "https://pixabay.com/videos/id-27113/",
+     "duration": 11.0
+    },
+    {
+     "n": 2,
+     "id": "43399",
+     "title": "british columbia, forest, sapling, moss, detritus, leaves, stems, charring, natural",
+     "page": "https://pixabay.com/videos/id-43399/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "6600",
+     "title": "winter, snow, trees, frost, biel, landscape, rainfall, nature, forest, coniferous, frozen, branch, white, christmas tree, christmas eve, christmas, christmas photos, snowflake, needle, christmas ornaments, christmas decoration, spruce, green, sapling",
+     "page": "https://pixabay.com/videos/id-6600/",
+     "duration": 16.0
+    },
+    {
+     "n": 4,
+     "id": "25477",
+     "title": "vosges, france, snow, nature, landscape, mountain, forest, cold, mountains, winter, trees, tree, white, snowy, wintry, ice",
+     "page": "https://pixabay.com/videos/id-25477/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "30222",
+     "title": "trees, light, forest, landscape, nature, mood, sunlight, mystical, lighting, fog, sunbeam, tree, autumn, shadow, sun, romantic, scotland, live wallpaper",
+     "page": "https://pixabay.com/videos/id-30222/",
+     "duration": 13.0
+    }
+   ]
+  }
+ ]
+}
