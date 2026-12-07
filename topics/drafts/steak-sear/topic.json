@@ -45,7 +45,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak frying pan",
+            "query": "grilled steak flames",
             "id": "290585",
             "start": 0.5
           },
@@ -62,7 +62,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak pan"
+            "query": "steaks on grill",
+            "id": "16395",
+            "start": 3
           },
           "word": "not once since"
         },
@@ -70,7 +72,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sizzling"
+            "query": "meat into hot oil",
+            "id": "211182",
+            "start": 2
           },
           "word": "But the sizzle"
         }
@@ -107,7 +111,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "barbecue steak"
+            "query": "steak grill flames",
+            "id": "16406",
+            "start": 13
           },
           "word": "sudden heat"
         },
@@ -117,7 +123,7 @@
             "kind": "video",
             "query": "steak crust",
             "id": "127253",
-            "start": 1
+            "start": 0.5
           },
           "word": "a shell"
         }
@@ -138,7 +144,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "roast beef"
+            "query": "sliced roast",
+            "id": "11620",
+            "start": 8
           },
           "graphics": [
             {
@@ -152,7 +160,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "meat juice"
+            "query": "meat frying in its juice",
+            "id": "2640",
+            "start": 5
           },
           "word": "lost more juice"
         }
@@ -175,7 +185,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "kitchen scale"
+            "query": "raw steaks",
+            "id": "14241",
+            "start": 22
           },
           "graphics": [
             {
@@ -189,7 +201,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak cooking"
+            "query": "flipping steak",
+            "id": "152830",
+            "start": 17
           },
           "word": "seared first"
         },
@@ -197,7 +211,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "grilled steak"
+            "query": "steaks on grill smoke",
+            "id": "16373",
+            "start": 18
           },
           "word": "Both lost",
           "graphics": [
@@ -230,7 +246,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "frying meat"
+            "query": "sizzling steak steam",
+            "id": "11632",
+            "start": 8
           },
           "graphics": [
             {
@@ -244,7 +262,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cutting steak"
+            "query": "meat crust close up",
+            "id": "82725",
+            "start": 8
           },
           "word": "A crust"
         }
@@ -265,16 +285,20 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "barbecue meat"
+            "query": "meat searing hot stone",
+            "id": "152831",
+            "start": 9
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "caramelized onions"
+            "query": "browned beef pan",
+            "id": "15737",
+            "start": 32
           },
-          "word": "Browning makes",
+          "word": "hundreds of",
           "graphics": [
             {
               "kind": "tag",
@@ -301,7 +325,7 @@
             "kind": "video",
             "query": "medium rare steak",
             "id": "11654",
-            "start": 2
+            "start": 6
           },
           "graphics": [
             {
@@ -325,7 +349,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak barbecue grill"
+            "query": "grill flames",
+            "id": "124830",
+            "start": 0.5
           },
           "graphics": [
             {
