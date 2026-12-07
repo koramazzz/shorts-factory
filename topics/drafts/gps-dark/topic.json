@@ -9,23 +9,67 @@
     {
       "id": "hook",
       "text": "Your map is the cheap part. Lose GPS for 30 days and the US loses about 1 billion dollars a day, but almost nobody sees why.",
-      "highlight": ["cheap", "30", "1", "billion", "nobody"],
+      "highlight": [
+        "cheap",
+        "30",
+        "1",
+        "billion",
+        "nobody"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "smartphone map navigation"},
-          "graphics": [{"kind": "title", "kicker": "What if", "headline": "GPS went dark for 30 days", "at": 0.15}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "gps navigation map screen"
+          },
+          "graphics": [
+            {
+              "kind": "title",
+              "kicker": "What if",
+              "headline": "GPS went dark for 30 days",
+              "at": 0.15
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "satellite orbit earth"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "satellite"
+          },
           "word": "Lose GPS"
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "dollar bills money"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "dollar bills money",
+            "id": "46922",
+            "start": 1.5
+          },
           "word": "the US loses",
-          "graphics": [{"kind": "stat", "value": 1, "prefix": "$", "suffix": " billion", "label": "lost per day, US alone", "decimals": 0, "at": 0.1, "count": 0.6}]
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1,
+              "prefix": "$",
+              "suffix": " billion",
+              "label": "lost per day, US alone",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "city night aerial traffic"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "city night aerial traffic",
+            "id": "299930",
+            "start": 5
+          },
           "word": "but almost nobody"
         }
       ],
@@ -34,20 +78,52 @@
     {
       "id": "clock",
       "text": "Here is why: GPS is really a clock. Each satellite carries atomic clocks, and your phone finds you by timing their signals.",
-      "highlight": ["clock.", "atomic", "timing"],
+      "highlight": [
+        "clock.",
+        "atomic",
+        "timing"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "clock ticking close up"}
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clock ticking close up",
+            "id": "136740",
+            "start": 2
+          }
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "satellite space"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "satellite orbit animation"
+          },
           "word": "Each satellite",
-          "graphics": [{"kind": "tag", "text": "Every GPS satellite: several atomic clocks", "at": 0.2}]
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Every GPS satellite: several atomic clocks",
+              "at": 0.2
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "smartphone in hand street"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "smartphone in hand street",
+            "id": "202987",
+            "start": 2
+          },
           "word": "your phone finds",
-          "graphics": [{"kind": "tag", "text": "Timing signals from at least 4 satellites", "at": 0.2}]
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Timing signals from at least 4 satellites",
+              "at": 0.2
+            }
+          ]
         }
       ],
       "fx": []
@@ -55,19 +131,59 @@
     {
       "id": "towers",
       "text": "Cell towers set their clocks by them too. Without GPS, most run on backup clocks for about 24 hours. After that, service starts to slip.",
-      "highlight": ["Cell", "towers", "backup", "24", "hours.", "slip."],
+      "highlight": [
+        "Cell",
+        "towers",
+        "backup",
+        "24",
+        "hours.",
+        "slip."
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "cell tower"},
-          "graphics": [{"kind": "tag", "text": "Cell networks sync to GPS time", "at": 0.2}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cell tower",
+            "id": "129403",
+            "start": 18
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Cell networks sync to GPS time",
+              "at": 0.2
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "circuit board electronics"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "circuit board electronics",
+            "id": "47218",
+            "start": 6
+          },
           "word": "most run on",
-          "graphics": [{"kind": "stat", "value": 24, "prefix": "about ", "suffix": " hours", "label": "on backup clocks", "decimals": 0, "at": 0.2, "count": 0.8}]
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 24,
+              "prefix": "about ",
+              "suffix": " hours",
+              "label": "on backup clocks",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "radio antenna"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tv static noise"
+          },
           "word": "After that,"
         }
       ],
@@ -76,26 +192,76 @@
     {
       "id": "bill",
       "text": "Over the month, phone networks lose almost 10 billion dollars. Ships and ports, over 10 billion. In planting season, farms add 15 billion more.",
-      "highlight": ["10", "Ships", "ports,", "planting", "15"],
+      "highlight": [
+        "10",
+        "Ships",
+        "ports,",
+        "planting",
+        "15"
+      ],
       "graphics": [
-        {"kind": "tag", "text": "US losses over 30 days without GPS", "at": 0.1},
-        {"kind": "bars", "at": 0.3, "highlight": 3, "scale": "linear", "items": [
-          {"label": "Phone networks", "value": 9.8, "text": "$9.8B"},
-          {"label": "Ships and ports", "value": 10.4, "text": "$10.4B"},
-          {"label": "Farms, in planting season", "value": 15.1, "text": "$15.1B"},
-          {"label": "Map and location apps", "value": 2.9, "text": "$2.9B"}
-        ]}
+        {
+          "kind": "tag",
+          "text": "US losses over 30 days without GPS",
+          "at": 0.1
+        },
+        {
+          "kind": "bars",
+          "at": 0.3,
+          "highlight": 3,
+          "scale": "linear",
+          "items": [
+            {
+              "label": "Phone networks",
+              "value": 9.8,
+              "text": "$9.8B"
+            },
+            {
+              "label": "Ships and ports",
+              "value": 10.4,
+              "text": "$10.4B"
+            },
+            {
+              "label": "Farms, in planting season",
+              "value": 15.1,
+              "text": "$15.1B"
+            },
+            {
+              "label": "Map and location apps",
+              "value": 2.9,
+              "text": "$2.9B"
+            }
+          ]
+        }
       ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "telecommunication tower aerial"}
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cell tower aerial",
+            "id": "129401",
+            "start": 5
+          }
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "container ship port aerial"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "container ship port aerial",
+            "id": "24255",
+            "start": 2
+          },
           "word": "Ships and"
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "tractor sowing field"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tractor sowing field",
+            "id": "180909",
+            "start": 0.5
+          },
           "word": "In planting"
         }
       ],
@@ -104,13 +270,24 @@
     {
       "id": "payoff",
       "text": "Lose GPS, and you lose more than where you are. You lose what time it is.",
-      "highlight": ["where", "time"],
+      "highlight": [
+        "where",
+        "time"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "city lights night timelapse"}
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "map pin location"
+          }
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "clock hands time lapse"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clock face hands"
+          },
           "word": "You lose what"
         }
       ],
@@ -119,11 +296,25 @@
     {
       "id": "close",
       "text": "Follow for more.",
-      "highlight": ["follow"],
+      "highlight": [
+        "follow"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "satellite earth night"},
-          "graphics": [{"kind": "follow", "text": "Follow for more", "at": 0.1}]
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "satellite earth night",
+            "id": "20763",
+            "start": 8
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
         }
       ],
       "fx": []
