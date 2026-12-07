@@ -1,0 +1,16 @@
+{
+  "id": "pisa-dig",
+  "format": "3d",
+  "ending": "loop",
+  "title": "Leaning Tower of Pisa: saved by digging",
+  "description": "Draft: how engineers stopped the Leaning Tower of Pisa from falling by removing soil from under its high side.",
+  "overlay": "pisa-dig",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Draft.",
+      "highlight": []
+    }
+  ],
+  "sources": []
+}
