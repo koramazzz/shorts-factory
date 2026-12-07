@@ -87,7 +87,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fish flakes feeding"
+            "query": "fish food"
           },
           "word": "learned when dinner"
         }
@@ -107,7 +107,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "plymouth"
+            "query": "laboratory glassware"
           },
           "graphics": [
             {
@@ -121,7 +121,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "goldfish"
+            "query": "lever"
           },
           "word": "they learned"
         }
@@ -161,7 +161,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "goldfish swimming water"
+            "query": "goldfish swimming water",
+            "id": "28694",
+            "start": 2
           },
           "word": "and the fish"
         }
@@ -183,7 +185,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "feeding goldfish"
+            "query": "adelaide"
           },
           "graphics": [
             {
@@ -197,7 +199,19 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "orange goldfish"
+            "query": "feeding fish tank",
+            "id": "313856",
+            "start": 0.5
+          },
+          "word": "fed his fish"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "orange goldfish",
+            "id": "3613",
+            "start": 7
           },
           "word": "In 3 weeks,",
           "graphics": [
@@ -282,7 +296,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fish bowl"
+            "query": "fishbowl"
           },
           "graphics": [
             {
@@ -325,14 +339,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fancy goldfish"
+            "query": "fancy goldfish",
+            "id": "235763",
+            "start": 3
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "goldfish mouth"
+            "query": "goldfish mouth",
+            "id": "31561",
+            "start": 2
           },
           "word": "It is waiting"
         }
@@ -350,7 +368,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "goldfish pet"
+            "query": "goldfish pet",
+            "id": "369250",
+            "start": 6
           },
           "graphics": [
             {
