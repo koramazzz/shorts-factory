@@ -1,0 +1,1375 @@
+{
+ "topic": "camel-hump",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "That hump you picture full of water never stores a drop. But a thirsty camel can drink 113 liters in 13 minutes, and almost none of it goes up there.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 3,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "112038",
+     "title": "camel, desert, animal, farm animals",
+     "page": "https://pixabay.com/videos/id-112038/",
+     "duration": 14.0
+    },
+    {
+     "n": 6,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 7,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    },
+    {
+     "n": 8,
+     "id": "217298",
+     "title": "camel, mammal, animal",
+     "page": "https://pixabay.com/videos/id-217298/",
+     "duration": 38.0
+    },
+    {
+     "n": 9,
+     "id": "145516",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-145516/",
+     "duration": 25.0
+    },
+    {
+     "n": 10,
+     "id": "108076",
+     "title": "camel, mammal, pair of ungulates, wildlife",
+     "page": "https://pixabay.com/videos/id-108076/",
+     "duration": 12.0
+    },
+    {
+     "n": 11,
+     "id": "126788",
+     "title": "mosque, muslim, islam, desert, islamic, sunset, dunes, drone, travel, judea, israel, palestine, quran, camel",
+     "page": "https://pixabay.com/videos/id-126788/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "never stores",
+   "text": "That hump you picture full of water never stores a drop. But a thirsty camel can drink 113 liters in 13 minutes, and almost none of it goes up there.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camels",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 1,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 2,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 3,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 4,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 6,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    },
+    {
+     "n": 7,
+     "id": "145516",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-145516/",
+     "duration": 25.0
+    },
+    {
+     "n": 8,
+     "id": "217298",
+     "title": "camel, mammal, animal",
+     "page": "https://pixabay.com/videos/id-217298/",
+     "duration": 38.0
+    },
+    {
+     "n": 9,
+     "id": "112038",
+     "title": "camel, desert, animal, farm animals",
+     "page": "https://pixabay.com/videos/id-112038/",
+     "duration": 14.0
+    },
+    {
+     "n": 10,
+     "id": "108076",
+     "title": "camel, mammal, pair of ungulates, wildlife",
+     "page": "https://pixabay.com/videos/id-108076/",
+     "duration": 12.0
+    },
+    {
+     "n": 11,
+     "id": "100591",
+     "title": "camel, desert animal, animal, hump, wildlife, mammal, pair of ungulates",
+     "page": "https://pixabay.com/videos/id-100591/",
+     "duration": 21.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "But a thirsty",
+   "text": "That hump you picture full of water never stores a drop. But a thirsty camel can drink 113 liters in 13 minutes, and almost none of it goes up there.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel water",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "7389",
+     "title": "beach, water, sand, ocean, sea, sun, camel, man, summer, promenade, waves, animal",
+     "page": "https://pixabay.com/videos/id-7389/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 5,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 6,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 7,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    },
+    {
+     "n": 8,
+     "id": "145516",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-145516/",
+     "duration": 25.0
+    },
+    {
+     "n": 9,
+     "id": "217298",
+     "title": "camel, mammal, animal",
+     "page": "https://pixabay.com/videos/id-217298/",
+     "duration": 38.0
+    },
+    {
+     "n": 10,
+     "id": "112038",
+     "title": "camel, desert, animal, farm animals",
+     "page": "https://pixabay.com/videos/id-112038/",
+     "duration": 14.0
+    },
+    {
+     "n": 11,
+     "id": "108076",
+     "title": "camel, mammal, pair of ungulates, wildlife",
+     "page": "https://pixabay.com/videos/id-108076/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 3,
+   "word": "and almost none",
+   "text": "That hump you picture full of water never stores a drop. But a thirsty camel can drink 113 liters in 13 minutes, and almost none of it goes up there.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "dromedary",
+   "sheet": "hook-3.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "scene": "fat",
+   "shot": 0,
+   "word": "(start)",
+   "text": "The hump is fat, up to 36 kilograms. When food runs out, the camel lives off it, and an empty hump can flop over.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel desert",
+   "sheet": "fat-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 3,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 4,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "112038",
+     "title": "camel, desert, animal, farm animals",
+     "page": "https://pixabay.com/videos/id-112038/",
+     "duration": 14.0
+    },
+    {
+     "n": 6,
+     "id": "100591",
+     "title": "camel, desert animal, animal, hump, wildlife, mammal, pair of ungulates",
+     "page": "https://pixabay.com/videos/id-100591/",
+     "duration": 21.0
+    },
+    {
+     "n": 7,
+     "id": "126788",
+     "title": "mosque, muslim, islam, desert, islamic, sunset, dunes, drone, travel, judea, israel, palestine, quran, camel",
+     "page": "https://pixabay.com/videos/id-126788/",
+     "duration": 10.0
+    },
+    {
+     "n": 8,
+     "id": "241694",
+     "title": "camel, desert, nature, animal, mammal, view, tourism, morocco, trip, africa, dubai, dry, hot, heat, holiday, dune, adventure, earphones, mongolia, train, portrait, head, scott",
+     "page": "https://pixabay.com/videos/id-241694/",
+     "duration": 15.0
+    },
+    {
+     "n": 9,
+     "id": "218991",
+     "title": "camels, mammals, animals, desert, head, climate, season, summer, tourism, trip, sun, nature, portrait",
+     "page": "https://pixabay.com/videos/id-218991/",
+     "duration": 30.0
+    },
+    {
+     "n": 10,
+     "id": "26994",
+     "title": "camel, beauty, sun, nature, colorful, light, sand, pakistan, mystery, shadow, desert",
+     "page": "https://pixabay.com/videos/id-26994/",
+     "duration": 41.0
+    },
+    {
+     "n": 11,
+     "id": "7612",
+     "title": "camel, tunisia, desert, animal, sand, sahara, tataouine",
+     "page": "https://pixabay.com/videos/id-7612/",
+     "duration": 21.0
+    }
+   ]
+  },
+  {
+   "scene": "fat",
+   "shot": 1,
+   "word": "When food runs",
+   "text": "The hump is fat, up to 36 kilograms. When food runs out, the camel lives off it, and an empty hump can flop over.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel herd",
+   "sheet": "fat-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "174452",
+     "title": "cow herd, cows, farm, animals, drone, vietnam",
+     "page": "https://pixabay.com/videos/id-174452/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "130471",
+     "title": "bovine, herd, herd of cattle, cow herd, mountains, alpine meadow, mountain flora, alps, switzerland",
+     "page": "https://pixabay.com/videos/id-130471/",
+     "duration": 28.0
+    },
+    {
+     "n": 4,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 6,
+     "id": "219323",
+     "title": "elephants, elephant, herd, family, pachyderm",
+     "page": "https://pixabay.com/videos/id-219323/",
+     "duration": 9.0
+    },
+    {
+     "n": 7,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 8,
+     "id": "290523",
+     "title": "savannah, animals, herd, fauna, africa",
+     "page": "https://pixabay.com/videos/id-290523/",
+     "duration": 29.0
+    },
+    {
+     "n": 9,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 10,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    },
+    {
+     "n": 11,
+     "id": "145516",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-145516/",
+     "duration": 25.0
+    }
+   ]
+  },
+  {
+   "scene": "fat",
+   "shot": 2,
+   "word": "and an empty",
+   "text": "The hump is fat, up to 36 kilograms. When food runs out, the camel lives off it, and an empty hump can flop over.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "two humped camel",
+   "sheet": "fat-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "100591",
+     "title": "camel, desert animal, animal, hump, wildlife, mammal, pair of ungulates",
+     "page": "https://pixabay.com/videos/id-100591/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 5,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 6,
+     "id": "1083",
+     "title": "stunt, motorbikes, synchronous, extreme, motorcycle, biker, sport, professional, helmet, lifestyle, protection, two, show, ramp, jump, risk, 134477942",
+     "page": "https://pixabay.com/videos/id-1083/",
+     "duration": 10.0
+    },
+    {
+     "n": 7,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 8,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    },
+    {
+     "n": 9,
+     "id": "145516",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-145516/",
+     "duration": 25.0
+    },
+    {
+     "n": 10,
+     "id": "217298",
+     "title": "camel, mammal, animal",
+     "page": "https://pixabay.com/videos/id-217298/",
+     "duration": 38.0
+    },
+    {
+     "n": 11,
+     "id": "112038",
+     "title": "camel, desert, animal, farm animals",
+     "page": "https://pixabay.com/videos/id-112038/",
+     "duration": 14.0
+    }
+   ]
+  },
+  {
+   "scene": "blood",
+   "shot": 0,
+   "word": "(start)",
+   "text": "The water floods its blood, and its red blood cells swell. In most mammals, they would burst. A camel's can double in volume.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "blood cells",
+   "sheet": "blood-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "21617",
+     "title": "medicine, blood cells, health, blood donation, artery",
+     "page": "https://pixabay.com/videos/id-21617/",
+     "duration": 42.0
+    },
+    {
+     "n": 1,
+     "id": "44580",
+     "title": "red, colour, heart, medicine, blood plasma, wound, hospital, thriller, medical, murder, blood cells, virus, plasma, pains, coronavirus, dna, infection, epidemic",
+     "page": "https://pixabay.com/videos/id-44580/",
+     "duration": 35.0
+    },
+    {
+     "n": 2,
+     "id": "148493",
+     "title": "cell phone, internet, technology",
+     "page": "https://pixabay.com/videos/id-148493/",
+     "duration": 9.0
+    },
+    {
+     "n": 3,
+     "id": "35554",
+     "title": "moon, moonrise, super moon, super moonrise, moonlight, mystical, blood moon",
+     "page": "https://pixabay.com/videos/id-35554/",
+     "duration": 37.0
+    },
+    {
+     "n": 4,
+     "id": "136458",
+     "title": "dialysis, machine, blood wash, hospital, Germany, Lower Saxony, Langenhagen",
+     "page": "https://pixabay.com/videos/id-136458/",
+     "duration": 36.0
+    },
+    {
+     "n": 5,
+     "id": "49815",
+     "title": "blood pressure, doctor, health, hospital, heart, stethoscope, nurse, medical, investigation, disease, medicine, electrocardiogram",
+     "page": "https://pixabay.com/videos/id-49815/",
+     "duration": 21.0
+    },
+    {
+     "n": 6,
+     "id": "24805",
+     "title": "bullfinch, blood fink, bird, songbird, finch, pyrrhula, nature, sparrow bird, animal",
+     "page": "https://pixabay.com/videos/id-24805/",
+     "duration": 13.0
+    },
+    {
+     "n": 7,
+     "id": "165827",
+     "title": "clover, crimson clover, red, blood clover, plant, field, crop, nature",
+     "page": "https://pixabay.com/videos/id-165827/",
+     "duration": 25.0
+    },
+    {
+     "n": 8,
+     "id": "223127",
+     "title": "wasps, wasp nest, work, collaboration, ecosystem, community, forest, beehive, honeycomb, cell structure, wild animals",
+     "page": "https://pixabay.com/videos/id-223127/",
+     "duration": 25.0
+    },
+    {
+     "n": 9,
+     "id": "234567",
+     "title": "wasps, wasp nest, work, collaboration, eco system, community, forest, beehive, honeycomb, cell structure, wild animals",
+     "page": "https://pixabay.com/videos/id-234567/",
+     "duration": 28.0
+    },
+    {
+     "n": 10,
+     "id": "129409",
+     "title": "tower, mast, mobile, cell tower, 5g, inspection, scotland, highlands, clouds, storm, wind, rain, weather, mountains",
+     "page": "https://pixabay.com/videos/id-129409/",
+     "duration": 55.0
+    },
+    {
+     "n": 11,
+     "id": "129403",
+     "title": "tower, mast, mobile, cell tower, 5g, inspection, scotland, highlands, clouds, storm, wind, rain, weather, mountains",
+     "page": "https://pixabay.com/videos/id-129403/",
+     "duration": 41.0
+    }
+   ]
+  },
+  {
+   "scene": "blood",
+   "shot": 1,
+   "word": "In most mammals,",
+   "text": "The water floods its blood, and its red blood cells swell. In most mammals, they would burst. A camel's can double in volume.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "blood vessel",
+   "sheet": "blood-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "21617",
+     "title": "medicine, blood cells, health, blood donation, artery",
+     "page": "https://pixabay.com/videos/id-21617/",
+     "duration": 42.0
+    },
+    {
+     "n": 1,
+     "id": "3713",
+     "title": "cruise ship, cruises, harbour, ship, sea, port, transport, coast, boat, vessel",
+     "page": "https://pixabay.com/videos/id-3713/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "237249",
+     "title": "ship, vessel, sea, boat, ocean, water, port, transport, sunset, calm, silence, evening, bay, calmness, nature, landscape",
+     "page": "https://pixabay.com/videos/id-237249/",
+     "duration": 18.0
+    },
+    {
+     "n": 3,
+     "id": "44580",
+     "title": "red, colour, heart, medicine, blood plasma, wound, hospital, thriller, medical, murder, blood cells, virus, plasma, pains, coronavirus, dna, infection, epidemic",
+     "page": "https://pixabay.com/videos/id-44580/",
+     "duration": 35.0
+    },
+    {
+     "n": 4,
+     "id": "1103",
+     "title": "buoy, harbor, port, water, ocean, nautical, float, marine, sailing, maritime, safety, navigation, equipment, marker, ship, yacht, sea, boat, logistics, cargo, vessel, 132543586",
+     "page": "https://pixabay.com/videos/id-1103/",
+     "duration": 54.0
+    },
+    {
+     "n": 5,
+     "id": "35554",
+     "title": "moon, moonrise, super moon, super moonrise, moonlight, mystical, blood moon",
+     "page": "https://pixabay.com/videos/id-35554/",
+     "duration": 37.0
+    },
+    {
+     "n": 6,
+     "id": "136458",
+     "title": "dialysis, machine, blood wash, hospital, Germany, Lower Saxony, Langenhagen",
+     "page": "https://pixabay.com/videos/id-136458/",
+     "duration": 36.0
+    },
+    {
+     "n": 7,
+     "id": "1193",
+     "title": "boat, speed, kayak, island, shore, coast, road, scenic, ocean, sea, water, summer, fun, power, fast, vacation, leisure, cruise, yacht, nautical, vessel, activity, motorboat, boating, marine, splash, 133411649",
+     "page": "https://pixabay.com/videos/id-1193/",
+     "duration": 18.0
+    },
+    {
+     "n": 8,
+     "id": "49815",
+     "title": "blood pressure, doctor, health, hospital, heart, stethoscope, nurse, medical, investigation, disease, medicine, electrocardiogram",
+     "page": "https://pixabay.com/videos/id-49815/",
+     "duration": 21.0
+    },
+    {
+     "n": 9,
+     "id": "140075",
+     "title": "cruise, ship, vessel, tromsø, norway",
+     "page": "https://pixabay.com/videos/id-140075/",
+     "duration": 10.0
+    },
+    {
+     "n": 10,
+     "id": "24805",
+     "title": "bullfinch, blood fink, bird, songbird, finch, pyrrhula, nature, sparrow bird, animal",
+     "page": "https://pixabay.com/videos/id-24805/",
+     "duration": 13.0
+    },
+    {
+     "n": 11,
+     "id": "165827",
+     "title": "clover, crimson clover, red, blood clover, plant, field, crop, nature",
+     "page": "https://pixabay.com/videos/id-165827/",
+     "duration": 25.0
+    }
+   ]
+  },
+  {
+   "scene": "blood",
+   "shot": 2,
+   "word": "A camel's can",
+   "text": "The water floods its blood, and its red blood cells swell. In most mammals, they would burst. A camel's can double in volume.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel face",
+   "sheet": "blood-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 1,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 2,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 3,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 4,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 6,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    },
+    {
+     "n": 7,
+     "id": "145516",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-145516/",
+     "duration": 25.0
+    },
+    {
+     "n": 8,
+     "id": "217298",
+     "title": "camel, mammal, animal",
+     "page": "https://pixabay.com/videos/id-217298/",
+     "duration": 38.0
+    },
+    {
+     "n": 9,
+     "id": "112038",
+     "title": "camel, desert, animal, farm animals",
+     "page": "https://pixabay.com/videos/id-112038/",
+     "duration": 14.0
+    },
+    {
+     "n": 10,
+     "id": "108076",
+     "title": "camel, mammal, pair of ungulates, wildlife",
+     "page": "https://pixabay.com/videos/id-108076/",
+     "duration": 12.0
+    },
+    {
+     "n": 11,
+     "id": "100591",
+     "title": "camel, desert animal, animal, hump, wildlife, mammal, pair of ungulates",
+     "page": "https://pixabay.com/videos/id-100591/",
+     "duration": 21.0
+    }
+   ]
+  },
+  {
+   "scene": "dry",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It can lose over 30 percent of its body weight in water and survive. For you, 15 percent is usually fatal.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel caravan",
+   "sheet": "dry-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "248445",
+     "title": "camels, desert, sunset, silhouette, sand, sun, animal, nature, travel, dunes, sahara, egypt, safari, sky, caravan, wild, summer, adventure, journey, art, landscape",
+     "page": "https://pixabay.com/videos/id-248445/",
+     "duration": 9.0
+    },
+    {
+     "n": 1,
+     "id": "240800",
+     "title": "desert, sand, travel, dunes, caravan, camels, summer, nature",
+     "page": "https://pixabay.com/videos/id-240800/",
+     "duration": 28.0
+    },
+    {
+     "n": 2,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 6,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 7,
+     "id": "157134",
+     "title": "landrover, offroad, desert, dry, barren, safari, caravan, oasis",
+     "page": "https://pixabay.com/videos/id-157134/",
+     "duration": 10.0
+    },
+    {
+     "n": 8,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 9,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    },
+    {
+     "n": 10,
+     "id": "145516",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-145516/",
+     "duration": 25.0
+    },
+    {
+     "n": 11,
+     "id": "217298",
+     "title": "camel, mammal, animal",
+     "page": "https://pixabay.com/videos/id-217298/",
+     "duration": 38.0
+    }
+   ]
+  },
+  {
+   "scene": "dry",
+   "shot": 1,
+   "word": "For you,",
+   "text": "It can lose over 30 percent of its body weight in water and survive. For you, 15 percent is usually fatal.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "sahara desert",
+   "sheet": "dry-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "92837",
+     "title": "desert, sand, dunes, dry, travel, clouds, hill, hot, sahara, sand dune, landscape, nature",
+     "page": "https://pixabay.com/videos/id-92837/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "7686",
+     "title": "man, sahara, desert, adventure, laughed at, storm dune, sand",
+     "page": "https://pixabay.com/videos/id-7686/",
+     "duration": 35.0
+    },
+    {
+     "n": 2,
+     "id": "92843",
+     "title": "sand, desert, dunes, beach, nature, travel, dry, clouds, hill, hot, sahara, landscape",
+     "page": "https://pixabay.com/videos/id-92843/",
+     "duration": 9.0
+    },
+    {
+     "n": 3,
+     "id": "16139",
+     "title": "dunes, desert, gobi, sahara, travel, adventure, africa, asia, china, sand, landscape, nature, darling, loneliness, morocco, stillness, peace, sunrise, silence, sandboard",
+     "page": "https://pixabay.com/videos/id-16139/",
+     "duration": 24.0
+    },
+    {
+     "n": 4,
+     "id": "7356",
+     "title": "dune, desert, sahara, sand, tunisia, men, adventurer, hot, extreme, adventure",
+     "page": "https://pixabay.com/videos/id-7356/",
+     "duration": 28.0
+    },
+    {
+     "n": 5,
+     "id": "147663",
+     "title": "sunset, dunes, desert, sand dunes, sahara, namibia, africa, landscape, sand, national park, safari, drought, nature",
+     "page": "https://pixabay.com/videos/id-147663/",
+     "duration": 26.0
+    },
+    {
+     "n": 6,
+     "id": "26085",
+     "title": "namibia, sundowner, sunset, africa, landscape, sahara, sand, national park, desert, safari, sandy, drought, nature, dunes, sand dunes",
+     "page": "https://pixabay.com/videos/id-26085/",
+     "duration": 73.0
+    },
+    {
+     "n": 7,
+     "id": "92842",
+     "title": "sand, desert, dunes, beach, nature, travel, dry, clouds, hill, hot, sahara, landscape",
+     "page": "https://pixabay.com/videos/id-92842/",
+     "duration": 8.0
+    },
+    {
+     "n": 8,
+     "id": "92840",
+     "title": "sea, sand, desert, sand dune, sky, dunes, travel, summer, hill, clouds, nature, sahara, landscape",
+     "page": "https://pixabay.com/videos/id-92840/",
+     "duration": 6.0
+    },
+    {
+     "n": 9,
+     "id": "69307",
+     "title": "sand, desert, dunes, dry, sahara, africa, nature, hot, arid, adventure, landscape",
+     "page": "https://pixabay.com/videos/id-69307/",
+     "duration": 17.0
+    },
+    {
+     "n": 10,
+     "id": "7612",
+     "title": "camel, tunisia, desert, animal, sand, sahara, tataouine",
+     "page": "https://pixabay.com/videos/id-7612/",
+     "duration": 21.0
+    },
+    {
+     "n": 11,
+     "id": "7326",
+     "title": "camel, desert, sahara, tunisia, animal",
+     "page": "https://pixabay.com/videos/id-7326/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "heat",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It holds off sweating until its body reaches 41 degrees Celsius, and even its dung comes out dry.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "hot sun",
+   "sheet": "heat-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "47126",
+     "title": "sun, sky, hot sun, sunrise, sunlight, summer, nature, clouds",
+     "page": "https://pixabay.com/videos/id-47126/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "95080",
+     "title": "trees, forest, sun, sunset, movement, nature, leaves, autumn, colors, summer, hot, chestnuts, edible, ancient",
+     "page": "https://pixabay.com/videos/id-95080/",
+     "duration": 8.0
+    },
+    {
+     "n": 2,
+     "id": "95419",
+     "title": "tree, pine tree, branches, trunk, green, sun, rays, movement, colors, nature, forest, nice, summer, hot, leaves",
+     "page": "https://pixabay.com/videos/id-95419/",
+     "duration": 11.0
+    },
+    {
+     "n": 3,
+     "id": "123763",
+     "title": "beach, view, summer, holiday, sunset, sun, sunny, daytime, evening, romantic, trip, tropical, hot, sea, ocean, to swim, that, sky, background, nature, beautiful wallpaper, umbrella, sunbed",
+     "page": "https://pixabay.com/videos/id-123763/",
+     "duration": 59.0
+    },
+    {
+     "n": 4,
+     "id": "99435",
+     "title": "jet ski, sport, coast, sea, beach, summer, holiday, speed, annual, wave, sunset, background, tourism, tourist, sun, day, hot, tropical, nature, rest, peaceful, ocean, beautiful wallpaper, view",
+     "page": "https://pixabay.com/videos/id-99435/",
+     "duration": 60.0
+    },
+    {
+     "n": 5,
+     "id": "117392",
+     "title": "sea, beach, holiday, summer, sun, swim, relax, calm, tropical, sunny, hot, people, tourism, tourist, fun, sunbathing, that, ocean, wave, blue, nature, view, city, trip, kennedy",
+     "page": "https://pixabay.com/videos/id-117392/",
+     "duration": 58.0
+    },
+    {
+     "n": 6,
+     "id": "117393",
+     "title": "holiday, sea, beach, summer, sun, swim, relax, calm, tropical, sunny, hot, people, tourism, tourist, fun, sunbathing, that, ocean, wave, blue, nature, view, city, trip",
+     "page": "https://pixabay.com/videos/id-117393/",
+     "duration": 58.0
+    },
+    {
+     "n": 7,
+     "id": "112570",
+     "title": "sea, kennedy, ocean, that, wave, view, holiday, island, coast, beach, summer, spring, sunny, nature, trip, beautiful wallpaper, tropical, hot, beautiful, background, tourism, hotel, swim, sun, calm, peaceful",
+     "page": "https://pixabay.com/videos/id-112570/",
+     "duration": 60.0
+    },
+    {
+     "n": 8,
+     "id": "112567",
+     "title": "sea, kennedy, ocean, that, wave, view, holiday, island, coast, beach, summer, beautiful wallpaper, spring, sunny, nature, trip, tropical, hot, beautiful, background, tourism, hotel, swim, sun, calm, peaceful",
+     "page": "https://pixabay.com/videos/id-112567/",
+     "duration": 59.0
+    },
+    {
+     "n": 9,
+     "id": "112568",
+     "title": "sea, kennedy, ocean, that, wave, view, holiday, island, coast, beach, summer, spring, sunny, nature, trip, tropical, beautiful wallpaper, hot, beautiful, background, tourism, hotel, swim, sun, calm, peaceful",
+     "page": "https://pixabay.com/videos/id-112568/",
+     "duration": 60.0
+    },
+    {
+     "n": 10,
+     "id": "112573",
+     "title": "sea, kennedy, ocean, that, wave, view, holiday, island, coast, beach, summer, spring, sunny, nature, trip, tropical, hot, beautiful, background, beautiful wallpaper, tourism, hotel, swim, sun, calm, peaceful",
+     "page": "https://pixabay.com/videos/id-112573/",
+     "duration": 60.0
+    },
+    {
+     "n": 11,
+     "id": "112569",
+     "title": "sea, kennedy, ocean, that, beautiful wallpaper, wave, view, holiday, island, coast, beach, summer, spring, sunny, nature, trip, tropical, hot, beautiful, background, tourism, hotel, swim, sun, calm, peaceful",
+     "page": "https://pixabay.com/videos/id-112569/",
+     "duration": 59.0
+    }
+   ]
+  },
+  {
+   "scene": "heat",
+   "shot": 1,
+   "word": "and even its",
+   "text": "It holds off sweating until its body reaches 41 degrees Celsius, and even its dung comes out dry.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel sahara",
+   "sheet": "heat-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "7612",
+     "title": "camel, tunisia, desert, animal, sand, sahara, tataouine",
+     "page": "https://pixabay.com/videos/id-7612/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "7326",
+     "title": "camel, desert, sahara, tunisia, animal",
+     "page": "https://pixabay.com/videos/id-7326/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "7387",
+     "title": "camel, desert, tataouine, tunisia, sahara, animal, dunes, sand, blue sky, good looking, nature, sun",
+     "page": "https://pixabay.com/videos/id-7387/",
+     "duration": 8.0
+    },
+    {
+     "n": 3,
+     "id": "290118",
+     "title": "road, desert, nature, sand, landscape, camel, africa, lonely, vacuum, namibia, dry, sky, hot, wild, sunny, tunisia, sahara, tourism, travel, asia",
+     "page": "https://pixabay.com/videos/id-290118/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "248445",
+     "title": "camels, desert, sunset, silhouette, sand, sun, animal, nature, travel, dunes, sahara, egypt, safari, sky, caravan, wild, summer, adventure, journey, art, landscape",
+     "page": "https://pixabay.com/videos/id-248445/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "16138",
+     "title": "dunes, desert, sand, heaven, sahara, gobi, africa, travel, adventure, landscape, marroc, sunset, morocco, white desert, hot, stillness, camels, nature, dubai, jordan, tranquility, sandy",
+     "page": "https://pixabay.com/videos/id-16138/",
+     "duration": 10.0
+    },
+    {
+     "n": 6,
+     "id": "366273",
+     "title": "morocco, desert, sahara, landscape, nature, travel, sand, dune, marrakech, africa, camel, austria",
+     "page": "https://pixabay.com/videos/id-366273/",
+     "duration": 11.0
+    },
+    {
+     "n": 7,
+     "id": "363638",
+     "title": "camel, desert, nature, animal, sahara, mammal, fauna, zoo, species, savage, travel, tourism, isolation, eat, hay, straw, rural, landscape, tail, fur, wool",
+     "page": "https://pixabay.com/videos/id-363638/",
+     "duration": 8.0
+    },
+    {
+     "n": 8,
+     "id": "296312",
+     "title": "desert, nature, sand, camel, landscape, dune, sahara, africa, namibia, arid, drought",
+     "page": "https://pixabay.com/videos/id-296312/",
+     "duration": 9.0
+    },
+    {
+     "n": 9,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 10,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 11,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the water rides in its blood, and",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "camel zoo",
+   "sheet": "loop-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "33658",
+     "title": "camel, zoo, animal portrait, trample, chew, desert, mammal, head",
+     "page": "https://pixabay.com/videos/id-33658/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "363638",
+     "title": "camel, desert, nature, animal, sahara, mammal, fauna, zoo, species, savage, travel, tourism, isolation, eat, hay, straw, rural, landscape, tail, fur, wool",
+     "page": "https://pixabay.com/videos/id-363638/",
+     "duration": 8.0
+    },
+    {
+     "n": 2,
+     "id": "134296",
+     "title": "camel, bees, camel shewing, camel eating, desert, israel, animal",
+     "page": "https://pixabay.com/videos/id-134296/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "112040",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112040/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "15922",
+     "title": "flamingo, flamingos, birds, dancing, animals, pink, summer, exotic, pond, zoo",
+     "page": "https://pixabay.com/videos/id-15922/",
+     "duration": 28.0
+    },
+    {
+     "n": 5,
+     "id": "83599",
+     "title": "woman, camel, desert, sand",
+     "page": "https://pixabay.com/videos/id-83599/",
+     "duration": 14.0
+    },
+    {
+     "n": 6,
+     "id": "17644",
+     "title": "baboons, animal, louse, monkeys, zoo animal, primates, cloak baboon",
+     "page": "https://pixabay.com/videos/id-17644/",
+     "duration": 25.0
+    },
+    {
+     "n": 7,
+     "id": "112043",
+     "title": "camel, desert, dromedary, animals",
+     "page": "https://pixabay.com/videos/id-112043/",
+     "duration": 5.0
+    },
+    {
+     "n": 8,
+     "id": "112039",
+     "title": "camel, animal, farm animals, desert",
+     "page": "https://pixabay.com/videos/id-112039/",
+     "duration": 12.0
+    },
+    {
+     "n": 9,
+     "id": "6970",
+     "title": "lion, hagenbeck, yawning, big cat, to sunbathe, panthera leo, rock, majestic, zoo, awake",
+     "page": "https://pixabay.com/videos/id-6970/",
+     "duration": 21.0
+    },
+    {
+     "n": 10,
+     "id": "199821",
+     "title": "camel, trample, mammal, teeth, chew, wildlife",
+     "page": "https://pixabay.com/videos/id-199821/",
+     "duration": 19.0
+    },
+    {
+     "n": 11,
+     "id": "168304",
+     "title": "camel, head, pair of ungulates, herbivores, wildlife",
+     "page": "https://pixabay.com/videos/id-168304/",
+     "duration": 17.0
+    }
+   ]
+  }
+ ]
+}
