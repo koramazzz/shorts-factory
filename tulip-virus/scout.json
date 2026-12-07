@@ -1,0 +1,221 @@
+{
+ "topic": "tulip-virus",
+ "shots": [
+  {
+   "scene": "rare",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Those bulbs barely multiplied, so they stayed rare.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "flower bulbs",
+   "sheet": "rare-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "108660",
+     "title": "iris, flowers, pond, garden, water iris, poisonous, bulb, water plant, decoration",
+     "page": "https://pixabay.com/videos/id-108660/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "166287",
+     "title": "tulips, flowers, tulip field, bulbs, spring",
+     "page": "https://pixabay.com/videos/id-166287/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "20788",
+     "title": "snowdrop, bulbs, winter, snowflake, nature, serene, tranquil, zen, flower, beauty, peaceful, inspiration, outdoors, natural, scenic, peace, meditation, relaxation, colourful, summer, plant, gardening, garden, fractals",
+     "page": "https://pixabay.com/videos/id-20788/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "166286",
+     "title": "tulips, tulip field, bulbs, flowers, spring",
+     "page": "https://pixabay.com/videos/id-166286/",
+     "duration": 7.0
+    },
+    {
+     "n": 4,
+     "id": "102",
+     "title": "lamp, electric bulb, electricity, wind, dangling, outdoors, lighting, lantern, shine, illuminate",
+     "page": "https://pixabay.com/videos/id-102/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "122",
+     "title": "idea, light bulb, electricity, light, shine, glowing, darkness, electric lights, filament, glow wire, heat wire, bridge wire, thinking",
+     "page": "https://pixabay.com/videos/id-122/",
+     "duration": 13.0
+    }
+   ]
+  },
+  {
+   "scene": "crash",
+   "shot": 1,
+   "word": "no buyers",
+   "text": "Days earlier, a Haarlem sale had found no buyers. Within a week, prices collapsed.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "empty old tavern",
+   "sheet": "crash-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "63749",
+     "title": "abandoned, building, ruins, old, decay, architecture, destruction, barricaded, empty",
+     "page": "https://pixabay.com/videos/id-63749/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "42057",
+     "title": "abandoned, house, empty, building, old, mood, decay, architecture, ruin, lapsed, broken",
+     "page": "https://pixabay.com/videos/id-42057/",
+     "duration": 26.0
+    },
+    {
+     "n": 2,
+     "id": "63747",
+     "title": "abandoned, building, old, decay, architecture, destruction, ruins, barricaded, closed, empty, glass, broken",
+     "page": "https://pixabay.com/videos/id-63747/",
+     "duration": 28.0
+    },
+    {
+     "n": 3,
+     "id": "63750",
+     "title": "abandoned, building, old, decay, architecture, destruction, ruins, barricaded, empty",
+     "page": "https://pixabay.com/videos/id-63750/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "49346",
+     "title": "shed, building, abandoned, decay, old, broken, empty, weathered, urban, scary, dirty, brick",
+     "page": "https://pixabay.com/videos/id-49346/",
+     "duration": 23.0
+    },
+    {
+     "n": 5,
+     "id": "63748",
+     "title": "abandoned, building, old, decay, architecture, destruction, ruins, barricaded, closed, empty",
+     "page": "https://pixabay.com/videos/id-63748/",
+     "duration": 32.0
+    }
+   ]
+  },
+  {
+   "scene": "crash",
+   "shot": 2,
+   "word": "prices collapsed",
+   "text": "Days earlier, a Haarlem sale had found no buyers. Within a week, prices collapsed.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "wilted tulips",
+   "sheet": "crash-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "134512",
+     "title": "hydrangeas, rainy day, rain, fall, autumnal, wilted",
+     "page": "https://pixabay.com/videos/id-134512/",
+     "duration": 60.0
+    },
+    {
+     "n": 1,
+     "id": "23653",
+     "title": "tulip, flowers, spring, colorful, garden, bloom, nature, tulips",
+     "page": "https://pixabay.com/videos/id-23653/",
+     "duration": 21.0
+    },
+    {
+     "n": 2,
+     "id": "159774",
+     "title": "tulip, flower, spring, bloom, blossom, bloom, violet, nature, tulip field, pink, purple, flora",
+     "page": "https://pixabay.com/videos/id-159774/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "22840",
+     "title": "red tulips, wind, tulip field, blow, close up, spring, tulip heads, flowers, sunlight, nature, flora, red, red flowers",
+     "page": "https://pixabay.com/videos/id-22840/",
+     "duration": 25.0
+    },
+    {
+     "n": 4,
+     "id": "113836",
+     "title": "tulips, flowers, spring, netherlands, tulip field, nature, landscape, colorful, summer",
+     "page": "https://pixabay.com/videos/id-113836/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "112430",
+     "title": "tulip, flower, multicoloured, blossoms, bloom, nature, spring",
+     "page": "https://pixabay.com/videos/id-112430/",
+     "duration": 20.0
+    }
+   ]
+  },
+  {
+   "scene": "virus",
+   "shot": 2,
+   "word": "that breaks",
+   "text": "In 1928, the cause was found: a virus, spread by aphids, that breaks the color.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "bicolor tulip",
+   "sheet": "virus-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "23653",
+     "title": "tulip, flowers, spring, colorful, garden, bloom, nature, tulips",
+     "page": "https://pixabay.com/videos/id-23653/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "159774",
+     "title": "tulip, flower, spring, bloom, blossom, bloom, violet, nature, tulip field, pink, purple, flora",
+     "page": "https://pixabay.com/videos/id-159774/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "22840",
+     "title": "red tulips, wind, tulip field, blow, close up, spring, tulip heads, flowers, sunlight, nature, flora, red, red flowers",
+     "page": "https://pixabay.com/videos/id-22840/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "113836",
+     "title": "tulips, flowers, spring, netherlands, tulip field, nature, landscape, colorful, summer",
+     "page": "https://pixabay.com/videos/id-113836/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "112430",
+     "title": "tulip, flower, multicoloured, blossoms, bloom, nature, spring",
+     "page": "https://pixabay.com/videos/id-112430/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "114984",
+     "title": "tulips, flowers, tulip field, field of flowers, nature, flora, spring, summer, amsterdam, netherlands, holland",
+     "page": "https://pixabay.com/videos/id-114984/",
+     "duration": 24.0
+    }
+   ]
+  }
+ ]
+}
