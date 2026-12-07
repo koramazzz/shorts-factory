@@ -1,0 +1,59 @@
+{
+ "topic": "rainbow-ring",
+ "shots": [
+  {
+   "scene": "ring",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Now find the shadow of your head. Every drop 42 degrees from it sends you red, and together they draw a ring.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "long shadow sunset",
+   "sheet": "ring-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "45150",
+     "title": "clouds, mountains, panorama, outdoor, sunset, summer, shadow, sky, nature, sun, mood, rock, creux de van, live wallpaper",
+     "page": "https://pixabay.com/videos/id-45150/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "6962",
+     "title": "stars, long exposure, starry sky, heaven, evening sky, landscape, mountains, evening atmosphere, universe, nature, alps, switzerland, gurnigel, gantric, timelaps, earth day",
+     "page": "https://pixabay.com/videos/id-6962/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "30222",
+     "title": "trees, light, forest, landscape, nature, mood, sunlight, mystical, lighting, fog, sunbeam, tree, autumn, shadow, sun, romantic, scotland, live wallpaper",
+     "page": "https://pixabay.com/videos/id-30222/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "64930",
+     "title": "leaves, trees, sunset, nature, forest, sun, silhouette, shadow, lighting, summer, landscape",
+     "page": "https://pixabay.com/videos/id-64930/",
+     "duration": 8.0
+    },
+    {
+     "n": 4,
+     "id": "59291",
+     "title": "mountains, fog, clouds, sunset, sunrise, forest, vietnam",
+     "page": "https://pixabay.com/videos/id-59291/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "40797",
+     "title": "men, window, dark, thoughts, person, shadow",
+     "page": "https://pixabay.com/videos/id-40797/",
+     "duration": 16.0
+    }
+   ]
+  }
+ ]
+}
