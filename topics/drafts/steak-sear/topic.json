@@ -2,10 +2,32 @@
   "id": "steak-sear",
   "format": "footage",
   "ending": "follow",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "Does Searing Seal In Juices? 8 Steaks",
+  "description": "Does searing seal in juices? No. Searing a steak to lock in the juices is a cooking myth that goes back to 1847, and a kitchen scale shows it.\nSearing steak, the myth and the test: in 1847 the chemist Justus von Liebig wrote that sudden heat turns the outside of meat into a crust, a shell that keeps the juice in. In 1930, a University of Missouri study found seared roasts lost more juice, not less. Cook's Illustrated weighed 8 rib-eye steaks, seared first or seared last: both lost about 22 percent of their weight. The sizzle you hear is the meat's water boiling off, because a crust is not waterproof. So why sear a steak at all? Flavor: browning, the Maillard reaction, makes hundreds of new flavor compounds.",
+  "hashtags": [
+    "#shorts",
+    "#steak",
+    "#cookingmyths",
+    "#foodscience",
+    "#mythbusting"
+  ],
+  "tags": [
+    "does searing seal in juices",
+    "searing steak myth",
+    "does searing lock in juices",
+    "seal in juices myth",
+    "why sear steak",
+    "searing meat",
+    "how to sear a steak",
+    "reverse sear",
+    "sear first or last",
+    "maillard reaction",
+    "steak science",
+    "cooking myths",
+    "food science",
+    "myth or fact",
+    "steak"
+  ],
   "overlay": "doc",
   "scenes": [
     {
@@ -23,7 +45,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak frying pan"
+            "query": "steak frying pan",
+            "id": "290585",
+            "start": 0.5
           },
           "graphics": [
             {
@@ -38,7 +62,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak sizzling"
+            "query": "steak pan"
           },
           "word": "not once since"
         },
@@ -46,7 +70,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "meat frying close up"
+            "query": "sizzling"
           },
           "word": "But the sizzle"
         }
@@ -67,7 +91,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "old book pages"
+            "query": "old book pages",
+            "id": "207982",
+            "start": 1
           },
           "graphics": [
             {
@@ -81,7 +107,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak grill"
+            "query": "barbecue steak"
           },
           "word": "sudden heat"
         },
@@ -89,7 +115,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak crust"
+            "query": "steak crust",
+            "id": "127253",
+            "start": 1
           },
           "word": "a shell"
         }
@@ -110,7 +138,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "roast beef oven"
+            "query": "roast beef"
           },
           "graphics": [
             {
@@ -124,7 +152,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "carving roast beef"
+            "query": "meat juice"
           },
           "word": "lost more juice"
         }
@@ -147,7 +175,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "raw steak"
+            "query": "kitchen scale"
           },
           "graphics": [
             {
@@ -161,7 +189,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "flipping steak pan"
+            "query": "steak cooking"
           },
           "word": "seared first"
         },
@@ -169,7 +197,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak cutting board"
+            "query": "grilled steak"
           },
           "word": "Both lost",
           "graphics": [
@@ -202,7 +230,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sizzling pan steam"
+            "query": "frying meat"
           },
           "graphics": [
             {
@@ -216,7 +244,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "slicing steak"
+            "query": "cutting steak"
           },
           "word": "A crust"
         }
@@ -237,14 +265,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "grilled meat"
+            "query": "barbecue meat"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "frying onions"
+            "query": "caramelized onions"
           },
           "word": "Browning makes",
           "graphics": [
@@ -271,7 +299,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "medium rare steak"
+            "query": "medium rare steak",
+            "id": "11654",
+            "start": 2
           },
           "graphics": [
             {
@@ -295,7 +325,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steak grill fire"
+            "query": "steak barbecue grill"
           },
           "graphics": [
             {
