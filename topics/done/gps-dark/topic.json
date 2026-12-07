@@ -311,7 +311,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "paper map compass"
+            "query": "paper map compass",
+            "id": "30089",
+            "start": 3
           }
         },
         {
@@ -338,7 +340,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "city day to night timelapse"
+            "query": "city day to night timelapse",
+            "id": "58580",
+            "start": 8
           },
           "graphics": [
             {
