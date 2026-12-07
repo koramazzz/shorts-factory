@@ -45,14 +45,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fried egg pan"
+            "query": "fried egg pan",
+            "id": "290890",
+            "start": 2.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hens barn"
+            "query": "hens meadow",
+            "id": "174484",
+            "start": 20.0
           },
           "word": "hens lay millions"
         },
@@ -60,7 +64,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "egg trays"
+            "query": "eggs"
           },
           "word": "But 1 day",
           "graphics": [
@@ -75,7 +79,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "moon night sky"
+            "query": "moon night sky",
+            "id": "7093",
+            "start": 10.0
           },
           "word": "past halfway"
         }
@@ -96,7 +102,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggs conveyor"
+            "query": "chicken eggs"
           },
           "graphics": [
             {
@@ -114,7 +120,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggs production line"
+            "query": "egg farm"
           },
           "word": "52,000 every",
           "graphics": [
@@ -146,7 +152,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "egg close up"
+            "query": "brown egg"
           },
           "graphics": [
             {
@@ -165,7 +171,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggs in a row"
+            "query": "eggs basket"
           },
           "word": "Line them up",
           "graphics": [
@@ -197,14 +203,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hen close up"
+            "query": "white hen",
+            "id": "157263",
+            "start": 0.5
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chickens farm"
+            "query": "white hens",
+            "id": "66635",
+            "start": 5.0
           },
           "word": "Around 7.9",
           "graphics": [
@@ -223,7 +233,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "city aerial view"
+            "query": "city at night aerial",
+            "id": "336755",
+            "start": 3.0
           },
           "word": "about 1 for",
           "graphics": [
@@ -262,7 +274,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hen nest eggs"
+            "query": "hen eggs straw"
           },
           "graphics": [
             {
@@ -293,7 +305,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "egg cartons stacked"
+            "query": "egg carton"
           },
           "graphics": [
             {
@@ -311,7 +323,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eiffel tower"
+            "query": "eiffel tower",
+            "id": "21800",
+            "start": 2.0
           },
           "word": "more than 23",
           "graphics": [
@@ -343,7 +357,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggs rolling"
+            "query": "raw eggs"
           },
           "graphics": [
             {
@@ -375,7 +389,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "full moon"
+            "query": "full moon",
+            "id": "205561",
+            "start": 1.5
           },
           "word": "it reaches"
         }
@@ -394,7 +410,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hen laying egg"
+            "query": "chicken coop eggs"
           }
         }
       ],
