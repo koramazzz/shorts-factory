@@ -1,0 +1,221 @@
+{
+ "topic": "jet-wing",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Nearly 400 tonnes of jet, and you inside, with only air to stop the fall. But the reason you were taught is wrong.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "airplane takeoff",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "428",
+     "title": "plane, flight, start, flying, airplane, alaska, takeoff, pilot, cessna, 53287458",
+     "page": "https://pixabay.com/videos/id-428/",
+     "duration": 15.0
+    },
+    {
+     "n": 1,
+     "id": "160",
+     "title": "airplane, takeoff, landing, flying, flight, plane, aerial view, landing gear, propeller, departure, fly, trip, adventure, turboprop, oakandrumble",
+     "page": "https://pixabay.com/videos/id-160/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "431",
+     "title": "waterplane, hydroplane, floatplane, alaska, flying, airplane, plane, piper, lake, hood, island, floats, takeoff, water, flight, pilot, airport, seaport, 25799851",
+     "page": "https://pixabay.com/videos/id-431/",
+     "duration": 18.0
+    },
+    {
+     "n": 3,
+     "id": "1066",
+     "title": "airplane, flight, airport, panorama, take off, travel, fly, transportation, air, aircraft, plane, holiday, vacation, view, tourism, aviation, tour, commercial, departure, runway, takeoff, 142756522",
+     "page": "https://pixabay.com/videos/id-1066/",
+     "duration": 37.0
+    },
+    {
+     "n": 4,
+     "id": "176930",
+     "title": "airplane, takeoff, airport, sunset, runway, aviation, aircraft, departure",
+     "page": "https://pixabay.com/videos/id-176930/",
+     "duration": 41.0
+    },
+    {
+     "n": 5,
+     "id": "28994",
+     "title": "airplane, takeoff, aviation, aircraft, airline, sky, travel, cloud, fly, airstrip, tower",
+     "page": "https://pixabay.com/videos/id-28994/",
+     "duration": 13.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "you inside,",
+   "text": "Nearly 400 tonnes of jet, and you inside, with only air to stop the fall. But the reason you were taught is wrong.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "jumbo jet",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "200439",
+     "title": "jet, water, nature",
+     "page": "https://pixabay.com/videos/id-200439/",
+     "duration": 30.0
+    },
+    {
+     "n": 1,
+     "id": "105468",
+     "title": "fountain, jet, water, drops, park, flow",
+     "page": "https://pixabay.com/videos/id-105468/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "1631",
+     "title": "coffee jet, espresso, coffee, jet, breakfast, cappuccino, kitchen, coffee maker, cafe, drink, machine, cup, caffeine, beverage, morning, hot, latte, equipment, restaurant, automatic, appliance, household",
+     "page": "https://pixabay.com/videos/id-1631/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "27125",
+     "title": "jet ski, sea, beach, summer, waves, water",
+     "page": "https://pixabay.com/videos/id-27125/",
+     "duration": 55.0
+    },
+    {
+     "n": 4,
+     "id": "4099",
+     "title": "fountain, water, splash, park fountain, water jet",
+     "page": "https://pixabay.com/videos/id-4099/",
+     "duration": 45.0
+    },
+    {
+     "n": 5,
+     "id": "219047",
+     "title": "jet ski, sea, beach, sport, spray, waves, water, philippines",
+     "page": "https://pixabay.com/videos/id-219047/",
+     "duration": 26.0
+    }
+   ]
+  },
+  {
+   "scene": "follow",
+   "shot": 0,
+   "word": "(start)",
+   "text": "A wing does not float on air. It throws air down. Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "airplane wing window",
+   "sheet": "follow-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "205873",
+     "title": "plane, wing, travel, flight, miami, tropical, golden hour, sunset, ocean, islands, night life, sky, plane window, aerial, explore, vacation, holiday",
+     "page": "https://pixabay.com/videos/id-205873/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "21526",
+     "title": "airplane window view, clouds, atmosphere, aviation, holiday, transport, flight, wing, airline, transportation, tourism, travel, cloudscape",
+     "page": "https://pixabay.com/videos/id-21526/",
+     "duration": 24.0
+    },
+    {
+     "n": 2,
+     "id": "382382",
+     "title": "clouds, airplane window, clouds from airplane, aerial view, sky, cloudscape, airplane, flying, flight, above the clouds, beautiful clouds, white clouds, blue sky, fluffy clouds, sky from airplane, view from plane, airplane wing, window view, aerial photography, travel, aviation, high altitude, atmosphere, nature, scenic view",
+     "page": "https://pixabay.com/videos/id-382382/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "382383",
+     "title": "clouds, airplane window, clouds from airplane, aerial view, sky, cloudscape, airplane, flying, flight, above the clouds, beautiful clouds, white clouds, blue sky, fluffy clouds, sky from airplane, view from plane, airplane wing, window view, aerial photography, travel, aviation, high altitude, atmosphere, nature, scenic view",
+     "page": "https://pixabay.com/videos/id-382383/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "142646",
+     "title": "airplane, flying, window, clouds, wing, flight, sky",
+     "page": "https://pixabay.com/videos/id-142646/",
+     "duration": 21.0
+    },
+    {
+     "n": 5,
+     "id": "382388",
+     "title": "airplane window, airplane view, view from airplane, aerial view, airplane travel, flying, flight, airplane wing, window seat, sky, clouds, above the clouds, aerial footage, air travel, travel footage, aviation, landscape from above, scenic flight, high altitude, beautiful sky, cloudscape, travel video, journey, passenger airplane, nature from above",
+     "page": "https://pixabay.com/videos/id-382388/",
+     "duration": 25.0
+    }
+   ]
+  },
+  {
+   "scene": "follow",
+   "shot": 1,
+   "word": "It throws",
+   "text": "A wing does not float on air. It throws air down. Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "airplane landing",
+   "sheet": "follow-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "3586",
+     "title": "airport, airliner, airplanes, aircraft, plane, transportation, flight, travel, journey, vacation, aviation, landing strip, voyage",
+     "page": "https://pixabay.com/videos/id-3586/",
+     "duration": 53.0
+    },
+    {
+     "n": 1,
+     "id": "160",
+     "title": "airplane, takeoff, landing, flying, flight, plane, aerial view, landing gear, propeller, departure, fly, trip, adventure, turboprop, oakandrumble",
+     "page": "https://pixabay.com/videos/id-160/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "32945",
+     "title": "landing, jet, plane, aircraft, flight, airport, travel, aviation, technology, sky, hello, clouds, transport, fly, military, navy, fighter, welcome",
+     "page": "https://pixabay.com/videos/id-32945/",
+     "duration": 36.0
+    },
+    {
+     "n": 3,
+     "id": "429",
+     "title": "plane, flight, start, flying, airplane, alaska, landing, pilot, cessna, 53287458",
+     "page": "https://pixabay.com/videos/id-429/",
+     "duration": 34.0
+    },
+    {
+     "n": 4,
+     "id": "14251",
+     "title": "plane, air, airplane, fly, aircraft, flight, transportation, jet, airport, landing, propeller, green screen, 3d model",
+     "page": "https://pixabay.com/videos/id-14251/",
+     "duration": 13.0
+    },
+    {
+     "n": 5,
+     "id": "94707",
+     "title": "ocean, sunset, plane, airplane, beach, landing, sea, nature, travel, 4k",
+     "page": "https://pixabay.com/videos/id-94707/",
+     "duration": 27.0
+    }
+   ]
+  }
+ ]
+}
