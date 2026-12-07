@@ -184,7 +184,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "iguana"
+            "query": "palm trees beach rising",
+            "id": "158230",
+            "start": 9.0
           },
           "word": "a species"
         }
@@ -235,7 +237,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "iguana costa rica"
+            "query": "iguana rock",
+            "id": "72381",
+            "start": 2.5
           }
         },
         {
@@ -300,7 +304,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "iguana mexico"
+            "query": "beach driftwood aerial",
+            "id": "261871",
+            "start": 5.0
           },
           "graphics": [
             {
