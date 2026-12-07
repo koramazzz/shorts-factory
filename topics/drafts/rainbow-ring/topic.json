@@ -34,83 +34,295 @@
     {
       "id": "hook",
       "text": "Every rainbow you have ever seen was 1 full circle. But until you leave the ground, you never see the other half.",
-      "highlight": ["1", "full", "circle.", "never"],
+      "highlight": [
+        "1",
+        "full",
+        "circle.",
+        "never"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rainbow over field"}, "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "waterfall rainbow"}, "word": "1 full circle.", "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "flying above clouds aerial"}, "word": "But until you leave", "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rainbow sea horizon"}, "word": "you never see", "graphics": []}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainbow over field",
+            "id": "119582",
+            "start": 2.5
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "waterfall rainbow",
+            "id": "117381",
+            "start": 9
+          },
+          "word": "1 full circle.",
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "flying above clouds aerial",
+            "id": "249541",
+            "start": 1
+          },
+          "word": "But until you leave",
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainbow over lake horizon",
+            "id": "366944",
+            "start": 0.3
+          },
+          "word": "you never see",
+          "graphics": []
+        }
       ],
       "fx": []
     },
     {
       "id": "light",
       "text": "Watch. Sunlight from behind you, every color mixed into white, hits a falling raindrop.",
-      "highlight": ["white,", "raindrop."],
+      "highlight": [
+        "white,",
+        "raindrop."
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "sun rays clouds"}, "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "prism light spectrum"}, "word": "every color mixed", "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rain drops slow motion"}, "word": "hits a falling", "graphics": []}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sun rays clouds",
+            "id": "237672",
+            "start": 1.5
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "prism rainbow sunlight"
+          },
+          "word": "every color mixed",
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "raindrops falling close up"
+          },
+          "word": "hits a falling",
+          "graphics": []
+        }
       ],
       "fx": []
     },
     {
       "id": "bend",
       "text": "Going in, it bends. Violet bends the most, so the colors fan apart.",
-      "highlight": ["bends.", "Violet"],
+      "highlight": [
+        "bends.",
+        "Violet"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "water drop macro"}, "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "light refraction rainbow colors"}, "word": "Violet bends", "graphics": [
-          {"kind": "tag", "text": "Violet bends most · red least", "at": 0.2}
-        ]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "water droplet macro"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "glass prism light spectrum"
+          },
+          "word": "Violet bends",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Violet bends most · red least",
+              "at": 0.2
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "bounce",
       "text": "They bounce off the back of the drop and come back out. Red at 42 degrees, violet at 40.",
-      "highlight": ["Red", "42", "40."],
+      "highlight": [
+        "Red",
+        "42",
+        "40."
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "raindrops sunlight sparkle"}, "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rainbow sky clouds"}, "word": "Red at 42", "graphics": [
-          {"kind": "stat", "value": 42, "suffix": "°", "label": "red light", "decimals": 0, "at": 0.1, "count": 0.7}
-        ]},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rainbow close up"}, "word": "violet at 40.", "graphics": [
-          {"kind": "stat", "value": 40, "suffix": "°", "label": "violet light", "decimals": 0, "at": 0.1, "count": 0.6}
-        ]}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "water drops backlit sun"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainbow sky clouds",
+            "id": "21460",
+            "start": 5
+          },
+          "word": "Red at 42",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 42,
+              "suffix": "°",
+              "label": "red light",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.7
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainbow close up",
+            "id": "18157",
+            "start": 0.5
+          },
+          "word": "violet at 40.",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 40,
+              "suffix": "°",
+              "label": "violet light",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
+        }
       ],
       "fx": []
     },
     {
       "id": "ring",
       "text": "Now find the shadow of your head. Every drop 42 degrees from it sends you red, and together they draw a ring.",
-      "highlight": ["shadow", "42", "ring."],
+      "highlight": [
+        "shadow",
+        "42",
+        "ring."
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "shadow of person on ground"}, "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rain falling sunlight"}, "word": "Every drop 42", "graphics": [
-          {"kind": "tag", "text": "42° from the shadow of your head", "at": 0.2}
-        ]},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "full rainbow arc landscape"}, "word": "together they draw", "graphics": []}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "human shadow on ground"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sun shower rain"
+          },
+          "word": "Every drop 42",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "42° from the shadow of your head",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "complete rainbow arc"
+          },
+          "word": "together they draw",
+          "graphics": []
+        }
       ],
       "fx": []
     },
     {
       "id": "yours",
       "text": "So the person beside you sees other drops, and a rainbow of their own.",
-      "highlight": ["other", "own."],
+      "highlight": [
+        "other",
+        "own."
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rainbow village"}, "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "double rainbow"}, "word": "and a rainbow", "graphics": []}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rainbow mountains landscape"
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "double rainbow",
+            "id": "92618",
+            "start": 4
+          },
+          "word": "and a rainbow",
+          "graphics": []
+        }
       ],
       "fx": []
     },
     {
       "id": "loop",
       "text": "From a plane, with the sun behind you and rain below, you finally see it:",
-      "highlight": ["plane,", "below,"],
+      "highlight": [
+        "plane,",
+        "below,"
+      ],
       "shots": [
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "airplane window clouds"}, "graphics": []},
-        {"broll": {"provider": "pixabay", "kind": "video", "query": "rain clouds from above"}, "word": "and rain below,", "graphics": []}
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "airplane window clouds",
+            "id": "180279",
+            "start": 1
+          },
+          "graphics": []
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "storm clouds aerial view"
+          },
+          "word": "and rain below,",
+          "graphics": []
+        }
       ],
       "fx": []
     }
