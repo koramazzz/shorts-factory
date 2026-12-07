@@ -2,7 +2,209 @@
   "id": "shadow-earth",
   "format": "3d",
   "ending": "loop",
+  "title": "How Eratosthenes Measured Earth: 7.2°",
+  "description": "How did Eratosthenes measure the Earth? Around 240 BC, at noon on the summer solstice, sticks at Syene (today Aswan) cast no shadow, while a stick in Alexandria, 5,000 stadia to the north, cast a short one: the sunlight was 7.2 degrees from vertical there, 1/50 of a full circle. So the whole Earth had to be 50 times 5,000 stadia: 250,000 stadia.\nShown in 3D: parallel sunlight falling on a side-on cut through the Earth, the same 7.2 degree angle reappearing at Earth's centre, 50 slices going all the way round, and his answer in kilometers. Nobody knows exactly how long his stadion was; the 500 to 600 feet usually suggested put his Earth between 38,000 and 46,000 km around. The real distance around the poles is about 40,008 km.\nThe first ship to sail all the way around the world, the Victoria of Magellan's expedition, only got home in 1522, more than 1,700 years later.",
+  "hashtags": [
+    "#shorts",
+    "#eratosthenes",
+    "#history",
+    "#science",
+    "#earth"
+  ],
+  "tags": [
+    "how did eratosthenes measure the earth",
+    "eratosthenes experiment",
+    "eratosthenes circumference of the earth",
+    "how was the earth first measured",
+    "who first measured the earth",
+    "circumference of the earth",
+    "measuring the earth with a shadow",
+    "eratosthenes stick and shadow",
+    "syene and alexandria",
+    "7.2 degrees",
+    "ancient greek science",
+    "history of science",
+    "history of discovery"
+  ],
   "overlay": "shadow-earth",
-  "scenes": [],
-  "sources": []
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "data": {
+    "cities": {
+      "syene": {
+        "lat": 24.09,
+        "lon": 32.9
+      },
+      "alexandria": {
+        "lat": 31.2,
+        "lon": 29.89
+      }
+    },
+    "angleDeg": 7.2,
+    "slices": 50,
+    "distanceStadia": 5000,
+    "resultStadia": 250000,
+    "stadionM": [
+      152.4,
+      182.88
+    ],
+    "earthCircumferenceKm": 40008,
+    "years": {
+      "sailed": 1522,
+      "measured": -240
+    },
+    "round": {
+      "km": 1000
+    },
+    "labels": {
+      "sailed": "first ship all the way around",
+      "measured": "around then, a stick and its shadow measured it",
+      "bc": "BC",
+      "egypt": "Egypt",
+      "alexandria": "Alexandria",
+      "syene": "Syene (today Aswan)",
+      "noShadow": "no shadow",
+      "shadow": "shadow",
+      "stadia": "stadia",
+      "librarian": "Eratosthenes, chief librarian",
+      "parallel": "parallel sunlight",
+      "curves": "curved ground",
+      "notToScale": "sticks not to scale",
+      "degrees": "°",
+      "fraction": "1/50 of a circle",
+      "times": "×",
+      "his": "his answer",
+      "real": "real",
+      "km": "km",
+      "stadion": "1 stadion: 152 to 183 m, exact length lost",
+      "solstice": "noon, summer solstice"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Nobody sailed around your planet until 1522. But long before, a stick and its shadow measured it.",
+      "highlight": [
+        "1522.",
+        "before,",
+        "stick",
+        "shadow"
+      ]
+    },
+    {
+      "id": "south",
+      "text": "At noon on the longest day, sticks in southern Egypt cast no shadow.",
+      "highlight": [
+        "noon",
+        "longest",
+        "no",
+        "shadow."
+      ]
+    },
+    {
+      "id": "north",
+      "text": "In Alexandria, 5,000 stadia north, Eratosthenes saw a stick cast one.",
+      "highlight": [
+        "alexandria,",
+        "5,000",
+        "eratosthenes",
+        "one."
+      ]
+    },
+    {
+      "id": "parallel",
+      "text": "Sunlight arrives in parallel rays, so that shadow means the ground curves.",
+      "highlight": [
+        "parallel",
+        "curves."
+      ]
+    },
+    {
+      "id": "angle",
+      "text": "The shadow's angle: 7.2 degrees, 1/50 of a circle.",
+      "highlight": [
+        "7.2",
+        "1/50"
+      ]
+    },
+    {
+      "id": "times",
+      "text": "So the Earth is 50 times that gap: 250,000 stadia.",
+      "highlight": [
+        "50",
+        "250,000"
+      ]
+    },
+    {
+      "id": "result",
+      "text": "In kilometers, 38,000 to 46,000. The real 40,000 falls inside.",
+      "highlight": [
+        "38,000",
+        "46,000.",
+        "40,000"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "He never had to go around it. And",
+      "highlight": [
+        "never"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The first circumnavigation was completed by the ship Vittoria (Nao Victoria) under Juan Sebastian de Elcano, part of Ferdinand Magellan's expedition; it left Sanlucar de Barrameda on 20 September 1519 and reached Seville on 8 September 1522: 'Nobody sailed around your planet until 1522'; checked 2026-12-07",
+      "source": "Guinness World Records, First circumnavigation",
+      "url": "https://www.guinnessworldrecords.com/world-records/first-circumnavigation"
+    },
+    {
+      "claim": "'June, ca. 240 B.C.: Eratosthenes Measures the Earth'; around 240 BC Ptolemy III appointed him chief librarian of the library of Alexandria: the overlay's '240 BC' (shown as 'around then') and 'Eratosthenes, chief librarian'; 'long before' = 1522 + 240 - 1 = 1,761 years; checked 2026-12-07",
+      "source": "APS News, This Month in Physics History: Eratosthenes Measures the Earth (June 2006)",
+      "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+    },
+    {
+      "claim": "At noon on the summer solstice (about June 21, the longest day of the northern year) the Sun lit the entire bottom of a deep well at Syene without casting any shadows; a gnomon there cast no shadow: 'At noon on the longest day, sticks in southern Egypt cast no shadow'; Syene is modern Aswan; Eratosthenes assumed Syene lay exactly on the Tropic of Cancer, which APS notes is not exactly correct (the diagram puts the Sun straight above Syene); checked 2026-12-07",
+      "source": "APS News (June 2006); Wikipedia, Earth's circumference (Eratosthenes); Ohio State University Astronomy 161, Measuring the Earth",
+      "url": "https://www.astronomy.ohio-state.edu/thompson.1847/161/measearth.html"
+    },
+    {
+      "claim": "Eratosthenes measured a shadow cast by a stick at noon on the summer solstice in Alexandria; bematists, surveyors trained to walk with equal steps, found that Syene lies about 5,000 stadia from Alexandria: 'In Alexandria, 5,000 stadia north, Eratosthenes saw a stick cast one'; checked 2026-12-07",
+      "source": "APS News, This Month in Physics History: Eratosthenes Measures the Earth (June 2006)",
+      "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+    },
+    {
+      "claim": "Eratosthenes assumed the Sun was so far away that its rays were essentially parallel: 'Sunlight arrives in parallel rays, so that shadow means the ground curves'; checked 2026-12-07",
+      "source": "APS News, This Month in Physics History: Eratosthenes Measures the Earth (June 2006)",
+      "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+    },
+    {
+      "claim": "The shadow made an angle of about 7.2 degrees, about 1/50 of a complete circle (360 / 50 = 7.2): 'The shadow's angle: 7.2 degrees, 1/50 of a circle'; with parallel rays the same angle separates the two cities at Earth's centre (drawn as one slice of 50); checked 2026-12-07",
+      "source": "APS News (June 2006); Ohio State University Astronomy 161, Measuring the Earth",
+      "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+    },
+    {
+      "claim": "Circumference = 50 x 5,000 stadia = 250,000 stadia: 'So the Earth is 50 times that gap: 250,000 stadia'; checked 2026-12-07",
+      "source": "Ohio State University Astronomy 161, Measuring the Earth; APS News (June 2006)",
+      "url": "https://www.astronomy.ohio-state.edu/thompson.1847/161/measearth.html"
+    },
+    {
+      "claim": "Modern scholars disagree about the length of his stadium; values between 500 and about 600 feet have been suggested (APS gives about 24,000 to 29,000 miles). Arithmetic: 250,000 x 152.4 m (500 ft) = 38,100 km and 250,000 x 182.88 m (600 ft) = 45,720 km: 'In kilometers, 38,000 to 46,000' and the overlay's '1 stadion: 152 to 183 m, exact length lost'. Other proposals exist: Ohio State takes the 185 m Attic stadion (46,250 km, about 15% too large) and Wikipedia lists stadia from 160 m to 210 m; checked 2026-12-07",
+      "source": "APS News (June 2006); Ohio State University Astronomy 161; Wikipedia, Eratosthenes",
+      "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+    },
+    {
+      "claim": "Earth's circumference measured through the poles is 40,007.863 km (40,075.017 km around the equator): 'The real 40,000 falls inside' (40,008 km, the meridian Eratosthenes measured along; the band's radii are 38,100 / 40,008 and 45,720 / 40,008 of Earth's); checked 2026-12-07",
+      "source": "Wikipedia, Earth's circumference",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_circumference"
+    },
+    {
+      "claim": "City markers on the globe: Alexandria 31.20 N 29.89 E, Aswan (ancient Syene) 24.09 N 32.90 E; their great-circle separation is about 844 km (7.6 degrees), so the side-on diagram places Alexandria's stick on that great circle at the measured 7.2 degrees; the sticks are drawn 0.06 Earth radii (about 380 km) tall, marked 'sticks not to scale'; not narrated; checked 2026-12-07",
+      "source": "Wikipedia, Alexandria and Aswan (coordinates), with haversine arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Aswan"
+    }
+  ]
 }
