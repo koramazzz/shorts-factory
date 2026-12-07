@@ -1,0 +1,1042 @@
+{
+ "topic": "fox-walk",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Before your first birthday, you could barely stand. But a fox that young walked from Norway to Canada in 76 days, and nobody carried her.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic fox snow",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "209818",
+     "title": "fox, red fox, canine, mammal, snow, animal",
+     "page": "https://pixabay.com/videos/id-209818/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "57273",
+     "title": "wolves, arctic wolves, arctic, white, fur, predator, wild, hunter, mammal, carnivores, furry, snow, pack, family, animals, wildlife",
+     "page": "https://pixabay.com/videos/id-57273/",
+     "duration": 31.0
+    },
+    {
+     "n": 2,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 4,
+     "id": "27983",
+     "title": "cold, antarctic, ice, arctic, polar, iceberg, winter, snow, wilderness, ocean",
+     "page": "https://pixabay.com/videos/id-27983/",
+     "duration": 10.0
+    },
+    {
+     "n": 5,
+     "id": "287503",
+     "title": "fox, nature, animal, wildlife, winter, wild, predator, snow, wilderness, white, forest, fur",
+     "page": "https://pixabay.com/videos/id-287503/",
+     "duration": 24.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "But a fox",
+   "text": "Before your first birthday, you could barely stand. But a fox that young walked from Norway to Canada in 76 days, and nobody carried her.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic fox walking",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "152798",
+     "title": "couple, lovers, hands, love, street, walking",
+     "page": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0
+    },
+    {
+     "n": 3,
+     "id": "6387",
+     "title": "people, commerce, shop, busy, mall, walking",
+     "page": "https://pixabay.com/videos/id-6387/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "209818",
+     "title": "fox, red fox, canine, mammal, snow, animal",
+     "page": "https://pixabay.com/videos/id-209818/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "212540",
+     "title": "fox, red fox, canine, mammal, animal",
+     "page": "https://pixabay.com/videos/id-212540/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "from Norway",
+   "text": "Before your first birthday, you could barely stand. But a fox that young walked from Norway to Canada in 76 days, and nobody carried her.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "sea ice aerial",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385163",
+     "title": "greenland, giant iceberg, arctic, icebergs, massive ice, glacial landscape, frozen ocean, polar region, cold climate, ice floating, arctic wilderness, extreme nature, remote place, north pole, dramatic landscape, blue ice, natural wonder, massive glacier, ice sheet, global warming, arctic ocean, travel documentary, aerial view, drone shot, freezing",
+     "page": "https://pixabay.com/videos/id-385163/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "1890",
+     "title": "cliff, island, aerial view, nature, landscape, ocean, sea, waves",
+     "page": "https://pixabay.com/videos/id-1890/",
+     "duration": 34.0
+    },
+    {
+     "n": 2,
+     "id": "2946",
+     "title": "island, motorboat, sea, ocean, aerial video, landscape, speedboat, boat",
+     "page": "https://pixabay.com/videos/id-2946/",
+     "duration": 14.0
+    },
+    {
+     "n": 3,
+     "id": "184069",
+     "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+     "page": "https://pixabay.com/videos/id-184069/",
+     "duration": 26.0
+    },
+    {
+     "n": 4,
+     "id": "186115",
+     "title": "beach, sea, ocean, sand, drone, aerial, coast, water, vietnam, travel, outdoors, nature",
+     "page": "https://pixabay.com/videos/id-186115/",
+     "duration": 32.0
+    },
+    {
+     "n": 5,
+     "id": "182082",
+     "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+     "page": "https://pixabay.com/videos/id-182082/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 3,
+   "word": "and nobody",
+   "text": "Before your first birthday, you could barely stand. But a fox that young walked from Norway to Canada in 76 days, and nobody carried her.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic fox running",
+   "sheet": "hook-3.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "27539",
+     "title": "running, bridge, mountains, men running, running in morning, running in winters, running on old bridge, drone view running, running aerial view, men running in morning, monsoon running, men running in hills",
+     "page": "https://pixabay.com/videos/id-27539/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "206294",
+     "title": "horses, animals, wildlife, running, ice, nature",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 4,
+     "id": "209818",
+     "title": "fox, red fox, canine, mammal, snow, animal",
+     "page": "https://pixabay.com/videos/id-209818/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "215932",
+     "title": "fox, red fox, mammal, animal, cute, hokkaido",
+     "page": "https://pixabay.com/videos/id-215932/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "collar",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Svalbard, 2017. Scientists fitted her with a satellite collar.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "svalbard",
+   "sheet": null,
+   "candidates": []
+  },
+  {
+   "scene": "collar",
+   "shot": 1,
+   "word": "Scientists",
+   "text": "Svalbard, 2017. Scientists fitted her with a satellite collar.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic fox summer",
+   "sheet": "collar-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "181177",
+     "title": "mountain, sea, island, norway, arctic, summer, drone, aerial, travel, landscape",
+     "page": "https://pixabay.com/videos/id-181177/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "209818",
+     "title": "fox, red fox, canine, mammal, snow, animal",
+     "page": "https://pixabay.com/videos/id-209818/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "215932",
+     "title": "fox, red fox, mammal, animal, cute, hokkaido",
+     "page": "https://pixabay.com/videos/id-215932/",
+     "duration": 10.0
+    },
+    {
+     "n": 5,
+     "id": "212540",
+     "title": "fox, red fox, canine, mammal, animal",
+     "page": "https://pixabay.com/videos/id-212540/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "ice",
+   "shot": 0,
+   "word": "(start)",
+   "text": "The next March, she walked out onto the frozen sea.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "pack ice",
+   "sheet": "ice-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1409",
+     "title": "mountaineering, ice climbing, ice climber, ice, himalaya, clouds, mountain, ice pick, ice axe, falling, shock, adventure, climbing, extreme, mountain range, sports, cold, altitude, height, crampons, spurs, 145271222",
+     "page": "https://pixabay.com/videos/id-1409/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "206294",
+     "title": "horses, animals, wildlife, running, ice, nature",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "21",
+     "title": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice floes, sheets of ice, floating, freezing, romantic, sunset, beautiful, atmosphere, setting sun, evening, outdoors",
+     "page": "https://pixabay.com/videos/id-21/",
+     "duration": 45.0
+    },
+    {
+     "n": 3,
+     "id": "7141",
+     "title": "soap bubble, freeze, winter, cold, freezing, ice cream, frozen, frozen soap bubble, blue, wintry, ice crystals",
+     "page": "https://pixabay.com/videos/id-7141/",
+     "duration": 40.0
+    },
+    {
+     "n": 4,
+     "id": "154726",
+     "title": "waterfall, ice, water, melting, cold, spring, landscape, nature",
+     "page": "https://pixabay.com/videos/id-154726/",
+     "duration": 8.0
+    },
+    {
+     "n": 5,
+     "id": "7105",
+     "title": "soap bubble, freeze, crystal formation, crystals, ice crystals, cold, bubble, backlighting, winter, bullet, wintry, frozen, frost, spherical shape, spherical, icy, icy cold, ice flowers, crystal growth, crystalline, snow, ice cream, the winter's tale, winter magic, fairytale, magical, magic, frozen bubble, double bubble",
+     "page": "https://pixabay.com/videos/id-7105/",
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "scene": "ice",
+   "shot": 1,
+   "word": "onto the",
+   "text": "The next March, she walked out onto the frozen sea.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "frozen sea aerial",
+   "sheet": "ice-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385163",
+     "title": "greenland, giant iceberg, arctic, icebergs, massive ice, glacial landscape, frozen ocean, polar region, cold climate, ice floating, arctic wilderness, extreme nature, remote place, north pole, dramatic landscape, blue ice, natural wonder, massive glacier, ice sheet, global warming, arctic ocean, travel documentary, aerial view, drone shot, freezing",
+     "page": "https://pixabay.com/videos/id-385163/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "1890",
+     "title": "cliff, island, aerial view, nature, landscape, ocean, sea, waves",
+     "page": "https://pixabay.com/videos/id-1890/",
+     "duration": 34.0
+    },
+    {
+     "n": 2,
+     "id": "184069",
+     "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+     "page": "https://pixabay.com/videos/id-184069/",
+     "duration": 26.0
+    },
+    {
+     "n": 3,
+     "id": "2946",
+     "title": "island, motorboat, sea, ocean, aerial video, landscape, speedboat, boat",
+     "page": "https://pixabay.com/videos/id-2946/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "182082",
+     "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+     "page": "https://pixabay.com/videos/id-182082/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "186115",
+     "title": "beach, sea, ocean, sand, drone, aerial, coast, water, vietnam, travel, outdoors, nature",
+     "page": "https://pixabay.com/videos/id-186115/",
+     "duration": 32.0
+    }
+   ]
+  },
+  {
+   "scene": "greenland",
+   "shot": 0,
+   "word": "(start)",
+   "text": "21 days later, she was in Greenland.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "greenland icebergs",
+   "sheet": "greenland-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "207978",
+     "title": "iceberg, ocean, sea, sky, water, mountain, clouds, island, coast, mountains, summer, travel, view, beauty, beach, fjord, norway, greenland, nature, landscape",
+     "page": "https://pixabay.com/videos/id-207978/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "238346",
+     "title": "glacier, iceberg, ice, sea, arctic, greenland, fjord, mountains, polar, winter, birds, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238346/",
+     "duration": 15.0
+    },
+    {
+     "n": 3,
+     "id": "238347",
+     "title": "iceberg, ice, sea, arctic, fjord, mountains, polar, winter, glacier, cold, greenland, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238347/",
+     "duration": 9.0
+    },
+    {
+     "n": 4,
+     "id": "238350",
+     "title": "iceberg, greenland, ice, sea, arctic, fjord, ship, mountains, to snow, polar, winter, glacier, cold, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238350/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "238349",
+     "title": "iceberg, ice, sea, arctic, greenland, fjord, ship, mountains, polar, winter, glacier, boat, cold, shipment, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238349/",
+     "duration": 9.0
+    }
+   ]
+  },
+  {
+   "scene": "greenland",
+   "shot": 1,
+   "word": "in Greenland",
+   "text": "21 days later, she was in Greenland.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "greenland coast",
+   "sheet": "greenland-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "207978",
+     "title": "iceberg, ocean, sea, sky, water, mountain, clouds, island, coast, mountains, summer, travel, view, beauty, beach, fjord, norway, greenland, nature, landscape",
+     "page": "https://pixabay.com/videos/id-207978/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "213026",
+     "title": "ocean, waves, rocks, sand, coast",
+     "page": "https://pixabay.com/videos/id-213026/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "48188",
+     "title": "scoresby sund, greenland, ovibos moschatus, animal, bull, coat, ox, rural, wild animals, wool, hunting, meat, mammals, musk, nature, field, tundra, muskox, east greenland",
+     "page": "https://pixabay.com/videos/id-48188/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "19368",
+     "title": "wave, lighthouse, ocean, coast, blue, landscape",
+     "page": "https://pixabay.com/videos/id-19368/",
+     "duration": 46.0
+    },
+    {
+     "n": 5,
+     "id": "22183",
+     "title": "waves, water, sea, ocean, landscape, nature, sunset, coast",
+     "page": "https://pixabay.com/videos/id-22183/",
+     "duration": 31.0
+    }
+   ]
+  },
+  {
+   "scene": "boat",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Her trackers thought she was dead, or on a boat. But there were no boats.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic blizzard",
+   "sheet": "boat-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "29314",
+     "title": "snowfall, winter, snow, cold, snowflakes, white, nature, christmas, weather, frost, december, trees, landscape, blizzard, wintry, tyrol",
+     "page": "https://pixabay.com/videos/id-29314/",
+     "duration": 50.0
+    },
+    {
+     "n": 1,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "191289",
+     "title": "blizzard, snow, winter forest, snow blizzard, cold, nature, pine trees, fir trees, new year's, christmas, winter",
+     "page": "https://pixabay.com/videos/id-191289/",
+     "duration": 61.0
+    },
+    {
+     "n": 3,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 4,
+     "id": "191288",
+     "title": "blizzard, snow, snow blizzard, winter forest, cold, nature, pine trees, fir trees, new year's, christmas, winter",
+     "page": "https://pixabay.com/videos/id-191288/",
+     "duration": 60.0
+    },
+    {
+     "n": 5,
+     "id": "157699",
+     "title": "cherry blossoms, flower blizzard, petal, wood, suburbs, japan, spring",
+     "page": "https://pixabay.com/videos/id-157699/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "boat",
+   "shot": 1,
+   "word": "or on",
+   "text": "Her trackers thought she was dead, or on a boat. But there were no boats.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ship sea ice",
+   "sheet": "boat-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "53907",
+     "title": "sunset, antarctica, landscape, ocean, water, snow, clouds, ice, winter, cold, travel, arctic, scenic, iceberg, outside, boat, cruise, cruising, ship, sea",
+     "page": "https://pixabay.com/videos/id-53907/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "238350",
+     "title": "iceberg, greenland, ice, sea, arctic, fjord, ship, mountains, to snow, polar, winter, glacier, cold, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238350/",
+     "duration": 9.0
+    },
+    {
+     "n": 3,
+     "id": "238349",
+     "title": "iceberg, ice, sea, arctic, greenland, fjord, ship, mountains, polar, winter, glacier, boat, cold, shipment, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238349/",
+     "duration": 9.0
+    },
+    {
+     "n": 4,
+     "id": "3713",
+     "title": "cruise ship, cruises, harbour, ship, sea, port, transport, coast, boat, vessel",
+     "page": "https://pixabay.com/videos/id-3713/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "23544",
+     "title": "bridge, terminal, architecture, traffic, cargo, lights, city, container, evening, port, shipping, ship, sea, aeral",
+     "page": "https://pixabay.com/videos/id-23544/",
+     "duration": 32.0
+    }
+   ]
+  },
+  {
+   "scene": "boat",
+   "shot": 2,
+   "word": "But there",
+   "text": "Her trackers thought she was dead, or on a boat. But there were no boats.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic ice landscape",
+   "sheet": "boat-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "53906",
+     "title": "icebergs, antarctica, ice, arctic, cold, glacier, sea, winter, frozen, landscape, ocean, water, travel, antarctic, icebreaker, berg",
+     "page": "https://pixabay.com/videos/id-53906/",
+     "duration": 63.0
+    },
+    {
+     "n": 3,
+     "id": "47615",
+     "title": "lagoon, glacier, iceland, landscape, iceberg, arctic, water, nature, blue, ice, cold, icebergs, frozen, lake, jokulsarlon, waters, vatnajokull, drone",
+     "page": "https://pixabay.com/videos/id-47615/",
+     "duration": 17.0
+    },
+    {
+     "n": 4,
+     "id": "213424",
+     "title": "iceberg, ice, water, antarctica, sea, cold, ocean, glacier, snow, arctic, winter, melting, iceland, frozen, polar, sky, floating, travel, reflection, nature, landscape",
+     "page": "https://pixabay.com/videos/id-213424/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "53907",
+     "title": "sunset, antarctica, landscape, ocean, water, snow, clouds, ice, winter, cold, travel, arctic, scenic, iceberg, outside, boat, cruise, cruising, ship, sea",
+     "page": "https://pixabay.com/videos/id-53907/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "record",
+   "shot": 0,
+   "word": "(start)",
+   "text": "On Greenland's ice, she covered 155 kilometers in 1 day, a record for her species.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "greenland ice sheet",
+   "sheet": "record-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385163",
+     "title": "greenland, giant iceberg, arctic, icebergs, massive ice, glacial landscape, frozen ocean, polar region, cold climate, ice floating, arctic wilderness, extreme nature, remote place, north pole, dramatic landscape, blue ice, natural wonder, massive glacier, ice sheet, global warming, arctic ocean, travel documentary, aerial view, drone shot, freezing",
+     "page": "https://pixabay.com/videos/id-385163/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "21",
+     "title": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice floes, sheets of ice, floating, freezing, romantic, sunset, beautiful, atmosphere, setting sun, evening, outdoors",
+     "page": "https://pixabay.com/videos/id-21/",
+     "duration": 45.0
+    },
+    {
+     "n": 3,
+     "id": "1409",
+     "title": "mountaineering, ice climbing, ice climber, ice, himalaya, clouds, mountain, ice pick, ice axe, falling, shock, adventure, climbing, extreme, mountain range, sports, cold, altitude, height, crampons, spurs, 145271222",
+     "page": "https://pixabay.com/videos/id-1409/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "206294",
+     "title": "horses, animals, wildlife, running, ice, nature",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "114439",
+     "title": "water, bach, river course, fluent, stones, stream, flow, nature, landscape, ice cream, winter, ice sheet, frozen",
+     "page": "https://pixabay.com/videos/id-114439/",
+     "duration": 19.0
+    }
+   ]
+  },
+  {
+   "scene": "record",
+   "shot": 1,
+   "word": "a record",
+   "text": "On Greenland's ice, she covered 155 kilometers in 1 day, a record for her species.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "polar fox",
+   "sheet": "record-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "209818",
+     "title": "fox, red fox, canine, mammal, snow, animal",
+     "page": "https://pixabay.com/videos/id-209818/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "215932",
+     "title": "fox, red fox, mammal, animal, cute, hokkaido",
+     "page": "https://pixabay.com/videos/id-215932/",
+     "duration": 10.0
+    },
+    {
+     "n": 3,
+     "id": "212540",
+     "title": "fox, red fox, canine, mammal, animal",
+     "page": "https://pixabay.com/videos/id-212540/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "108482",
+     "title": "wolf, fox, born, wolves, lion, tiger, hyena",
+     "page": "https://pixabay.com/videos/id-108482/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "230003",
+     "title": "mountains, ice, iceberg, snow, cold, frozen, winter, antarctica, polar, nature, landscape",
+     "page": "https://pixabay.com/videos/id-230003/",
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "scene": "canada",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Day 76: Canada. Over 3,500 kilometers.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic tundra canada",
+   "sheet": "canada-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "3149",
+     "title": "montreal, cityscape, aerial view, city, streets, metropole, canada, metropolitan",
+     "page": "https://pixabay.com/videos/id-3149/",
+     "duration": 63.0
+    },
+    {
+     "n": 3,
+     "id": "201489",
+     "title": "lake, meadow, forest, tundra area, northwest mongolia, spring, flowers, morning haze",
+     "page": "https://pixabay.com/videos/id-201489/",
+     "duration": 16.0
+    },
+    {
+     "n": 4,
+     "id": "171549",
+     "title": "wolf, arctic wolf, wildlife, predator, wilderness, pack, endangered species, arctic ecosystem, fur, hunting, carnivore, wildlife conservation, biodiversity, nature",
+     "page": "https://pixabay.com/videos/id-171549/",
+     "duration": 7.0
+    },
+    {
+     "n": 5,
+     "id": "15245",
+     "title": "winter, waterfall, ice, nature, water, river, snow, cold, landscape, natural, white, frost, blue, outdoor, freeze, cascade, quebec, canada",
+     "page": "https://pixabay.com/videos/id-15245/",
+     "duration": 23.0
+    }
+   ]
+  },
+  {
+   "scene": "canada",
+   "shot": 1,
+   "word": "Over",
+   "text": "Day 76: Canada. Over 3,500 kilometers.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic mountains snow",
+   "sheet": "canada-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "36084",
+     "title": "tromso, norway, landscape, scandinavia, winter, mountain, arctic, sky, europe, sea, travel, snow, northern lights, beautiful, fjord, scenic, norwegian, water, view, coast, storsteinen",
+     "page": "https://pixabay.com/videos/id-36084/",
+     "duration": 30.0
+    },
+    {
+     "n": 1,
+     "id": "36085",
+     "title": "tromso, norway, landscape, scandinavia, winter, mountain, arctic, sky, europe, sea, travel, snow, northern lights, beautiful, fjord, scenic, norwegian, water, view, coast, storsteinen",
+     "page": "https://pixabay.com/videos/id-36085/",
+     "duration": 35.0
+    },
+    {
+     "n": 2,
+     "id": "111320",
+     "title": "mountain, horse, snow, animal, grazing, winter, tourism, stallion, colt, wildlife, nature, outdoors, mare, wild, country, fur, foal, the pole of cold, arctic, rural, mustang, scenic, scene, beautiful, view",
+     "page": "https://pixabay.com/videos/id-111320/",
+     "duration": 58.0
+    },
+    {
+     "n": 3,
+     "id": "158297",
+     "title": "sunset, forest, trees, landscape, iceland, sun, arctic, cold, frost, snow, winter, mountains, nature",
+     "page": "https://pixabay.com/videos/id-158297/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "238350",
+     "title": "iceberg, greenland, ice, sea, arctic, fjord, ship, mountains, to snow, polar, winter, glacier, cold, nature, landscape",
+     "page": "https://pixabay.com/videos/id-238350/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "292822",
+     "title": "aurora borealis, green aurora, northern lights, night sky, mountain loop, starry night, seamless loop, iceland aurora, arctic sky, glowing sky, relaxing background, celestial lights, nature loop, night landscape, magical sky, winter night, ambient light, polar lights, snow mountains, atmospheric view, loop video, sky glow, nature beauty, calm night, dreamlike sky",
+     "page": "https://pixabay.com/videos/id-292822/",
+     "duration": 20.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 0,
+   "word": "(start)",
+   "text": "For an Arctic fox, the frozen sea is not a wall. It is a bridge.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic fox ice",
+   "sheet": "payoff-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "258856",
+     "title": "iceberg, ice, frozen, winter, cold, frost, water, melt, arctic, nature",
+     "page": "https://pixabay.com/videos/id-258856/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "27983",
+     "title": "cold, antarctic, ice, arctic, polar, iceberg, winter, snow, wilderness, ocean",
+     "page": "https://pixabay.com/videos/id-27983/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "53906",
+     "title": "icebergs, antarctica, ice, arctic, cold, glacier, sea, winter, frozen, landscape, ocean, water, travel, antarctic, icebreaker, berg",
+     "page": "https://pixabay.com/videos/id-53906/",
+     "duration": 63.0
+    },
+    {
+     "n": 5,
+     "id": "1409",
+     "title": "mountaineering, ice climbing, ice climber, ice, himalaya, clouds, mountain, ice pick, ice axe, falling, shock, adventure, climbing, extreme, mountain range, sports, cold, altitude, height, crampons, spurs, 145271222",
+     "page": "https://pixabay.com/videos/id-1409/",
+     "duration": 19.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 1,
+   "word": "It is",
+   "text": "For an Arctic fox, the frozen sea is not a wall. It is a bridge.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "sea ice sunset",
+   "sheet": "payoff-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "213035",
+     "title": "waterfall, sea, ice, snow, water, nature, sunset, ocean, landscape, lake, beach, reflection, sunrise, dusk, forest",
+     "page": "https://pixabay.com/videos/id-213035/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "173223",
+     "title": "sunset, sea, ice, nature, summer",
+     "page": "https://pixabay.com/videos/id-173223/",
+     "duration": 7.0
+    },
+    {
+     "n": 2,
+     "id": "53907",
+     "title": "sunset, antarctica, landscape, ocean, water, snow, clouds, ice, winter, cold, travel, arctic, scenic, iceberg, outside, boat, cruise, cruising, ship, sea",
+     "page": "https://pixabay.com/videos/id-53907/",
+     "duration": 10.0
+    },
+    {
+     "n": 3,
+     "id": "62017",
+     "title": "iceland, fjord, sunset, dusk, mountains, sea, steppe, winter, glacier, cold, ice cream, heaven, clouds, cloudy, landscape, panorama",
+     "page": "https://pixabay.com/videos/id-62017/",
+     "duration": 30.0
+    },
+    {
+     "n": 4,
+     "id": "86675",
+     "title": "mountains, ice, frost, snow, trees, forest, clouds, nature, water, sky, travel, tourism, outdoor, scenery, scenic, sunset, sea, rock, summer, panorama, landscape",
+     "page": "https://pixabay.com/videos/id-86675/",
+     "duration": 8.0
+    },
+    {
+     "n": 5,
+     "id": "387953",
+     "title": "polar bear, sea ice, iceberg, mist, twilight, wildlife, ice, cold",
+     "page": "https://pixabay.com/videos/id-387953/",
+     "duration": 7.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "arctic fox sleeping",
+   "sheet": "close-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "385077",
+     "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+     "page": "https://pixabay.com/videos/id-385077/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "236893",
+     "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+     "page": "https://pixabay.com/videos/id-236893/",
+     "duration": 23.0
+    },
+    {
+     "n": 2,
+     "id": "209818",
+     "title": "fox, red fox, canine, mammal, snow, animal",
+     "page": "https://pixabay.com/videos/id-209818/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "215932",
+     "title": "fox, red fox, mammal, animal, cute, hokkaido",
+     "page": "https://pixabay.com/videos/id-215932/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "212540",
+     "title": "fox, red fox, canine, mammal, animal",
+     "page": "https://pixabay.com/videos/id-212540/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "171549",
+     "title": "wolf, arctic wolf, wildlife, predator, wilderness, pack, endangered species, arctic ecosystem, fur, hunting, carnivore, wildlife conservation, biodiversity, nature",
+     "page": "https://pixabay.com/videos/id-171549/",
+     "duration": 7.0
+    }
+   ]
+  }
+ ]
+}
