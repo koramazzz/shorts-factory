@@ -2,10 +2,32 @@
   "id": "angel-steps",
   "format": "footage",
   "ending": "follow",
-  "title": "Mexico City",
-  "description": "Mexico City",
-  "hashtags": [],
-  "tags": [],
+  "title": "Mexico City Is Sinking: 14 New Steps",
+  "description": "Why is Mexico City sinking? The Angel of Independence was built in 1910 with 9 steps up to its base. The ground around it has sunk so far that 14 more steps were added: 23 today.\nMexico City began in 1325 as Tenochtitlan, on an island in Lake Texcoco. The lake was later drained, and for over a century the city has pumped groundwater from the soft old lakebed beneath it. Like a wet sponge, that ground packs down as the water leaves. Radar from the NISAR satellite measured parts of the city sinking more than 2 centimeters a month between October 2025 and January 2026.",
+  "hashtags": [
+    "#shorts",
+    "#mexicocity",
+    "#history",
+    "#geography",
+    "#science"
+  ],
+  "tags": [
+    "mexico city sinking",
+    "why is mexico city sinking",
+    "angel of independence",
+    "angel of independence steps",
+    "el angel de la independencia",
+    "mexico city subsidence",
+    "land subsidence",
+    "groundwater pumping",
+    "lake texcoco",
+    "tenochtitlan",
+    "nisar satellite",
+    "sinking cities",
+    "mexico city history",
+    "geography shorts",
+    "true story"
+  ],
   "overlay": "doc",
   "textures": [],
   "scenes": [
@@ -306,5 +328,46 @@
       "fx": []
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "The Angel of Independence was built in 1910 to mark 100 years of independence, stands 36 meters high and has had 14 steps added to its base",
+      "source": "NASA JPL, US-Indian Space Mission Maps Extreme Subsidence in Mexico City",
+      "url": "https://www.jpl.nasa.gov/news/us-indian-space-mission-maps-extreme-subsidence-in-mexico-city/"
+    },
+    {
+      "claim": "Originally 9 steps led to the base of the Angel of Independence; because the ground sank, 14 more steps were added (9 + 14 = 23 steps today, own arithmetic)",
+      "source": "Wikipedia, Angel of Independence",
+      "url": "https://en.wikipedia.org/wiki/Angel_of_Independence"
+    },
+    {
+      "claim": "The Angel of Independence, built in 1910, has had 14 additional steps added to its base as the ground around it sank; Tenochtitlan was founded around 1325 on a marshy island in Lake Texcoco",
+      "source": "Jezebel, A Parched Mexico City Is Now Sinking Almost a Foot Per Year (4 May 2026)",
+      "url": "https://www.jezebel.com/mexico-city-sinking-subsidence-visible-from-space-satellite-monitoring-cathedrals-water-crisis"
+    },
+    {
+      "claim": "Tenochtitlan was founded on an islet in the western part of Lake Texcoco in 1325; after the Spanish conquest most of the lake was drained; soft lake sediments underlie most of Mexico City; groundwater extraction causes subsidence",
+      "source": "Wikipedia, Lake Texcoco",
+      "url": "https://en.wikipedia.org/wiki/Lake_Texcoco"
+    },
+    {
+      "claim": "Tenochtitlan was founded around 1325 on Lake Texcoco; Mexico City was built among its ruins; Lake Texcoco was ultimately drained and much of Mexico City rests in the lake basin",
+      "source": "National Geographic Education, Tenochtitlan",
+      "url": "https://education.nationalgeographic.org/resource/tenochtitlan/"
+    },
+    {
+      "claim": "Groundwater pumping and the weight of the city have compacted the ancient lakebed beneath Mexico City for more than a century",
+      "source": "NASA JPL, US-Indian Space Mission Maps Extreme Subsidence in Mexico City",
+      "url": "https://www.jpl.nasa.gov/news/us-indian-space-mission-maps-extreme-subsidence-in-mexico-city/"
+    },
+    {
+      "claim": "The Mexico City basin is like a wet sponge of clays and sands with water in the pores; when the water is removed, the sediment compacts and the surface sinks",
+      "source": "Eos (AGU), Groundwater Pumping Is Causing Mexico City to Sink",
+      "url": "https://eos.org/articles/groundwater-pumping-is-causing-mexico-city-to-sink"
+    },
+    {
+      "claim": "NISAR radar measurements from October 2025 to January 2026 show parts of Mexico City sinking more than 2 centimeters (half an inch) per month, seen from orbit",
+      "source": "NASA JPL, US-Indian Space Mission Maps Extreme Subsidence in Mexico City",
+      "url": "https://www.jpl.nasa.gov/news/us-indian-space-mission-maps-extreme-subsidence-in-mexico-city/"
+    }
+  ]
 }
