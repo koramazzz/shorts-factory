@@ -34,8 +34,16 @@
     "neededOhms": 10000,
     "grabbedOhms": 1000000,
     "bands": {
-      "needed": ["brown", "black", "orange"],
-      "grabbed": ["brown", "black", "green"]
+      "needed": [
+        "brown",
+        "black",
+        "orange"
+      ],
+      "grabbed": [
+        "brown",
+        "black",
+        "green"
+      ]
     },
     "pulseMs": 1.8,
     "pauseS": 1,
@@ -66,49 +74,142 @@
     {
       "id": "hook",
       "text": "The wrong part should make your circuit fail. But in 1956, that is how one began to beat like a heart.",
-      "highlight": ["wrong", "fail.", "1956,", "heart."],
+      "highlight": [
+        "wrong",
+        "fail.",
+        "1956,",
+        "heart."
+      ],
       "shots": [
-        { "broll": { "provider": "pixabay", "kind": "video", "query": "resistors" } },
-        { "word": "But in 1956," }
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "resistor"
+          }
+        },
+        {
+          "word": "should",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "electronic components"
+          }
+        },
+        {
+          "word": "circuit",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "circuit board"
+          }
+        },
+        {
+          "word": "fail.",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "electronics repair"
+          }
+        },
+        {
+          "word": "But in 1956,"
+        }
       ]
     },
     {
       "id": "setup",
       "text": "Wilson Greatbatch was building a circuit to record heart sounds.",
-      "highlight": ["circuit", "record"]
+      "highlight": [
+        "circuit",
+        "record"
+      ]
     },
     {
       "id": "needed",
       "text": "It needed a 10,000 ohm resistor. He grabbed 1 million ohms, 100 times too much.",
-      "highlight": ["10,000", "million", "100"]
+      "highlight": [
+        "10,000",
+        "million",
+        "100"
+      ]
     },
     {
       "id": "stripe",
       "text": "Just 1 stripe was different, green, not orange. He never noticed.",
-      "highlight": ["stripe", "green,", "orange."]
+      "highlight": [
+        "stripe",
+        "green,",
+        "orange."
+      ]
     },
     {
       "id": "pulse",
       "text": "He switched it on: a 1.8 millisecond pulse, then 1 second of quiet, then another.",
-      "highlight": ["1.8", "1", "another."]
+      "highlight": [
+        "1.8",
+        "1",
+        "another."
+      ]
     },
     {
       "id": "drive",
       "text": "He saw that beat could drive a heart, not just record one.",
-      "highlight": ["drive", "heart,"]
+      "highlight": [
+        "drive",
+        "heart,"
+      ]
     },
     {
       "id": "implant",
       "text": "In 1960, his pacemaker went into a 77-year-old man, who lived 18 more months.",
-      "highlight": ["1960,", "pacemaker", "77-year-old", "18"]
+      "highlight": [
+        "1960,",
+        "pacemaker",
+        "77-year-old",
+        "18"
+      ]
     },
     {
       "id": "loop",
       "text": "Now about 1 million are implanted every year. Lucky, because",
-      "highlight": ["1", "million", "lucky,"],
+      "highlight": [
+        "1",
+        "million",
+        "lucky,"
+      ],
       "shots": [
-        { "broll": { "provider": "pixabay", "kind": "image", "query": "pacemaker x-ray" } },
-        { "word": "Lucky," }
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "heart monitor"
+          }
+        },
+        {
+          "word": "million",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "heartbeat"
+          }
+        },
+        {
+          "word": "implanted",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oscilloscope"
+          }
+        },
+        {
+          "word": "Lucky,",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "soldering"
+          }
+        }
       ]
     }
   ],
