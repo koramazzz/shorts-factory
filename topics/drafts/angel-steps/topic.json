@@ -87,12 +87,12 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lake island aerial"
+            "query": "templo mayor"
           },
           "graphics": [
             {
               "kind": "tag",
-              "text": "1325: a city on an island",
+              "text": "Tenochtitlan, 1325",
               "at": 0.8
             }
           ]
@@ -142,7 +142,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water pipe"
+            "query": "water pipe",
+            "id": "190323",
+            "start": 2.0
           }
         }
       ],
@@ -160,14 +162,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sponge"
+            "query": "mud"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cracked soil"
+            "query": "drought"
           },
           "word": "and it sinks."
         }
