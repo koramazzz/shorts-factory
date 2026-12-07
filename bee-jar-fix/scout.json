@@ -1,0 +1,221 @@
+{
+ "topic": "bee-jar-fix",
+ "shots": [
+  {
+   "scene": "payoff-0-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So a jar of honey is more than food. It is nearly 800 lifetimes, sealed in glass.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "honey",
+   "sheet": "payoff-0-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "178049",
+     "title": "bees, insects, beehive, honey bees, beekeeping, wildlife",
+     "page": "https://pixabay.com/videos/id-178049/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "39117",
+     "title": "honey, sweet, food, nature, close-up, honey bee, macro, summer, liquid",
+     "page": "https://pixabay.com/videos/id-39117/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "39116",
+     "title": "bee, honey, insect, beehive, nature, hive, close-up, honey bee, beeswax, macro, summer, flying, slowly, garden, world bee day, bee keeper, honeycomb, bee video, bee farming",
+     "page": "https://pixabay.com/videos/id-39116/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "37144",
+     "title": "bee, oilseed rape, blossom, bloom, field, agriculture, honey, insect, spring, pollination, beekeeping, close up, honey bee, colorful, heaven, pollen, flora, season, yellow, summer, colour, wing, macro",
+     "page": "https://pixabay.com/videos/id-37144/",
+     "duration": 24.0
+    },
+    {
+     "n": 4,
+     "id": "30470",
+     "title": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "duration": 6.0
+    },
+    {
+     "n": 5,
+     "id": "78680",
+     "title": "bees, honey, honey comb, insects",
+     "page": "https://pixabay.com/videos/id-78680/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-0-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So a jar of honey is more than food. It is nearly 800 lifetimes, sealed in glass.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "honey dripping",
+   "sheet": "payoff-0-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11722",
+     "title": "rain, water, window, wet, drops, dripping, rainy, night, light, sad",
+     "page": "https://pixabay.com/videos/id-11722/",
+     "duration": 33.0
+    },
+    {
+     "n": 1,
+     "id": "178049",
+     "title": "bees, insects, beehive, honey bees, beekeeping, wildlife",
+     "page": "https://pixabay.com/videos/id-178049/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "30470",
+     "title": "bee, honey bee, insect, pollen, close up, live wallpaper",
+     "page": "https://pixabay.com/videos/id-30470/",
+     "duration": 6.0
+    },
+    {
+     "n": 3,
+     "id": "165065",
+     "title": "flower, peony, bee, insect, pollinate, nectar, honey bee, nature, slow motion",
+     "page": "https://pixabay.com/videos/id-165065/",
+     "duration": 40.0
+    },
+    {
+     "n": 4,
+     "id": "39116",
+     "title": "bee, honey, insect, beehive, nature, hive, close-up, honey bee, beeswax, macro, summer, flying, slowly, garden, world bee day, bee keeper, honeycomb, bee video, bee farming",
+     "page": "https://pixabay.com/videos/id-39116/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "37144",
+     "title": "bee, oilseed rape, blossom, bloom, field, agriculture, honey, insect, spring, pollination, beekeeping, close up, honey bee, colorful, heaven, pollen, flora, season, yellow, summer, colour, wing, macro",
+     "page": "https://pixabay.com/videos/id-37144/",
+     "duration": 24.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-0-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So a jar of honey is more than food. It is nearly 800 lifetimes, sealed in glass.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "jar",
+   "sheet": "payoff-0-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "13100",
+     "title": "universe, jar, colourful, experiment, close-up, particles, oil, ink, water, abstract, galaxy, pouring",
+     "page": "https://pixabay.com/videos/id-13100/",
+     "duration": 53.0
+    },
+    {
+     "n": 1,
+     "id": "173315",
+     "title": "bell jar, ceramic, porcelain, decoration, shrub, nature",
+     "page": "https://pixabay.com/videos/id-173315/",
+     "duration": 18.0
+    },
+    {
+     "n": 2,
+     "id": "160783",
+     "title": "bell jar, porcelain, yellow, decoration, construction pole, smoke, nature, decorative",
+     "page": "https://pixabay.com/videos/id-160783/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "14435",
+     "title": "visuals, macro, colours, food colouring, oil, experiment, color, colors, trippy, psychedelic, adventure, projections, texture, colour, art, visualisation, visual art, close-up, super close-up, super slow mo, super slow motion, abstract, expressionism, beautiful, acid, lsd, detail, high speed camera, colourful, universe, jar",
+     "page": "https://pixabay.com/videos/id-14435/",
+     "duration": 57.0
+    },
+    {
+     "n": 4,
+     "id": "112470",
+     "title": "milk, breakfast, pour, jar",
+     "page": "https://pixabay.com/videos/id-112470/",
+     "duration": 10.0
+    },
+    {
+     "n": 5,
+     "id": "197484",
+     "title": "bottles, jars, glass, liquid, sample, laboratory, quality",
+     "page": "https://pixabay.com/videos/id-197484/",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-0-q3",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So a jar of honey is more than food. It is nearly 800 lifetimes, sealed in glass.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "beeswax honeycomb",
+   "sheet": "payoff-0-q3-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "39116",
+     "title": "bee, honey, insect, beehive, nature, hive, close-up, honey bee, beeswax, macro, summer, flying, slowly, garden, world bee day, bee keeper, honeycomb, bee video, bee farming",
+     "page": "https://pixabay.com/videos/id-39116/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "39120",
+     "title": "bee, beehive, insect, honey, nature, hive, close-up, honey bee, beeswax, macro, summer, animal world, flying, slowly, epic, animal, garden, honeycomb, dangerous, wild, world bee day, bee video, bee keeping",
+     "page": "https://pixabay.com/videos/id-39120/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "39125",
+     "title": "honeycomb, honey, hand, close-up, beeswax, macro",
+     "page": "https://pixabay.com/videos/id-39125/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "39121",
+     "title": "bee, honey, insect, beehive, nature, insects, close up, honey bee, beeswax, macro, summer, wildlife, flying, slow, epic, animal, freedom, sunset, garden, honeycomb, fluid, dangerous, wild",
+     "page": "https://pixabay.com/videos/id-39121/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "1073",
+     "title": "honey, beekeeper, bees, production, taste, honey bee, sweet, honeycomb, yellow, nature, wax, insect, food, beehive, beeswax, healthy, organic, beekeeping, agriculture, golden, 142317357",
+     "page": "https://pixabay.com/videos/id-1073/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "39119",
+     "title": "bee, honey, insect, beehive, nature, insects, close up, honey bee, beeswax, macro, summer, wildlife, flying, slow, epic, animal, freedom, sunset, garden, honeycomb, fluid, dangerous, wild",
+     "page": "https://pixabay.com/videos/id-39119/",
+     "duration": 14.0
+    }
+   ]
+  }
+ ]
+}
