@@ -245,7 +245,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "shadow silhouette"
+            "query": "long shadow sunset"
           },
           "graphics": []
         },
@@ -254,8 +254,8 @@
             "provider": "pixabay",
             "kind": "video",
             "query": "rain falling field",
-            "id": "26369",
-            "start": 1
+            "id": "375900",
+            "start": 8
           },
           "word": "Every drop 42",
           "graphics": [
