@@ -8,6 +8,353 @@
   "tags": [],
   "overlay": "doc",
   "textures": [],
-  "scenes": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Every thread in your cotton shirt is made of fibers about 3 centimeters long, and nothing glues them. But they never just slide apart. Watch how.",
+      "highlight": [
+        "thread",
+        "cotton",
+        "3",
+        "centimeters",
+        "nothing",
+        "glues",
+        "slide",
+        "apart."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fabric macro"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "t-shirt"
+          },
+          "word": "cotton shirt"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cotton fiber"
+          },
+          "word": "fibers about 3"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "thread macro"
+          },
+          "word": "nothing glues"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "yarn"
+          },
+          "word": "But they"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fabric texture"
+          },
+          "word": "Watch how"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "boll",
+      "text": "It starts in a cotton boll: nearly 500,000 fibers, each one a single cell.",
+      "highlight": [
+        "boll:",
+        "500,000",
+        "single",
+        "cell."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cotton boll"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cotton plant"
+          },
+          "word": "nearly 500,000"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cotton field"
+          },
+          "word": "each one"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "card",
+      "text": "A gin strips them off the seeds, and carding brushes them side by side.",
+      "highlight": [
+        "gin",
+        "seeds,",
+        "carding",
+        "side"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "raw cotton"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cotton harvest"
+          },
+          "word": "off the seeds"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "carding"
+          },
+          "word": "and carding"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "textile factory"
+          },
+          "word": "side by side"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "spin",
+      "text": "Then a spinning machine twists them into yarn, up to 2,500 turns a second.",
+      "highlight": [
+        "spinning",
+        "twists",
+        "yarn,",
+        "2,500"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "spinning mill"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "textile machine"
+          },
+          "word": "twists them"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bobbins"
+          },
+          "word": "into yarn"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "spinning machine"
+          },
+          "word": "up to 2,500"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "grip",
+      "text": "Here is the thing. The twist squeezes each fiber against its neighbors. Pull, and friction stops them sliding.",
+      "highlight": [
+        "twist",
+        "squeezes",
+        "friction",
+        "sliding."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "spinning wheel"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "yarn macro"
+          },
+          "word": "The twist"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "rope macro"
+          },
+          "word": "against its"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "thread"
+          },
+          "word": "Pull,"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "wool yarn"
+          },
+          "word": "friction stops"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "knit",
+      "text": "Knitted, dyed and sewn, 1 bale becomes about 1,200 T-shirts.",
+      "highlight": [
+        "knitted,",
+        "dyed",
+        "sewn,",
+        "1",
+        "bale",
+        "1,200"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "knitting machine"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fabric dyeing"
+          },
+          "word": "dyed"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sewing machine"
+          },
+          "word": "and sewn"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cotton bales"
+          },
+          "word": "1 bale"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "t-shirts"
+          },
+          "word": "about 1,200"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "No glue, no knots. Your shirt is held together by a twist.",
+      "highlight": [
+        "glue,",
+        "knots.",
+        "twist."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "white t-shirt"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clothesline shirts"
+          },
+          "word": "Your shirt"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "shirts hanging"
+          },
+          "word": "by a twist"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cotton field sunset"
+          }
+        }
+      ],
+      "fx": []
+    }
+  ],
   "sources": []
 }
