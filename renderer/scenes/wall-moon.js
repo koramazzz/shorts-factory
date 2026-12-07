@@ -10,7 +10,7 @@
   const CFG = {
     exposure: 1.0,
     earth: { segments: 160, atmosphere: 1.025 },
-    look: { nightGain: 0.5, oceanShine: 0.55, rim: 0.8, cloudOpacity: 0.45, haze: [0.01, 0.025, 0.06] },
+    look: { nightGain: 0.5, oceanShine: 0.55, rim: 0.8, cloudOpacity: 0.35, haze: [0.01, 0.025, 0.06] },
     // the painted Moon: palette noise plus craters (radii in map pixels, a few big, many small)
     moonMap: { size: [2048, 1024], bump: 0.002, craters: { count: 5000, seed: 23, minR: 1, maxR: 12, skew: 3,
                floor: "rgba(20,20,24,0.10)", rim: "rgba(235,235,230,0.05)", rimWidth: 0.3 } },
@@ -28,12 +28,14 @@
       hookA: { frame: "moon", at: "moon", eye: [2.3, 0.4, -0.06], target: [0, -1.35, 0], up: [0, 1, 0], fov: 8.5 },
       hookB: { frame: "moon", at: "moon", eye: [2.0, 0.36, 0.06], target: [0, -1.2, 0], up: [0, 1, 0], fov: 7.5 },
       side: { frame: "moon", at: "mid", eye: [0, 0, 250], on: "mid", target: [-7, 0, 0], up: [1, 0, 0], fov: 30 },
+      sideEarth: { frame: "moon", at: "mid", eye: [0, 0, 250], target: [0, 0, 0], up: [1, 0, 0], fov: 30 },
       eye: { frame: "moon", at: "moonNear", eye: [0, 0, 0], target: [0, -0.3, 0], up: [0, 1, 0], fov: 4.2 },
       dot: { frame: "moon", at: "moonNear", eye: [0, 0, 0], on: "focus", target: [0, 0, 0], up: [0, 1, 0], fov: 0.3 },
       orbit: { frame: "focus", at: "earth", eye: [1.7, -1.05, -0.35], on: "focus", target: [0, 0.12, 0], up: [1, 0, 0], fov: 32 },
       proof: { frame: "moon", at: "moon", eye: [2.5, 0.38, 0.1], target: [0, -1.5, -0.25], up: [0, 1, 0], fov: 8.5 },
     },
     fly: 1.4,                                     // seconds a camera move between poses takes
+    reaim: 0.45,                                  // seconds the side view takes to centre Earth before flying in
     mosaic: { from: 1, grid: 0.18, outline: 4, settle: 1.6 },   // pixels per dot at the start; grid line alpha
     orbitRing: { width: 3, samples: 240, dash: [14, 10] },
     marker: { dot: 9, ring: 24 },
@@ -470,11 +472,12 @@
 
     // To a normal eye there, Earth is about 115 dots across.
     dots(t, sc) {
-      spaceFrame(move("side", "eye", t));
-      const te = at(sc, "eye", 1.0), tn = at(sc, "115", sc.duration * 0.65);
+      const ra = CFG.reaim, arrive = ra + CFG.fly;
+      spaceFrame(t < ra ? blend(P("side"), P("sideEarth"), K.ease(K.seg(t, 0, ra))) : move("sideEarth", "eye", t, ra));
+      const te = Math.max(at(sc, "eye", 1.0), arrive - CFG.pop), tn = at(sc, "115", sc.duration * 0.65);
       const full = dotPx(camera), cell = K.lerp(CFG.mosaic.from, full, K.ease(K.seg(t, te, te + CFG.mosaic.settle)));
       const [fx, fy] = toScreen(camera, focusPoint()), disc = earthDisc(camera);
-      if (t > CFG.fly) mosaic(cell, fx, fy, 1, disc);
+      if (t > arrive) mosaic(cell, fx, fy, 1, disc);
       const E = CFG.eyeLabel;
       K.text(L().eye, K.W / 2, E.y, { font: "label", color: "label", alpha: pop(t, te) });
       K.text(L().eyeNote, K.W / 2, E.y + E.noteGap, { font: "small", alpha: pop(t, te) });
