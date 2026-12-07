@@ -162,7 +162,7 @@
     },
     {
       "id": "payoff",
-      "text": "Long before electricity, a frozen pond could chill a drink on the other side of the world.",
+      "text": "Long before electricity, a frozen pond could chill a drink on the other side of the world. Follow for more.",
       "highlight": [
         "frozen",
         "drink",
@@ -175,29 +175,12 @@
             "kind": "video",
             "query": "Static close-up of a still glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation droplets slowly running down the outside of the glass, sunlight through shutters, very slow push-in, nothing poured. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
             "id": "ice-ship/glass.mp4"
-          }
-        }
-      ],
-      "fx": []
-    },
-    {
-      "id": "close",
-      "text": "Follow for more.",
-      "highlight": [],
-      "shots": [
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Static close-up of a still glass of water with clear chunks of ice on a dark wooden table in a hot, sunlit 19th-century colonial room, condensation droplets slowly running down the outside of the glass, sunlight through shutters, very slow push-in, nothing poured. Vertical 9:16, realistic historical film look, no text, no logos, no flags, no recognisable people or faces.",
-            "id": "ice-ship/glass.mp4",
-            "start": 6.0
           },
           "graphics": [
             {
               "kind": "follow",
               "text": "Follow for more",
-              "at": 0.1
+              "at": 5.65
             }
           ]
         }
