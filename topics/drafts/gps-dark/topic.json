@@ -3,7 +3,31 @@
   "format": "footage",
   "ending": "follow",
   "title": "What If GPS Went Dark for 30 Days?",
-  "description": "Draft: what-if video, the GPS satellites going dark for 30 days, worked out from published economic and timing data.",
+  "description": "What happens if GPS stops working? A 2019 study for the US government (RTI International for NIST) puts the cost of a 30-day GPS outage at about $1 billion a day in the US alone, and map and location apps are only a small part of that bill.\nGPS is really a clock: every GPS satellite carries several atomic clocks about 20,000 km up, and your phone finds you by timing their signals. Cell networks keep time by GPS too; most could run on backup clocks for about 24 hours before service starts to slip. Over 30 days, phone networks would lose almost $10 billion, ships and ports over $10 billion, and farms about $15 billion more if it hit planting season. A what-if scenario, worked out from published data.",
+  "hashtags": [
+    "#shorts",
+    "#gps",
+    "#technology",
+    "#whatif",
+    "#science"
+  ],
+  "tags": [
+    "what if gps went down",
+    "gps outage",
+    "what happens if gps stops working",
+    "gps",
+    "global positioning system",
+    "how does gps work",
+    "gps atomic clocks",
+    "gps satellites",
+    "gps timing",
+    "cell tower timing",
+    "gps outage cost",
+    "precision agriculture",
+    "what if",
+    "technology shorts",
+    "science shorts"
+  ],
   "overlay": "doc",
   "scenes": [
     {
