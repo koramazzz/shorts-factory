@@ -2,8 +2,182 @@
   "id": "jet-wing",
   "format": "3d",
   "ending": "follow",
-  "title": "",
+  "title": "How Planes Fly: 400 Tonnes, 7% Pressure",
+  "description": "How do planes fly? How does a wing create lift? A jumbo jet takes off at nearly 400 tonnes (a Boeing 747-400 at its maximum takeoff weight), and only air holds it up. Here is how a wing really does it, step by step in 3D.\nThe wing is curved and tilted slightly into the oncoming air. The popular \"equal transit time\" story, where air over the top hurries to meet the air below at the back edge, is wrong: the air over the top gets there first. What counts is the curve: the wing bends the airflow downward, and pushing air down pushes the wing up (Newton's third law). The wing feels that as lower pressure above it and higher pressure below. On average the gap is only about 7% of normal sea-level air pressure, but spread over 525 square meters of wing it carries nearly 400 tonnes.\nThe airflow in the animation is calculated with ideal-flow theory around a simple curved wing section (a Joukowski airfoil), and the jet is a generic model without airline markings.",
+  "hashtags": [
+    "#shorts",
+    "#aviation",
+    "#physics",
+    "#howitworks",
+    "#science"
+  ],
+  "tags": [
+    "how do planes fly",
+    "how planes fly",
+    "how do wings work",
+    "how does a wing create lift",
+    "lift explained",
+    "equal transit time myth",
+    "bernoulli vs newton lift",
+    "airfoil",
+    "angle of attack",
+    "jumbo jet",
+    "boeing 747",
+    "aerodynamics",
+    "aviation",
+    "physics shorts"
+  ],
   "overlay": "jet-wing",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "takeoffKg": 396893,
+    "tonnes": 397,
+    "wingAreaM2": 525,
+    "gravity": 9.80665,
+    "seaLevelPa": 101325
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Nearly 400 tonnes of jet, and you inside, with only air to stop the fall. But the reason you were taught is wrong.",
+      "highlight": [
+        "400",
+        "air",
+        "wrong."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "airplane takeoff"
+          }
+        },
+        {
+          "word": "you inside,",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "jumbo jet"
+          }
+        },
+        {
+          "word": "But"
+        }
+      ]
+    },
+    {
+      "id": "slice",
+      "text": "Slice the wing open: curved, and tilted slightly into the air.",
+      "highlight": [
+        "curved,",
+        "tilted"
+      ]
+    },
+    {
+      "id": "myth",
+      "text": "You were told the top air hurries to meet the bottom air. It never does. It arrives first.",
+      "highlight": [
+        "meet",
+        "never",
+        "first."
+      ]
+    },
+    {
+      "id": "bend",
+      "text": "What counts is the curve. It bends the air down, and air pushed down pushes the wing up.",
+      "highlight": [
+        "curve.",
+        "down,",
+        "up."
+      ]
+    },
+    {
+      "id": "pressure",
+      "text": "The wing feels it as pressure: low above, higher below.",
+      "highlight": [
+        "pressure:",
+        "low",
+        "higher"
+      ]
+    },
+    {
+      "id": "gap",
+      "text": "The gap is only about 7 percent of normal air pressure. Over 525 square meters, it lifts nearly 400 tonnes.",
+      "highlight": [
+        "7",
+        "525",
+        "400"
+      ]
+    },
+    {
+      "id": "follow",
+      "text": "A wing does not float on air. It throws air down. Follow for more.",
+      "highlight": [
+        "throws",
+        "down."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "airplane wing window"
+          }
+        },
+        {
+          "word": "It throws",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "airplane landing"
+          }
+        },
+        {
+          "word": "Follow"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The Boeing 747-400's maximum design takeoff weight is 875,000 lb (396,893 kg) for every engine option: 'nearly 400 tonnes' (397 tonnes on screen); checked 2026-12-08",
+      "source": "Boeing, 747-400 Airplane Characteristics for Airport Planning (Rev F), section 2.1",
+      "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/747-400_Rev_F.pdf"
+    },
+    {
+      "claim": "747-400 wing area 5,650 sq ft (525 m2): '525 square meters' of wing; wingspan 64.4 m and length 70.7 m set the 3D jet's proportions (a generic model with no airline markings); checked 2026-12-08",
+      "source": "Wikipedia, Boeing 747-400 (specifications); cross-checked with Aerospaceweb.org, Boeing 747 (5,650 ft2, 524.90 m2; MTOW 396,890 kg)",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747-400"
+    },
+    {
+      "claim": "In level flight lift equals weight ('At cruise, lift = weight'), so at takeoff the wings must carry about the full 396,893 kg; checked 2026-12-08",
+      "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Cruise",
+      "url": "https://www.grc.nasa.gov/www/k-12/BGP/cruise.html"
+    },
+    {
+      "claim": "Arithmetic for 'about 7 percent of normal air pressure': 396,893 kg x 9.80665 m/s2 = 3.89 million newtons; over 525 m2 that is an average pressure difference of about 7,414 Pa; the standard atmosphere is defined as 101,325 Pa, about Earth's average sea-level pressure; 7,414 / 101,325 = 7.3%; checked 2026-12-08",
+      "source": "Wikipedia, Standard atmosphere (unit)",
+      "url": "https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)"
+    },
+    {
+      "claim": "The 'equal transit time' explanation is 'one of the most widely circulated, incorrect explanations'; 'particles moving over the top arrive at the trailing edge before particles moving under the airfoil': 'It never does. It arrives first.'; checked 2026-12-08",
+      "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Equal Transit Theory",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilw1"
+    },
+    {
+      "claim": "Professor Holger Babinsky (University of Cambridge): the transit times above and below a wing are not equal, the air over the top reaches the trailing edge first, and 'it's the curvature that creates lift, not the distance'; curved streamlines create lower pressure on top and higher pressure below: 'What counts is the curve' and 'low above, higher below'; checked 2026-12-08",
+      "source": "University of Cambridge, How wings really work (25 January 2012)",
+      "url": "https://www.cam.ac.uk/research/news/how-wings-really-work"
+    },
+    {
+      "claim": "'Lift occurs when a moving flow of gas is turned by a solid object. The flow is turned in one direction, and the lift is generated in the opposite direction' (Newton's third law): 'air pushed down pushes the wing up'; lift depends on the shape of the wing and its inclination to the flow ('curved, and tilted slightly into the air'); checked 2026-12-08",
+      "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics: What is Lift? and Lift",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
+    },
+    {
+      "claim": "Pressure and flow turning are two views of the same lift: 'So both \"Bernoulli\" and \"Newton\" are correct'; the velocity over the upper surface of a lifting wing 'is much higher than the velocity which produces an equal transit time'; checked 2026-12-08",
+      "source": "NASA Glenn Research Center, Bernoulli and Newton",
+      "url": "https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/bernnew.html"
+    }
+  ]
 }
