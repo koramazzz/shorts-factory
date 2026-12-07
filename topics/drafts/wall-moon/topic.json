@@ -2,12 +2,238 @@
   "id": "wall-moon",
   "format": "3d",
   "ending": "loop",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "Great Wall From the Moon? 6 m vs 110 km",
+  "description": "Can you see the Great Wall of China from the Moon? No. From the Moon, a normal eye sees the whole Earth only about 115 dots across, and each dot covers about 110 km. The wall is about 6 meters wide.\nTested in 3D: Earth and the Moon to scale, 384,400 km apart; Earth broken into the dots a 20/20 eye can tell apart (1 minute of arc each); one dot over northern China next to the wall's 6 m; the view from the space station 400 km up, where one dot is still over 100 meters; and why the wall's color, the same as the land around it, hides it even more.\nThe claim is old: an English antiquarian wrote in 1754 that the Chinese wall 'may be discerned at the Moon', 214 years before Apollo 8 took the first people there. Apollo 12 moonwalker Alan Bean described Earth from the Moon as a sphere of white, blue and patches of yellow, and said no man-made object is visible at that scale.",
+  "hashtags": [
+    "#shorts",
+    "#greatwallofchina",
+    "#mythbusting",
+    "#moon",
+    "#history"
+  ],
+  "tags": [
+    "can you see the great wall of china from the moon",
+    "can you see the great wall of china from space",
+    "great wall of china visible from space myth",
+    "great wall of china from the moon",
+    "is the great wall visible from space",
+    "how wide is the great wall of china",
+    "what can you see from the moon",
+    "what astronauts see from the moon",
+    "human eye resolution arcminute",
+    "visual acuity 20/20",
+    "earth from the moon",
+    "history myths",
+    "myth or fact"
+  ],
   "overlay": "wall-moon",
-  "textures": [],
-  "scenes": [],
-  "sources": []
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "data": {
+    "earthRadiusKm": 6371,
+    "moonRadiusKm": 1737.4,
+    "moonDistanceKm": 384400,
+    "issAltitudeKm": 400,
+    "eyeArcmin": 1,
+    "wallWidthM": 6,
+    "years": {
+      "claim": 1754,
+      "visit": 1968,
+      "today": 2026
+    },
+    "round": {
+      "dotsAcross": 5,
+      "dotKm": 10,
+      "dotM": 1,
+      "thick": 100
+    },
+    "focus": {
+      "lat": 40.4,
+      "lon": 116.0
+    },
+    "wallPath": [
+      [39.80, 98.22],
+      [38.93, 100.45],
+      [38.78, 101.08],
+      [37.93, 102.64],
+      [37.20, 104.05],
+      [38.47, 106.27],
+      [37.78, 107.40],
+      [37.60, 108.80],
+      [38.28, 109.73],
+      [38.83, 110.50],
+      [39.43, 111.50],
+      [40.30, 113.30],
+      [40.80, 114.90],
+      [40.36, 116.02],
+      [40.43, 116.56],
+      [40.68, 117.24],
+      [40.42, 118.30],
+      [40.00, 119.75]
+    ],
+    "labels": {
+      "wallAsk": "Great Wall?",
+      "claimKicker": "first claimed",
+      "visitKicker": "first crew at the Moon",
+      "earth": "Earth",
+      "moon": "Moon",
+      "km": "km",
+      "m": "m",
+      "toScale": "to scale",
+      "eye": "1 dot = 1/60 of a degree",
+      "eyeNote": "the finest detail a normal eye sees",
+      "across": "dots across",
+      "about": "~",
+      "dot": "1 dot",
+      "wall": "Great Wall",
+      "wide": "wide",
+      "thick": "line drawn {n}× too thick",
+      "iss": "Space station",
+      "up": "up",
+      "sameColor": "same color as the land",
+      "astronaut": "Apollo 12 moonwalker Alan Bean",
+      "colors": [
+        "white",
+        "blue",
+        "yellow"
+      ],
+      "nothing": "No human-made object",
+      "years": "years"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "From the Moon, you can see the Great Wall of China. People said so in 1754, but nobody could check before 1968.",
+      "highlight": [
+        "moon,",
+        "wall",
+        "1754,",
+        "1968."
+      ]
+    },
+    {
+      "id": "distance",
+      "text": "The Moon is 384,400 kilometers away.",
+      "highlight": [
+        "384,400"
+      ]
+    },
+    {
+      "id": "dots",
+      "text": "To a normal eye there, Earth is about 115 dots across.",
+      "highlight": [
+        "eye",
+        "115",
+        "dots"
+      ]
+    },
+    {
+      "id": "dot",
+      "text": "Each dot covers about 110 kilometers. The wall is 6 meters wide.",
+      "highlight": [
+        "110",
+        "6"
+      ]
+    },
+    {
+      "id": "station",
+      "text": "Even from the space station, 400 kilometers up, one dot is over 100 meters.",
+      "highlight": [
+        "station,",
+        "400",
+        "100"
+      ]
+    },
+    {
+      "id": "color",
+      "text": "And the wall is about the same color as the land around it.",
+      "highlight": [
+        "same",
+        "color"
+      ]
+    },
+    {
+      "id": "proof",
+      "text": "Standing on the Moon, an astronaut saw white, blue and yellow. Nothing we built.",
+      "highlight": [
+        "white,",
+        "blue",
+        "yellow.",
+        "nothing"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Yet people still tell you that",
+      "highlight": [
+        "still"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The English antiquarian William Stukeley wrote in a 1754 letter that the Chinese wall 'makes a considerable figure upon the terrestrial globe, and may be discerned at the Moon', the earliest known version of the claim: 'People said so in 1754'; checked 2026-12-07",
+      "source": "Wikiquote, William Stukeley (citing The Family Memoirs of the Rev. William Stukeley, 1887, vol. 3, p. 142); Wikipedia, Great Wall of China (section on visibility from space)",
+      "url": "https://en.wikiquote.org/wiki/William_Stukeley"
+    },
+    {
+      "claim": "Apollo 8, the first crewed mission to the Moon, launched December 21, 1968 and entered lunar orbit on December 24, 1968; its crew were the first humans to orbit another world: 'nobody could check before 1968' (214 years after 1754); checked 2026-12-07",
+      "source": "NASA, Apollo 8: Christmas at the Moon",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon"
+    },
+    {
+      "claim": "The Moon is an average of 384,400 km (238,855 miles) away, with a radius of about 1,740 km: 'The Moon is 384,400 kilometers away' (drawn to scale with Earth); checked 2026-12-07",
+      "source": "NASA Science, Moon Facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "claim": "Earth's volumetric mean radius is 6,371.000 km (used for the to-scale Earth and the dot count); checked 2026-12-07",
+      "source": "NASA NSSDC, Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    {
+      "claim": "For 6/6 (20/20) visual acuity the minimum angle of resolution is one minute of arc: the finest detail a normal eye separates, drawn as '1 dot = 1/60 of a degree'; checked 2026-12-07",
+      "source": "Webvision, Kalloniatis and Luu, Visual Acuity, Figure 5",
+      "url": "https://www.webvision.pitt.edu/?p=156"
+    },
+    {
+      "claim": "Arithmetic from the figures above: from the Moon's near side (384,400 - 1,737 = 382,663 km from Earth's centre) Earth spans 2 x asin(6,371 / 382,663) = 1.908 degrees = 114.5 minutes of arc, 'about 115 dots across' (114.0 from the Moon's centre); one minute of arc at that distance covers 382,663 km x tan(1/60 degree) = 111 km: 'each dot covers about 110 kilometers' (106 to 118 km between the Moon's closest and farthest points); checked 2026-12-07",
+      "source": "Arithmetic from NASA Moon Facts, the NSSDC Earth Fact Sheet and Webvision's 1 arcminute",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "claim": "The Ming wall usually stood 6.5 m (21.3 ft) wide at the base and 5.8 m (19 ft) at the top, 7 to 8 m high: 'The wall is 6 meters wide'; checked 2026-12-07",
+      "source": "Encyclopaedia Britannica, Great Wall of China: The Ming dynasty to the present",
+      "url": "https://www.britannica.com/topic/Great-Wall-of-China/The-Ming-dynasty-to-the-present"
+    },
+    {
+      "claim": "The space station orbits Earth at an average altitude of approximately 250 miles (402 km): '400 kilometers up'; one minute of arc from 400 km covers 400 km x tan(1/60 degree) = 116 m (108 to 134 m for altitudes of 370 to 460 km): 'one dot is over 100 meters'; checked 2026-12-07",
+      "source": "NASA, What Is the International Space Station? (and arithmetic with Webvision's 1 arcminute)",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station/"
+    },
+    {
+      "claim": "NASA (2005): the wall 'generally isn't' visible to the unaided eye in low Earth orbit and 'certainly isn't visible from the Moon'; the material it is made from is about the same color and texture as the area around it: 'about the same color as the land around it'; China's astronaut Yang Liwei said he could not see it; checked 2026-12-07",
+      "source": "NASA, China's Wall Less Great in View from Space (May 9, 2005)",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"
+    },
+    {
+      "claim": "Apollo 12 astronaut Alan Bean, quoted by NASA: 'The only thing you can see from the Moon is a beautiful sphere, mostly white, some blue and patches of yellow', with some green vegetation now and then, and 'No man-made object is visible at this scale': 'an astronaut saw white, blue and yellow. Nothing we built.'; checked 2026-12-07",
+      "source": "NASA, China's Wall Less Great in View from Space (May 9, 2005)",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"
+    },
+    {
+      "claim": "Alan Bean was the fourth person to walk on the Moon, on Apollo 12 in November 1969: 'Standing on the Moon, an astronaut'; checked 2026-12-07",
+      "source": "NASA, Former Astronaut Alan Bean",
+      "url": "https://www.nasa.gov/former-astronaut-alan-bean"
+    },
+    {
+      "claim": "The wall's line on the globe is a simplified drawing of the Ming wall between its western end at Jiayuguan Pass (39.8 N, 98.2 E) and its eastern end at Shanhaiguan on the Bohai Sea (40.0 N, 119.8 E), through the Hexi Corridor, the Ordos edge and the passes north of Beijing; not narrated; checked 2026-12-07",
+      "source": "Wikipedia, Great Wall of China (Ming wall from Shanhaiguan to Jiayuguan)",
+      "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+    }
+  ]
 }
