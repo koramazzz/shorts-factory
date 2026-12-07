@@ -45,7 +45,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "striped tulip"
+            "query": "striped tulip",
+            "id": "161189",
+            "start": 2
           },
           "graphics": [
             {
@@ -60,7 +62,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tulip bulbs"
+            "query": "flamed tulips",
+            "id": "74052",
+            "start": 0.3
           },
           "word": "In 1637"
         },
@@ -68,7 +72,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "red and white tulip"
+            "query": "red and yellow tulip",
+            "id": "337322",
+            "start": 4
           },
           "word": "but nobody knew"
         }
@@ -88,14 +94,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tulip field netherlands"
+            "query": "tulip field netherlands",
+            "id": "209519",
+            "start": 4
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "flamed tulip petals"
+            "query": "flamed tulip petals",
+            "id": "116891",
+            "start": 3
           },
           "word": "flames of color"
         },
@@ -103,7 +113,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tulip blooming time lapse"
+            "query": "tulip field rows",
+            "id": "122652",
+            "start": 2
           },
           "word": "Nobody could"
         }
@@ -123,14 +135,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "planting tulip bulbs"
+            "query": "flower bulbs"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "single tulip"
+            "query": "single tulip",
+            "id": "159774",
+            "start": 1.5
           },
           "word": "so they stayed"
         }
@@ -139,9 +153,9 @@
     },
     {
       "id": "peak",
-      "text": "In February 1637, 1 sold for 4,203 guilders. A craftsman earned about 300 a year.",
+      "text": "In 1637, 1 sold for 4,203 guilders. A craftsman made about 300 a year.",
       "highlight": [
-        "february",
+        "1637,",
         "4,203",
         "guilders.",
         "300"
@@ -151,7 +165,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "old coins"
+            "query": "old coins",
+            "id": "12564",
+            "start": 3
           },
           "graphics": [
             {
@@ -165,7 +181,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "silver coins falling"
+            "query": "coins falling",
+            "id": "12751",
+            "start": 1.5
           },
           "word": "sold for",
           "graphics": [
@@ -182,7 +200,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "woodworking hand tools"
+            "query": "woodworking hand tools",
+            "id": "166808",
+            "start": 0.5
           },
           "word": "A craftsman",
           "graphics": [
@@ -212,7 +232,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "haarlem"
+            "query": "haarlem",
+            "id": "22642",
+            "start": 2
           },
           "graphics": [
             {
@@ -226,7 +248,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "empty chairs"
+            "query": "empty old tavern"
           },
           "word": "no buyers"
         },
@@ -234,7 +256,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "wilting tulip time lapse"
+            "query": "wilted tulips"
           },
           "word": "prices collapsed"
         }
@@ -243,20 +265,21 @@
     },
     {
       "id": "virus",
-      "text": "In 1928, the cause was proven: a virus, spread by aphids, that breaks the color and weakens the bulb.",
+      "text": "In 1928, the cause was found: a virus, spread by aphids, that breaks the color.",
       "highlight": [
         "1928,",
         "virus,",
         "aphids,",
-        "breaks",
-        "weakens"
+        "breaks"
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "microscope laboratory"
+            "query": "microscope laboratory",
+            "id": "86260",
+            "start": 3
           },
           "graphics": [
             {
@@ -270,7 +293,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "aphids"
+            "query": "aphids",
+            "id": "138441",
+            "start": 2
           },
           "word": "spread by aphids"
         },
@@ -278,7 +303,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "variegated tulip"
+            "query": "bicolor tulip"
           },
           "word": "that breaks"
         }
@@ -298,7 +323,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tulip field rows"
+            "query": "tulip field aerial",
+            "id": "114984",
+            "start": 4
           },
           "graphics": [
             {
@@ -312,7 +339,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dutch windmill"
+            "query": "dutch windmill",
+            "id": "246754",
+            "start": 3
           },
           "word": "But back then"
         }
@@ -322,7 +351,7 @@
   ],
   "sources": [
     {
-      "claim": "A Viceroy (Viseroij) bulb sold for 4,203 guilders (a heavier one; another for 3,000) at the auction in Alkmaar on 5 February 1637: 'In February 1637, 1 sold for 4,203 guilders', overlays 'Alkmaar, 5 February 1637' and '4,203 guilders for 1 bulb'; checked 2026-12-07",
+      "claim": "A Viceroy (Viseroij) bulb sold for 4,203 guilders (a heavier one; another for 3,000) at the auction in Alkmaar on 5 February 1637: 'In 1637, 1 sold for 4,203 guilders', overlays 'Alkmaar, 5 February 1637' and '4,203 guilders for 1 bulb'; checked 2026-12-07",
       "source": "Mike Dash, Tulipomania (1999), chapter 12",
       "url": "https://erenow.org/modern/tulipomania-the-story-of-the-worlds-most-coveted-flower/13.php"
     },
@@ -332,7 +361,7 @@
       "url": "https://penelope.uchicago.edu/encyclopaedia%5Fromana/aconite/tulipomania.html"
     },
     {
-      "claim": "Goldgar found that 300 guilders was 'the equivalent of what a skilled craftsman earned in a year': 'A craftsman earned about 300 a year', overlay '300 guilders a year for a craftsman'; 4,203 / 300 = 14.0 years: 'Trade 14 years of your wages', title '1 bulb, 14 years of wages'; checked 2026-12-07",
+      "claim": "Goldgar found that 300 guilders was 'the equivalent of what a skilled craftsman earned in a year': 'A craftsman made about 300 a year', overlay '300 guilders a year for a craftsman'; 4,203 / 300 = 14.0 years: 'Trade 14 years of your wages', title '1 bulb, 14 years of wages'; checked 2026-12-07",
       "source": "History.com, Tulip Mania: The Flowers That Caused an Economic Crash (Anne Goldgar)",
       "url": "https://www.history.com/articles/tulip-mania-financial-crash-holland"
     },
@@ -357,7 +386,7 @@
       "url": "https://www.britannica.com/story/tulip-mania-how-a-plant-virus-fueled-a-speculative-frenzy"
     },
     {
-      "claim": "The Dutch became obsessed with 'broken' tulips; very occasionally a bulb would break into the coveted flames; the virus causes a gradual weakening of the bulb, reducing the number and strength of offsets; the difficulty of propagating broken bulbs increased their value: 'Nobody could make it happen', 'Those bulbs barely multiplied, so they stayed rare', 'weakens the bulb'; checked 2026-12-07",
+      "claim": "The Dutch became obsessed with 'broken' tulips; very occasionally a bulb would break into the coveted flames; the virus causes a gradual weakening of the bulb, reducing the number and strength of offsets; the difficulty of propagating broken bulbs increased their value: 'Nobody could make it happen', 'Those bulbs barely multiplied, so they stayed rare', 'Those bulbs barely multiplied'; checked 2026-12-07",
       "source": "Amsterdam Tulip Museum, Tulip history: a botanical mystery",
       "url": "https://amsterdamtulipmuseum.com/pages/tulip-history-botanical-mystery-tulipmania"
     },
@@ -367,7 +396,7 @@
       "url": "https://www.countrylife.co.uk/gardens/curious-questions-caused-tulipmania-195392"
     },
     {
-      "claim": "Dorothy Cayley published her results on tulip breaking in the Annals of Applied Biology in November 1928: 'In 1928, the cause was proven: a virus', overlay 'Dorothy Cayley, John Innes, 1928'; checked 2026-12-07",
+      "claim": "Dorothy Cayley published her results on tulip breaking in the Annals of Applied Biology in November 1928: 'In 1928, the cause was found: a virus', overlay 'Dorothy Cayley, John Innes, 1928'; checked 2026-12-07",
       "source": "John Innes Centre, Why do tulips break?",
       "url": "https://www.jic.ac.uk/blog/why-do-tulips-break/"
     },
