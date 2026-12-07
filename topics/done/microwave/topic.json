@@ -103,11 +103,19 @@
       ]
     },
     {
-      "id": "loop",
-      "text": "So the plate carries your food through the hot spots, and you can watch it all, because",
+      "id": "turn",
+      "text": "So the plate carries your food through the hot spots,",
       "highlight": [
         "plate",
-        "watch"
+        "hot"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "and you can watch it all, because",
+      "highlight": [
+        "watch",
+        "because"
       ]
     }
   ],

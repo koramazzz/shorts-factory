@@ -31,8 +31,7 @@
       lamp: { at: [10, 20, -10], color: 0xffd6a0, power: 2.2, reach: 36 },   // reach: cm before it fades, so it lights the cavity, not the counter
       lift: 30,                                   // cm the cut-away covers rise while they fade out
     },
-    // spin: radians a second; fastForward: how much faster it turns while the heat evens out
-    plate: { radius: 13.5, thick: 0.5, y: 1.0, color: 0xe2ecf2, opacity: 0.45, spin: 0.6, fastForward: 3 },
+    plate: { radius: 13.5, thick: 0.5, y: 1.0, color: 0xe2ecf2, opacity: 0.45, spin: 0.6 },   // spin: radians a second
     food: { radius: 11.2, thick: 1.3, color: [0.85, 0.66, 0.4], side: 0xb88a52, grain: 0.07, cells: 6 },
     // thermal view of the food: palette from cold to hot, samples along the turning path, the
     // standing-wave phase (cos^2: a hot spot at the plate's centre), contrast, and how hot the food
@@ -699,17 +698,24 @@
       dip(1 - K.seg(t, 0, CFG.dip));
     },
 
-    // So the plate carries your food through the hot spots, and you can watch it all, because
+    // So the plate carries your food through the hot spots,
+    turn(t, sc, T) {
+      const tp = at(sc, "plate", 0.4), turned = TAU * K.ease(K.seg(t, tp, sc.duration));
+      orbit(S.spots);
+      ovenState({ angle: turned, sweep: turned, power: 1, cut: 1, thermal: 1, gain: K.lerp(1, CFG.heat.gainEnd, turned / TAU) });
+      ovenFrame();
+    },
+
+    // and you can watch it all, because
     loop(t, sc, T) {
-      const tp = at(sc, "plate", 0.4), ta = at(sc, "and", 2.8), tb = at(sc, "because", 4.2), cut = tb - 0.1;
+      const tb = at(sc, "because", 1.6), cut = tb - 0.1;
       if (t >= cut) {                              // the hook's first frame, so the video runs on into it
         orbit(S.front); ovenState({ angle: spin(0), power: 1 }); ovenFrame();
         return;
       }
-      glide(S.spots, S.front, K.seg(t, ta - 0.3, cut));
-      const turned = spin(CFG.plate.fastForward * Math.max(0, t - tp));
-      ovenState({ angle: turned, sweep: turned, power: 1, gain: K.lerp(1, CFG.heat.gainEnd, K.seg(turned, 0, TAU)),
-                  thermal: 1 - K.seg(t, ta, cut - 0.2), cut: 1 - K.seg(t, ta - 0.3, cut - 0.2) });
+      const p = K.seg(t, 0, cut);                  // the heat has evened out into rings, so the plate's angle no longer shows
+      glide(S.spots, S.front, p);
+      ovenState({ angle: TAU + spin(t), sweep: TAU, power: 1, gain: CFG.heat.gainEnd, thermal: 1 - K.seg(p, 0.2, 0.85), cut: 1 - K.seg(p, 0, 0.85) });
       ovenFrame();
     },
   };
