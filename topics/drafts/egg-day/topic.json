@@ -2,8 +2,440 @@
   "id": "egg-day",
   "format": "footage",
   "ending": "loop",
-  "title": "",
+  "title": "4.5 Billion Eggs a Day vs the Moon",
+  "description": "How many eggs are laid in the world every day? About 4.5 billion, or 52,000 every second: world egg production was 1.6 trillion eggs a year from 7.9 billion laying hens (FAO, 2020), about 1 hen for every person on Earth.\nEach egg is about 5 centimeters long, so 1 day of eggs laid end to end would stretch over 200,000 kilometers, more than halfway to the Moon, and in under 2 days the line reaches it. Each hen lays about 4 eggs a week, and 1 day of eggs weighs about 237,000 tonnes, more than 23 Eiffel Towers.",
+  "hashtags": [
+    "#shorts",
+    "#eggs",
+    "#chickens",
+    "#food",
+    "#science"
+  ],
+  "tags": [
+    "how many eggs are laid per day",
+    "how many eggs a day",
+    "how many eggs are produced in the world",
+    "world egg production",
+    "how many chickens are in the world",
+    "how many laying hens are there",
+    "how many eggs does a hen lay",
+    "laying hens",
+    "egg facts",
+    "eggs",
+    "chickens",
+    "distance to the moon",
+    "scale comparison",
+    "food facts",
+    "food shorts"
+  ],
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Before your breakfast is cold, hens lay millions of eggs. But 1 day of them, laid end to end, would reach past halfway to the Moon.",
+      "highlight": [
+        "millions",
+        "1",
+        "day",
+        "Moon."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fried egg pan"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hens barn"
+          },
+          "word": "hens lay millions"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "egg trays"
+          },
+          "word": "But 1 day",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "1 day of eggs, end to end",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "moon night sky"
+          },
+          "word": "past halfway"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "count",
+      "text": "Here is the count: about 4.5 billion eggs a day, or 52,000 every second.",
+      "highlight": [
+        "4.5",
+        "billion",
+        "52,000",
+        "second."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "eggs conveyor"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 4.5,
+              "suffix": " billion",
+              "label": "eggs laid every day",
+              "decimals": 1,
+              "at": 0.7,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "eggs production line"
+          },
+          "word": "52,000 every",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 52000,
+              "suffix": "",
+              "label": "eggs every second",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "length",
+      "text": "Each one is about 5 centimeters long. Line them up, and the row runs over 200,000 kilometers.",
+      "highlight": [
+        "5",
+        "centimeters",
+        "200,000",
+        "kilometers."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "egg close up"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 5,
+              "suffix": " cm",
+              "label": "the length of 1 egg",
+              "decimals": 0,
+              "at": 0.5,
+              "count": 0.5,
+              "prefix": "~"
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "eggs in a row"
+          },
+          "word": "Line them up",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 200000,
+              "suffix": "+",
+              "label": "km of eggs, from 1 day",
+              "decimals": 0,
+              "at": 0.9,
+              "count": 0.9
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "hens",
+      "text": "Who lays them all? Around 7.9 billion hens, about 1 for every person on Earth.",
+      "highlight": [
+        "7.9",
+        "billion",
+        "every",
+        "person"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hen close up"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "chickens farm"
+          },
+          "word": "Around 7.9",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 7.9,
+              "suffix": " billion",
+              "label": "laying hens",
+              "decimals": 1,
+              "at": 0.1,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "city aerial view"
+          },
+          "word": "about 1 for",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 0,
+              "scale": "linear",
+              "items": [
+                {
+                  "label": "Laying hens (2020)",
+                  "value": 7.9,
+                  "text": "7.9 billion"
+                },
+                {
+                  "label": "People (2020)",
+                  "value": 7.8,
+                  "text": "7.8 billion"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "pace",
+      "text": "Each lays about 4 eggs a week.",
+      "highlight": [
+        "4",
+        "week."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hen nest eggs"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 4,
+              "suffix": " eggs",
+              "label": "per hen, every week",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.5
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "weight",
+      "text": "Together, 1 day of eggs weighs about 237,000 tonnes, more than 23 Eiffel Towers.",
+      "highlight": [
+        "237,000",
+        "tonnes,",
+        "23",
+        "Eiffel"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "egg cartons stacked"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 237000,
+              "suffix": "",
+              "label": "tonnes of eggs, every day",
+              "decimals": 0,
+              "at": 1.0,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "eiffel tower"
+          },
+          "word": "more than 23",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 23,
+              "suffix": "+",
+              "label": "Eiffel Towers, every day",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "moon",
+      "text": "Keep the line going, and in under 2 days, it reaches the Moon.",
+      "highlight": [
+        "under",
+        "2",
+        "days,",
+        "Moon."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "eggs rolling"
+          },
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.2,
+              "highlight": 2,
+              "scale": "linear",
+              "items": [
+                {
+                  "label": "1 day of eggs",
+                  "value": 224440,
+                  "text": "200,000+ km"
+                },
+                {
+                  "label": "Earth to the Moon",
+                  "value": 384400,
+                  "text": "384,400 km"
+                },
+                {
+                  "label": "2 days of eggs",
+                  "value": 448880,
+                  "text": "400,000+ km"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "full moon"
+          },
+          "word": "it reaches"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "loop",
+      "text": "And the next line is already growing, because",
+      "highlight": [
+        "next",
+        "growing,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hen laying egg"
+          }
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "In 2020 there were 7.9 billion laying hens worldwide (7,899 million) producing 1.6 trillion shell eggs (1,642.9 billion; consumption and hatching eggs), 86.7 million tonnes (FAOSTAT): 1,642.9 billion / 366 days (2020 was a leap year) = 4.49 billion a day, 'about 4.5 billion eggs a day'; / 86,400 seconds = 51,954, '52,000 every second'; 52,000 a second is over 3 million a minute, 'Before your breakfast is cold, hens lay millions of eggs'; 'Around 7.9 billion hens'; 1,642.9 / 7.899 = 208 eggs per hen a year = 4.0 a week, 'Each lays about 4 eggs a week'; 86.7 million tonnes / 366 = 236,900 tonnes a day, 'about 237,000 tonnes'; 86.7 million tonnes / 1,642.9 billion = 52.8 g per egg on average (own calculations); checked 2026-12-08",
+      "source": "Compassion in World Farming, Review of global egg production 2023, Table 1 (FAOSTAT data for 2020)",
+      "url": "https://www.compassioninfoodbusiness.com/media/7455153/review-of-global-egg-production-2023.pdf"
+    },
+    {
+      "claim": "World egg production was 100 Mt in 2024, 94% of it hen eggs (94 Mt, up from 86.7 Mt in 2020), so the 2020 per-day figures said in the video are a floor for today; checked 2026-12-08",
+      "source": "FAO, Agricultural production statistics 2010-2024 (statistics highlights)",
+      "url": "https://www.fao.org/statistics/highlights-archive/highlights-detail/agricultural-production-statistics-2010-2024/en"
+    },
+    {
+      "claim": "White Leghorn eggs averaged 54.39 mm long (egg weight 57.78 g); the average egg of 2020 (52.8 g) is a little smaller, about 5.3 cm: 'about 5 centimeters long', overlay '~5 cm'; checked 2026-12-08",
+      "source": "Veterinary World 8(4): 449-452 (2015), Evaluation of different egg quality traits and interpretation of their mode of inheritance in White Leghorns, results table",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4774790"
+    },
+    {
+      "claim": "Second check of egg length: eggs of laying hens aged 55 to 95 weeks were 5.79 to 5.84 cm long, so 5 cm per egg is a safe lower bound; checked 2026-12-08",
+      "source": "Effects of rearing systems on the eggshell quality, bone parameters and expression of genes related to bone remodeling in aged laying hens, Table 2 (PMC9470921)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9470921/table/T2"
+    },
+    {
+      "claim": "Moon's average distance is 384,400 km (238,855 miles); half is 192,200 km. 1 day of eggs at 5 cm each = 224,440 km ('over 200,000 kilometers', overlay '200,000+'), more than half: 'past halfway to the Moon'; 2 days at 5 cm = 448,880 km, more than 384,400 km (overlay '400,000+ km'): 'in under 2 days, it reaches the Moon' (384,400 / 224,440 = 1.71 days at 5 cm, less at 5.3 cm) (own calculation); checked 2026-12-08",
+      "source": "NASA Science, Earth's Moon: Facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "claim": "The world population stood at 7.8 billion in 2020 (Joseph Chamie, former director of the UN Population Division), against 7.9 billion laying hens the same year: 'about 1 for every person on Earth', bars '7.9 billion' vs '7.8 billion'; checked 2026-12-08",
+      "source": "YaleGlobal Online, World Population: 2020 Overview (Joseph Chamie)",
+      "url": "https://archive-yaleglobal.yale.edu/content/world-population-2020-overview"
+    },
+    {
+      "claim": "Total weight of the Eiffel Tower is 10,100 tonnes (metal frame 7,300 tonnes): 236,900 / 10,100 = 23.5, 'more than 23 Eiffel Towers', overlay '23+' (own calculation); checked 2026-12-08",
+      "source": "Official Eiffel Tower website (SETE), Key figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    }
+  ]
 }
