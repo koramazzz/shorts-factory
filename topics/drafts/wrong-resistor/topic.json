@@ -80,42 +80,6 @@
         "fail.",
         "1956,",
         "heart."
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "breadboard"
-          }
-        },
-        {
-          "word": "should",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "electronic parts"
-          }
-        },
-        {
-          "word": "circuit",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "transistor"
-          }
-        },
-        {
-          "word": "fail.",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "electronics workbench"
-          }
-        },
-        {
-          "word": "But in 1956,"
-        }
       ]
     },
     {
@@ -178,39 +142,6 @@
         "1",
         "million",
         "lucky,"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "capacitor"
-          }
-        },
-        {
-          "word": "million",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "diode"
-          }
-        },
-        {
-          "word": "implanted",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "electronic circuit"
-          }
-        },
-        {
-          "word": "Lucky,",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "printed circuit board"
-          }
-        }
       ]
     }
   ],
@@ -221,7 +152,7 @@
       "url": "https://www.buffalo.edu/research/about-us/units.host.html/content/shared/smbs/research_highlights/pacemaker.detail.html"
     },
     {
-      "claim": "Greatbatch connected a 1 MΩ resistor instead of a 10 kΩ resistor while working on an oscillator for recording fast heart rhythms: 'It needed a 10,000 ohm resistor. He grabbed 1 million ohms' (1,000,000 / 10,000 = 100: '100 times too much'); the device was first implanted in a human patient in 1960; checked 2026-12-08",
+      "claim": "Greatbatch connected a 1 MΩ resistor instead of a 10 kΩ resistor while working on an oscillator for recording fast heart rhythms: 'It needed a 10,000 ohm resistor. He grabbed 1 million ohms' (1,000,000 / 10,000 = 100: '100 times too much'); in 1958 Greatbatch asked surgeon William Chardack to help him implant the device at the animal lab; it was first implanted in a human patient in 1960; checked 2026-12-08",
       "source": "Heart Rhythm Society, 40th Anniversary: Wilson Greatbatch",
       "url": "https://hrsonline.org/40th-Anniversary/Wilson-Greatbatch"
     },
@@ -256,7 +187,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/21707667/"
     },
     {
-      "claim": "Nearly one million pacemakers are installed annually worldwide: 'about 1 million are implanted every year'; in 1956 Greatbatch, at SUNY Buffalo, chose the wrong size resistor and the circuit emitted intermittent electrical pulses; checked 2026-12-08",
+      "claim": "Nearly one million pacemakers are installed annually worldwide: 'about 1 million are implanted every year'; in 1956 Greatbatch, at SUNY Buffalo, chose the wrong size resistor and the circuit emitted intermittent electrical pulses; on May 7, 1958, doctors at the Veterans Administration Hospital in Buffalo tested a two-cubic-inch model that controlled a dog's heartbeat; checked 2026-12-08",
       "source": "National Academy of Engineering, Memorial Tributes: Volume 18 (2014), Wilson Greatbatch",
       "url": "https://www.nationalacademies.org/read/18959/chapter/22"
     }
