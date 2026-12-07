@@ -64,7 +64,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggs"
+            "query": "raw eggs",
+            "id": "65734",
+            "start": 3.0
           },
           "word": "But 1 day",
           "graphics": [
@@ -102,7 +104,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chicken eggs"
+            "query": "eggs"
           },
           "graphics": [
             {
@@ -120,7 +122,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "egg farm"
+            "query": "egg"
           },
           "word": "52,000 every",
           "graphics": [
@@ -152,7 +154,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "brown egg"
+            "query": "eggshell"
           },
           "graphics": [
             {
@@ -171,7 +173,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggs basket"
+            "query": "boiled eggs"
           },
           "word": "Line them up",
           "graphics": [
@@ -274,7 +276,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hen eggs straw"
+            "query": "chicken coop eggs",
+            "id": "130616",
+            "start": 4.0
           },
           "graphics": [
             {
@@ -305,7 +309,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "egg carton"
+            "query": "poultry farm"
           },
           "graphics": [
             {
@@ -357,7 +361,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "raw eggs"
+            "query": "egg yolk"
           },
           "graphics": [
             {
@@ -410,7 +414,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chicken coop eggs"
+            "query": "hen house"
           }
         }
       ],
@@ -453,5 +457,12 @@
       "source": "Official Eiffel Tower website (SETE), Key figures",
       "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
     }
-  ]
+  ],
+  "overrides": {
+    "assets": {
+      "pixabay": {
+        "max_candidates": 20
+      }
+    }
+  }
 }
