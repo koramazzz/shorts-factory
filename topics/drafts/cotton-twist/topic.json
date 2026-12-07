@@ -27,14 +27,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fabric macro"
+            "query": "cotton fabric"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "t-shirt"
+            "query": "shirt"
           },
           "word": "cotton shirt"
         },
@@ -42,7 +42,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cotton fiber"
+            "query": "cotton"
           },
           "word": "fibers about 3"
         },
@@ -50,7 +50,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "thread macro"
+            "query": "sewing thread"
           },
           "word": "nothing glues"
         },
@@ -66,7 +66,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fabric texture"
+            "query": "fabric"
           },
           "word": "Watch how"
         }
@@ -75,7 +75,7 @@
     },
     {
       "id": "boll",
-      "text": "It starts in a cotton boll: nearly 500,000 fibers, each one a single cell.",
+      "text": "Cotton grows in a boll: nearly 500,000 fibers, each one a single cell.",
       "highlight": [
         "boll:",
         "500,000",
@@ -87,14 +87,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cotton boll"
+            "query": "cotton plant"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cotton plant"
+            "query": "cotton flower"
           },
           "word": "nearly 500,000"
         },
@@ -102,7 +102,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cotton field"
+            "query": "cotton farm"
           },
           "word": "each one"
         }
@@ -110,54 +110,11 @@
       "fx": []
     },
     {
-      "id": "card",
-      "text": "A gin strips them off the seeds, and carding brushes them side by side.",
-      "highlight": [
-        "gin",
-        "seeds,",
-        "carding",
-        "side"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "raw cotton"
-          }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "cotton harvest"
-          },
-          "word": "off the seeds"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "carding"
-          },
-          "word": "and carding"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "textile factory"
-          },
-          "word": "side by side"
-        }
-      ],
-      "fx": []
-    },
-    {
       "id": "spin",
-      "text": "Then a spinning machine twists them into yarn, up to 2,500 turns a second.",
+      "text": "A spinning mill combs them straight, then twists them into yarn, up to 2,500 turns a second.",
       "highlight": [
         "spinning",
+        "mill",
         "twists",
         "yarn,",
         "2,500"
@@ -167,22 +124,30 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "spinning mill"
+            "query": "textile"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "textile machine"
+            "query": "spool"
           },
-          "word": "twists them"
+          "word": "combs them"
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bobbins"
+            "query": "thread spool"
+          },
+          "word": "then twists"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bobbin"
           },
           "word": "into yarn"
         },
@@ -190,7 +155,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "spinning machine"
+            "query": "spinning"
           },
           "word": "up to 2,500"
         }
@@ -211,14 +176,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "spinning wheel"
+            "query": "spinning wool"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "yarn macro"
+            "query": "rope"
           },
           "word": "The twist"
         },
@@ -226,7 +191,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "rope macro"
+            "query": "twine"
           },
           "word": "against its"
         },
@@ -234,7 +199,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "thread"
+            "query": "wool"
           },
           "word": "Pull,"
         },
@@ -242,7 +207,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "wool yarn"
+            "query": "knot"
           },
           "word": "friction stops"
         }
@@ -251,36 +216,28 @@
     },
     {
       "id": "knit",
-      "text": "Knitted, dyed and sewn, 1 bale becomes about 1,200 T-shirts.",
+      "text": "Knitted and sewn, 1 bale of cotton becomes about 1,200 T-shirts.",
       "highlight": [
-        "knitted,",
-        "dyed",
+        "knitted",
         "sewn,",
         "1",
         "bale",
-        "1,200"
+        "1,200",
+        "t-shirts."
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "knitting machine"
+            "query": "knitting"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fabric dyeing"
-          },
-          "word": "dyed"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "sewing machine"
+            "query": "loom"
           },
           "word": "and sewn"
         },
@@ -288,7 +245,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cotton bales"
+            "query": "weaving"
           },
           "word": "1 bale"
         },
@@ -296,7 +253,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "t-shirts"
+            "query": "clothes"
           },
           "word": "about 1,200"
         }
@@ -316,14 +273,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "white t-shirt"
+            "query": "folded clothes"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clothesline shirts"
+            "query": "laundry"
           },
           "word": "Your shirt"
         },
@@ -331,7 +288,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "shirts hanging"
+            "query": "wardrobe"
           },
           "word": "by a twist"
         }
@@ -349,12 +306,19 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cotton field sunset"
+            "query": "cotton field"
           }
         }
       ],
       "fx": []
     }
   ],
-  "sources": []
+  "sources": [],
+  "overrides": {
+    "assets": {
+      "pixabay": {
+        "max_candidates": 12
+      }
+    }
+  }
 }
