@@ -137,9 +137,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clock ticking",
-            "id": "49220",
-            "start": 4
+            "query": "clock mechanism",
+            "id": "144362",
+            "start": 3
           },
           "graphics": [
             {
