@@ -1,0 +1,24 @@
+{
+ "topic": "angel-steps",
+ "shots": [
+  {
+   "scene": "lake",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Mexico City began on an island in a lake, in 1325.",
+   "provider": "nasa",
+   "kind": "image",
+   "query": "Lake Texcoco",
+   "sheet": "lake-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "iss070e027906",
+     "title": "iss070e027906",
+     "page": "https://images.nasa.gov/details/iss070e027906",
+     "duration": 0
+    }
+   ]
+  }
+ ]
+}
