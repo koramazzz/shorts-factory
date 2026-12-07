@@ -23,7 +23,7 @@
     "seed dispersal",
     "birds plant forests",
     "birds eat insects",
-    "ecosystem collapse",
+    "invasive species",
     "nature shorts"
   ],
   "overlay": "doc",
@@ -282,25 +282,11 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fallen apples grass"
+            "query": "forest floor under trees",
+            "id": "27113",
+            "start": 1
           },
           "word": "Now they"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "acorns forest floor"
-          },
-          "word": "under the"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "fruit on ground under tree"
-          },
-          "word": "parent,"
         },
         {
           "broll": {
