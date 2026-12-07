@@ -21,7 +21,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "smartphone map hand"
+            "query": "navigation phone car"
           },
           "graphics": [
             {
@@ -36,7 +36,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "satellite solar panels space"
+            "query": "satellite solar panels space",
+            "id": "20763",
+            "start": 8
           },
           "word": "Lose GPS"
         },
@@ -95,9 +97,9 @@
         },
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "communication satellite"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "GPS satellite"
           },
           "word": "Each satellite",
           "graphics": [
@@ -113,8 +115,8 @@
             "provider": "pixabay",
             "kind": "video",
             "query": "smartphone in hand street",
-            "id": "202987",
-            "start": 2
+            "id": "1110",
+            "start": 0.5
           },
           "word": "your phone finds",
           "graphics": [
@@ -310,7 +312,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "satellite earth orbit 3d"
+            "query": "night sky stars timelapse"
           },
           "graphics": [
             {
