@@ -1,0 +1,167 @@
+{
+ "topic": "iguana-raft",
+ "shots": [
+  {
+   "scene": "riders",
+   "shot": 1,
+   "word": "a species",
+   "text": "On it: at least 15 green iguanas, a species the island had never had.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "iguana",
+   "sheet": "riders-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "210316",
+     "title": "iguana, lizard, fijian iguana, reptile, tongue, turquoise, crested iguana",
+     "page": "https://pixabay.com/videos/id-210316/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "104235",
+     "title": "iguana, green iguana, lizard, reptile, wildlife",
+     "page": "https://pixabay.com/videos/id-104235/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "72381",
+     "title": "lizard, iguana, chameleon, reptile, scales, animal, exotarium",
+     "page": "https://pixabay.com/videos/id-72381/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "67500",
+     "title": "chameleon, iguana, lizard, reptile, animal, nature, exotic, head, creature, tropical",
+     "page": "https://pixabay.com/videos/id-67500/",
+     "duration": 23.0
+    },
+    {
+     "n": 4,
+     "id": "39992",
+     "title": "lizard, close up, iguana, reptile, wildlife, reptiles, dandruff, scaly, eye",
+     "page": "https://pixabay.com/videos/id-39992/",
+     "duration": 18.0
+    },
+    {
+     "n": 5,
+     "id": "67513",
+     "title": "lizard, iguana, reptile, head, calm, skin, hunter, nature, animal",
+     "page": "https://pixabay.com/videos/id-67513/",
+     "duration": 23.0
+    }
+   ]
+  },
+  {
+   "scene": "now",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Today they have spread across the island, and breed with its rare native iguanas.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "iguana costa rica",
+   "sheet": "now-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "245673",
+     "title": "costa rica, sloth, slow, wildlife, nature, tree, slowness",
+     "page": "https://pixabay.com/videos/id-245673/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "158230",
+     "title": "palm trees, beach, ocean, rising shot, drone, landscape, costa rica",
+     "page": "https://pixabay.com/videos/id-158230/",
+     "duration": 24.0
+    },
+    {
+     "n": 2,
+     "id": "218213",
+     "title": "beach, ocean, sunset, dusk, scenery, nature, landscape, costa rica",
+     "page": "https://pixabay.com/videos/id-218213/",
+     "duration": 27.0
+    },
+    {
+     "n": 3,
+     "id": "139481",
+     "title": "costa rica, san jose, architecture, sky, city, urban, building, drone, road, San José, San José Province, Costa Rica",
+     "page": "https://pixabay.com/videos/id-139481/",
+     "duration": 17.0
+    },
+    {
+     "n": 4,
+     "id": "139486",
+     "title": "costa rica, caribbean, sea, sky, drone, ocean, beach, nature, water, sand, black sand, Limón Province, Puerto Viejo de Talamanca, Costa Rica",
+     "page": "https://pixabay.com/videos/id-139486/",
+     "duration": 17.0
+    },
+    {
+     "n": 5,
+     "id": "139482",
+     "title": "costa rica, san jose, architecture, sky, drone, city, urban, building, road, San José, San José Province, Costa Rica",
+     "page": "https://pixabay.com/videos/id-139482/",
+     "duration": 21.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "iguana mexico",
+   "sheet": "close-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "210316",
+     "title": "iguana, lizard, fijian iguana, reptile, tongue, turquoise, crested iguana",
+     "page": "https://pixabay.com/videos/id-210316/",
+     "duration": 21.0
+    },
+    {
+     "n": 1,
+     "id": "104235",
+     "title": "iguana, green iguana, lizard, reptile, wildlife",
+     "page": "https://pixabay.com/videos/id-104235/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "31822",
+     "title": "street, walking, city, people, urban, walk, busy, sidewalk, mexico, metro, subway, Mexico City, Mexico",
+     "page": "https://pixabay.com/videos/id-31822/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "148311",
+     "title": "road, buildings, facade, mexico, city, urban, drone, architecture, Mexico City, Mexico",
+     "page": "https://pixabay.com/videos/id-148311/",
+     "duration": 18.0
+    },
+    {
+     "n": 4,
+     "id": "10835",
+     "title": "swimming, sea, ocean, mexico, snorkeling, tropical, beach, paradise, exotic, aquatic, summer, water, outdoor, natural, blue, nature, marine, tranquil, lagoon",
+     "page": "https://pixabay.com/videos/id-10835/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "148316",
+     "title": "buildings, mexico, city, sky, drone, travel, architecture, Mexico City, Mexico",
+     "page": "https://pixabay.com/videos/id-148316/",
+     "duration": 20.0
+    }
+   ]
+  }
+ ]
+}
