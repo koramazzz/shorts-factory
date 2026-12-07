@@ -235,6 +235,31 @@
 
   const at = (K, sc, phrase, fallback) => K.wordAt(sc, phrase) ?? fallback;
 
+  // a point on the unit globe for a latitude and longitude (degrees), matching the equirectangular
+  // Earth maps on a SphereGeometry
+  function surface(lat, lon) {
+    const la = THREE.MathUtils.degToRad(lat), phi = THREE.MathUtils.degToRad(lon + 180);
+    return V([-Math.cos(phi) * Math.cos(la), Math.sin(la), Math.sin(phi) * Math.cos(la)]);
+  }
+
+  // camera poses { eye, target, up, fov }: a blend slides the aim point and changes the distance and
+  // the field of view on a log scale, so a deep zoom reads as one even move
+  function blendPose(a, b, p) {
+    if (p <= 0) return a;
+    if (p >= 1) return b;
+    const lerpLog = (x, y) => Math.exp(Math.log(x) + (Math.log(y) - Math.log(x)) * p);
+    const target = a.target.clone().lerp(b.target, p);
+    const da = a.eye.clone().sub(a.target), db = b.eye.clone().sub(b.target);
+    const dir = da.clone().normalize().lerp(db.clone().normalize(), p).normalize();
+    return { eye: target.clone().add(dir.multiplyScalar(lerpLog(da.length(), db.length()))), target,
+             up: a.up.clone().lerp(b.up, p).normalize(), fov: lerpLog(a.fov, b.fov) };
+  }
+
+  function aimCamera(camera, pose) {
+    camera.position.copy(pose.eye); camera.up.copy(pose.up); camera.fov = pose.fov;
+    camera.lookAt(pose.target); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+  }
+
   window.SPACE = { V, world, clip, texture, earthMaterial, atmosphereMaterial, planetWithAir, paintedPlanet,
-                   basketball, glow, starField, project, screenRadius, at, palettes };
+                   basketball, glow, starField, project, screenRadius, at, palettes, surface, blendPose, aimCamera };
 })();
