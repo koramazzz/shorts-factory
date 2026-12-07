@@ -84,8 +84,9 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Inside a narrow hand-carved underground tunnel of packed earth and rock, a shallow stream of clear water flowing steadily along the floor toward the camera, a single small oil lamp on a ledge giving warm light, slow push forward along the tunnel. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
-            "id": "qanat/tunnel.mp4"
+            "query": "Clear water pouring out of the arched mouth of an ancient underground tunnel into an open earthen irrigation channel that runs between green pomegranate orchards and mud-brick walls in a desert village, soft morning light, slow drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/outlet.mp4",
+            "start": 0.0
           },
           "graphics": [
             {
@@ -94,15 +95,6 @@
               "at": 0.1
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Clear water pouring out of the arched mouth of an ancient underground tunnel into an open earthen irrigation channel that runs between green pomegranate orchards and mud-brick walls in a desert village, soft morning light, slow drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
-            "id": "qanat/outlet.mp4"
-          },
-          "word": "gravity alone"
         }
       ],
       "fx": []
@@ -130,87 +122,11 @@
     },
     {
       "id": "gonabad",
-      "text": "At Gonabad, the deepest shaft drops 300 meters. More than 30 kilometers of tunnel still carry water to nearly 40,000 people.",
+      "text": "At Gonabad, the deepest shaft drops 300 meters. More than 30 kilometers of tunnel still carry water to nearly 40,000 people. Long before engines, the only pump was a gentle slope. Follow for more.",
       "highlight": [
         "300",
         "30",
-        "40,000"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Slow aerial drone shot gliding along a long straight line of round crater-like mounds of dug earth, each with a dark hole in its centre, stretching across a dry beige desert plain toward distant brown mountains, early morning low sun, long shadows. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
-            "id": "qanat/craters.mp4",
-            "start": 5.0
-          },
-          "graphics": [
-            {
-              "kind": "tag",
-              "text": "Gonabad, Iran",
-              "at": 0.1
-            },
-            {
-              "kind": "stat",
-              "value": 300,
-              "suffix": " meters",
-              "label": "deepest shaft",
-              "decimals": 0,
-              "at": 1.0,
-              "count": 0.8
-            }
-          ]
-        },
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Inside a narrow hand-carved underground tunnel of packed earth and rock, a shallow stream of clear water flowing steadily along the floor toward the camera, a single small oil lamp on a ledge giving warm light, slow push forward along the tunnel. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
-            "id": "qanat/tunnel.mp4",
-            "start": 5.2
-          },
-          "word": "More than 30",
-          "graphics": [
-            {
-              "kind": "stat",
-              "value": 30,
-              "suffix": "+ km",
-              "label": "of tunnel",
-              "decimals": 0,
-              "at": 0.3,
-              "count": 0.8
-            }
-          ]
-        },
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Clear water pouring out of the arched mouth of an ancient underground tunnel into an open earthen irrigation channel that runs between green pomegranate orchards and mud-brick walls in a desert village, soft morning light, slow drift. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
-            "id": "qanat/outlet.mp4",
-            "start": 4.5
-          },
-          "word": "still carry",
-          "graphics": [
-            {
-              "kind": "stat",
-              "value": 40000,
-              "prefix": "~",
-              "label": "people supplied",
-              "decimals": 0,
-              "at": 0.6,
-              "count": 0.8
-            }
-          ]
-        }
-      ],
-      "fx": []
-    },
-    {
-      "id": "payoff",
-      "text": "Long before engines, the only pump was a gentle slope.",
-      "highlight": [
+        "40,000",
         "engines,",
         "slope."
       ],
@@ -219,36 +135,66 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Wide golden-hour aerial shot of small bright green fields and orchards of an old oasis in a dry desert valley, narrow earthen irrigation channels lined with trees running between the fields, bare beige mountains behind, slow forward drift. No roads, no cars, no power lines, no modern buildings. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
-            "id": "qanat/fields.mp4"
+            "query": "Inside a narrow hand-carved underground tunnel of packed earth and rock, a shallow stream of clear water flowing steadily along the floor toward the camera, a single small oil lamp on a ledge giving warm light, slow push forward along the tunnel. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
+            "id": "qanat/tunnel.mp4",
+            "start": 0.3
           }
-        }
-      ],
-      "fx": []
-    },
-    {
-      "id": "close",
-      "text": "Follow for more.",
-      "highlight": [],
-      "shots": [
+        },
         {
           "broll": {
             "provider": "generated",
             "kind": "video",
             "query": "Wide golden-hour aerial shot of small bright green fields and orchards of an old oasis in a dry desert valley, narrow earthen irrigation channels lined with trees running between the fields, bare beige mountains behind, slow forward drift. No roads, no cars, no power lines, no modern buildings. Vertical 9:16, realistic documentary film look, no text, no logos, no flags, no people, no faces.",
             "id": "qanat/fields.mp4",
-            "start": 5.0
+            "start": 0.3
           },
-          "graphics": [
-            {
-              "kind": "follow",
-              "text": "Follow for more",
-              "at": 0.1
-            }
-          ]
+          "word": "to nearly"
         }
       ],
-      "fx": []
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "Gonabad, Iran",
+          "at": 0.1,
+          "until": 3.9
+        },
+        {
+          "kind": "stat",
+          "value": 300,
+          "suffix": " meters",
+          "label": "deepest shaft",
+          "decimals": 0,
+          "at": 1.0,
+          "count": 0.8,
+          "until": 3.9
+        },
+        {
+          "kind": "stat",
+          "value": 30,
+          "suffix": "+ km",
+          "label": "of tunnel",
+          "decimals": 0,
+          "at": 4.1,
+          "count": 0.8,
+          "until": 7.3
+        },
+        {
+          "kind": "stat",
+          "value": 40000,
+          "prefix": "~",
+          "label": "people supplied",
+          "decimals": 0,
+          "at": 7.6,
+          "count": 0.8,
+          "until": 9.5
+        },
+        {
+          "kind": "follow",
+          "text": "Follow for more",
+          "at": 13.1
+        }
+      ]
     }
   ],
   "sources": [
