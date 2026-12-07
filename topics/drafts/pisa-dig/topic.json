@@ -3,7 +3,7 @@
   "format": "3d",
   "ending": "loop",
   "title": "How 38 m³ of Soil Saved Pisa's Tower",
-  "description": "TBD",
+  "description": "How was the Leaning Tower of Pisa saved from falling? Engineers dug under it: between 1999 and 2001 they drilled under its high north side and pulled out about 38 cubic meters of soil, and the tower swung back about 45 cm.\nShown in 3D: by 1990 the tower leaned 5.5 degrees, its upper floors hung about 4.5 m out, and the lean still grew by about 1.5 mm a year at the top, so it was closed to the public. Its 14,500 tonnes stand on soft silt and clay, and the ground under the south side is softer, so that side kept sinking. After lead weights on the north side held it as a first step, soil extraction drills slid in just beneath the north edge of the foundation and took out 15 to 20 liters at a time. The small cavities closed, the north side settled, and the lean dropped by about half a degree, back to where it was in 1838. Engineers say it is now stable for at least 200 years.",
   "overlay": "pisa-dig",
   "data": {
     "leanDeg": 5.5,
@@ -21,12 +21,13 @@
     "closedYear": 1990,
     "digYear": 1999,
     "backToYear": 1838,
-    "safeYears": 200
+    "safeYears": 200,
+    "doneYear": 2001
   },
   "scenes": [
     {
       "id": "hook",
-      "text": "To stop a falling tower, you would never dig under it. But in 1999, that is exactly what engineers did in Pisa.",
+      "text": "To stop a falling tower, you would never dig under it. But in 1999, that is what engineers did in Pisa.",
       "highlight": [
         "falling",
         "dig",
@@ -38,7 +39,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "leaning tower of pisa"
+            "query": "leaning tower of pisa",
+            "id": "114507",
+            "start": 3.8
           }
         },
         {
@@ -49,30 +52,21 @@
     },
     {
       "id": "lean",
-      "text": "By 1990, it leaned 5.5 degrees. Its top hung 4.5 meters out, and it was still moving.",
+      "text": "By 1990, it leaned 5.5 degrees, its top 4.5 meters out, and still moving.",
       "highlight": [
         "1990,",
         "5.5",
         "4.5",
         "moving."
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "pisa drone"
-          }
-        }
       ]
     },
     {
       "id": "soil",
-      "text": "Its 14,500 tonnes stand on soft ground, and the south side is softer. That side kept sinking.",
+      "text": "Its 14,500 tonnes sit on soft ground, softer to the south. That side kept sinking.",
       "highlight": [
         "14,500",
         "soft",
-        "softer.",
+        "softer",
         "sinking."
       ]
     },
@@ -88,54 +82,142 @@
     },
     {
       "id": "settle",
-      "text": "38 cubic meters in all. The high side settled into the gaps, and the top swung back 45 centimeters.",
+      "text": "38 cubic meters in all. The high side settled, and the top swung back 45 centimeters.",
       "highlight": [
         "38",
         "settled",
         "45"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "piazza dei miracoli"
-          }
-        }
-      ]
-    },
-    {
-      "id": "y1838",
-      "text": "Back to where it leaned in 1838.",
-      "highlight": [
-        "1838."
       ]
     },
     {
       "id": "loop",
-      "text": "It still leans, safe for at least 200 years. Strange, because",
+      "text": "Back to its lean of 1838, and safe for at least 200 years. Strange, because",
       "highlight": [
-        "leans,",
+        "1838,",
         "200"
       ],
       "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "pisa tower"
-          }
-        },
+        {},
         {
           "word": "Strange,",
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "pisa italy"
+            "query": "leaning tower of pisa",
+            "id": "114507",
+            "start": 3.8
           }
         }
       ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "'The Tower was just at its critical height and was very close to falling over!' (the 'falling tower' of the hook); checked 2026-12-07",
+      "source": "John Burland, Ingenia (Royal Academy of Engineering): The stabilisation of the Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "'On 9 February 1999 ... the first soil extraction took place'; full extraction ran 21 February 2000 to 6 June 2001 (the '2001' pill on the swung-back tower); checked 2026-12-07",
+      "source": "John Burland, Ingenia: The stabilisation of the Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "'By 1990, the tilt had reached 5.5 degrees'; the tower was closed to the public on 7 January 1990; Burland: in 1990 'the foundations sloped towards the south at 5.5 degrees'; checked 2026-12-07",
+      "source": "Wikipedia, Leaning Tower of Pisa; Ingenia (Burland)",
+      "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+    },
+    {
+      "claim": "'in 1990 the seventh floor overhung the ground by about 4.5 m' ('its top 4.5 meters out'; the overlay measures it at the seventh floor); Burland on NOVA: 'The present tilt is four and a half meters'; checked 2026-12-07",
+      "source": "Ingenia (Burland); PBS NOVA, Fall of the Leaning Tower: Pisa today",
+      "url": "https://www.pbs.org/wgbh/nova/pisa/today.html"
+    },
+    {
+      "claim": "'In 1990 the rate of tilt was equivalent to a horizontal movement at the top of about 1.5 mm per year' ('still moving'; overlay '1.5 mm a year'); checked 2026-12-07",
+      "source": "John Burland, Ingenia: The stabilisation of the Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "'The eight-storey tower is 53.3 m high above ground level and weighs 14,500 metric tonnes'; Wikipedia: 'Its weight is estimated at 14,500 tonnes'; the model is 56 m tall (ICE: 'the 56m tower'; Wikipedia: 55.86 m on the low side); checked 2026-12-07",
+      "source": "Ingenia (Burland); Wikipedia, Leaning Tower of Pisa; Institution of Civil Engineers",
+      "url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/stabilising-the-leaning-tower-of-pisa"
+    },
+    {
+      "claim": "Soft ground: layer A, about 10 m of 'variable soft silty deposits', over layer B, 'very soft sensitive marine clays' to 40 m (overlay 'Soft silt and clay'; drawn as 10 m over clay); the masonry foundation is 19.6 m across (drawn so), Wikipedia: 'a mere three-metre foundation' (drawn 3 m deep); checked 2026-12-07",
+      "source": "John Burland, Ingenia; Wikipedia, Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "Softer to the south: 'the soil under the south side of the monument is more compressible than on the north side'; that side kept sinking: Burland, 'Onset of impending instability is first manifest as an accelerating settlement of the south edge of the foundation', and the tilt kept growing to 1990; checked 2026-12-07",
+      "source": "Penn State Architectural Engineering, Failures: Tower of Pisa; Ingenia (Burland)",
+      "url": "https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Tower_of_Pisa.html"
+    },
+    {
+      "claim": "Lead weights first (description): 600 tonnes of lead on the north side of the foundation in the second half of 1993, raised to 900 tonnes in September 1995, removed from May 2000 to January 2001; checked 2026-12-07",
+      "source": "John Burland, Ingenia: The stabilisation of the Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "Drills under the high side: 'soil extraction tubes adjacent to and just beneath the north side of the foundation' (the tower leans south, so north is the high side), a hollow-stemmed auger in a 180 mm casing; NOVA: 'a special drill 200 mm in diameter' on the north side; drawn as a fan of tubes, thicker than real so they read on screen; checked 2026-12-07",
+      "source": "Ingenia (Burland); PBS NOVA, Pisa today",
+      "url": "https://www.pbs.org/wgbh/nova/pisa/today.html"
+    },
+    {
+      "claim": "'Each time we go in, we extract between 15 and 20 liters of soil' (Burland on NOVA): '15 to 20 liters at a time'; checked 2026-12-07",
+      "source": "PBS NOVA, Fall of the Leaning Tower: Pisa today",
+      "url": "https://www.pbs.org/wgbh/nova/pisa/today.html"
+    },
+    {
+      "claim": "'38 cubic metres of soil removed from underneath the raised end of the tower to slightly straighten it by 45 centimetres' (the overlay's cube is 38 cubic meters, 3.36 m a side); Wikipedia: '38 cubic metres (1,342 cubic feet) of soil from underneath the raised end'; checked 2026-12-07",
+      "source": "Imperial College London news: Prof. who helped save Leaning Tower of Pisa returns to Italy; Wikipedia, Leaning Tower of Pisa",
+      "url": "https://imperial.ac.uk/news/98928/prof-helped-save-leaning-tower-pisa"
+    },
+    {
+      "claim": "'The high side settled': the extraction cavities 'closed gently' and the north side came down; 'the southern edge of the foundation rose during soil extraction'; checked 2026-12-07",
+      "source": "John Burland, Ingenia: The stabilisation of the Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "'The top swung back 45 centimeters': Imperial College and Wikipedia give 45 cm; Britannica 'decreasing the lean by 17 inches (44 cm)'; Burland: 'equivalent to a northward movement of the seventh floor of 440 mm' (ICE gives 38 cm); the overlay measures 45 cm where half a degree of turn makes it, near the top; checked 2026-12-07",
+      "source": "Imperial College London; Wikipedia; Encyclopaedia Britannica; Ingenia (Burland)",
+      "url": "https://www.britannica.com/question/What-efforts-have-been-made-to-ensure-the-Leaning-Tower-of-Pisa-stays-up"
+    },
+    {
+      "claim": "Half a degree (overlay '-0.5°'): 'The target reduction of inclination had been half a degree'; by September 2001 the total reduction was 1830 arc seconds (0.51 degrees); checked 2026-12-07",
+      "source": "John Burland, Ingenia: The stabilisation of the Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "'Back to its lean of 1838': 'The Tower is now back at its inclination in 1838 at the time Gherardesca dug the catino'; Wikipedia: 'returning to its 1838 position'; checked 2026-12-07",
+      "source": "Ingenia (Burland); Wikipedia, Leaning Tower of Pisa",
+      "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+    },
+    {
+      "claim": "'Safe for at least 200 years': in May 2008 engineers announced the tower had stopped moving and 'would be stable for at least 200 years'; ICE: 'secure for at least 200 years' (Burland's pessimistic estimate in 2001: about 300 years before another foundation intervention); checked 2026-12-07",
+      "source": "Wikipedia, Leaning Tower of Pisa; Institution of Civil Engineers",
+      "url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/stabilising-the-leaning-tower-of-pisa"
+    }
+  ],
+  "hashtags": [
+    "#shorts",
+    "#pisa",
+    "#engineering",
+    "#civilengineering",
+    "#history"
+  ],
+  "tags": [
+    "leaning tower of pisa",
+    "how was the leaning tower of pisa saved",
+    "why doesn't the leaning tower of pisa fall",
+    "leaning tower of pisa soil extraction",
+    "leaning tower of pisa engineering",
+    "pisa tower straightened",
+    "soil extraction",
+    "geotechnical engineering",
+    "foundation engineering",
+    "civil engineering",
+    "engineering explained",
+    "engineering shorts",
+    "pisa italy"
+  ]
 }
