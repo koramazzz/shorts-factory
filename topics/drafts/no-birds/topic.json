@@ -151,30 +151,34 @@
         "500",
         "insects"
       ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "prefix": "400–",
+          "value": 500,
+          "from": 500,
+          "label": "million tonnes of insects a year",
+          "decimals": 0,
+          "at": 0.3
+        }
+      ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bee eater bird"
-          },
-          "graphics": [
-            {
-              "kind": "stat",
-              "prefix": "400–",
-              "value": 500,
-              "from": 500,
-              "label": "million tonnes of insects a year",
-              "decimals": 0,
-              "at": 0.3
-            }
-          ]
+            "query": "bee eater bird",
+            "id": "200427",
+            "start": 3
+          }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "swallow feeding chicks"
+            "query": "caterpillar leaf macro",
+            "id": "332270",
+            "start": 2
           },
           "word": "of insects"
         }
@@ -239,7 +243,7 @@
     },
     {
       "id": "seeds",
-      "text": "The trees pay too. Most relied on birds to carry their seeds. Now the seeds fall under the parent, where fewer seedlings survive.",
+      "text": "The trees pay too. Most relied on birds to spread their seeds. Now they drop under the parent, where fewer survive.",
       "highlight": [
         "trees",
         "birds",
@@ -278,9 +282,25 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fruit falling from tree"
+            "query": "fallen apples grass"
           },
-          "word": "Now the"
+          "word": "Now they"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "acorns forest floor"
+          },
+          "word": "under the"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fruit on ground under tree"
+          },
+          "word": "parent,"
         },
         {
           "broll": {
@@ -297,7 +317,7 @@
     },
     {
       "id": "drop",
-      "text": "For 2 native trees, new seedlings dropped by an estimated 61 to 92 percent.",
+      "text": "For 2 native trees, new seedlings fell an estimated 61 to 92 percent.",
       "highlight": [
         "2",
         "61",
