@@ -3,13 +3,51 @@
   "format": "3d",
   "ending": "follow",
   "title": "Toilet Swirl Myth: 24 Hours, 1 Drain",
-  "description": "Draft",
+  "description": "Does a toilet swirl the other way in Australia or the Southern Hemisphere? No. At toilet size, the Coriolis effect from Earth's spin is about 10 million times weaker than gravity, so the rim jets, angled by the maker, decide which way your toilet swirls.\nEarth's spin does curve anything that travels far: right in the north, left in the south. That is why hurricanes turn counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere.\nCan Earth turn a drain at all? In 1962, MIT professor Ascher Shapiro let water rest for 24 hours in a covered tank about 1.8 m wide and 15 cm deep, then drained it. For the first 12 to 15 minutes nothing moved; then a small float turned counterclockwise. In 1965, the same test at the University of Sydney turned clockwise. Shown in 3D: the Coriolis effect, hurricanes on both sides of the equator, a toilet's rim jets, and both tanks.",
   "overlay": "toilet-swirl",
   "textures": [
     "earth",
     "earth_clouds"
   ],
-  "data": {},
+  "data": {
+    "weakerThanGravity": 10000000,
+    "restHours": 24,
+    "stillMinutes": 12,
+    "tankM": 1.8,
+    "depthCm": 15,
+    "sites": {
+      "north": {
+        "place": "Massachusetts",
+        "year": 1962,
+        "turn": 1
+      },
+      "south": {
+        "place": "Sydney",
+        "year": 1965,
+        "turn": -1
+      }
+    },
+    "labels": {
+      "spin": "Earth's spin",
+      "right": "curves right",
+      "left": "curves left",
+      "equator": "Equator",
+      "north": "North",
+      "south": "South",
+      "ccw": "counterclockwise",
+      "cw": "clockwise",
+      "weaker": "weaker than gravity",
+      "jets": "Rim jets",
+      "maker": "angled by the maker",
+      "professor": "Ascher Shapiro, MIT",
+      "cover": "plastic cover",
+      "deep": "deep",
+      "hours": "hours",
+      "minutes": "minutes",
+      "plug": "Pull the plug",
+      "follow": "Follow for more"
+    }
+  },
   "scenes": [
     {
       "id": "hook",
@@ -25,15 +63,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "toilet flush"
-          }
-        },
-        {
-          "word": "flips",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "water drain swirl"
+            "query": "toilet flush",
+            "id": "1926",
+            "start": 1.0
           }
         },
         {
@@ -50,17 +82,6 @@
         "far,",
         "hurricanes",
         "opposite"
-      ],
-      "shots": [
-        {},
-        {
-          "word": "hurricanes",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hurricane from space"
-          }
-        }
       ]
     },
     {
@@ -71,15 +92,6 @@
         "weaker",
         "jets,",
         "maker,"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "flushing toilet water"
-          }
-        }
       ]
     },
     {
@@ -108,25 +120,88 @@
         "storms,",
         "built.",
         "follow"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hurricane satellite"
-          }
-        },
-        {
-          "word": "and your toilet",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "typhoon satellite"
-          }
-        }
       ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "'This force is too tiny to affect rotation in, for example, water that is going down the drains of sinks and toilets'; drains can spin either way in either hemisphere, set by the container's shape and the water's motion: 'Crossing the equator never flips your toilet's swirl'; the Earth's rotation deflects winds to the right north of the equator and to the left south of it, so lows turn counterclockwise in the north and clockwise in the south: 'hurricanes turn opposite ways, north and south', overlay 'curves right', 'curves left', 'counterclockwise', 'clockwise'; checked 2026-12-07",
+      "source": "NOAA Atlantic Oceanographic and Meteorological Laboratory, Hurricane FAQ D3: What is the Coriolis force?",
+      "url": "https://www.aoml.noaa.gov/hrd/tcfaq/D3.html"
+    },
+    {
+      "claim": "'Storms in the Northern Hemisphere spin counterclockwise and those in the Southern Hemisphere spin clockwise'; 'Anything traveling long distances, like air currents, ocean currents pushed by air, and airplanes, will all be deflected': 'Earth's spin does curve anything that travels far'; a ball kicked north of the equator travels to the right, south of it to the left (overlay 'curves right' / 'curves left'); checked 2026-12-07",
+      "source": "NOAA SciJinks, A Powerful 'Force' (the Coriolis effect)",
+      "url": "https://scijinks.gov/coriolis"
+    },
+    {
+      "claim": "On water in a toilet or basin the Coriolis force is 'about 10 million times smaller than the gravity force of the Earth': 'that pull is 10 million times weaker than gravity', overlay '10,000,000x weaker than gravity'; it is 'vastly overshadowed by local effects' such as how water enters the bowl; Shapiro (MIT, 1962) saw water spin anti-clockwise; the test was 'repeated in 1965 by Dr Lloyd M. Trefethen at the University of Sydney', which 'got consistent clockwise rotations' with 'very similar equipment': 'In Sydney, the same test: clockwise', overlay 'Sydney, 1965'; checked 2026-12-07",
+      "source": "Australian Geographic, Which way does water go down a drain?",
+      "url": "https://www.australiangeographic.com.au/?p=23001"
+    },
+    {
+      "claim": "Thomas Humphrey (Exploratorium): 'Coriolis acceleration at mid-latitudes is about one ten-millionth the acceleration of gravity', too small to set the swirl of a sink or toilet (second check of '10 million times weaker than gravity'); checked 2026-12-07",
+      "source": "Scientific American, Can somebody finally settle this question: Does the rotation of the earth determine the direction of water swirling down a drain?",
+      "url": "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+    },
+    {
+      "claim": "'The way that the water in your toilet swirls is determined by the way that your toilet is built'; 'The toilet shoots the water into the bowl at an angle, which determines which way the water swirls': 'Rim jets, angled by the maker, decide', 'your toilet spins the way it was built'; checked 2026-12-07",
+      "source": "University of Illinois Physics Van, Q&A: Toilet Water",
+      "url": "https://van.physics.illinois.edu/ask/listing/2187"
+    },
+    {
+      "claim": "The swirl 'has more to do with the toilet's manufacturer'; 'only one thing matters: do your flush jets point to the left or the right?' (second check of 'angled by the maker'); Shapiro (MIT, 1962) let the dish 'stand for 24 hours', and it 'eventually began to swirl counterclockwise'; a University of Sydney team showed the opposite in the Southern Hemisphere; checked 2026-12-07",
+      "source": "Live Science, Which Direction Does Toilet Water Swirl at the Equator?",
+      "url": "https://www.livescience.com/33567-toilet-swirl-direction-equator.html"
+    },
+    {
+      "claim": "MIT professor Ascher Shapiro, 1962: a circular flat-bottomed tub with a centered drain, a 20-foot hose on the drain plugged with a stopper at the far end (overlay: the hose and its stopper, 'Pull the plug'); water 6 inches deep sat for 24 hours: 'let water rest ... for 24 hours', '24 hours' in the hook; the tank was covered with a plastic sheet against air currents: 'a covered tank', overlay 'plastic cover'; a float of two crossed 1-inch wood slivers over the drain (drawn larger so it reads on a phone); the tub took about 20 minutes to drain; the float stayed motionless for the first 12 to 15 minutes, then rotated counterclockwise: 'For 12 minutes, nothing. Then it turned counterclockwise.'; colleagues using his technique showed clockwise flow in the Southern Hemisphere; checked 2026-12-07",
+      "source": "MIT Technology Review, Verifying a Vortex (2012)",
+      "url": "https://www.technologyreview.com/2012/10/24/183079/verifying-a-vortex/amp/"
+    },
+    {
+      "claim": "Shapiro's circular tank was 6 ft in diameter and 6 ins high (1.83 m and 15.2 cm: overlay '1.8 m', '15 cm deep'), covered with a plastic sheet in a room at constant temperature; it drained anti-clockwise when settled for more than about 24 hours, unpredictably with less: 'if you wait 24 hours before you pull the plug'; Bilger, Fink and Luxton (1965, Sydney) found clockwise drainage after an extended rest; checked 2026-12-07",
+      "source": "The Irish Times, The clockwise antipodean twirl of Coriolis",
+      "url": "https://www.irishtimes.com/news/the-clockwise-antipodean-twirl-of-coriolis-1.250899"
+    },
+    {
+      "claim": "Trefethen, Bilger, Fink et al., 'The Bath-Tub Vortex in the Southern Hemisphere', Nature 207, 1084-1085 (1965): water would rotate counter-clockwise in the northern and clockwise in the southern hemisphere if other influences are small; the idea had recently been tested by Shapiro in Watertown, Massachusetts (overlay 'Massachusetts, 1962'); checked 2026-12-07",
+      "source": "Nature (via Springer Link), The Bath-Tub Vortex in the Southern Hemisphere",
+      "url": "https://link.springer.com/article/10.1038/2071084a0"
+    },
+    {
+      "claim": "A. H. Shapiro, 'Bath-Tub Vortex', Nature 196, 1080-1081 (1962): the paper the tank scenes show; checked 2026-12-07",
+      "source": "Nature, Bath-Tub Vortex",
+      "url": "https://www.nature.com/articles/1961080b0"
+    },
+    {
+      "claim": "The overlay's Earth uses NASA Blue Marble maps (day surface and clouds) for the globe that turns, the storms sit over the western Pacific (north, counterclockwise) and off northwest Australia (south, clockwise), drawn as schematic spirals; the storm positions illustrate where tropical cyclones form, no specific storm is named; checked 2026-12-07",
+      "source": "NOAA SciJinks, A Powerful 'Force' (hemisphere rotation directions)",
+      "url": "https://scijinks.gov/coriolis"
+    }
+  ],
+  "hashtags": [
+    "#shorts",
+    "#physics",
+    "#coriolis",
+    "#mythbusting",
+    "#science"
+  ],
+  "tags": [
+    "toilet swirl southern hemisphere",
+    "do toilets flush the other way in australia",
+    "coriolis effect toilet",
+    "coriolis effect drain",
+    "which way does water drain",
+    "toilet swirl equator",
+    "bathtub vortex",
+    "shapiro bathtub vortex 1962",
+    "coriolis effect explained",
+    "hurricane rotation hemisphere",
+    "why hurricanes spin counterclockwise",
+    "toilet rim jets",
+    "physics myth",
+    "everyday physics",
+    "physics shorts"
+  ]
 }
