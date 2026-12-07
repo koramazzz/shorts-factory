@@ -1,0 +1,491 @@
+{
+ "topic": "lightning-sun-fix",
+ "shots": [
+  {
+   "scene": "hook-2-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "You have seen this flash before, but never knew it is 5 times hotter than the surface of the Sun. How?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "storm clouds lightning",
+   "sheet": "hook-2-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "16160",
+     "title": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+     "page": "https://pixabay.com/videos/id-16160/",
+     "duration": 40.0
+    },
+    {
+     "n": 1,
+     "id": "283428",
+     "title": "thunderclouds, thunderstorm, clouds, lightning strike, lightning, storm, nature",
+     "page": "https://pixabay.com/videos/id-283428/",
+     "duration": 56.0
+    },
+    {
+     "n": 2,
+     "id": "283426",
+     "title": "thunderclouds, thunderstorm, clouds, lightning strike, lightning, storm, nature",
+     "page": "https://pixabay.com/videos/id-283426/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "31342",
+     "title": "flashes, mountains, thunderstorm, rain, storm, alps, weather, lightning, clouds, lightning strike, landscape, nature, mountain landscape",
+     "page": "https://pixabay.com/videos/id-31342/",
+     "duration": 32.0
+    },
+    {
+     "n": 4,
+     "id": "10747",
+     "title": "rain, road, waterdrop, thunderstorm, lightning, donnner, wet, storm, rained, shine, asphalt, reflection, clouds",
+     "page": "https://pixabay.com/videos/id-10747/",
+     "duration": 10.0
+    },
+    {
+     "n": 5,
+     "id": "90048",
+     "title": "clouds, lightning, storm, sky, thunderstorm, evening, rain, nature",
+     "page": "https://pixabay.com/videos/id-90048/",
+     "duration": 24.0
+    }
+   ]
+  },
+  {
+   "scene": "hook-2-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "You have seen this flash before, but never knew it is 5 times hotter than the surface of the Sun. How?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "thunderstorm night",
+   "sheet": "hook-2-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "226276",
+     "title": "thunderstorm, evening thunderstorm, storm, flashes, clouds, atmosphere, night sky",
+     "page": "https://pixabay.com/videos/id-226276/",
+     "duration": 33.0
+    },
+    {
+     "n": 1,
+     "id": "88491",
+     "title": "lightning, light, thunder, thunderstorm, weather, sky, night, nature",
+     "page": "https://pixabay.com/videos/id-88491/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "88492",
+     "title": "lightning, light, thunder, thunderstorm, weather, clouds, sky, night, nature, electricity, energy",
+     "page": "https://pixabay.com/videos/id-88492/",
+     "duration": 9.0
+    },
+    {
+     "n": 3,
+     "id": "53688",
+     "title": "castle, night, flashes, heaven, clouds, thunderstorm, landscape, hohenzollern, germany, illuminated, mystical, dark",
+     "page": "https://pixabay.com/videos/id-53688/",
+     "duration": 9.0
+    },
+    {
+     "n": 4,
+     "id": "9451",
+     "title": "thunderstorm, storm, time lapse, clouds, lightning, weather, heaven, threatening, rain, nature, force of nature, thunderclouds, summer thunderstorm, mood, night, darkness, cloud roller, thunderstorm mood, atmospheric, dramatic sky, weather mood, cloud shape, dark clouds, lighting mood, cloudy, cloudscape, mystical, dramatic, drama",
+     "page": "https://pixabay.com/videos/id-9451/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "82743",
+     "title": "thunder, thunderstorm, rain, storm, night, dangerous, weather",
+     "page": "https://pixabay.com/videos/id-82743/",
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "scene": "hook-2-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "You have seen this flash before, but never knew it is 5 times hotter than the surface of the Sun. How?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "lightning night sky",
+   "sheet": "hook-2-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "16160",
+     "title": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+     "page": "https://pixabay.com/videos/id-16160/",
+     "duration": 40.0
+    },
+    {
+     "n": 1,
+     "id": "88491",
+     "title": "lightning, light, thunder, thunderstorm, weather, sky, night, nature",
+     "page": "https://pixabay.com/videos/id-88491/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "283737",
+     "title": "weather, flashes, sheet lightning, heaven, night sky, clouds, storm",
+     "page": "https://pixabay.com/videos/id-283737/",
+     "duration": 53.0
+    },
+    {
+     "n": 3,
+     "id": "134252",
+     "title": "stars, starry sky, polar star, night sky, sheet lightning, flashes, mediterranean region, greece",
+     "page": "https://pixabay.com/videos/id-134252/",
+     "duration": 36.0
+    },
+    {
+     "n": 4,
+     "id": "88492",
+     "title": "lightning, light, thunder, thunderstorm, weather, clouds, sky, night, nature, electricity, energy",
+     "page": "https://pixabay.com/videos/id-88492/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "218910",
+     "title": "sky, heavy rain, clouds, storm, sunset, atmospheric, lightning, night, nature, drone, aerial",
+     "page": "https://pixabay.com/videos/id-218910/",
+     "duration": 7.0
+    }
+   ]
+  },
+  {
+   "scene": "thunder-1-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Air that hot expands so fast it explodes outward. That blast is the thunder you hear.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "thunderstorm clouds",
+   "sheet": "thunder-1-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "6847",
+     "title": "rain, field, wind, blow, storm, precipitate, landscape, summer, nature, weather, green, fresh, clouds, thunderstorm, live wallpaper",
+     "page": "https://pixabay.com/videos/id-6847/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "9451",
+     "title": "thunderstorm, storm, time lapse, clouds, lightning, weather, heaven, threatening, rain, nature, force of nature, thunderclouds, summer thunderstorm, mood, night, darkness, cloud roller, thunderstorm mood, atmospheric, dramatic sky, weather mood, cloud shape, dark clouds, lighting mood, cloudy, cloudscape, mystical, dramatic, drama",
+     "page": "https://pixabay.com/videos/id-9451/",
+     "duration": 9.0
+    },
+    {
+     "n": 2,
+     "id": "226276",
+     "title": "thunderstorm, evening thunderstorm, storm, flashes, clouds, atmosphere, night sky",
+     "page": "https://pixabay.com/videos/id-226276/",
+     "duration": 33.0
+    },
+    {
+     "n": 3,
+     "id": "10747",
+     "title": "rain, road, waterdrop, thunderstorm, lightning, donnner, wet, storm, rained, shine, asphalt, reflection, clouds",
+     "page": "https://pixabay.com/videos/id-10747/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "22070",
+     "title": "tornado, storm, field, twister, funnel, weather, extreme weather, storm chasing, nature, mother nature, destruction, thunderstorm, hurricane, typhoon, natural disaster, clouds, wheat field, outdoor, live wallpaper",
+     "page": "https://pixabay.com/videos/id-22070/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "283428",
+     "title": "thunderclouds, thunderstorm, clouds, lightning strike, lightning, storm, nature",
+     "page": "https://pixabay.com/videos/id-283428/",
+     "duration": 56.0
+    }
+   ]
+  },
+  {
+   "scene": "thunder-1-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Air that hot expands so fast it explodes outward. That blast is the thunder you hear.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "dark storm clouds",
+   "sheet": "thunder-1-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "16160",
+     "title": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+     "page": "https://pixabay.com/videos/id-16160/",
+     "duration": 40.0
+    },
+    {
+     "n": 1,
+     "id": "38125",
+     "title": "time lapse, dramatic stormy sky, storm system, cloudy, storm, tropical storm, atmosphere, dark grey, dark skies, cloudscape, weather system, tropical climate, climate change, hot climate, tropics, clouds forming, cloud formation, stormy, system, daylight, light, dark, meteorology, overcast",
+     "page": "https://pixabay.com/videos/id-38125/",
+     "duration": 11.0
+    },
+    {
+     "n": 2,
+     "id": "2106",
+     "title": "darkness, dark clouds, weather, air, beautiful wallpaper, storm, stormy sky, cloudy, atmosphere, condensation, meteorology, steam, background, cloud, dark, fog, mist, smoke, black, fear, dark night, dread, horror, frightening",
+     "page": "https://pixabay.com/videos/id-2106/",
+     "duration": 58.0
+    },
+    {
+     "n": 3,
+     "id": "2150",
+     "title": "clouds, dark, mystical, dramatic, black, storm clouds, cloudy, storm, shadow, orange, yellow, hard, nature, season, winter",
+     "page": "https://pixabay.com/videos/id-2150/",
+     "duration": 30.0
+    },
+    {
+     "n": 4,
+     "id": "233772",
+     "title": "ocean, cloud, storm, sea, dark, sky, stormy, sun, water, cloudy, coastline, splashing, cloudscape, coast, wave, seascape",
+     "page": "https://pixabay.com/videos/id-233772/",
+     "duration": 35.0
+    },
+    {
+     "n": 5,
+     "id": "267960",
+     "title": "dark, clouds, storm, nature, sky, thunderstorm, dramatic, gloomy, rain, weather, cloudy",
+     "page": "https://pixabay.com/videos/id-267960/",
+     "duration": 20.0
+    }
+   ]
+  },
+  {
+   "scene": "thunder-1-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Air that hot expands so fast it explodes outward. That blast is the thunder you hear.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "thunder",
+   "sheet": "thunder-1-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "222308",
+     "title": "thunder, storm, lightning, thunderstorm, rain",
+     "page": "https://pixabay.com/videos/id-222308/",
+     "duration": 5.0
+    },
+    {
+     "n": 1,
+     "id": "88491",
+     "title": "lightning, light, thunder, thunderstorm, weather, sky, night, nature",
+     "page": "https://pixabay.com/videos/id-88491/",
+     "duration": 6.0
+    },
+    {
+     "n": 2,
+     "id": "88492",
+     "title": "lightning, light, thunder, thunderstorm, weather, clouds, sky, night, nature, electricity, energy",
+     "page": "https://pixabay.com/videos/id-88492/",
+     "duration": 9.0
+    },
+    {
+     "n": 3,
+     "id": "129904",
+     "title": "lightning, storm, nature, thunder, light, strike, clouds, sky, electricity, bolt, thunderstorm, bright",
+     "page": "https://pixabay.com/videos/id-129904/",
+     "duration": 5.0
+    },
+    {
+     "n": 4,
+     "id": "42891",
+     "title": "road, city, italy, rain, clouds, wind, nature, thunder, panorama, water, holidays",
+     "page": "https://pixabay.com/videos/id-42891/",
+     "duration": 29.0
+    },
+    {
+     "n": 5,
+     "id": "45516",
+     "title": "storm, clouds, sky, rain, weather, nature, lightning, thunderstorm, thunder, dark, landscape, dramatic",
+     "page": "https://pixabay.com/videos/id-45516/",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-0-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the next flash outside your window is hotter than the face of the Sun.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "lightning window",
+   "sheet": "payoff-0-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "12779",
+     "title": "rain, thunderstorm, lightning, autumn, clouds, drop, window, windows, sky, nature",
+     "page": "https://pixabay.com/videos/id-12779/",
+     "duration": 30.0
+    },
+    {
+     "n": 1,
+     "id": "154375",
+     "title": "window, caravan, rain, lightning, drops, wet, mountain, wind, nature",
+     "page": "https://pixabay.com/videos/id-154375/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "154374",
+     "title": "window, caravan, rain, drop, view, caravan life, holiday, lightning, wind, trees, cloudy, mountain, nature",
+     "page": "https://pixabay.com/videos/id-154374/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "283428",
+     "title": "thunderclouds, thunderstorm, clouds, lightning strike, lightning, storm, nature",
+     "page": "https://pixabay.com/videos/id-283428/",
+     "duration": 56.0
+    },
+    {
+     "n": 4,
+     "id": "283426",
+     "title": "thunderclouds, thunderstorm, clouds, lightning strike, lightning, storm, nature",
+     "page": "https://pixabay.com/videos/id-283426/",
+     "duration": 13.0
+    },
+    {
+     "n": 5,
+     "id": "16160",
+     "title": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+     "page": "https://pixabay.com/videos/id-16160/",
+     "duration": 40.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-0-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the next flash outside your window is hotter than the face of the Sun.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "lightning city",
+   "sheet": "payoff-0-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "41713",
+     "title": "storm, lightning bolt, lightning, thunder, thunderstorm, weather, rain, electricity, bolt, sky, power, dark, strike, night, nature, dramatic, flash, energy, thunderbolt, cloud, electrical, city, powerful",
+     "page": "https://pixabay.com/videos/id-41713/",
+     "duration": 11.0
+    },
+    {
+     "n": 1,
+     "id": "41712",
+     "title": "singapore, storm, lightning, thunder, weather, sky, electricity, nature, energy, rain, thunderstorm, clouds, flash, power, thunderbolt, landscape, city",
+     "page": "https://pixabay.com/videos/id-41712/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "92785",
+     "title": "lightning strikes, crashing thunder, overcast weather, open, cambridge, urban, architecture europe, london, university, central cambridge, united kingdom, rain",
+     "page": "https://pixabay.com/videos/id-92785/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "304866",
+     "title": "lightning, flash, lighting, night, city, about to rain, rain",
+     "page": "https://pixabay.com/videos/id-304866/",
+     "duration": 29.0
+    },
+    {
+     "n": 4,
+     "id": "202456",
+     "title": "rain, city, italy, evening, thunderstorm, lightning, sky, night, landscape, climate",
+     "page": "https://pixabay.com/videos/id-202456/",
+     "duration": 6.0
+    },
+    {
+     "n": 5,
+     "id": "11175",
+     "title": "kaohsiung city, fongshan district, school hall, lightning rod, sky, wind, cloud, changing, clear, building",
+     "page": "https://pixabay.com/videos/id-11175/",
+     "duration": 30.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff-0-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the next flash outside your window is hotter than the face of the Sun.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "rain window storm",
+   "sheet": "payoff-0-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "219031",
+     "title": "rain, rainy, water, glass, window, storm, 4k, hd",
+     "page": "https://pixabay.com/videos/id-219031/",
+     "duration": 30.0
+    },
+    {
+     "n": 1,
+     "id": "32630",
+     "title": "rain, window, rainy, sad, glass, drops, raining, crying, raindrop, nature, storm, tired, weather, wet, raindrops",
+     "page": "https://pixabay.com/videos/id-32630/",
+     "duration": 22.0
+    },
+    {
+     "n": 2,
+     "id": "106026",
+     "title": "rain, rainfall, wind, storm, window, glass, night, light",
+     "page": "https://pixabay.com/videos/id-106026/",
+     "duration": 60.0
+    },
+    {
+     "n": 3,
+     "id": "106630",
+     "title": "storm, snow, christmas, wood, window, rain, power, nature",
+     "page": "https://pixabay.com/videos/id-106630/",
+     "duration": 22.0
+    },
+    {
+     "n": 4,
+     "id": "76860",
+     "title": "rain, window, glass, storm, drip, weather, water, raining, raindrop, wet, nature",
+     "page": "https://pixabay.com/videos/id-76860/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "25589",
+     "title": "rain, weather, storm, window, winter, water, clouds, sky, nature",
+     "page": "https://pixabay.com/videos/id-25589/",
+     "duration": 19.0
+    }
+   ]
+  }
+ ]
+}
