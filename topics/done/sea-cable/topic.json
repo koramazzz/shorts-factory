@@ -128,9 +128,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "light tunnel",
-            "id": "68978",
-            "start": 5
+            "query": "laser beams",
+            "id": "5713",
+            "start": 3.0
           },
           "word": "Lasers fire"
         }
