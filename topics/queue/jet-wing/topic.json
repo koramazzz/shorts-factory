@@ -43,22 +43,6 @@
         "400",
         "air",
         "wrong."
-      ],
-      "shots": [
-        {},
-        {
-          "word": "and you inside,",
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "airplane wing window",
-            "id": "142646",
-            "start": 3.0
-          }
-        },
-        {
-          "word": "But"
-        }
       ]
     },
     {
@@ -111,20 +95,6 @@
       "highlight": [
         "throws",
         "down."
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "airplane wing window",
-            "id": "205873",
-            "start": 1.0
-          }
-        },
-        {
-          "word": "It throws"
-        }
       ]
     }
   ],
