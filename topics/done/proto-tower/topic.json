@@ -63,33 +63,25 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Ground-level macro close-up of a dense patch of tiny primitive plants: thin bare green stems a few centimeters tall that fork in two, with no leaves, some tipped with small round spore capsules, growing from wet grey sand beside a steaming shallow hot-spring pool, soft diffuse light, slow sideways slide. No grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/stems.mp4"
+            "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/trunk.mp4",
+            "start": 0.3
           },
           "word": "Almost nothing"
-        },
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/trunk.mp4"
-          },
-          "word": "but one thing",
-          "graphics": [
-            {
-              "kind": "stat",
-              "value": 8,
-              "suffix": " meters",
-              "label": "tall",
-              "decimals": 0,
-              "at": 0.3,
-              "count": 0.8
-            }
-          ]
         }
       ],
-      "fx": []
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "stat",
+          "value": 8,
+          "suffix": " meters",
+          "label": "tall",
+          "decimals": 0,
+          "at": 5.6,
+          "count": 0.8
+        }
+      ]
     },
     {
       "id": "plants",
@@ -104,41 +96,30 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Slow push-in on a large fossilized tree-like trunk lying half-buried in grey layered sandstone on a rocky sea shore, its broken end showing faint concentric rings in the stone, overcast light, small waves in the background. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/fossil.mp4"
-          },
-          "graphics": [
-            {
-              "kind": "tag",
-              "text": "Rhynie chert, Scotland",
-              "at": 0.1
-            }
-          ]
-        },
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
             "query": "Ground-level macro close-up of a dense patch of tiny primitive plants: thin bare green stems a few centimeters tall that fork in two, with no leaves, some tipped with small round spore capsules, growing from wet grey sand beside a steaming shallow hot-spring pool, soft diffuse light, slow sideways slide. No grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/stems.mp4",
-            "start": 3.0
-          },
-          "word": "bare stems",
-          "graphics": [
-            {
-              "kind": "stat",
-              "value": 20,
-              "suffix": " cm",
-              "label": "most plants",
-              "decimals": 0,
-              "at": 0.3,
-              "count": 0.8,
-              "prefix": "<"
-            }
-          ]
+            "id": "proto-tower/stems.mp4"
+          }
         }
       ],
-      "fx": []
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "Rhynie chert, Scotland",
+          "at": 0.1,
+          "until": 3.0
+        },
+        {
+          "kind": "stat",
+          "value": 20,
+          "suffix": " cm",
+          "label": "most plants",
+          "decimals": 0,
+          "at": 3.3,
+          "count": 0.8,
+          "prefix": "<"
+        }
+      ]
     },
     {
       "id": "tower",
@@ -153,9 +134,8 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/trunk.mp4",
-            "start": 1.0
+            "query": "Slow sideways tracking shot at knee height past the thick base of one giant pale grey-beige columnar trunk about 1 meter wide, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising out of the top of the frame above a carpet of tiny leafless green stems on wet grey ground, more of these giant columns standing far apart and fading into mist on an ancient barren river plain. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/base.mp4"
           },
           "graphics": [
             {
@@ -164,16 +144,6 @@
               "at": 0.1
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/towers.mp4",
-            "start": 3.0
-          },
-          "word": "long before"
         }
       ],
       "fx": []
@@ -194,35 +164,24 @@
             "kind": "video",
             "query": "Slow push-in on a large fossilized tree-like trunk lying half-buried in grey layered sandstone on a rocky sea shore, its broken end showing faint concentric rings in the stone, overcast light, small waves in the background. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
             "id": "proto-tower/fossil.mp4",
-            "start": 3.5
-          },
-          "graphics": [
-            {
-              "kind": "tag",
-              "text": "1859: a rotting conifer?",
-              "at": 0.1
-            }
-          ]
-        },
-        {
-          "broll": {
-            "provider": "generated",
-            "kind": "video",
-            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/towers.mp4",
-            "start": 5.5
-          },
-          "word": "In 2001",
-          "graphics": [
-            {
-              "kind": "tag",
-              "text": "2001: a giant fungus?",
-              "at": 0.1
-            }
-          ]
+            "start": 0.0
+          }
         }
       ],
-      "fx": []
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "tag",
+          "text": "1859: a rotting conifer?",
+          "at": 0.1,
+          "until": 4.85
+        },
+        {
+          "kind": "tag",
+          "text": "2001: a giant fungus?",
+          "at": 4.9
+        }
+      ]
     },
     {
       "id": "twist",
@@ -238,7 +197,8 @@
             "provider": "generated",
             "kind": "video",
             "query": "Full-frame extreme close-up through a light microscope of a thin, translucent golden-amber slice of fossil, backlit, filling the whole frame edge to edge: a dense tangle of thin interwoven tubes of different widths running in all directions, sharp focus throughout, very slow steady drift across the slide. No circular eyepiece border, no pointer, no numbers, no scale bar, no labels, no overlays. Vertical 9:16, realistic scientific microscopy look, no text, no logos, no people, no faces.",
-            "id": "proto-tower/tubes.mp4"
+            "id": "proto-tower/tubes.mp4",
+            "start": 0.3
           },
           "graphics": [
             {
@@ -252,9 +212,9 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/towers.mp4",
-            "start": 1.5
+            "query": "Slow pull-back from a lone giant pale grey columnar trunk about 8 meters tall with a smooth rounded top, no branches and no leaves, standing alone on an empty misty ancient river plain at dusk, the fading light turning cold blue-grey, ground covered only in tiny leafless green stems, wet rocks and shallow pools reflecting the dim sky. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/lone.mp4",
+            "start": 3.0
           },
           "word": "Their best answer"
         }
@@ -272,9 +232,9 @@
           "broll": {
             "provider": "generated",
             "kind": "video",
-            "query": "Slow upward tilt along one giant pale grey-beige columnar trunk about 1 meter thick, its surface rough and fibrous like packed felt, with no bark, no branches and no leaves, rising high above ground covered in tiny green stems toward a misty grey sky in an ancient barren landscape. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
-            "id": "proto-tower/trunk.mp4",
-            "start": 4.5
+            "query": "Slow low-angle forward dolly across an ancient barren river plain under a misty grey sky: several giant pale grey-white columnar trunks, about 8 meters tall and 1 meter thick, with smooth rounded tops and no branches or leaves, stand far apart, rising high above ground covered only in tiny leafless green stems, wet rocks and shallow pools. No trees, no grass, no flowers. Vertical 9:16, realistic documentary film look, no text, no logos, no people, no faces, no animals.",
+            "id": "proto-tower/towers.mp4",
+            "start": 4.2
           }
         }
       ],
