@@ -105,7 +105,7 @@
     },
     {
       "id": "clock",
-      "text": "Here is why: GPS is a clock. Atomic clocks circle 20,000 kilometers up, and your phone finds you by timing their signals.",
+      "text": "Because GPS is really a clock. Atomic clocks circle 20,000 kilometers up, and your phone finds you by timing them.",
       "highlight": [
         "clock.",
         "Atomic",
@@ -161,14 +161,14 @@
     },
     {
       "id": "towers",
-      "text": "Cell towers keep time by them too. Without GPS, most last about 24 hours on backup clocks. Then service starts to slip.",
+      "text": "Cell towers keep time by them too. Without GPS, most last 24 hours on backup clocks, then service slips.",
       "highlight": [
         "Cell",
         "towers",
         "24",
         "hours",
         "backup",
-        "slip."
+        "slips."
       ],
       "shots": [
         {
@@ -216,7 +216,7 @@
             "id": "58011",
             "start": 5
           },
-          "word": "Then service"
+          "word": "then service"
         }
       ],
       "fx": []
@@ -301,10 +301,10 @@
     },
     {
       "id": "payoff",
-      "text": "Lose GPS, and you lose more than where you are. You lose what time it is.",
+      "text": "Lose GPS, and you lose more than your location. You lose the clock.",
       "highlight": [
-        "where",
-        "time"
+        "location.",
+        "clock."
       ],
       "shots": [
         {
@@ -324,7 +324,7 @@
             "id": "15629",
             "start": 4
           },
-          "word": "You lose what"
+          "word": "You lose the"
         }
       ],
       "fx": []
@@ -340,9 +340,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "earth from space",
-            "id": "732",
-            "start": 11
+            "query": "day to night timelapse",
+            "id": "22555",
+            "start": 9
           },
           "graphics": [
             {
