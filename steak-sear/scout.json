@@ -1,0 +1,707 @@
+{
+ "topic": "steak-sear",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "not once since",
+   "text": "Searing your steak to lock the juice in has never worked, not once since 1847. But the sizzle you hear tells you why.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "steak pan",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "15737",
+     "title": "beef, meat, frying, frying pan, grilled meat, saucepan, gas stove, food, fried, steaks, dish",
+     "page": "https://pixabay.com/videos/id-15737/",
+     "duration": 42.0
+    },
+    {
+     "n": 1,
+     "id": "211182",
+     "title": "frying pan, oil, fry, cooking, food, kitchen, pan, frying, steak, meal",
+     "page": "https://pixabay.com/videos/id-211182/",
+     "duration": 29.0
+    },
+    {
+     "n": 2,
+     "id": "240531",
+     "title": "bacon, pan, hot, belly bacon, meal, food, close up",
+     "page": "https://pixabay.com/videos/id-240531/",
+     "duration": 7.0
+    },
+    {
+     "n": 3,
+     "id": "11620",
+     "title": "roast, pork, meat, food, roasted, dinner, meal, grilled, lunch, barbecue, cooked, bbq, gourmet, cuisine, delicious, cooking, steak, restaurant, dish, baked, hot, cook, loin, fillet",
+     "page": "https://pixabay.com/videos/id-11620/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "274936",
+     "title": "branches, tree, nature, sunlight, sunshine, flare, pan",
+     "page": "https://pixabay.com/videos/id-274936/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "16406",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, lunch, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked, flame, smoke",
+     "page": "https://pixabay.com/videos/id-16406/",
+     "duration": 32.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "But the sizzle",
+   "text": "Searing your steak to lock the juice in has never worked, not once since 1847. But the sizzle you hear tells you why.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "sizzling",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "137472",
+     "title": "meat, veggies, fajitas, pan, cook, hot, fire, sizzling",
+     "page": "https://pixabay.com/videos/id-137472/",
+     "duration": 26.0
+    },
+    {
+     "n": 1,
+     "id": "11632",
+     "title": "sizzling, steak, barbecue, bbq, food, grill, meat, fire, cooking, hot, beef, charcoal, summer, grilling, picnic, grilled, outdoor, cookout, preparation, barbeque, red, roast, flame, sizzle, dinner, party, meal, restaurant, grid, juicy",
+     "page": "https://pixabay.com/videos/id-11632/",
+     "duration": 26.0
+    },
+    {
+     "n": 2,
+     "id": "290585",
+     "title": "steak, meat, food, beef, meal, grill, grilled, barbecue, delicious, bbq, entree, grilling, protein, cooking, juicy, sizzling, steam, tasty",
+     "page": "https://pixabay.com/videos/id-290585/",
+     "duration": 8.0
+    },
+    {
+     "n": 3,
+     "id": "7702",
+     "title": "grilling, flesh, grill, grilled, grilled meats, yummy, grilled food, meal, barbecue, bbq, preparation, bacon, heat, money, rust, grill grate, charcoal, embers, flames, smoke, sizzle",
+     "page": "https://pixabay.com/videos/id-7702/",
+     "duration": 9.0
+    },
+    {
+     "n": 4,
+     "id": "9328",
+     "title": "cat, person, animal, pet, muzzle, cute, home, eye, funny cat, portrait, mammal, one, head, funny, kitten, amazing, young, nose, mustache, yellow, fur, mouth, jaw, views, grey, close-up, the vet, fun, sizzle, to yawn",
+     "page": "https://pixabay.com/videos/id-9328/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "9330",
+     "title": "cat, person, animal, pet, muzzle, cute, home, eye, portrait, mammal, one, head, funny, kitten, amazing, young, nose, mustache, yellow, fur, mouth, jaw, funny cat, views, grey, close-up, the vet, fun, sizzle, to yawn",
+     "page": "https://pixabay.com/videos/id-9330/",
+     "duration": 11.0
+    }
+   ]
+  },
+  {
+   "scene": "liebig",
+   "shot": 1,
+   "word": "sudden heat",
+   "text": "That year, chemist Justus von Liebig wrote that sudden heat turns the outside of meat into a shell that keeps the juice in.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "barbecue steak",
+   "sheet": "liebig-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11620",
+     "title": "roast, pork, meat, food, roasted, dinner, meal, grilled, lunch, barbecue, cooked, bbq, gourmet, cuisine, delicious, cooking, steak, restaurant, dish, baked, hot, cook, loin, fillet",
+     "page": "https://pixabay.com/videos/id-11620/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "16406",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, lunch, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked, flame, smoke",
+     "page": "https://pixabay.com/videos/id-16406/",
+     "duration": 32.0
+    },
+    {
+     "n": 2,
+     "id": "16395",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, roast, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked",
+     "page": "https://pixabay.com/videos/id-16395/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "127253",
+     "title": "steak, beef, grill, meat, barbecue grill, smoke, food, mangal, roasting, prepared, cooking, rolling shot, fried, juicy, sunshine, tomahawk steak, painting, hissing",
+     "page": "https://pixabay.com/videos/id-127253/",
+     "duration": 7.0
+    },
+    {
+     "n": 4,
+     "id": "1645",
+     "title": "bbq, grilling, barbecue, grill, food, summer, meat, cooking, barbeque, barbecue grill, steak, party, grilled, picnic, lunch, bbq grill, barbecue party, meal, bbq party, beef, outdoor, summer party, cookout, steam, smoke, roast, hot, cook",
+     "page": "https://pixabay.com/videos/id-1645/",
+     "duration": 16.0
+    },
+    {
+     "n": 5,
+     "id": "11632",
+     "title": "sizzling, steak, barbecue, bbq, food, grill, meat, fire, cooking, hot, beef, charcoal, summer, grilling, picnic, grilled, outdoor, cookout, preparation, barbeque, red, roast, flame, sizzle, dinner, party, meal, restaurant, grid, juicy",
+     "page": "https://pixabay.com/videos/id-11632/",
+     "duration": 26.0
+    }
+   ]
+  },
+  {
+   "scene": "missouri",
+   "shot": 0,
+   "word": "(start)",
+   "text": "In 1930, a test in Missouri found seared roasts lost more juice, not less.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "roast beef",
+   "sheet": "missouri-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "82789",
+     "title": "meat, pork, meal, food, dinner, beef, grill, barbecue, snack, roast, grilled, cooked, sausage, ingredient, table, lunch",
+     "page": "https://pixabay.com/videos/id-82789/",
+     "duration": 11.0
+    },
+    {
+     "n": 1,
+     "id": "82786",
+     "title": "sandwich, beef, pork, meat, meal, dinner, food, grill, barbecue, snack, roast, grilled, sausage, ingredient, table, lunch",
+     "page": "https://pixabay.com/videos/id-82786/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "82787",
+     "title": "sandwich, beef, pork, meat, meal, dinner, food, grill, barbecue, snack, roast, grilled, sausage, ingredient, table, lunch",
+     "page": "https://pixabay.com/videos/id-82787/",
+     "duration": 14.0
+    },
+    {
+     "n": 3,
+     "id": "82725",
+     "title": "meat, grilled, cooked, beautiful wallpaper, sausage, food, dinner, meal, cooking, beef, grill, barbecue, snack, roast, grilling, lunch, background",
+     "page": "https://pixabay.com/videos/id-82725/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "16395",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, roast, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked",
+     "page": "https://pixabay.com/videos/id-16395/",
+     "duration": 25.0
+    },
+    {
+     "n": 5,
+     "id": "82790",
+     "title": "meat, pork, meal, food, dinner, beef, grill, barbecue, snack, roast, grilled, cooked, sausage, ingredient, table, lunch",
+     "page": "https://pixabay.com/videos/id-82790/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "missouri",
+   "shot": 1,
+   "word": "lost more juice",
+   "text": "In 1930, a test in Missouri found seared roasts lost more juice, not less.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "meat juice",
+   "sheet": "missouri-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "82602",
+     "title": "lemon, drink, cocktail, lemonade, beverage, fresh, juice, refreshment, healthy, live wallpaper",
+     "page": "https://pixabay.com/videos/id-82602/",
+     "duration": 54.0
+    },
+    {
+     "n": 1,
+     "id": "62083",
+     "title": "juice, orange, drink, food, orange juice, citrus fruits, healthy, cocktail, refreshment, vitamins, glass, eat, juicy, fruit juice, diet, health, mandarin, bio, tropical, fruit",
+     "page": "https://pixabay.com/videos/id-62083/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "14419",
+     "title": "meat, cook, kitchen, food, beef, a restaurant, nutrition, meats",
+     "page": "https://pixabay.com/videos/id-14419/",
+     "duration": 74.0
+    },
+    {
+     "n": 3,
+     "id": "14241",
+     "title": "meat, steak, grilled meat, beef, nutrition, marble, frying, dinner, cook, cutting meat, beef steak, meat dish, kitchen, board",
+     "page": "https://pixabay.com/videos/id-14241/",
+     "duration": 32.0
+    },
+    {
+     "n": 4,
+     "id": "11610",
+     "title": "slice, chinese, cabbage, food, cuisine, vegetable, healthy, meal, asian, dish, restaurant, delicious, meat, china, dinner, crispy, sweet, oriental, beijing, peking, herb, fried",
+     "page": "https://pixabay.com/videos/id-11610/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "40205",
+     "title": "man, drink, juice, relax, emotions, orange, morning",
+     "page": "https://pixabay.com/videos/id-40205/",
+     "duration": 30.0
+    }
+   ]
+  },
+  {
+   "scene": "scale",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Later, Cook's Illustrated weighed 8 rib-eyes, seared first or last. Both lost about 22 percent of their weight.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "kitchen scale",
+   "sheet": "scale-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "267",
+     "title": "pot, cooking, steam, steaming, hot, food, kettle, preparation, kitchen, sepia, cook, heat, warm",
+     "page": "https://pixabay.com/videos/id-267/",
+     "duration": 25.0
+    },
+    {
+     "n": 1,
+     "id": "212433",
+     "title": "snake, reptile, scales, animal, python, viper, anaconda, poisonous, head, venomous, scale, poison, cold-blooded, wild, australia, jungle, dangerous, wildlife, nature",
+     "page": "https://pixabay.com/videos/id-212433/",
+     "duration": 11.0
+    },
+    {
+     "n": 2,
+     "id": "1261",
+     "title": "croissants, baking, kitchen, pastry, french, woman, preparation, dough, bakery, food, sweet, breakfast, fresh, tasty, homemade, rustic, golden, dish, delicious, 1444282655",
+     "page": "https://pixabay.com/videos/id-1261/",
+     "duration": 61.0
+    },
+    {
+     "n": 3,
+     "id": "213748",
+     "title": "egg, food, protein, breakfast, healthy, kitchen",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "duration": 10.0
+    },
+    {
+     "n": 4,
+     "id": "3779",
+     "title": "water dragon, lizard, chinese, physignathus, concincinus, water, dragon, green, asian, reptile, chinese dragon, terrarium, vivarium, china, wildlife, cocincinus, animal, nature, eye, iguana, pet, skin, agama, tropical, creature, tree, colorful, exotic, wild, drake, crawling, wood, scale, forest, reptilia, zoo, wilderness, vitality, diurnal, arboreal, outdoor, fauna, vertebrate, vivid, looking, natural",
+     "page": "https://pixabay.com/videos/id-3779/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "11606",
+     "title": "chopping, cutting, ingredients, mortar, garlic, prepare, grind, add, food, kitchen, cooking, adding, cook, making, fresh, table, healthy, preparing, homemade, chef, preparation, hand, organic, vegetarian, vegan",
+     "page": "https://pixabay.com/videos/id-11606/",
+     "duration": 38.0
+    }
+   ]
+  },
+  {
+   "scene": "scale",
+   "shot": 1,
+   "word": "seared first",
+   "text": "Later, Cook's Illustrated weighed 8 rib-eyes, seared first or last. Both lost about 22 percent of their weight.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "steak cooking",
+   "sheet": "scale-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11620",
+     "title": "roast, pork, meat, food, roasted, dinner, meal, grilled, lunch, barbecue, cooked, bbq, gourmet, cuisine, delicious, cooking, steak, restaurant, dish, baked, hot, cook, loin, fillet",
+     "page": "https://pixabay.com/videos/id-11620/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "16406",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, lunch, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked, flame, smoke",
+     "page": "https://pixabay.com/videos/id-16406/",
+     "duration": 32.0
+    },
+    {
+     "n": 2,
+     "id": "16395",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, roast, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked",
+     "page": "https://pixabay.com/videos/id-16395/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "127253",
+     "title": "steak, beef, grill, meat, barbecue grill, smoke, food, mangal, roasting, prepared, cooking, rolling shot, fried, juicy, sunshine, tomahawk steak, painting, hissing",
+     "page": "https://pixabay.com/videos/id-127253/",
+     "duration": 7.0
+    },
+    {
+     "n": 4,
+     "id": "14241",
+     "title": "meat, steak, grilled meat, beef, nutrition, marble, frying, dinner, cook, cutting meat, beef steak, meat dish, kitchen, board",
+     "page": "https://pixabay.com/videos/id-14241/",
+     "duration": 32.0
+    },
+    {
+     "n": 5,
+     "id": "16373",
+     "title": "steak, bbq, meat, food, barbecue, beef, grill, grilled, dinner, cooking, meal, restaurant, sirloin, tasty, tenderloin, delicious, rare, eating, hot, cook, roasted, cooked, flame, fire, outdoor",
+     "page": "https://pixabay.com/videos/id-16373/",
+     "duration": 41.0
+    }
+   ]
+  },
+  {
+   "scene": "scale",
+   "shot": 2,
+   "word": "Both lost",
+   "text": "Later, Cook's Illustrated weighed 8 rib-eyes, seared first or last. Both lost about 22 percent of their weight.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "grilled steak",
+   "sheet": "scale-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11620",
+     "title": "roast, pork, meat, food, roasted, dinner, meal, grilled, lunch, barbecue, cooked, bbq, gourmet, cuisine, delicious, cooking, steak, restaurant, dish, baked, hot, cook, loin, fillet",
+     "page": "https://pixabay.com/videos/id-11620/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "14241",
+     "title": "meat, steak, grilled meat, beef, nutrition, marble, frying, dinner, cook, cutting meat, beef steak, meat dish, kitchen, board",
+     "page": "https://pixabay.com/videos/id-14241/",
+     "duration": 32.0
+    },
+    {
+     "n": 2,
+     "id": "16406",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, lunch, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked, flame, smoke",
+     "page": "https://pixabay.com/videos/id-16406/",
+     "duration": 32.0
+    },
+    {
+     "n": 3,
+     "id": "16395",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, roast, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked",
+     "page": "https://pixabay.com/videos/id-16395/",
+     "duration": 25.0
+    },
+    {
+     "n": 4,
+     "id": "11632",
+     "title": "sizzling, steak, barbecue, bbq, food, grill, meat, fire, cooking, hot, beef, charcoal, summer, grilling, picnic, grilled, outdoor, cookout, preparation, barbeque, red, roast, flame, sizzle, dinner, party, meal, restaurant, grid, juicy",
+     "page": "https://pixabay.com/videos/id-11632/",
+     "duration": 26.0
+    },
+    {
+     "n": 5,
+     "id": "16373",
+     "title": "steak, bbq, meat, food, barbecue, beef, grill, grilled, dinner, cooking, meal, restaurant, sirloin, tasty, tenderloin, delicious, rare, eating, hot, cook, roasted, cooked, flame, fire, outdoor",
+     "page": "https://pixabay.com/videos/id-16373/",
+     "duration": 41.0
+    }
+   ]
+  },
+  {
+   "scene": "sizzle",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Here is the thing: that sizzle is water boiling out. A crust is not a seal.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "frying meat",
+   "sheet": "sizzle-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "14241",
+     "title": "meat, steak, grilled meat, beef, nutrition, marble, frying, dinner, cook, cutting meat, beef steak, meat dish, kitchen, board",
+     "page": "https://pixabay.com/videos/id-14241/",
+     "duration": 32.0
+    },
+    {
+     "n": 1,
+     "id": "14146",
+     "title": "cutlets, ground meat, cutlet, meat, nutrition, raw, frying, cooking, frying pan, dinner, beef, gas stove",
+     "page": "https://pixabay.com/videos/id-14146/",
+     "duration": 39.0
+    },
+    {
+     "n": 2,
+     "id": "15735",
+     "title": "meat, kazan, food, frying, nutrition, cooking, roast, kitchen, grilled meat, dish, delicious",
+     "page": "https://pixabay.com/videos/id-15735/",
+     "duration": 18.0
+    },
+    {
+     "n": 3,
+     "id": "4296",
+     "title": "shish kebab, food, meat, grilled meat, skewers, frying, brazier, on the nature, summer, fried, coals, picnic, delicious, dish, kitchen",
+     "page": "https://pixabay.com/videos/id-4296/",
+     "duration": 18.0
+    },
+    {
+     "n": 4,
+     "id": "2640",
+     "title": "meat, loin, food, frying, kitchen, dish, lunch, chops, cook, pan",
+     "page": "https://pixabay.com/videos/id-2640/",
+     "duration": 22.0
+    },
+    {
+     "n": 5,
+     "id": "14151",
+     "title": "cutlets, fry, grilled meat, fried, cutlet, nutrition, food, frying pan, delicious, gas stove",
+     "page": "https://pixabay.com/videos/id-14151/",
+     "duration": 45.0
+    }
+   ]
+  },
+  {
+   "scene": "sizzle",
+   "shot": 1,
+   "word": "A crust",
+   "text": "Here is the thing: that sizzle is water boiling out. A crust is not a seal.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "cutting steak",
+   "sheet": "sizzle-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "14241",
+     "title": "meat, steak, grilled meat, beef, nutrition, marble, frying, dinner, cook, cutting meat, beef steak, meat dish, kitchen, board",
+     "page": "https://pixabay.com/videos/id-14241/",
+     "duration": 32.0
+    },
+    {
+     "n": 1,
+     "id": "11644",
+     "title": "chopping, ingredients, food, cooking, fresh, board, raw, cut, kitchen, preparation, wooden, table, meat, dinner, healthy, slice, cuisine, chop, meal, organic, uncooked, vegetable, beef, red, herb, gourmet, pepper, eating, cutting, freshness, nutrition, spice, recipe, diet, cook, seasoning, green, steak",
+     "page": "https://pixabay.com/videos/id-11644/",
+     "duration": 38.0
+    },
+    {
+     "n": 2,
+     "id": "11603",
+     "title": "pork, cook, meat, food, cooking, dinner, steak, barbecue, delicious, ingredient, cut, hot, nutrition, menu, preparation, piece, red, kitchen, meal, restaurant",
+     "page": "https://pixabay.com/videos/id-11603/",
+     "duration": 55.0
+    },
+    {
+     "n": 3,
+     "id": "11602",
+     "title": "beef, slice, food, meat, dinner, steak, meal, red, barbecue, grilled, fillet, grill, sirloin, fresh, cuisine, cooked, beefsteak, ingredient, pepper, delicious, cut",
+     "page": "https://pixabay.com/videos/id-11602/",
+     "duration": 39.0
+    },
+    {
+     "n": 4,
+     "id": "11642",
+     "title": "chop, herbs, food, meat, meal, fresh, cooking, dinner, ingredient, pepper, raw, red, gourmet, board, wooden, green, cuisine, preparation, eating, beef, cut, salt, steak, healthy, uncooked, spice, white, grill, grilled, rosemary, organic, kitchen",
+     "page": "https://pixabay.com/videos/id-11642/",
+     "duration": 54.0
+    },
+    {
+     "n": 5,
+     "id": "11655",
+     "title": "cooking, steak, food, meat, beef, meal, pepper, fresh, barbecue, dinner, red, board, cut, salt, grill, rosemary, ingredient, kitchen, fillet, raw, restaurant, cuisine, herb, preparation, sirloin, tenderloin, gourmet, roast, butcher, protein, cook",
+     "page": "https://pixabay.com/videos/id-11655/",
+     "duration": 59.0
+    }
+   ]
+  },
+  {
+   "scene": "flavor",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So why sear? Browning makes hundreds of new flavors.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "barbecue meat",
+   "sheet": "flavor-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11620",
+     "title": "roast, pork, meat, food, roasted, dinner, meal, grilled, lunch, barbecue, cooked, bbq, gourmet, cuisine, delicious, cooking, steak, restaurant, dish, baked, hot, cook, loin, fillet",
+     "page": "https://pixabay.com/videos/id-11620/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "152830",
+     "title": "barbecue, meat, grill, beef, food",
+     "page": "https://pixabay.com/videos/id-152830/",
+     "duration": 39.0
+    },
+    {
+     "n": 2,
+     "id": "124830",
+     "title": "bbq, grill, meat, barbecue, food, grilling, fire",
+     "page": "https://pixabay.com/videos/id-124830/",
+     "duration": 5.0
+    },
+    {
+     "n": 3,
+     "id": "124823",
+     "title": "burger, barbecue, bbq, grill, meat, grilling, food, cooking",
+     "page": "https://pixabay.com/videos/id-124823/",
+     "duration": 6.0
+    },
+    {
+     "n": 4,
+     "id": "152831",
+     "title": "barbecue, meat, spices, grill, food",
+     "page": "https://pixabay.com/videos/id-152831/",
+     "duration": 21.0
+    },
+    {
+     "n": 5,
+     "id": "124829",
+     "title": "bbq, grill, meat, barbecue, food, fire, grilling, beef",
+     "page": "https://pixabay.com/videos/id-124829/",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "scene": "flavor",
+   "shot": 1,
+   "word": "Browning makes",
+   "text": "So why sear? Browning makes hundreds of new flavors.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "caramelized onions",
+   "sheet": "flavor-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11230",
+     "title": "onion, cut, hands, knife, cook, prepare, food, kitchen, close-up",
+     "page": "https://pixabay.com/videos/id-11230/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "156878",
+     "title": "pizza, vegetables, meat, onion, pepper, tomatoes, pepperoni, cheese, preparation, cuisine",
+     "page": "https://pixabay.com/videos/id-156878/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "212720",
+     "title": "ball leek, ornamental onion, blossom, bloom, flower, violet, bloom, leek greenhouse, nature",
+     "page": "https://pixabay.com/videos/id-212720/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "213638",
+     "title": "bee, nectar, insect, ball leek, ornamental onion, violet, flower, honey bee, blossom, bloom",
+     "page": "https://pixabay.com/videos/id-213638/",
+     "duration": 25.0
+    },
+    {
+     "n": 4,
+     "id": "132169",
+     "title": "pumpkin, halloween, holiday, ladder, yellow, onion, flower shop, preparation",
+     "page": "https://pixabay.com/videos/id-132169/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "212729",
+     "title": "bee, ball leek, insect, nectar, flower, ornamental onion, violet, blossom, bloom, bloom",
+     "page": "https://pixabay.com/videos/id-212729/",
+     "duration": 23.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "steak barbecue grill",
+   "sheet": "close-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "127253",
+     "title": "steak, beef, grill, meat, barbecue grill, smoke, food, mangal, roasting, prepared, cooking, rolling shot, fried, juicy, sunshine, tomahawk steak, painting, hissing",
+     "page": "https://pixabay.com/videos/id-127253/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "16406",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, lunch, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked, flame, smoke",
+     "page": "https://pixabay.com/videos/id-16406/",
+     "duration": 32.0
+    },
+    {
+     "n": 2,
+     "id": "1645",
+     "title": "bbq, grilling, barbecue, grill, food, summer, meat, cooking, barbeque, barbecue grill, steak, party, grilled, picnic, lunch, bbq grill, barbecue party, meal, bbq party, beef, outdoor, summer party, cookout, steam, smoke, roast, hot, cook",
+     "page": "https://pixabay.com/videos/id-1645/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "16395",
+     "title": "steak, grill, meat, beef, food, dinner, grilled, meal, bbq, barbecue, delicious, cooking, roast, summer, tasty, tenderloin, fillet, hot, sirloin, juicy, cook, steak dinner, cooked",
+     "page": "https://pixabay.com/videos/id-16395/",
+     "duration": 25.0
+    },
+    {
+     "n": 4,
+     "id": "11632",
+     "title": "sizzling, steak, barbecue, bbq, food, grill, meat, fire, cooking, hot, beef, charcoal, summer, grilling, picnic, grilled, outdoor, cookout, preparation, barbeque, red, roast, flame, sizzle, dinner, party, meal, restaurant, grid, juicy",
+     "page": "https://pixabay.com/videos/id-11632/",
+     "duration": 26.0
+    },
+    {
+     "n": 5,
+     "id": "16373",
+     "title": "steak, bbq, meat, food, barbecue, beef, grill, grilled, dinner, cooking, meal, restaurant, sirloin, tasty, tenderloin, delicious, rare, eating, hot, cook, roasted, cooked, flame, fire, outdoor",
+     "page": "https://pixabay.com/videos/id-16373/",
+     "duration": 41.0
+    }
+   ]
+  }
+ ]
+}
