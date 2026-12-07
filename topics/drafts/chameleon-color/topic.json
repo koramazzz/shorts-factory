@@ -63,19 +63,11 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "panther chameleon orange"
+            "query": "panther chameleon",
+            "id": "2019",
+            "start": 3
           },
-          "word": "to orange"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "chameleon eye",
-            "id": "233037",
-            "start": 4
-          },
-          "word": "but it never"
+          "word": "right before"
         }
       ],
       "fx": []
@@ -102,24 +94,15 @@
             {
               "kind": "tag",
               "text": "Under the pigment: crystal cells",
-              "at": 0.2
-            }
-          ]
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "chameleon skin texture"
-          },
-          "word": "each about",
-          "graphics": [
+              "at": 0.2,
+              "until": 4.0
+            },
             {
               "kind": "stat",
               "value": 127,
               "suffix": " nm",
               "label": "wide, each crystal",
-              "at": 0.1,
+              "at": 4.0,
               "count": 0.8
             }
           ]
@@ -153,14 +136,6 @@
               "at": 0.2
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "green chameleon leaf"
-          },
-          "word": "Blue through"
         }
       ],
       "fx": []
@@ -179,25 +154,17 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon climbing branch"
-          }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
             "query": "colorful chameleon",
             "id": "67500",
             "start": 3
           },
-          "word": "about 30 percent",
           "graphics": [
             {
               "kind": "stat",
               "value": 30,
               "suffix": "%",
               "label": "farther apart",
-              "at": 0.1,
+              "at": 3.0,
               "count": 0.7
             }
           ]
@@ -220,18 +187,10 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "orange chameleon",
-            "id": "2019",
-            "start": 11
+            "query": "red chameleon",
+            "id": "219153",
+            "start": 0.5
           }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "red chameleon"
-          },
-          "word": "Same skin"
         }
       ],
       "fx": []
@@ -250,9 +209,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "laboratory petri dish",
-            "id": "262189",
-            "start": 4
+            "query": "microscope laboratory",
+            "id": "86259",
+            "start": 3
           },
           "graphics": [
             {
@@ -261,16 +220,6 @@
               "at": 0.2
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "salt water drops",
-            "id": "82043",
-            "start": 0.5
-          },
-          "word": "salt water"
         }
       ],
       "fx": []
@@ -287,21 +236,15 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon tongue"
-          }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "chameleon eyes moving"
+            "query": "chameleon eye",
+            "id": "233037",
+            "start": 4
           },
-          "word": "Follow for more",
           "graphics": [
             {
               "kind": "follow",
               "text": "Follow for more",
-              "at": 0.1
+              "at": 3.1
             }
           ]
         }
