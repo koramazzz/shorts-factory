@@ -22,7 +22,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "angel of independence"
+            "query": "angel of independence",
+            "id": "226502",
+            "start": 6.0
           },
           "graphics": [
             {
@@ -41,7 +43,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "monument mexico city"
+            "query": "angel of independence",
+            "id": "226504",
+            "start": 2.0
           },
           "word": "Today it takes",
           "graphics": [
@@ -61,7 +65,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mexico city aerial"
+            "query": "mexico city drone",
+            "id": "148311",
+            "start": 3.0
           },
           "word": "Something else"
         }
@@ -81,7 +87,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lake reeds aerial"
+            "query": "xochimilco"
           },
           "graphics": [
             {
@@ -96,24 +102,28 @@
     },
     {
       "id": "drain",
-      "text": "Later the lake was drained, and the city spread over its soft clay.",
+      "text": "Later the lake was drained, and the city spread over its soft bed.",
       "highlight": [
         "drained,",
-        "clay."
+        "soft"
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dry lake bed"
+            "query": "dry lake bed",
+            "id": "276144",
+            "start": 3.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mexico city skyline"
+            "query": "mexico city drone",
+            "id": "148312",
+            "start": 5.0
           },
           "word": "and the city"
         }
@@ -132,17 +142,17 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water pump well"
+            "query": "groundwater pump"
           }
         }
       ],
       "fx": []
     },
     {
-      "id": "shrink",
-      "text": "Clay that loses water shrinks, and the ground sinks.",
+      "id": "sponge",
+      "text": "That ground is like a wet sponge. Squeeze the water out, and it sinks.",
       "highlight": [
-        "shrinks,",
+        "sponge.",
         "sinks."
       ],
       "shots": [
@@ -150,16 +160,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "cracked mud"
+            "query": "sponge squeeze water"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "street crack"
+            "query": "dry cracked earth"
           },
-          "word": "and the ground"
+          "word": "and it sinks."
         }
       ],
       "fx": []
@@ -176,7 +186,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mexico city traffic"
+            "query": "mexico city traffic",
+            "id": "292776",
+            "start": 4.0
           },
           "graphics": [
             {
@@ -195,7 +207,7 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Mexico City"
+            "query": "Mexico City subsidence"
           },
           "word": "fast enough"
         }
@@ -214,16 +226,22 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "paseo de la reforma"
-          }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "golden angel statue"
+            "query": "angel of independence",
+            "id": "26277",
+            "start": 2.0
           },
-          "word": "and the city"
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 14,
+              "prefix": "+",
+              "suffix": "",
+              "label": "steps added",
+              "decimals": 0,
+              "at": 2.4,
+              "count": 0.8
+            }
+          ]
         }
       ],
       "fx": []
@@ -240,14 +258,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mexico city drone"
+            "query": "mexico city drone",
+            "id": "148316",
+            "start": 3.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mexico city sunset"
+            "query": "mexico city traffic",
+            "id": "123231",
+            "start": 2.0
           },
           "word": "and the city"
         }
@@ -265,7 +287,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mexico city night"
+            "query": "mexico city night",
+            "id": "254473",
+            "start": 1.0
           },
           "graphics": [
             {
