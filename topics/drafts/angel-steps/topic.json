@@ -1,0 +1,283 @@
+{
+  "id": "angel-steps",
+  "format": "footage",
+  "ending": "follow",
+  "title": "Mexico City",
+  "description": "Mexico City",
+  "hashtags": [],
+  "tags": [],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In 1910, 9 steps took you up to this monument. Today it takes 23, but it is no taller than before. Something else moved.",
+      "highlight": [
+        "9",
+        "23,",
+        "moved."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "angel of independence"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 9,
+              "prefix": "",
+              "suffix": "",
+              "label": "steps in 1910",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "monument mexico city"
+          },
+          "word": "Today it takes",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 23,
+              "prefix": "",
+              "suffix": "",
+              "label": "steps today",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mexico city aerial"
+          },
+          "word": "Something else"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "lake",
+      "text": "Mexico City began on an island in a lake, in 1325.",
+      "highlight": [
+        "island",
+        "lake,",
+        "1325."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lake reeds aerial"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Tenochtitlan, 1325",
+              "at": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "drain",
+      "text": "Later the lake was drained, and the city spread over its soft clay.",
+      "highlight": [
+        "drained,",
+        "clay."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "dry lake bed"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mexico city skyline"
+          },
+          "word": "and the city"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "pump",
+      "text": "Then, for over a century, it pumped water from under itself.",
+      "highlight": [
+        "century,",
+        "water"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "water pump well"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "shrink",
+      "text": "Clay that loses water shrinks, and the ground sinks.",
+      "highlight": [
+        "shrinks,",
+        "sinks."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cracked mud"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "street crack"
+          },
+          "word": "and the ground"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "rate",
+      "text": "Parts of the city now drop over 2 centimeters a month, fast enough to see from space.",
+      "highlight": [
+        "2",
+        "space."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mexico city traffic"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 2,
+              "prefix": "Over ",
+              "suffix": " cm",
+              "label": "a month, in parts of the city",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Mexico City"
+          },
+          "word": "fast enough"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "steps",
+      "text": "So the street kept falling away from the monument, and the city kept adding steps.",
+      "highlight": [
+        "falling",
+        "steps."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "paseo de la reforma"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "golden angel statue"
+          },
+          "word": "and the city"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Pump the water from under a city, and the city follows it down.",
+      "highlight": [
+        "water",
+        "down."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mexico city drone"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mexico city sunset"
+          },
+          "word": "and the city"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mexico city night"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": []
+}
