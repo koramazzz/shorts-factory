@@ -1,0 +1,329 @@
+{
+ "topic": "toilet-swirl",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Crossing the equator never flips your toilet's swirl. But Earth's spin can turn 1 drain, if you wait 24 hours before you pull the plug.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "toilet flush",
+   "sheet": "hook-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "6772",
+     "title": "toilet, wc, loo, foam, flush, do the washing up, toilet flush, plumbing, deep rinse, water flush, bathroom",
+     "page": "https://pixabay.com/videos/id-6772/",
+     "duration": 25.0
+    },
+    {
+     "n": 1,
+     "id": "66118",
+     "title": "fly, insect, toilet, paws, wings, sheets, creature, nature, plants",
+     "page": "https://pixabay.com/videos/id-66118/",
+     "duration": 8.0
+    },
+    {
+     "n": 2,
+     "id": "120572",
+     "title": "field, mountains, nature, air, high, outdoor, peaceful, sky, view, toilet, beautiful wallpaper, environment, landscape, wild, atmosphere, bright, calm, climate, cloudy, cumulonimbus, colombia, background",
+     "page": "https://pixabay.com/videos/id-120572/",
+     "duration": 8.0
+    },
+    {
+     "n": 3,
+     "id": "120576",
+     "title": "mountains, lake, landscape, nature, toilet, aerial, tourism, beautiful, reflection, scenery, travel, horizon, sky, alps, arch, arch gravity dam, artificial lake, drone, ecology",
+     "page": "https://pixabay.com/videos/id-120576/",
+     "duration": 5.0
+    },
+    {
+     "n": 4,
+     "id": "11087",
+     "title": "night, is, toilet",
+     "page": "https://pixabay.com/videos/id-11087/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "1926",
+     "title": "bathroom, water, toilet",
+     "page": "https://pixabay.com/videos/id-1926/",
+     "duration": 11.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "flips",
+   "text": "Crossing the equator never flips your toilet's swirl. But Earth's spin can turn 1 drain, if you wait 24 hours before you pull the plug.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "water drain swirl",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "73977",
+     "title": "tube, pipe, plumbing, drain, rain, water",
+     "page": "https://pixabay.com/videos/id-73977/",
+     "duration": 15.0
+    },
+    {
+     "n": 1,
+     "id": "2348",
+     "title": "drain, basin, sink, plug hole, tap, water, fresh, liquid, flow",
+     "page": "https://pixabay.com/videos/id-2348/",
+     "duration": 41.0
+    },
+    {
+     "n": 2,
+     "id": "86360",
+     "title": "cascade, river, water, swirl flow, to flow, nature, landscape",
+     "page": "https://pixabay.com/videos/id-86360/",
+     "duration": 19.0
+    },
+    {
+     "n": 3,
+     "id": "15595",
+     "title": "water, whirl, green, flow, swirl",
+     "page": "https://pixabay.com/videos/id-15595/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "4344",
+     "title": "water, basin, drain, bathroom, flow, stream, vortex, washbasin, liquid, flowing, splashing, fluid",
+     "page": "https://pixabay.com/videos/id-4344/",
+     "duration": 42.0
+    },
+    {
+     "n": 5,
+     "id": "98476",
+     "title": "water, flow, black background, 3d, clean, fluid, fresh, liquid, splash, waves, drop, swirl",
+     "page": "https://pixabay.com/videos/id-98476/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "spin",
+   "shot": 1,
+   "word": "hurricanes",
+   "text": "Earth's spin does curve anything that travels far, so hurricanes turn opposite ways, north and south.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "hurricane from space",
+   "sheet": "spin-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "24072",
+     "title": "earth, globe, indian, planet, continents, environment, from space",
+     "page": "https://pixabay.com/videos/id-24072/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "22070",
+     "title": "tornado, storm, field, twister, funnel, weather, extreme weather, storm chasing, nature, mother nature, destruction, thunderstorm, hurricane, typhoon, natural disaster, clouds, wheat field, outdoor, live wallpaper",
+     "page": "https://pixabay.com/videos/id-22070/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "732",
+     "title": "earth, universe, space, planet, world, globe, science, astronomy, cosmos, planet earth, blue, atmosphere, light, orbit, earth from space, horizon, view, 136558352",
+     "page": "https://pixabay.com/videos/id-732/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "33014",
+     "title": "port, yachts, water, sea, boat, marina, ship, regatta, sailboat, reflection, ships, sailing, summer, travel, drone, with drone, from above",
+     "page": "https://pixabay.com/videos/id-33014/",
+     "duration": 18.0
+    },
+    {
+     "n": 4,
+     "id": "59535",
+     "title": "ocean, waves, storm, rain, hurricane, marine, wind, sand, sky, nature, beach, tropical, clouds, landscape",
+     "page": "https://pixabay.com/videos/id-59535/",
+     "duration": 58.0
+    },
+    {
+     "n": 5,
+     "id": "7619",
+     "title": "tornado, storm, wind, power, hurricane, weather, disaster, cyclone, damage, destruction, twister, thunderstorm, dangerous, environment, nature",
+     "page": "https://pixabay.com/videos/id-7619/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "bowl",
+   "shot": 0,
+   "word": "(start)",
+   "text": "In your toilet, that pull is 10 million times weaker than gravity. Rim jets, angled by the maker, decide.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "flushing toilet water",
+   "sheet": "bowl-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "6772",
+     "title": "toilet, wc, loo, foam, flush, do the washing up, toilet flush, plumbing, deep rinse, water flush, bathroom",
+     "page": "https://pixabay.com/videos/id-6772/",
+     "duration": 25.0
+    },
+    {
+     "n": 1,
+     "id": "31953",
+     "title": "flower, sunset, watering, water, plant",
+     "page": "https://pixabay.com/videos/id-31953/",
+     "duration": 30.0
+    },
+    {
+     "n": 2,
+     "id": "66118",
+     "title": "fly, insect, toilet, paws, wings, sheets, creature, nature, plants",
+     "page": "https://pixabay.com/videos/id-66118/",
+     "duration": 8.0
+    },
+    {
+     "n": 3,
+     "id": "35427",
+     "title": "turtle, ocean, sea, animal, caretta caretta, water, swimming, under water, diving",
+     "page": "https://pixabay.com/videos/id-35427/",
+     "duration": 6.0
+    },
+    {
+     "n": 4,
+     "id": "233867",
+     "title": "ocean, sea, wave, water, sunset, reflection, gold, shiny, splashing, rippled, flowing, water surface, ripple, seascape",
+     "page": "https://pixabay.com/videos/id-233867/",
+     "duration": 23.0
+    },
+    {
+     "n": 5,
+     "id": "304019",
+     "title": "water, dark, background, sea, deep, blue, wave, liquid, seascape, ocean, beautiful wallpaper, surface, aquatic, flowing, water surface, wave - water, looping",
+     "page": "https://pixabay.com/videos/id-304019/",
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "scene": "follow",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Earth spins the storms, and your toilet spins the way it was built. Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "hurricane satellite",
+   "sheet": "follow-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "22070",
+     "title": "tornado, storm, field, twister, funnel, weather, extreme weather, storm chasing, nature, mother nature, destruction, thunderstorm, hurricane, typhoon, natural disaster, clouds, wheat field, outdoor, live wallpaper",
+     "page": "https://pixabay.com/videos/id-22070/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "258132",
+     "title": "moon, night, dark, night sky, astronomy, satellite",
+     "page": "https://pixabay.com/videos/id-258132/",
+     "duration": 9.0
+    },
+    {
+     "n": 2,
+     "id": "59535",
+     "title": "ocean, waves, storm, rain, hurricane, marine, wind, sand, sky, nature, beach, tropical, clouds, landscape",
+     "page": "https://pixabay.com/videos/id-59535/",
+     "duration": 58.0
+    },
+    {
+     "n": 3,
+     "id": "296296",
+     "title": "moon, full moon, heaven, satellite, ache, harvest moon, clouds",
+     "page": "https://pixabay.com/videos/id-296296/",
+     "duration": 21.0
+    },
+    {
+     "n": 4,
+     "id": "296294",
+     "title": "moon, full moon, heaven, satellite, ache, harvest moon, clouds",
+     "page": "https://pixabay.com/videos/id-296294/",
+     "duration": 16.0
+    },
+    {
+     "n": 5,
+     "id": "258130",
+     "title": "moon, night, dark, night sky, astronomy, satellite, clouds",
+     "page": "https://pixabay.com/videos/id-258130/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "follow",
+   "shot": 1,
+   "word": "and your toilet",
+   "text": "Earth spins the storms, and your toilet spins the way it was built. Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "typhoon satellite",
+   "sheet": "follow-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "22070",
+     "title": "tornado, storm, field, twister, funnel, weather, extreme weather, storm chasing, nature, mother nature, destruction, thunderstorm, hurricane, typhoon, natural disaster, clouds, wheat field, outdoor, live wallpaper",
+     "page": "https://pixabay.com/videos/id-22070/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "258132",
+     "title": "moon, night, dark, night sky, astronomy, satellite",
+     "page": "https://pixabay.com/videos/id-258132/",
+     "duration": 9.0
+    },
+    {
+     "n": 2,
+     "id": "296296",
+     "title": "moon, full moon, heaven, satellite, ache, harvest moon, clouds",
+     "page": "https://pixabay.com/videos/id-296296/",
+     "duration": 21.0
+    },
+    {
+     "n": 3,
+     "id": "258130",
+     "title": "moon, night, dark, night sky, astronomy, satellite, clouds",
+     "page": "https://pixabay.com/videos/id-258130/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "296294",
+     "title": "moon, full moon, heaven, satellite, ache, harvest moon, clouds",
+     "page": "https://pixabay.com/videos/id-296294/",
+     "duration": 16.0
+    },
+    {
+     "n": 5,
+     "id": "20763",
+     "title": "planet earth, space, universe, planet, earth, satellite view, space exploration, solar system, cosmos, milky way, sunrise",
+     "page": "https://pixabay.com/videos/id-20763/",
+     "duration": 18.0
+    }
+   ]
+  }
+ ]
+}
