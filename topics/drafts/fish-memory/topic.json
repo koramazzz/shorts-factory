@@ -34,23 +34,61 @@
     {
       "id": "hook",
       "text": "Everyone says your goldfish forgets you in 3 seconds. But 8 goldfish in England learned when dinner was served. How?",
-      "highlight": ["forgets", "3", "seconds.", "8", "dinner"],
+      "highlight": [
+        "forgets",
+        "3",
+        "seconds.",
+        "8",
+        "dinner"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish close up"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish close up",
+            "id": "14094",
+            "start": 1
+          },
           "graphics": [
-            {"kind": "stat", "value": 3, "suffix": " s", "label": "a goldfish's memory, they say", "decimals": 0, "at": 0.9, "count": 0.6}
+            {
+              "kind": "stat",
+              "value": 3,
+              "suffix": " s",
+              "label": "a goldfish's memory, they say",
+              "decimals": 0,
+              "at": 0.9,
+              "count": 0.6
+            }
           ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish aquarium"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish aquarium",
+            "id": "59941",
+            "start": 30
+          },
           "word": "But 8",
           "graphics": [
-            {"kind": "stat", "value": 8, "suffix": " goldfish", "label": "England, 1994", "decimals": 0, "at": 0.2, "count": 0.6}
+            {
+              "kind": "stat",
+              "value": 8,
+              "suffix": " goldfish",
+              "label": "England, 1994",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.6
+            }
           ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "fish food feeding aquarium"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fish flakes feeding"
+          },
           "word": "learned when dinner"
         }
       ],
@@ -59,16 +97,32 @@
     {
       "id": "lever",
       "text": "In 1994, at Plymouth University, they learned to press a lever for food.",
-      "highlight": ["1994,", "Plymouth", "lever"],
+      "highlight": [
+        "1994,",
+        "Plymouth",
+        "lever"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "plymouth england"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "plymouth"
+          },
           "graphics": [
-            {"kind": "tag", "text": "University of Plymouth, 1994", "at": 0.3}
+            {
+              "kind": "tag",
+              "text": "University of Plymouth, 1994",
+              "at": 0.3
+            }
           ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish swimming tank"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish"
+          },
           "word": "they learned"
         }
       ],
@@ -77,16 +131,38 @@
     {
       "id": "hour",
       "text": "Then the lever worked for just 1 hour a day, and the fish learned to be ready for it.",
-      "highlight": ["1", "hour", "ready"],
+      "highlight": [
+        "1",
+        "hour",
+        "ready"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "clock ticking"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clock ticking",
+            "id": "49220",
+            "start": 4
+          },
           "graphics": [
-            {"kind": "stat", "value": 1, "suffix": " hour", "label": "out of every 24: the only food", "decimals": 0, "at": 0.6, "count": 0.5}
+            {
+              "kind": "stat",
+              "value": 1,
+              "suffix": " hour",
+              "label": "out of every 24: the only food",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.5
+            }
           ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish eating"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish swimming water"
+          },
           "word": "and the fish"
         }
       ],
@@ -95,19 +171,46 @@
     {
       "id": "marker",
       "text": "Later, a 15-year-old in Australia fed his fish beside a marker in the water. In 3 weeks, they reached it in under 5 seconds.",
-      "highlight": ["15-year-old", "Australia", "marker", "5", "seconds."],
+      "highlight": [
+        "15-year-old",
+        "Australia",
+        "marker",
+        "5",
+        "seconds."
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "feeding fish tank"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "feeding goldfish"
+          },
           "graphics": [
-            {"kind": "tag", "text": "Adelaide, Australia: a school experiment", "at": 0.4}
+            {
+              "kind": "tag",
+              "text": "Adelaide, Australia: a school experiment",
+              "at": 0.4
+            }
           ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish swimming"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "orange goldfish"
+          },
           "word": "In 3 weeks,",
           "graphics": [
-            {"kind": "stat", "value": 5, "prefix": "< ", "suffix": " s", "label": "to reach the marker, after 3 weeks", "decimals": 0, "at": 0.6, "count": 0.6}
+            {
+              "kind": "stat",
+              "value": 5,
+              "prefix": "< ",
+              "suffix": " s",
+              "label": "to reach the marker, after 3 weeks",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.6
+            }
           ]
         }
       ],
@@ -116,19 +219,52 @@
     {
       "id": "test",
       "text": "Then he hid it for 6 days. When it came back, they swam to it in 4.4 seconds.",
-      "highlight": ["hid", "6", "days.", "4.4"],
+      "highlight": [
+        "hid",
+        "6",
+        "days.",
+        "4.4"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "fish tank aquarium plants"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fish tank aquarium plants",
+            "id": "133870",
+            "start": 4
+          },
           "graphics": [
-            {"kind": "stat", "value": 6, "suffix": " days", "label": "with the marker hidden", "decimals": 0, "at": 0.4, "count": 0.6}
+            {
+              "kind": "stat",
+              "value": 6,
+              "suffix": " days",
+              "label": "with the marker hidden",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.6
+            }
           ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish group"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish group",
+            "id": "235764",
+            "start": 2
+          },
           "word": "When it came",
           "graphics": [
-            {"kind": "stat", "value": 4.4, "suffix": " s", "label": "straight back to the marker", "decimals": 1, "at": 0.8, "count": 0.8}
+            {
+              "kind": "stat",
+              "value": 4.4,
+              "suffix": " s",
+              "label": "straight back to the marker",
+              "decimals": 1,
+              "at": 0.8,
+              "count": 0.8
+            }
           ]
         }
       ],
@@ -137,19 +273,40 @@
     {
       "id": "verdict",
       "text": "So the 3 second memory is a myth. Goldfish can remember for months.",
-      "highlight": ["myth.", "months."],
+      "highlight": [
+        "myth.",
+        "months."
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish bowl"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fish bowl"
+          },
           "graphics": [
-            {"kind": "tag", "text": "Verdict: myth", "at": 0.6}
+            {
+              "kind": "tag",
+              "text": "Verdict: myth",
+              "at": 0.6
+            }
           ]
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish pond"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish pond",
+            "id": "386512",
+            "start": 4
+          },
           "word": "Goldfish can",
           "graphics": [
-            {"kind": "tag", "text": "Memory: months, not seconds", "at": 0.3}
+            {
+              "kind": "tag",
+              "text": "Memory: months, not seconds",
+              "at": 0.3
+            }
           ]
         }
       ],
@@ -158,13 +315,25 @@
     {
       "id": "payoff",
       "text": "Your goldfish is not forgetting you. It is waiting for dinner.",
-      "highlight": ["not", "waiting", "dinner."],
+      "highlight": [
+        "not",
+        "waiting",
+        "dinner."
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish face"}
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fancy goldfish"
+          }
         },
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "goldfish water surface"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish mouth"
+          },
           "word": "It is waiting"
         }
       ],
@@ -173,12 +342,22 @@
     {
       "id": "close",
       "text": "Follow for more.",
-      "highlight": ["follow"],
+      "highlight": [
+        "follow"
+      ],
       "shots": [
         {
-          "broll": {"provider": "pixabay", "kind": "video", "query": "orange fish aquarium"},
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "goldfish pet"
+          },
           "graphics": [
-            {"kind": "follow", "text": "Follow for more", "at": 0.1}
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
           ]
         }
       ],
@@ -221,5 +400,12 @@
       "source": "Live Science, 'Do goldfish really have a 3-second memory?'",
       "url": "https://livescience.com/goldfish-memory.html"
     }
-  ]
+  ],
+  "overrides": {
+    "assets": {
+      "pixabay": {
+        "max_candidates": 10
+      }
+    }
+  }
 }
