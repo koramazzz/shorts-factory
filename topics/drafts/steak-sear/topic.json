@@ -7,6 +7,353 @@
   "hashtags": [],
   "tags": [],
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Searing your steak to lock the juice in has never worked, not once since 1847. But the sizzle you hear tells you why.",
+      "highlight": [
+        "Searing",
+        "juice",
+        "never",
+        "1847.",
+        "sizzle"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "steak frying pan"
+          },
+          "graphics": [
+            {
+              "kind": "title",
+              "kicker": "Myth or fact",
+              "headline": "Searing seals in juice",
+              "at": 0.15
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "steak sizzling"
+          },
+          "word": "not once since"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "meat frying close up"
+          },
+          "word": "But the sizzle"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "liebig",
+      "text": "That year, chemist Justus von Liebig wrote that sudden heat turns the outside of meat into a shell that keeps the juice in.",
+      "highlight": [
+        "Justus",
+        "Liebig",
+        "shell",
+        "juice"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "old book pages"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Justus von Liebig, chemist, 1847",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "steak grill"
+          },
+          "word": "sudden heat"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "steak crust"
+          },
+          "word": "a shell"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "missouri",
+      "text": "In 1930, a test in Missouri found seared roasts lost more juice, not less.",
+      "highlight": [
+        "1930,",
+        "Missouri",
+        "more",
+        "less."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "roast beef oven"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "University of Missouri, 1930",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "carving roast beef"
+          },
+          "word": "lost more juice"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "scale",
+      "text": "Later, Cook's Illustrated weighed 8 rib-eyes, seared first or last. Both lost about 22 percent of their weight.",
+      "highlight": [
+        "weighed",
+        "8",
+        "first",
+        "last.",
+        "22",
+        "percent"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "raw steak"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Test: 8 rib-eye steaks",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "flipping steak pan"
+          },
+          "word": "seared first"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "steak cutting board"
+          },
+          "word": "Both lost",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 22,
+              "suffix": "%",
+              "label": "of their weight lost, either way",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "sizzle",
+      "text": "Here is the thing: that sizzle is water boiling out. A crust is not a seal.",
+      "highlight": [
+        "sizzle",
+        "water",
+        "boiling",
+        "not",
+        "seal."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sizzling pan steam"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "The sizzle: water turning to steam",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "slicing steak"
+          },
+          "word": "A crust"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "flavor",
+      "text": "So why sear? Browning makes hundreds of new flavors.",
+      "highlight": [
+        "why",
+        "Browning",
+        "hundreds",
+        "flavors."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "grilled meat"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "frying onions"
+          },
+          "word": "Browning makes",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "The Maillard reaction",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Sear for flavor, never for juice.",
+      "highlight": [
+        "flavor,",
+        "never",
+        "juice."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "medium rare steak"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Verdict: myth",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "steak grill fire"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Justus Liebig, Researches on the Chemistry of Food, translated by William Gregory, London: Taylor and Walton, 1847: 'since 1847', 'That year'; p. 126: when flesh is put into briskly boiling water 'the albumen immediately coagulates from the surface inwards' and 'forms a crust or shell', and 'The flesh retains its juiciness': 'sudden heat turns the outside of meat into a shell that keeps the juice in'; checked 2026-12-07",
+      "source": "Internet Archive, Liebig, Researches on the chemistry of food (1847), full text",
+      "url": "https://archive.org/details/researchesonchem00liebrich"
+    },
+    {
+      "claim": "The theory that searing seals in the juices was first put forth by Liebig in Researches on the Chemistry of Food; experiments as early as the 1930s found that seared roasts lost the same amount of moisture or more; searing results in a greater loss of moisture than cooking to the same internal temperature without searing (McGee, On Food and Cooking, 2004, p. 161; The Curious Cook, 1990, p. 13): 'has never worked', 'seared roasts lost more juice, not less'; checked 2026-12-07",
+      "source": "Wikipedia, Searing",
+      "url": "https://en.wikipedia.org/wiki/Searing"
+    },
+    {
+      "claim": "Liebig, a German chemist, in a book he published in 1847, believed searing creates a crust that keeps juices in; a University of Missouri study from 1930 found that roasting at a constant temperature lost less fluid than seared meat; Belle Lowe (Iowa State, 1934): just as moist a product without searing: 'In 1930, a test in Missouri found seared roasts lost more juice, not less', overlay 'University of Missouri, 1930'; checked 2026-12-07",
+      "source": "CooksInfo, Searing Meat",
+      "url": "https://www.cooksinfo.com/searing-meat"
+    },
+    {
+      "claim": "The legend was revived in the 19th century by Liebig; a study done in 1930 found that seared meat actually lost more moisture; searing will not lock anything in but browns the meat: 'In 1930 ... lost more juice, not less'; checked 2026-12-07",
+      "source": "Indiana Public Media, A Moment of Science, Seared Meat (2019-09-13)",
+      "url": "https://www.ipm.org/show/amomentofscience/2019-09-13/seared-meat"
+    },
+    {
+      "claim": "Eight 1 1/4-inch-thick rib-eye steaks were weighed and split into two batches: one seared first, then cooked in a 250 F oven to 125 F; the other cooked in the oven to about 110 F, then seared to 125 F; both batches lost nearly the same amount of liquid, around 22 percent of their weight; 'The notion of sealing in juices is thus nothing but an old wives' tale': 'Cook's Illustrated weighed 8 rib-eyes, seared first or last. Both lost about 22 percent of their weight', overlays 'Test: 8 rib-eye steaks' and '22% of their weight lost, either way'; checked 2026-12-07",
+      "source": "Cook's Illustrated (America's Test Kitchen), Searing Steak",
+      "url": "https://cooksillustrated.com/how_tos/5699-adding-salt"
+    },
+    {
+      "claim": "The sharp sizzle we hear is water boiling, turning to steam, and escaping from the oil-slicked surface of the meat: 'that sizzle is water boiling out', overlay 'The sizzle: water turning to steam'; checked 2026-12-07",
+      "source": "America's Test Kitchen, How to Listen to Food",
+      "url": "https://www.americastestkitchen.com/articles/7042-how-to-listen-to-food"
+    },
+    {
+      "claim": "Harold McGee (On Food and Cooking): the continuing sizzle is 'the sound of moisture continually escaping and vaporizing'; the crust is not waterproof; Liebig's 1847 book Researches on the Chemistry of Food: 'A crust is not a seal'; checked 2026-12-07",
+      "source": "AmazingRibs.com, Myth: Searing steaks seals in juices",
+      "url": "https://amazingribs.com/more-technique-and-science/more-cooking-science/myth-searing-steaks-seals-juices"
+    },
+    {
+      "claim": "The Maillard reaction, the browning of proteins and sugars, proceeds rapidly from around 140 to 165 C, was first described by Louis Camille Maillard in 1912, and can produce hundreds of different flavor compounds: 'Browning makes hundreds of new flavors', overlay 'The Maillard reaction'; checked 2026-12-07",
+      "source": "Wikipedia, Maillard reaction",
+      "url": "https://en.wikipedia.org/wiki/Maillard_reaction"
+    },
+    {
+      "claim": "Harold McGee found after repeated searings and weighings that searing meat does not seal in juices; a very hot pan intensifies the meat's flavor: 'Sear for flavor, never for juice', overlay 'Verdict: myth'; checked 2026-12-07",
+      "source": "Deseret News, Curious cook whips up batch of experiments (1991-05-07)",
+      "url": "https://www.deseret.com/1991/5/7/18919451/curious-cook-whips-up-batch-of-experiments/"
+    }
+  ]
 }
