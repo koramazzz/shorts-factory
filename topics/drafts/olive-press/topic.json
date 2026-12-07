@@ -2,19 +2,34 @@
   "id": "olive-press",
   "format": "footage",
   "ending": "follow",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "How Olive Oil Is Made: 5 kg of Olives",
+  "description": "How is olive oil made? About 5 kg of olives, crushed whole with their pits, go into every liter, and extra virgin olive oil gets out with no chemicals at all: just crushing, slow stirring and a spin.\nHow olive oil is made, step by step: olives ripen from green to black, machines shake them from the trees into nets, and within a day they are crushed into a paste. Slow stirring (malaxation) lets tiny oil droplets merge into bigger ones. Then a decanter centrifuge spins the paste about 3,000 times a minute: oil is lighter than water, so the heavier water and pulp are flung outward and the oil separates. That is why extra virgin olive oil is, in the industry's own words, simply juice extracted from olives.",
+  "hashtags": [
+    "#shorts",
+    "#oliveoil",
+    "#howitsmade",
+    "#food",
+    "#science"
+  ],
+  "tags": [
+    "how is olive oil made",
+    "how olive oil is made",
+    "olive oil production",
+    "how many olives to make olive oil",
+    "olive oil step by step",
+    "extra virgin olive oil",
+    "what is extra virgin olive oil",
+    "olive mill",
+    "olive oil centrifuge",
+    "decanter centrifuge",
+    "malaxation",
+    "olive harvest",
+    "olive oil extraction",
+    "how it's made",
+    "food science"
+  ],
   "overlay": "doc",
   "textures": [],
-  "overrides": {
-    "assets": {
-      "pixabay": {
-        "max_candidates": 12
-      }
-    }
-  },
   "scenes": [
     {
       "id": "hook",
@@ -31,32 +46,39 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive oil pouring",
-            "id": "248804"
+            "query": "olive oil pouring fish",
+            "id": "122360",
+            "start": 1
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olives close up"
+            "query": "olive trees",
+            "id": "182137",
+            "start": 2
           },
-          "word": "about 5 kilograms"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "ripe olives"
-          },
-          "word": "crushed pits"
+          "word": "about 5 kilograms",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 5,
+              "suffix": " kg",
+              "label": "of olives for every liter",
+              "decimals": 0,
+              "at": 0.15,
+              "count": 0.8
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
             "query": "olive grove aerial",
-            "id": "223276"
+            "id": "223276",
+            "start": 2
           },
           "word": "But how"
         }
@@ -65,9 +87,8 @@
     },
     {
       "id": "tree",
-      "text": "It starts as a fruit, ripening on the tree from green to black.",
+      "text": "They ripen from green to black.",
       "highlight": [
-        "fruit,",
         "green",
         "black."
       ],
@@ -77,34 +98,35 @@
             "provider": "pixabay",
             "kind": "video",
             "query": "olive branch",
-            "id": "216471"
-          }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "olive fruit"
+            "id": "216471",
+            "start": 3
           },
-          "word": "to black"
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Green, then purple, then black",
+              "at": 0.2
+            }
+          ]
         }
       ],
       "fx": []
     },
     {
       "id": "harvest",
-      "text": "Shakers rattle the branches, and nets catch the falling olives.",
+      "text": "Machines shake them into nets.",
       "highlight": [
-        "shakers",
-        "nets"
+        "shake",
+        "nets."
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive harvest",
-            "id": "249577"
+            "query": "olive harvest nets",
+            "id": "249577",
+            "start": 1
           }
         }
       ],
@@ -112,77 +134,89 @@
     },
     {
       "id": "crush",
-      "text": "Within a day, they are crushed whole into a paste.",
+      "text": "Within a day, they are crushed whole, and slow stirring lets tiny drops of oil merge.",
       "highlight": [
         "day,",
-        "crushed",
         "whole",
-        "paste."
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "millstone",
-            "id": "138461"
-          }
-        }
-      ],
-      "fx": []
-    },
-    {
-      "id": "stir",
-      "text": "Slow stirring lets tiny drops of oil merge into bigger ones.",
-      "highlight": [
-        "tiny",
         "drops",
-        "merge"
+        "merge."
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil drops"
-          }
+            "query": "olive millstones",
+            "id": "138461",
+            "start": 12
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Whole olives, pits and all",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oil drops",
+            "id": "132829",
+            "start": 4
+          },
+          "word": "tiny drops"
         }
       ],
       "fx": []
     },
     {
       "id": "spin",
-      "text": "Here is the thing: oil is lighter than water. Spun about 3,000 times a minute, the heavy pulp and water are flung outward, and the oil comes away clean.",
+      "text": "Here is the thing: oil is lighter than water. Spun about 3,000 times a minute, the water and pulp fly outward, leaving the oil.",
       "highlight": [
         "lighter",
-        "water.",
         "3,000",
         "outward,",
-        "clean."
+        "oil."
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil water"
-          }
+            "query": "oil and water",
+            "id": "2887",
+            "start": 9
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Oil floats on water",
+              "at": 0.4
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil bubbles"
+            "query": "oil pouring",
+            "id": "350125",
+            "start": 0.3
           },
-          "word": "Spun about"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "golden oil"
-          },
-          "word": "and the oil"
+          "word": "Spun about 3,000",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 3000,
+              "suffix": "",
+              "label": "about: turns a minute",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
         }
       ],
       "fx": []
@@ -200,16 +234,25 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive oil bread",
-            "id": "251115"
-          }
+            "query": "olive oil on bread",
+            "id": "251115",
+            "start": 5.5
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "No chemicals",
+              "at": 0.3
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive trees",
-            "id": "37646"
+            "query": "olive grove",
+            "id": "37646",
+            "start": 3
           },
           "word": "Extra virgin"
         }
@@ -228,12 +271,66 @@
             "provider": "pixabay",
             "kind": "video",
             "query": "olive trees sunset",
-            "id": "369943"
-          }
+            "id": "369943",
+            "start": 1
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
         }
       ],
       "fx": []
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "World olive production 8.4 million tonnes and olive oil production 1.6 million tonnes, an average yield of about 19% oil by weight; the oil is extracted from the whole olive (stones are 14.1% of the fruit): with olive oil at about 0.915 kg per liter, 1 liter needs 0.915 / 0.19 = about 4.8 kg of olives, 'about 5 kilograms of olives' (own calculation from this and the density source); checked 2026-12-07",
+      "source": "FAO, Olive oil by-products (X6545E), Tables 1 and 2 and Figure 4",
+      "url": "https://www.fao.org/4/X6545E/X6545E01.htm"
+    },
+    {
+      "claim": "Olive oil density 0.910 to 0.926 g/cm3 (CRC Handbook of Chemistry and Physics: 0.918 g/cm3 at 15 C), below water at 1 g/cm3: 'oil is lighter than water', used for the liters-to-kilograms step above; checked 2026-12-07",
+      "source": "The Physics Factbook (hypertextbook.com), Density of Cooking Oil",
+      "url": "https://hypertextbook.com/facts/2000/IngaDorfman.shtml"
+    },
+    {
+      "claim": "Between 4 and 6 kilos of olives are needed to obtain one liter of oil; 5 kilos of olives with 20% fat content give about 1 liter: 'about 5 kilograms of olives' per liter; checked 2026-12-07",
+      "source": "Olivarte, How many kilos of olives are needed for one liter of olive oil",
+      "url": "https://www.olivarte.es/en-en/blogs/extra-virgin-olive-oil-news/how-many-kilos-of-olives-are-needed-for-one-liter-of-olive-oil"
+    },
+    {
+      "claim": "Olive maturity index runs from 0 = skin deep green to 7 = skin all purple or black: 'They ripen from green to black', overlay 'Green, then purple, then black'; checked 2026-12-07",
+      "source": "University of California Cooperative Extension (UC ANR), olive maturity index",
+      "url": "https://www.ccfruitandnuts.ucanr.edu/sites/default/files/2010-07/27240.pdf"
+    },
+    {
+      "claim": "Harvesting is done by shakers that transmit vibrations to the branches, so the olives drop into nets placed under the canopy: 'Machines shake them into nets'; fewer than 24 hours from harvest to processing gives the highest-grade oils: 'Within a day'; processing crushes the olives into a paste; the paste is mixed for 20 to 45 minutes so small oil droplets combine into bigger ones: 'slow stirring lets tiny drops of oil merge'; the decanter is a horizontal centrifuge rotating at about 3,500 rpm; checked 2026-12-07",
+      "source": "Institute of Food Technologists, Food Technology magazine, How Olive Oil Is Processed",
+      "url": "https://www.ift.org/food-technology-magazine/how-olive-oil-is-processed"
+    },
+    {
+      "claim": "The decanter centrifuge rotates at approximately 3,000 rpm and separates the phases by density (solids > vegetation water > oil): 'Spun about 3,000 times a minute', 'oil is lighter than water'; the traditional stone mill grinds the olives and their pits into a pulp (the millstone footage); olives should be pressed within 24 hours of harvest: 'Within a day'; checked 2026-12-07",
+      "source": "Wikipedia, Olive oil extraction",
+      "url": "https://en.wikipedia.org/wiki/Olive_oil_extraction"
+    },
+    {
+      "claim": "In a decanter centrifuge the denser solids are collected and compacted on the wall of the bowl, and in three-phase separation of olive oil the water collects between the oil and the solids layer, so the oil stays innermost: 'the water and pulp fly outward, leaving the oil'; checked 2026-12-07",
+      "source": "Wikipedia, Decanter centrifuge",
+      "url": "https://en.wikipedia.org/wiki/Decanter_centrifuge"
+    },
+    {
+      "claim": "Crushing gives a raw olive paste made of the peel, the pulp and fragmented pits: 'crushed pits and all', 'crushed whole into paste', overlay 'Whole olives, pits and all'; a kneader slowly stirs the paste: 'slow stirring'; a decanter (centrifuge) separates the oil from the water and pulp; 'Extra virgin olive oil (EVOO) is simply juice extracted from olives': 'Extra virgin olive oil is fruit juice'; checked 2026-12-07",
+      "source": "Olive Oil Times, How Olives Are Processed Into Oil",
+      "url": "https://www.oliveoiltimes.com/basics/how-olives-are-processed-into-oil/117686"
+    },
+    {
+      "claim": "Virgin olive oils are obtained from the fruit of the olive tree solely by mechanical or other physical means, without any treatment other than washing, decantation, centrifugation and filtration; extra virgin is the virgin grade with free acidity of at most 0.80 g per 100 g: 'No chemicals, just crushing and spinning', overlay 'No chemicals'; checked 2026-12-07",
+      "source": "International Olive Council, Trade standard applying to olive oils and olive pomace oils, COI/T.15/NC No 3/Rev. 22",
+      "url": "https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T.15NC-No.-3Rev.-22-_TRADE-STANDARD-REV-22_EN.pdf"
+    }
+  ]
 }
