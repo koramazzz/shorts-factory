@@ -1,16 +1,31 @@
 """ffmpeg: real footage underneath, the transparent overlay on top, one file per scene, then the
-scenes joined and the mix added without re-encoding the picture."""
+scenes joined and the mix added without re-encoding the picture.
+
+Shots are placed in whole frames, not seconds: a window's edges are rounded to the scene's frame
+grid once, so the shot before a cut ends on exactly the frame before the next one starts. Placing
+them in seconds let ffmpeg round each edge its own way, which left a black frame at some cuts.
+"""
 import subprocess
 from pathlib import Path
 
 
+def frame_at(seconds: float, fps: int) -> int:
+    return round(seconds * fps)
+
+
+def frame_span(window: list, fps: int) -> tuple:
+    """The frames [first, end) a window covers; neighbouring windows share their cut frame."""
+    return frame_at(window[0], fps), frame_at(window[1], fps)
+
+
 def _shot_filter(i: int, shot: dict, video: dict, look: dict) -> str:
     """Input i becomes [s{i}]: cropped to 9:16, moving (punch-in for clips, Ken Burns for photos),
-    darkened, and placed at its window in scene time."""
+    darkened, and placed on exactly the frames of its window."""
     w, h, fps = video["width"], video["height"], video["fps"]
     w0, w1 = shot["window"]
     span = w1 - w0
-    frames = max(1, round(span * fps))
+    first, end = frame_span(shot["window"], fps)
+    frames = max(1, end - first)
     darken = f"drawbox=c=black@{look['dim']}:t=fill"
     if shot["kind"] == "video":
         m = look["motion_margin"]                     # crop a little large so the push-in stays sharp
@@ -23,7 +38,8 @@ def _shot_filter(i: int, shot: dict, video: dict, look: dict) -> str:
         frame = (f"scale={2 * w}:{2 * h}:force_original_aspect_ratio=increase,crop={2 * w}:{2 * h},"
                  f"zoompan=z='1+{look['ken_burns_zoom']}*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
                  f"d={frames}:s={w}x{h}:fps={fps}")
-    return f"[{i}:v]{frame},setsar=1,{darken},trim=duration={span},setpts=PTS-STARTPTS+{w0}/TB[s{i}]"
+    return (f"[{i}:v]{frame},setsar=1,{darken},trim=end_frame={frames},settb=1/{fps},"
+            f"setpts=N+{first}[s{i}]")
 
 
 def _shot_input(shot: dict, look: dict) -> list:
@@ -41,14 +57,13 @@ def scene_command(scene: dict, overlay: Path, out: Path, cfg) -> list:
     graph = [f"color=c=black:s={w}x{h}:r={fps}:d={d}[base]"]
     bg = "[base]"
     for i, shot in enumerate(scene.get("shots", []), start=1):
-        w0, w1 = shot["window"]
         cmd += _shot_input(shot, look)
         graph.append(_shot_filter(i, shot, video, look))
-        graph.append(f"{bg}[s{i}]overlay=enable='between(t,{w0},{w1})':eof_action=pass[bg{i}]")
+        graph.append(f"{bg}[s{i}]overlay=eof_action=pass[bg{i}]")   # a shot shows only on its own frames
         bg = f"[bg{i}]"
     graph.append(f"{bg}[0:v]overlay=format=auto,format=yuv420p[v]")
-    return cmd + ["-filter_complex", ";".join(graph), "-map", "[v]", "-t", str(d), "-r", str(fps),
-                  "-c:v", "libx264", "-preset", video["preset"], "-crf", str(video["crf"]),
+    return cmd + ["-filter_complex", ";".join(graph), "-map", "[v]", "-frames:v", str(frame_at(d, fps)),
+                  "-r", str(fps), "-c:v", "libx264", "-preset", video["preset"], "-crf", str(video["crf"]),
                   "-pix_fmt", "yuv420p", "-an", str(out)]
 
 
