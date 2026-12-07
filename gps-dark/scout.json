@@ -1,0 +1,113 @@
+{
+ "topic": "gps-dark",
+ "shots": [
+  {
+   "scene": "payoff",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Lose GPS, and you lose more than your location. You lose the clock.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "paper map compass",
+   "sheet": "payoff-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "30089",
+     "title": "australia, map, geography, earth, world, globe, asia, africa, global, europe, planet, international, compass, continent, cartography, south, antarctica, ocean, sea, country, continents",
+     "page": "https://pixabay.com/videos/id-30089/",
+     "duration": 19.0
+    },
+    {
+     "n": 1,
+     "id": "33237",
+     "title": "map, world, medieval, old map",
+     "page": "https://pixabay.com/videos/id-33237/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "111281",
+     "title": "century 17th, antique book, bible, book, candle, compass, dark, dark mode, light, vintage",
+     "page": "https://pixabay.com/videos/id-111281/",
+     "duration": 20.0
+    },
+    {
+     "n": 3,
+     "id": "111280",
+     "title": "antique book, book opening, book scrolling, books, candlelight, compass, gold ring in hand",
+     "page": "https://pixabay.com/videos/id-111280/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "111279",
+     "title": "antique bible, antique books, candles, compass, dark, gold ring, light, page flipping, read, religious, rhinestones, spirituality, young",
+     "page": "https://pixabay.com/videos/id-111279/",
+     "duration": 21.0
+    },
+    {
+     "n": 5,
+     "id": "37001",
+     "title": "milano, italia, map, city",
+     "page": "https://pixabay.com/videos/id-37001/",
+     "duration": 25.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "city day to night timelapse",
+   "sheet": "close-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "22555",
+     "title": "day, night, dark, time lapse, timelapse, dusk, star, mountain",
+     "page": "https://pixabay.com/videos/id-22555/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "1844",
+     "title": "sunrise, sunset, weather, sky, clouds, twilight, atmosphere, timelapse",
+     "page": "https://pixabay.com/videos/id-1844/",
+     "duration": 28.0
+    },
+    {
+     "n": 2,
+     "id": "13441",
+     "title": "lights, houses, streets, sissach, sissacher flue, snow, snow landscape, night, time lapse, timelapse, daybreak, move, vehicles, night shot, light traces, landscape, wintry, winter landscape, outlook, new zealand, traffic, strassem traffic, blue hour",
+     "page": "https://pixabay.com/videos/id-13441/",
+     "duration": 27.0
+    },
+    {
+     "n": 3,
+     "id": "212404",
+     "title": "shanghai, tall buildings, the bund, night view, city, lights, night, landscape",
+     "page": "https://pixabay.com/videos/id-212404/",
+     "duration": 12.0
+    },
+    {
+     "n": 4,
+     "id": "58580",
+     "title": "beijing, city, timelapse, sunset",
+     "page": "https://pixabay.com/videos/id-58580/",
+     "duration": 27.0
+    },
+    {
+     "n": 5,
+     "id": "24105",
+     "title": "plant, petals, blossom, bloom, anthers, wild flower, time lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-24105/",
+     "duration": 29.0
+    }
+   ]
+  }
+ ]
+}
