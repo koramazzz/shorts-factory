@@ -107,9 +107,9 @@
       "shots": [
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "templo mayor"
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Lake Texcoco"
           },
           "graphics": [
             {
@@ -184,14 +184,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mud"
+            "query": "mud",
+            "id": "31393",
+            "start": 2.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "drought"
+            "query": "drought",
+            "id": "89769",
+            "start": 6.0
           },
           "word": "and it sinks."
         }
