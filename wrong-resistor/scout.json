@@ -1,0 +1,280 @@
+{
+ "topic": "wrong-resistor",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 0,
+   "word": "(start)",
+   "text": "The wrong part should make your circuit fail. But in 1956, that is how one began to beat like a heart.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "breadboard",
+   "sheet": null,
+   "candidates": []
+  },
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "should",
+   "text": "The wrong part should make your circuit fail. But in 1956, that is how one began to beat like a heart.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "electronic parts",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "47215",
+     "title": "mother board, electronic, computer, electronics, loop, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47215/",
+     "duration": 50.0
+    },
+    {
+     "n": 1,
+     "id": "47217",
+     "title": "computer, mother board, electronic, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47217/",
+     "duration": 50.0
+    },
+    {
+     "n": 2,
+     "id": "47218",
+     "title": "electronic, mother board, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47218/",
+     "duration": 50.0
+    },
+    {
+     "n": 3,
+     "id": "47221",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47221/",
+     "duration": 49.0
+    },
+    {
+     "n": 4,
+     "id": "47222",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47222/",
+     "duration": 49.0
+    },
+    {
+     "n": 5,
+     "id": "47216",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47216/",
+     "duration": 50.0
+    }
+   ]
+  },
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "circuit",
+   "text": "The wrong part should make your circuit fail. But in 1956, that is how one began to beat like a heart.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "transistor",
+   "sheet": null,
+   "candidates": []
+  },
+  {
+   "scene": "hook",
+   "shot": 3,
+   "word": "fail.",
+   "text": "The wrong part should make your circuit fail. But in 1956, that is how one began to beat like a heart.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "electronics workbench",
+   "sheet": "hook-3.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "27453",
+     "title": "bitcoin, coin, rotate, stock exchange, courses, cryptocurrency, currency, digital, internet, cryptography, electronic, financial",
+     "page": "https://pixabay.com/videos/id-27453/",
+     "duration": 11.0
+    },
+    {
+     "n": 1,
+     "id": "8577",
+     "title": "tape, music, audio, electric, tape recorder, recorder, sound technology, sound reinforcement, radio, analog, record, vintage, retro, storage, playback, electrical engineering, technology, playback device, sound, stereo, electronics, electronic",
+     "page": "https://pixabay.com/videos/id-8577/",
+     "duration": 68.0
+    },
+    {
+     "n": 2,
+     "id": "84583",
+     "title": "headphones, music, swing, listening, wind, technology, sound, fun, equipment, electronic, microphone, mobile",
+     "page": "https://pixabay.com/videos/id-84583/",
+     "duration": 39.0
+    },
+    {
+     "n": 3,
+     "id": "2289",
+     "title": "headphones, jack, earphones, headset, audio, music, sound, equipment, stereo, microphone, entertainment, notebook, laptop, electronics",
+     "page": "https://pixabay.com/videos/id-2289/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "1029",
+     "title": "i love you, fan, electronic device, effect, leds, light, light emitting diodes, blinking, electronics, frequency, love, romantic",
+     "page": "https://pixabay.com/videos/id-1029/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "232538",
+     "title": "keyboard, writing, digital, technology, desk, hardware, job, electronics, computing",
+     "page": "https://pixabay.com/videos/id-232538/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Now about 1 million are implanted every year. Lucky, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "capacitor",
+   "sheet": null,
+   "candidates": []
+  },
+  {
+   "scene": "loop",
+   "shot": 1,
+   "word": "million",
+   "text": "Now about 1 million are implanted every year. Lucky, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "diode",
+   "sheet": "loop-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "4936",
+     "title": "lights, blinking, abstruse, bright, bulb, close-up, closeup, color, colorful, conservation, decor, detail, device, diode, discovery, electrical, electricity, electronic, emitter, emitting, energy, equipment, glow, glowing, household, illuminate, illumination, lamp, led, line, lit, macro, micro, module, multicolor, multicolored, object, opaque, plastic, power, ray, refulgence, rgb, science, semiconductor, shiny, technology, transparent, white",
+     "page": "https://pixabay.com/videos/id-4936/",
+     "duration": 13.0
+    },
+    {
+     "n": 1,
+     "id": "1029",
+     "title": "i love you, fan, electronic device, effect, leds, light, light emitting diodes, blinking, electronics, frequency, love, romantic",
+     "page": "https://pixabay.com/videos/id-1029/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 2,
+   "word": "implanted",
+   "text": "Now about 1 million are implanted every year. Lucky, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "electronic circuit",
+   "sheet": "loop-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "47215",
+     "title": "mother board, electronic, computer, electronics, loop, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47215/",
+     "duration": 50.0
+    },
+    {
+     "n": 1,
+     "id": "47217",
+     "title": "computer, mother board, electronic, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47217/",
+     "duration": 50.0
+    },
+    {
+     "n": 2,
+     "id": "47221",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47221/",
+     "duration": 49.0
+    },
+    {
+     "n": 3,
+     "id": "47218",
+     "title": "electronic, mother board, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47218/",
+     "duration": 50.0
+    },
+    {
+     "n": 4,
+     "id": "47222",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47222/",
+     "duration": 49.0
+    },
+    {
+     "n": 5,
+     "id": "47216",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47216/",
+     "duration": 50.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 3,
+   "word": "Lucky,",
+   "text": "Now about 1 million are implanted every year. Lucky, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "printed circuit board",
+   "sheet": "loop-3.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "47215",
+     "title": "mother board, electronic, computer, electronics, loop, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47215/",
+     "duration": 50.0
+    },
+    {
+     "n": 1,
+     "id": "47217",
+     "title": "computer, mother board, electronic, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47217/",
+     "duration": 50.0
+    },
+    {
+     "n": 2,
+     "id": "47221",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47221/",
+     "duration": 49.0
+    },
+    {
+     "n": 3,
+     "id": "47218",
+     "title": "electronic, mother board, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47218/",
+     "duration": 50.0
+    },
+    {
+     "n": 4,
+     "id": "47222",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47222/",
+     "duration": 49.0
+    },
+    {
+     "n": 5,
+     "id": "47216",
+     "title": "mother board, electronic, computer, loop, electronics, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro",
+     "page": "https://pixabay.com/videos/id-47216/",
+     "duration": 50.0
+    }
+   ]
+  }
+ ]
+}
