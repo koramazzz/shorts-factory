@@ -1,0 +1,275 @@
+{
+ "topic": "sea-cable-fix",
+ "shots": [
+  {
+   "scene": "inside-1-q0",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "fibre optic",
+   "sheet": "inside-1-q0-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "378976",
+     "title": "network, cable, switch, unifi, light, technology, it, network switch, server rack, cable management, ethernet, led, hardware, computer network, network infrastructure, electronics, rack cabinet, equipment, network port, network card, fiber optic, fiber, glass fiber, connect, connection",
+     "page": "https://pixabay.com/videos/id-378976/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "122106",
+     "title": "lens, optic, turn, spin, light, glass, transparent, clear, optical",
+     "page": "https://pixabay.com/videos/id-122106/",
+     "duration": 22.0
+    },
+    {
+     "n": 2,
+     "id": "65269",
+     "title": "jenga, blocks, tower, game, wood-fibre boards, balance, strategy, entertainment, burn, fire, flame, background, construction, beautiful wallpaper, concept, danger, risk, group, domino, wood, competition",
+     "page": "https://pixabay.com/videos/id-65269/",
+     "duration": 41.0
+    },
+    {
+     "n": 3,
+     "id": "65270",
+     "title": "jenga, blocks, tower, game, wood-fibre boards, balance, strategy, entertainment, burn, beautiful wallpaper, fire, flame, background, construction, concept, danger, risk, group, domino, wood, competition",
+     "page": "https://pixabay.com/videos/id-65270/",
+     "duration": 51.0
+    },
+    {
+     "n": 4,
+     "id": "65272",
+     "title": "jenga, blocks, tower, game, wood-fibre boards, balance, strategy, entertainment, burn, fire, flame, background, construction, concept, beautiful wallpaper, danger, risk, group, domino, wood, competition",
+     "page": "https://pixabay.com/videos/id-65272/",
+     "duration": 50.0
+    },
+    {
+     "n": 5,
+     "id": "11414",
+     "title": "plasma ball, plasma lamp, lamp, discharge, electricity, physical toy, flashes, light rays, plasma, inert gas entladungsröhre, plasma globe, plasma sphere, electrode, particles, friction, optical effect, the gas mixture, swiss science center technorama",
+     "page": "https://pixabay.com/videos/id-11414/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "inside-1-q1",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "glass fiber",
+   "sheet": "inside-1-q1-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "378976",
+     "title": "network, cable, switch, unifi, light, technology, it, network switch, server rack, cable management, ethernet, led, hardware, computer network, network infrastructure, electronics, rack cabinet, equipment, network port, network card, fiber optic, fiber, glass fiber, connect, connection",
+     "page": "https://pixabay.com/videos/id-378976/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "3612",
+     "title": "glass maker, glass blower, melting, making, molten, hot, glow, warm, glowing, material, heat, work, glass, blower, worker, temperature, fire, flame, tube",
+     "page": "https://pixabay.com/videos/id-3612/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "189290",
+     "title": "raindrop, drops, rain, window, window glass, wet, glass",
+     "page": "https://pixabay.com/videos/id-189290/",
+     "duration": 27.0
+    },
+    {
+     "n": 3,
+     "id": "168313",
+     "title": "rain, raindrop, glass, window glass, trees, wind, bad weather, stormy, nature",
+     "page": "https://pixabay.com/videos/id-168313/",
+     "duration": 30.0
+    },
+    {
+     "n": 4,
+     "id": "189189",
+     "title": "raindrops, drops, rain, window, window glass, wet, glass",
+     "page": "https://pixabay.com/videos/id-189189/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "94680",
+     "title": "rain, glass, window glass, water, raindrop, rainy weather, wet, drops, drips, rainy",
+     "page": "https://pixabay.com/videos/id-94680/",
+     "duration": 25.0
+    }
+   ]
+  },
+  {
+   "scene": "inside-1-q2",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "optical fibers",
+   "sheet": "inside-1-q2-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "378976",
+     "title": "network, cable, switch, unifi, light, technology, it, network switch, server rack, cable management, ethernet, led, hardware, computer network, network infrastructure, electronics, rack cabinet, equipment, network port, network card, fiber optic, fiber, glass fiber, connect, connection",
+     "page": "https://pixabay.com/videos/id-378976/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "11414",
+     "title": "plasma ball, plasma lamp, lamp, discharge, electricity, physical toy, flashes, light rays, plasma, inert gas entladungsröhre, plasma globe, plasma sphere, electrode, particles, friction, optical effect, the gas mixture, swiss science center technorama",
+     "page": "https://pixabay.com/videos/id-11414/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "122106",
+     "title": "lens, optic, turn, spin, light, glass, transparent, clear, optical",
+     "page": "https://pixabay.com/videos/id-122106/",
+     "duration": 22.0
+    },
+    {
+     "n": 3,
+     "id": "127",
+     "title": "optical mouse, computer, navigation, control, device, mouse cursor, navigate, pc, wireless, black, hardware, periphery, red led",
+     "page": "https://pixabay.com/videos/id-127/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "65269",
+     "title": "jenga, blocks, tower, game, wood-fibre boards, balance, strategy, entertainment, burn, fire, flame, background, construction, beautiful wallpaper, concept, danger, risk, group, domino, wood, competition",
+     "page": "https://pixabay.com/videos/id-65269/",
+     "duration": 41.0
+    },
+    {
+     "n": 5,
+     "id": "31472",
+     "title": "beaver, fibers, structure, wood, ate, gnaw, building, water, swamp, texture, template, close up, green, brown, tree, tree stump, nature",
+     "page": "https://pixabay.com/videos/id-31472/",
+     "duration": 18.0
+    }
+   ]
+  },
+  {
+   "scene": "inside-1-q3",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "fiber optic cable",
+   "sheet": "inside-1-q3-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "378976",
+     "title": "network, cable, switch, unifi, light, technology, it, network switch, server rack, cable management, ethernet, led, hardware, computer network, network infrastructure, electronics, rack cabinet, equipment, network port, network card, fiber optic, fiber, glass fiber, connect, connection",
+     "page": "https://pixabay.com/videos/id-378976/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "11237",
+     "title": "chairlift, ride, mountains, landscape, means of transport, summer, to sit, cable railway",
+     "page": "https://pixabay.com/videos/id-11237/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "14900",
+     "title": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology",
+     "page": "https://pixabay.com/videos/id-14900/",
+     "duration": 24.0
+    },
+    {
+     "n": 3,
+     "id": "8558",
+     "title": "ski, winter, snow, mountains, winter sports, to ski, alpine, snowboard, wintry, ski area, piste, lift, chairlift, ski lift, cable car",
+     "page": "https://pixabay.com/videos/id-8558/",
+     "duration": 50.0
+    },
+    {
+     "n": 4,
+     "id": "5774",
+     "title": "pilatusbahn, cable car, cable railway, lift, alps, tourism, switzerland, mountains",
+     "page": "https://pixabay.com/videos/id-5774/",
+     "duration": 37.0
+    },
+    {
+     "n": 5,
+     "id": "122106",
+     "title": "lens, optic, turn, spin, light, glass, transparent, clear, optical",
+     "page": "https://pixabay.com/videos/id-122106/",
+     "duration": 22.0
+    }
+   ]
+  },
+  {
+   "scene": "inside-1-q4",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "data cable light",
+   "sheet": "inside-1-q4-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "14900",
+     "title": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology",
+     "page": "https://pixabay.com/videos/id-14900/",
+     "duration": 24.0
+    },
+    {
+     "n": 1,
+     "id": "14906",
+     "title": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology",
+     "page": "https://pixabay.com/videos/id-14906/",
+     "duration": 8.0
+    },
+    {
+     "n": 2,
+     "id": "11237",
+     "title": "chairlift, ride, mountains, landscape, means of transport, summer, to sit, cable railway",
+     "page": "https://pixabay.com/videos/id-11237/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "14907",
+     "title": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology",
+     "page": "https://pixabay.com/videos/id-14907/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "8558",
+     "title": "ski, winter, snow, mountains, winter sports, to ski, alpine, snowboard, wintry, ski area, piste, lift, chairlift, ski lift, cable car",
+     "page": "https://pixabay.com/videos/id-8558/",
+     "duration": 50.0
+    },
+    {
+     "n": 5,
+     "id": "5774",
+     "title": "pilatusbahn, cable car, cable railway, lift, alps, tourism, switzerland, mountains",
+     "page": "https://pixabay.com/videos/id-5774/",
+     "duration": 37.0
+    }
+   ]
+  }
+ ]
+}
