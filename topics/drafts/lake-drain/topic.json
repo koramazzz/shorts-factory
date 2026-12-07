@@ -2,10 +2,32 @@
   "id": "lake-drain",
   "format": "footage",
   "ending": "follow",
-  "title": "Lake Peigneur",
-  "description": "Lake Peigneur",
-  "hashtags": [],
-  "tags": [],
+  "title": "1 Drill Hole Drained a Lake in 3 Hours",
+  "description": "Lake Peigneur, Louisiana, 20 November 1980: an oil rig drilling in a lake only 3 meters deep punched into the salt mine below it, and the whole lake drained into the mine in about 3 hours.\nThe hole started 36 centimeters wide, but the fresh water dissolved the salt and a whirlpool pulled down the rig, 11 barges and a tugboat. The Delcambre Canal ran backwards and poured in as a waterfall. Everyone in the mine got out alive, the lake refilled with salt water in about 2 days, and 9 of the barges popped back up. You can still visit the lake today, from Jefferson Island.",
+  "hashtags": [
+    "#shorts",
+    "#history",
+    "#louisiana",
+    "#engineering",
+    "#geology"
+  ],
+  "tags": [
+    "lake peigneur",
+    "lake peigneur disaster",
+    "lake peigneur 1980",
+    "lake drained into salt mine",
+    "lake that drained in 3 hours",
+    "salt mine disaster",
+    "drilling accident",
+    "jefferson island louisiana",
+    "delcambre canal",
+    "whirlpool",
+    "sinkhole",
+    "louisiana lake",
+    "engineering disasters",
+    "history shorts",
+    "true story"
+  ],
   "overlay": "doc",
   "textures": [],
   "scenes": [
@@ -22,7 +44,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "calm lake aerial"
+            "query": "calm lake aerial",
+            "id": "5747",
+            "start": 4.0
           },
           "graphics": [
             {
@@ -40,7 +64,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water draining hole"
+            "query": "water draining hole",
+            "id": "20283",
+            "start": 3.0
           },
           "word": "down a hole",
           "graphics": [
@@ -59,7 +85,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oil drilling rig"
+            "query": "oil rig"
           },
           "word": "But before"
         }
@@ -78,7 +104,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "louisiana bayou cypress"
+            "query": "bayou"
           },
           "graphics": [
             {
@@ -92,7 +118,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "drilling pipe rotating"
+            "query": "drilling rig"
           },
           "word": "A rig"
         },
@@ -100,7 +126,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "shallow lake water"
+            "query": "shallow lake water",
+            "id": "16767",
+            "start": 5.0
           },
           "word": "a lake 3",
           "graphics": [
@@ -130,14 +158,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "underground mine tunnel"
+            "query": "mine tunnel"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "salt mine"
+            "query": "salt crystals"
           },
           "word": "in a salt",
           "graphics": [
@@ -167,7 +195,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "drill bit drilling rock"
+            "query": "oil well drilling"
           }
         }
       ],
@@ -186,14 +214,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "water rushing"
+            "query": "water flowing into hole"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "salt dissolving water"
+            "query": "salt water dissolve"
           },
           "word": "dissolved the salt"
         },
@@ -201,7 +229,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "whirlpool vortex"
+            "query": "whirlpool"
           },
           "word": "and a whirlpool"
         },
@@ -209,7 +237,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "barge river"
+            "query": "barge river",
+            "id": "135764",
+            "start": 2.0
           },
           "word": "11 barges",
           "graphics": [
@@ -228,7 +258,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tugboat"
+            "query": "tugboat",
+            "id": "287432",
+            "start": 0.5
           },
           "word": "and a tugboat"
         }
@@ -247,14 +279,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "canal water flowing"
+            "query": "canal drone"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "waterfall"
+            "query": "waterfall",
+            "id": "47593",
+            "start": 3.0
           },
           "word": "pouring in"
         }
@@ -275,7 +309,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sunrise lake mist"
+            "query": "sunrise lake mist",
+            "id": "127992",
+            "start": 4.0
           },
           "graphics": [
             {
@@ -289,7 +325,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lake water level rising"
+            "query": "wetland lake aerial"
           },
           "word": "In 2 days",
           "graphics": [
@@ -308,7 +344,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "barge floating"
+            "query": "barge floating",
+            "id": "222294",
+            "start": 2.0
           },
           "word": "and 9 barges",
           "graphics": [
@@ -339,14 +377,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sinkhole"
+            "query": "crater water"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dry lake bed"
+            "query": "dry lake bed",
+            "id": "276144",
+            "start": 3.0
           },
           "word": "can empty"
         }
@@ -364,7 +404,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "lake sunset"
+            "query": "lake sunset",
+            "id": "15779",
+            "start": 0.5
           },
           "graphics": [
             {
@@ -378,5 +420,46 @@
       "fx": []
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "claim": "On 20 November 1980 an oil rig drilling for Texaco on Lake Peigneur (Iberia Parish, Louisiana) pierced the Diamond Crystal salt mine below; the lake was about 3 m (10 ft) deep; the drill assembly was 14 inches (36 cm) in diameter",
+      "source": "Wikipedia, Lake Peigneur",
+      "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    },
+    {
+      "claim": "The fresh lake water dissolved the salt and enlarged the hole; the drill hole produced a vortex that drained the lake into the mine; it swallowed the drilling platform, 11 barges and a tugboat; 9 of the 11 barges later popped back up; all 55 employees in the mine escaped; no human deaths; the Delcambre Canal reversed and fell in as a waterfall for a few days; the lake refilled with salty water from the canal and Vermilion Bay",
+      "source": "Wikipedia, Lake Peigneur",
+      "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+    },
+    {
+      "claim": "The lake drained into the mine within 3 hours; the mine lay 1,500 feet below the lakebed; 48 miners and 3 visitors reached the surface unhurt (over 50 people); a whirlpool pulled down barges and a tugboat; no one died; by the morning of 22 November (2 days later) the lake was back at its normal level and has stayed saline ever since",
+      "source": "WorldAtlas, The Day Lake Peigneur Disappeared",
+      "url": "https://www.worldatlas.com/bodies-of-water/the-day-lake-peigneur-disappeared.html"
+    },
+    {
+      "claim": "About 3 hours to drain the lake; the original hole was about 14 inches (36 cm) wide; 11 barges and a manned tug were pulled in; about 2 days to refill; 9 sunken barges resurfaced; no deaths",
+      "source": "Damn Interesting, Lake Peigneur: The Swirling Vortex of Doom",
+      "url": "https://www.damninteresting.com/lake-peigneur-the-swirling-vortex-of-doom/"
+    },
+    {
+      "claim": "The lake was 3 meters (10 feet) deep; the Texaco drilling platform was swallowed within 2 hours; all workers of the oil and salt companies escaped unharmed",
+      "source": "IFLScience, In 1980, Lake Peigneur Disappeared",
+      "url": "https://www.iflscience.com/in-1980-lake-peigneur-disappeared-swallowing-most-of-an-island-and-reversing-a-canal-75737"
+    },
+    {
+      "claim": "A 14-inch drill bit got stuck; 55 salt mine workers escaped; no fatalities or serious human injuries; brackish water from the Delcambre Canal and Vermilion Bay poured in",
+      "source": "Atlas Obscura, Lake Peigneur",
+      "url": "https://www.atlasobscura.com/places/lake-peigneur"
+    },
+    {
+      "claim": "The Delcambre Canal reversed course and a waterfall developed as the water refilled the lake (November 20, 1980)",
+      "source": "64 Parishes (Louisiana Endowment for the Humanities), Lake Peigneur Drilling Accident",
+      "url": "https://64parishes.org/entry/lake-peigneur-drilling-accident"
+    },
+    {
+      "claim": "The lake can still be visited: Rip Van Winkle Gardens on Jefferson Island is open year-round with tours, and its cottages look over the 1,300-acre Lake Peigneur",
+      "source": "Explore Louisiana (Louisiana Office of Tourism), Rip Van Winkle Gardens at Jefferson Island",
+      "url": "https://www.explorelouisiana.com/general-tours/jefferson-island-rip-van-winkle-gardens"
+    }
+  ]
 }
