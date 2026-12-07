@@ -1,0 +1,943 @@
+{
+ "topic": "egg-day",
+ "shots": [
+  {
+   "scene": "count",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Here is the count: about 4.5 billion eggs a day, or 52,000 every second.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "eggs",
+   "sheet": "count-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "213748",
+     "title": "egg, food, protein, breakfast, healthy, kitchen",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "290890",
+     "title": "egg, pan, egg yolk, protein, hot, yolk, cook, food",
+     "page": "https://pixabay.com/videos/id-290890/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "246644",
+     "title": "egg, pan, close up, hot, yummy, egg yolk, protein, food",
+     "page": "https://pixabay.com/videos/id-246644/",
+     "duration": 5.0
+    },
+    {
+     "n": 3,
+     "id": "1770",
+     "title": "egg, egg yolk, yolk, food, meal, kitchen, eggs, fresh, enjoy the meal, cook",
+     "page": "https://pixabay.com/videos/id-1770/",
+     "duration": 2.0
+    },
+    {
+     "n": 4,
+     "id": "221961",
+     "title": "egg, ham, pan, meal, food",
+     "page": "https://pixabay.com/videos/id-221961/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "129497",
+     "title": "egg, protein, cooking, breakfast, food",
+     "page": "https://pixabay.com/videos/id-129497/",
+     "duration": 8.0
+    },
+    {
+     "n": 6,
+     "id": "66635",
+     "title": "chickens, hens, rooster, farm, village, rural, egg, feathers, birds, animals, nature",
+     "page": "https://pixabay.com/videos/id-66635/",
+     "duration": 34.0
+    },
+    {
+     "n": 7,
+     "id": "66634",
+     "title": "chickens, hens, rooster, bird, farm, village, rural, egg, feathers, animals, nature",
+     "page": "https://pixabay.com/videos/id-66634/",
+     "duration": 20.0
+    },
+    {
+     "n": 8,
+     "id": "157263",
+     "title": "chicken, hen, animal, farm, egg, country",
+     "page": "https://pixabay.com/videos/id-157263/",
+     "duration": 8.0
+    },
+    {
+     "n": 9,
+     "id": "26816",
+     "title": "flamingo, sleep, bird, pink, water bird, feathers, beak, plumage, water, brood, eggs",
+     "page": "https://pixabay.com/videos/id-26816/",
+     "duration": 13.0
+    },
+    {
+     "n": 10,
+     "id": "15292",
+     "title": "easter, nest, easter nest, osterkorb, easter eggs, egg, to dye, multicoloured, grass, children's hands, children playing, grasp, nature materials, basket",
+     "page": "https://pixabay.com/videos/id-15292/",
+     "duration": 12.0
+    },
+    {
+     "n": 11,
+     "id": "1692",
+     "title": "schnitzel, bread, egg, cook, kitchen, grill, nourishment, food, meal, breaded",
+     "page": "https://pixabay.com/videos/id-1692/",
+     "duration": 10.0
+    },
+    {
+     "n": 12,
+     "id": "111395",
+     "title": "spawn, frog spawn, spawning waters, spawning pool, frog eggs",
+     "page": "https://pixabay.com/videos/id-111395/",
+     "duration": 33.0
+    },
+    {
+     "n": 13,
+     "id": "76034",
+     "title": "swan, nest, water bird, waterfowl, hatching, egg, lake, nature",
+     "page": "https://pixabay.com/videos/id-76034/",
+     "duration": 15.0
+    },
+    {
+     "n": 14,
+     "id": "8247",
+     "title": "guacamole, bread, sandwich, food, avocado, green, snack, vegetable, appetizer, mexican, rustic, lunch, fresh, egg, eating, delicious, vegetarian, gourmet, nutrition",
+     "page": "https://pixabay.com/videos/id-8247/",
+     "duration": 11.0
+    },
+    {
+     "n": 15,
+     "id": "25993",
+     "title": "birds, baby birds, nest, bird nest, tree, nature, animal, birth, baby, young, family, quincy, massachusetts, quiet, feather, cute, hatched, hatched egg",
+     "page": "https://pixabay.com/videos/id-25993/",
+     "duration": 57.0
+    },
+    {
+     "n": 16,
+     "id": "11710",
+     "title": "chinese, egg leek, food, egg, leek, vegetable, cuisine, dinner, meal, onion, asia, lunch, restaurant, traditional, gourmet, japanese, meat, spring, chicken, plate, sauce, wood, white, korean, dish, delicious, chopsticks, cooking, garlic, china, pork, seafood, steam, dim, sum, appetizer, bamboo, dimsum, dumpling",
+     "page": "https://pixabay.com/videos/id-11710/",
+     "duration": 23.0
+    },
+    {
+     "n": 17,
+     "id": "2531",
+     "title": "easter, bright, burn, burning, candle, candlelight, celebration, ceremony, decorative, fire, flame, glare, glow, glowing, heat, hot, light, melting, wax, egg, red, time lapse",
+     "page": "https://pixabay.com/videos/id-2531/",
+     "duration": 30.0
+    },
+    {
+     "n": 18,
+     "id": "11636",
+     "title": "blanch, tofu, food, cuisine, asian, noodle, spicy, chinese, seafood, rice, meat, flat, icon, peking, roll, chopstick, oriental, healthy, steam, china, bean, soy, egg, sauce, bread, dinner",
+     "page": "https://pixabay.com/videos/id-11636/",
+     "duration": 60.0
+    },
+    {
+     "n": 19,
+     "id": "113565",
+     "title": "chicken, food, cartoon, icon, isolated, animal, retro, online, cute, the game, pixels, cooking, character, 8 bits, symbol, design, pixel art, nature, egg, art, set, home",
+     "page": "https://pixabay.com/videos/id-113565/",
+     "duration": 18.0
+    }
+   ]
+  },
+  {
+   "scene": "count",
+   "shot": 1,
+   "word": "52,000 every",
+   "text": "Here is the count: about 4.5 billion eggs a day, or 52,000 every second.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "egg",
+   "sheet": "count-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "290890",
+     "title": "egg, pan, egg yolk, protein, hot, yolk, cook, food",
+     "page": "https://pixabay.com/videos/id-290890/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "213748",
+     "title": "egg, food, protein, breakfast, healthy, kitchen",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "1770",
+     "title": "egg, egg yolk, yolk, food, meal, kitchen, eggs, fresh, enjoy the meal, cook",
+     "page": "https://pixabay.com/videos/id-1770/",
+     "duration": 2.0
+    },
+    {
+     "n": 3,
+     "id": "246644",
+     "title": "egg, pan, close up, hot, yummy, egg yolk, protein, food",
+     "page": "https://pixabay.com/videos/id-246644/",
+     "duration": 5.0
+    },
+    {
+     "n": 4,
+     "id": "66634",
+     "title": "chickens, hens, rooster, bird, farm, village, rural, egg, feathers, animals, nature",
+     "page": "https://pixabay.com/videos/id-66634/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "221961",
+     "title": "egg, ham, pan, meal, food",
+     "page": "https://pixabay.com/videos/id-221961/",
+     "duration": 12.0
+    },
+    {
+     "n": 6,
+     "id": "66635",
+     "title": "chickens, hens, rooster, farm, village, rural, egg, feathers, birds, animals, nature",
+     "page": "https://pixabay.com/videos/id-66635/",
+     "duration": 34.0
+    },
+    {
+     "n": 7,
+     "id": "129497",
+     "title": "egg, protein, cooking, breakfast, food",
+     "page": "https://pixabay.com/videos/id-129497/",
+     "duration": 8.0
+    },
+    {
+     "n": 8,
+     "id": "157263",
+     "title": "chicken, hen, animal, farm, egg, country",
+     "page": "https://pixabay.com/videos/id-157263/",
+     "duration": 8.0
+    },
+    {
+     "n": 9,
+     "id": "15292",
+     "title": "easter, nest, easter nest, osterkorb, easter eggs, egg, to dye, multicoloured, grass, children's hands, children playing, grasp, nature materials, basket",
+     "page": "https://pixabay.com/videos/id-15292/",
+     "duration": 12.0
+    },
+    {
+     "n": 10,
+     "id": "26816",
+     "title": "flamingo, sleep, bird, pink, water bird, feathers, beak, plumage, water, brood, eggs",
+     "page": "https://pixabay.com/videos/id-26816/",
+     "duration": 13.0
+    },
+    {
+     "n": 11,
+     "id": "1692",
+     "title": "schnitzel, bread, egg, cook, kitchen, grill, nourishment, food, meal, breaded",
+     "page": "https://pixabay.com/videos/id-1692/",
+     "duration": 10.0
+    },
+    {
+     "n": 12,
+     "id": "111395",
+     "title": "spawn, frog spawn, spawning waters, spawning pool, frog eggs",
+     "page": "https://pixabay.com/videos/id-111395/",
+     "duration": 33.0
+    },
+    {
+     "n": 13,
+     "id": "76034",
+     "title": "swan, nest, water bird, waterfowl, hatching, egg, lake, nature",
+     "page": "https://pixabay.com/videos/id-76034/",
+     "duration": 15.0
+    },
+    {
+     "n": 14,
+     "id": "8247",
+     "title": "guacamole, bread, sandwich, food, avocado, green, snack, vegetable, appetizer, mexican, rustic, lunch, fresh, egg, eating, delicious, vegetarian, gourmet, nutrition",
+     "page": "https://pixabay.com/videos/id-8247/",
+     "duration": 11.0
+    },
+    {
+     "n": 15,
+     "id": "25993",
+     "title": "birds, baby birds, nest, bird nest, tree, nature, animal, birth, baby, young, family, quincy, massachusetts, quiet, feather, cute, hatched, hatched egg",
+     "page": "https://pixabay.com/videos/id-25993/",
+     "duration": 57.0
+    },
+    {
+     "n": 16,
+     "id": "11710",
+     "title": "chinese, egg leek, food, egg, leek, vegetable, cuisine, dinner, meal, onion, asia, lunch, restaurant, traditional, gourmet, japanese, meat, spring, chicken, plate, sauce, wood, white, korean, dish, delicious, chopsticks, cooking, garlic, china, pork, seafood, steam, dim, sum, appetizer, bamboo, dimsum, dumpling",
+     "page": "https://pixabay.com/videos/id-11710/",
+     "duration": 23.0
+    },
+    {
+     "n": 17,
+     "id": "2531",
+     "title": "easter, bright, burn, burning, candle, candlelight, celebration, ceremony, decorative, fire, flame, glare, glow, glowing, heat, hot, light, melting, wax, egg, red, time lapse",
+     "page": "https://pixabay.com/videos/id-2531/",
+     "duration": 30.0
+    },
+    {
+     "n": 18,
+     "id": "11636",
+     "title": "blanch, tofu, food, cuisine, asian, noodle, spicy, chinese, seafood, rice, meat, flat, icon, peking, roll, chopstick, oriental, healthy, steam, china, bean, soy, egg, sauce, bread, dinner",
+     "page": "https://pixabay.com/videos/id-11636/",
+     "duration": 60.0
+    },
+    {
+     "n": 19,
+     "id": "113565",
+     "title": "chicken, food, cartoon, icon, isolated, animal, retro, online, cute, the game, pixels, cooking, character, 8 bits, symbol, design, pixel art, nature, egg, art, set, home",
+     "page": "https://pixabay.com/videos/id-113565/",
+     "duration": 18.0
+    }
+   ]
+  },
+  {
+   "scene": "length",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Each one is about 5 centimeters long. Line them up, and the row runs over 200,000 kilometers.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "eggshell",
+   "sheet": "length-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "322655",
+     "title": "egg, pan, hot, broken, egg yolk, protein, food, burst, shell, eggshell",
+     "page": "https://pixabay.com/videos/id-322655/",
+     "duration": 5.0
+    },
+    {
+     "n": 1,
+     "id": "67404",
+     "title": "egg, yolk, soft boiled, breakfast, food, spoon, soft, protein, eggshell, fresh, healthy, plate, cooked, meal, nutrition",
+     "page": "https://pixabay.com/videos/id-67404/",
+     "duration": 28.0
+    }
+   ]
+  },
+  {
+   "scene": "length",
+   "shot": 1,
+   "word": "Line them up",
+   "text": "Each one is about 5 centimeters long. Line them up, and the row runs over 200,000 kilometers.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "boiled eggs",
+   "sheet": "length-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11677",
+     "title": "spicy, fish, food, meal, dish, chili, sauce, delicious, fresh, healthy, white, vegetable, red, traditional, spice, curry, cooking, thailand, green, egg, asia, culture, powder, served, sliced, basil, ingredient, lemongrass, cuisine, femented, fermented, boiled, bean",
+     "page": "https://pixabay.com/videos/id-11677/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "11717",
+     "title": "chinese, crispy pork, crispy, meal, pork, meat, vegetable, food, egg, dish, pepper, seasoning, sauce, fried, plate, rice, delicious, yellow, cuisine, dinner, oil, sweet, thai, red, kale, green, restaurant, tasty, spicy, fresh, thailand, soup, boiled, roasted, healthy, asian, chili, gourmet, lunch",
+     "page": "https://pixabay.com/videos/id-11717/",
+     "duration": 16.0
+    },
+    {
+     "n": 2,
+     "id": "47980",
+     "title": "eggs, boil, pot, breakfast, bubbles, protein, cooking, fresh, nutrition, food, lunch, dinner, health",
+     "page": "https://pixabay.com/videos/id-47980/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "1650",
+     "title": "pan, cooking, eggs, shakshukam, indian, food, meal, fresh, boiling, healthy meal, diet, fresh food, dinner, dieting, organic, lunch",
+     "page": "https://pixabay.com/videos/id-1650/",
+     "duration": 14.0
+    },
+    {
+     "n": 4,
+     "id": "58653",
+     "title": "eggs, boiled eggs, boil, breakfast, nutrition",
+     "page": "https://pixabay.com/videos/id-58653/",
+     "duration": 21.0
+    },
+    {
+     "n": 5,
+     "id": "67404",
+     "title": "egg, yolk, soft boiled, breakfast, food, spoon, soft, protein, eggshell, fresh, healthy, plate, cooked, meal, nutrition",
+     "page": "https://pixabay.com/videos/id-67404/",
+     "duration": 28.0
+    },
+    {
+     "n": 6,
+     "id": "121149",
+     "title": "egg, water, boil, boiling, slow, motion, hot",
+     "page": "https://pixabay.com/videos/id-121149/",
+     "duration": 65.0
+    },
+    {
+     "n": 7,
+     "id": "290890",
+     "title": "egg, pan, egg yolk, protein, hot, yolk, cook, food",
+     "page": "https://pixabay.com/videos/id-290890/",
+     "duration": 14.0
+    },
+    {
+     "n": 8,
+     "id": "3591",
+     "title": "cooking, boiling, broccoli, vegetables, pot, hot, kitchen, cuisine, diet, food, prepare, vitamins, boiled, water",
+     "page": "https://pixabay.com/videos/id-3591/",
+     "duration": 20.0
+    },
+    {
+     "n": 9,
+     "id": "246644",
+     "title": "egg, pan, close up, hot, yummy, egg yolk, protein, food",
+     "page": "https://pixabay.com/videos/id-246644/",
+     "duration": 5.0
+    },
+    {
+     "n": 10,
+     "id": "213748",
+     "title": "egg, food, protein, breakfast, healthy, kitchen",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "duration": 10.0
+    },
+    {
+     "n": 11,
+     "id": "1770",
+     "title": "egg, egg yolk, yolk, food, meal, kitchen, eggs, fresh, enjoy the meal, cook",
+     "page": "https://pixabay.com/videos/id-1770/",
+     "duration": 2.0
+    },
+    {
+     "n": 12,
+     "id": "129497",
+     "title": "egg, protein, cooking, breakfast, food",
+     "page": "https://pixabay.com/videos/id-129497/",
+     "duration": 8.0
+    },
+    {
+     "n": 13,
+     "id": "221961",
+     "title": "egg, ham, pan, meal, food",
+     "page": "https://pixabay.com/videos/id-221961/",
+     "duration": 12.0
+    },
+    {
+     "n": 14,
+     "id": "157263",
+     "title": "chicken, hen, animal, farm, egg, country",
+     "page": "https://pixabay.com/videos/id-157263/",
+     "duration": 8.0
+    },
+    {
+     "n": 15,
+     "id": "66635",
+     "title": "chickens, hens, rooster, farm, village, rural, egg, feathers, birds, animals, nature",
+     "page": "https://pixabay.com/videos/id-66635/",
+     "duration": 34.0
+    },
+    {
+     "n": 16,
+     "id": "66634",
+     "title": "chickens, hens, rooster, bird, farm, village, rural, egg, feathers, animals, nature",
+     "page": "https://pixabay.com/videos/id-66634/",
+     "duration": 20.0
+    },
+    {
+     "n": 17,
+     "id": "26816",
+     "title": "flamingo, sleep, bird, pink, water bird, feathers, beak, plumage, water, brood, eggs",
+     "page": "https://pixabay.com/videos/id-26816/",
+     "duration": 13.0
+    },
+    {
+     "n": 18,
+     "id": "1692",
+     "title": "schnitzel, bread, egg, cook, kitchen, grill, nourishment, food, meal, breaded",
+     "page": "https://pixabay.com/videos/id-1692/",
+     "duration": 10.0
+    },
+    {
+     "n": 19,
+     "id": "111395",
+     "title": "spawn, frog spawn, spawning waters, spawning pool, frog eggs",
+     "page": "https://pixabay.com/videos/id-111395/",
+     "duration": 33.0
+    }
+   ]
+  },
+  {
+   "scene": "weight",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Together, 1 day of eggs weighs about 237,000 tonnes, more than 23 Eiffel Towers.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "poultry farm",
+   "sheet": "weight-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "105228",
+     "title": "chicken, rooster, poultry, farm animal",
+     "page": "https://pixabay.com/videos/id-105228/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "114719",
+     "title": "faucet, poultry, feathers, plumage, farm animal, masculine, farm yard, wildlife, slow motion",
+     "page": "https://pixabay.com/videos/id-114719/",
+     "duration": 26.0
+    },
+    {
+     "n": 2,
+     "id": "7129",
+     "title": "hens, chicken coop, field, richeling, moselle, france, poultry, farm",
+     "page": "https://pixabay.com/videos/id-7129/",
+     "duration": 50.0
+    },
+    {
+     "n": 3,
+     "id": "1290",
+     "title": "goose, bird, animal, duck, white, farm, nature, wild, livestock, feather, wildlife, beak, poultry, geese, natural, park, avian, poultry farming, fauna, fowl",
+     "page": "https://pixabay.com/videos/id-1290/",
+     "duration": 17.0
+    },
+    {
+     "n": 4,
+     "id": "239623",
+     "title": "chicken, poultry, animal, bird, hen, farm yard, farm animal, free range, agriculture, nature",
+     "page": "https://pixabay.com/videos/id-239623/",
+     "duration": 36.0
+    },
+    {
+     "n": 5,
+     "id": "29874",
+     "title": "chick, poultry, chicken, farm yard, cute, fluffy, cub, plumage, small, infant, easter, easter chick",
+     "page": "https://pixabay.com/videos/id-29874/",
+     "duration": 25.0
+    },
+    {
+     "n": 6,
+     "id": "53019",
+     "title": "faucet, bird, masculine, poultry, animal, plumage, cockscomb, farm animal, slow motion, wing",
+     "page": "https://pixabay.com/videos/id-53019/",
+     "duration": 15.0
+    },
+    {
+     "n": 7,
+     "id": "52771",
+     "title": "faucet, animal, plumage, poultry, chicken, cockscomb, farm animal, rooster head, feathers, masculine",
+     "page": "https://pixabay.com/videos/id-52771/",
+     "duration": 8.0
+    },
+    {
+     "n": 8,
+     "id": "53020",
+     "title": "faucet, head, animal, bird, cockscomb, poultry, feathers, farm animal, masculine, slow motion",
+     "page": "https://pixabay.com/videos/id-53020/",
+     "duration": 16.0
+    },
+    {
+     "n": 9,
+     "id": "8386",
+     "title": "rooster, crowing, chicken, free range, bird, animal, farm, goat, farmyard, free-range, outdoor, poultry, organic, hen, grass, domestic",
+     "page": "https://pixabay.com/videos/id-8386/",
+     "duration": 8.0
+    },
+    {
+     "n": 10,
+     "id": "53072",
+     "title": "faucet, animal, foraging, bird, poultry, plumage, masculine, feathers, farm animal, rural, slow motion",
+     "page": "https://pixabay.com/videos/id-53072/",
+     "duration": 37.0
+    },
+    {
+     "n": 11,
+     "id": "88448",
+     "title": "faucet, cockscomb, bird, plumage, multicoloured, animal, masculine, poultry, farm yard, rural, slow motion",
+     "page": "https://pixabay.com/videos/id-88448/",
+     "duration": 27.0
+    },
+    {
+     "n": 12,
+     "id": "130412",
+     "title": "chicken, outdoors, free range chicken, poultry, plumage, white, agriculture, nature, wildlife, happy chicken, sunny, shady, edge of the forest, trees, farm animal",
+     "page": "https://pixabay.com/videos/id-130412/",
+     "duration": 19.0
+    },
+    {
+     "n": 13,
+     "id": "376841",
+     "title": "chicken, nature, poultry, farm yard, animals, birds, plumage, agriculture, free range, free running",
+     "page": "https://pixabay.com/videos/id-376841/",
+     "duration": 27.0
+    },
+    {
+     "n": 14,
+     "id": "376156",
+     "title": "chicken, nature, poultry, farm yard, animals, birds, plumage, agriculture, free range, free running",
+     "page": "https://pixabay.com/videos/id-376156/",
+     "duration": 27.0
+    },
+    {
+     "n": 15,
+     "id": "376845",
+     "title": "chicken, nature, poultry, farm yard, animals, birds, plumage, agriculture, free range, free running",
+     "page": "https://pixabay.com/videos/id-376845/",
+     "duration": 47.0
+    },
+    {
+     "n": 16,
+     "id": "372081",
+     "title": "chicken, nature, poultry, farm yard, free running, free range, agriculture, plumage, feathers, livestock farming",
+     "page": "https://pixabay.com/videos/id-372081/",
+     "duration": 41.0
+    },
+    {
+     "n": 17,
+     "id": "376834",
+     "title": "chicken, nature, poultry, farm yard, plumage, agriculture, birds, animals, free range, free running",
+     "page": "https://pixabay.com/videos/id-376834/",
+     "duration": 40.0
+    },
+    {
+     "n": 18,
+     "id": "376162",
+     "title": "chicken, nature, poultry, farm yard, animals, birds, plumage, agriculture, free range, free running",
+     "page": "https://pixabay.com/videos/id-376162/",
+     "duration": 24.0
+    },
+    {
+     "n": 19,
+     "id": "372087",
+     "title": "chicken, nature, poultry, farm yard, animals, plumage, agriculture, free range, free running, bird",
+     "page": "https://pixabay.com/videos/id-372087/",
+     "duration": 44.0
+    }
+   ]
+  },
+  {
+   "scene": "moon",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Keep the line going, and in under 2 days, it reaches the Moon.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "egg yolk",
+   "sheet": "moon-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "290890",
+     "title": "egg, pan, egg yolk, protein, hot, yolk, cook, food",
+     "page": "https://pixabay.com/videos/id-290890/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "1770",
+     "title": "egg, egg yolk, yolk, food, meal, kitchen, eggs, fresh, enjoy the meal, cook",
+     "page": "https://pixabay.com/videos/id-1770/",
+     "duration": 2.0
+    },
+    {
+     "n": 2,
+     "id": "246644",
+     "title": "egg, pan, close up, hot, yummy, egg yolk, protein, food",
+     "page": "https://pixabay.com/videos/id-246644/",
+     "duration": 5.0
+    },
+    {
+     "n": 3,
+     "id": "30706",
+     "title": "breakfast, the yolk, food, protein, healthy, there, delicious, eggs, nutrition, kitchen, chef, cooking, cholesterol, morning, yellow, tasty, omelette, diet, fresh, nutritional, vitamins",
+     "page": "https://pixabay.com/videos/id-30706/",
+     "duration": 26.0
+    },
+    {
+     "n": 4,
+     "id": "11697",
+     "title": "egg, bread, food, meal, white, healthy, fresh, breakfast, organic, lunch, toast, delicious, green, yolk, diet, yellow, dish, slice, snack, avocado, baked, menu, salad, detox, poached, bright, fitness, homecooked, leaves, oven, seperately, wholemeal, bakery, cooking, table, homemade",
+     "page": "https://pixabay.com/videos/id-11697/",
+     "duration": 21.0
+    },
+    {
+     "n": 5,
+     "id": "322357",
+     "title": "egg, pan, meal, hot, egg yolk, protein, yummy, food, nourishment",
+     "page": "https://pixabay.com/videos/id-322357/",
+     "duration": 15.0
+    },
+    {
+     "n": 6,
+     "id": "322655",
+     "title": "egg, pan, hot, broken, egg yolk, protein, food, burst, shell, eggshell",
+     "page": "https://pixabay.com/videos/id-322655/",
+     "duration": 5.0
+    },
+    {
+     "n": 7,
+     "id": "70424",
+     "title": "eggs, fried, yolk, kitchen, cook, protein, food, breakfast",
+     "page": "https://pixabay.com/videos/id-70424/",
+     "duration": 16.0
+    },
+    {
+     "n": 8,
+     "id": "24525",
+     "title": "scrambled eggs, breakfast, egg, food, meal, cook, yolk, scrambled, protein, delicious, morning, kitchen, healthy, nutrition, tasty",
+     "page": "https://pixabay.com/videos/id-24525/",
+     "duration": 26.0
+    },
+    {
+     "n": 9,
+     "id": "67404",
+     "title": "egg, yolk, soft boiled, breakfast, food, spoon, soft, protein, eggshell, fresh, healthy, plate, cooked, meal, nutrition",
+     "page": "https://pixabay.com/videos/id-67404/",
+     "duration": 28.0
+    },
+    {
+     "n": 10,
+     "id": "213748",
+     "title": "egg, food, protein, breakfast, healthy, kitchen",
+     "page": "https://pixabay.com/videos/id-213748/",
+     "duration": 10.0
+    },
+    {
+     "n": 11,
+     "id": "129497",
+     "title": "egg, protein, cooking, breakfast, food",
+     "page": "https://pixabay.com/videos/id-129497/",
+     "duration": 8.0
+    },
+    {
+     "n": 12,
+     "id": "221961",
+     "title": "egg, ham, pan, meal, food",
+     "page": "https://pixabay.com/videos/id-221961/",
+     "duration": 12.0
+    },
+    {
+     "n": 13,
+     "id": "157263",
+     "title": "chicken, hen, animal, farm, egg, country",
+     "page": "https://pixabay.com/videos/id-157263/",
+     "duration": 8.0
+    },
+    {
+     "n": 14,
+     "id": "66635",
+     "title": "chickens, hens, rooster, farm, village, rural, egg, feathers, birds, animals, nature",
+     "page": "https://pixabay.com/videos/id-66635/",
+     "duration": 34.0
+    },
+    {
+     "n": 15,
+     "id": "66634",
+     "title": "chickens, hens, rooster, bird, farm, village, rural, egg, feathers, animals, nature",
+     "page": "https://pixabay.com/videos/id-66634/",
+     "duration": 20.0
+    },
+    {
+     "n": 16,
+     "id": "26816",
+     "title": "flamingo, sleep, bird, pink, water bird, feathers, beak, plumage, water, brood, eggs",
+     "page": "https://pixabay.com/videos/id-26816/",
+     "duration": 13.0
+    },
+    {
+     "n": 17,
+     "id": "1692",
+     "title": "schnitzel, bread, egg, cook, kitchen, grill, nourishment, food, meal, breaded",
+     "page": "https://pixabay.com/videos/id-1692/",
+     "duration": 10.0
+    },
+    {
+     "n": 18,
+     "id": "111395",
+     "title": "spawn, frog spawn, spawning waters, spawning pool, frog eggs",
+     "page": "https://pixabay.com/videos/id-111395/",
+     "duration": 33.0
+    },
+    {
+     "n": 19,
+     "id": "76034",
+     "title": "swan, nest, water bird, waterfowl, hatching, egg, lake, nature",
+     "page": "https://pixabay.com/videos/id-76034/",
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "scene": "loop",
+   "shot": 0,
+   "word": "(start)",
+   "text": "And the next line is already growing, because",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "hen house",
+   "sheet": "loop-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "4534",
+     "title": "chicken, rooster, chickens, village, backyard, bird, natural economy, domestic bird, birds, hen, chicken family, outdoors, husband, together, wife, lovers, country house, farm, crested, chick, nature, feathered race, animal, animal husbandry",
+     "page": "https://pixabay.com/videos/id-4534/",
+     "duration": 7.0
+    },
+    {
+     "n": 1,
+     "id": "4535",
+     "title": "chicken, rooster, chickens, village, backyard, bird, natural economy, domestic bird, birds, hen, chicken family, outdoors, husband, together, wife, lovers, country house, farm, crested, chick, nature, feathered race, animal, animal husbandry",
+     "page": "https://pixabay.com/videos/id-4535/",
+     "duration": 11.0
+    },
+    {
+     "n": 2,
+     "id": "139969",
+     "title": "chicks, chickens, hen, animals",
+     "page": "https://pixabay.com/videos/id-139969/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "147982",
+     "title": "hen, rooster, chicken, birds, animals",
+     "page": "https://pixabay.com/videos/id-147982/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "230060",
+     "title": "bird, sperling, house sparrow, collect nesting material, nature",
+     "page": "https://pixabay.com/videos/id-230060/",
+     "duration": 45.0
+    },
+    {
+     "n": 5,
+     "id": "69729",
+     "title": "bird, chick, tasmanian native hen, calling, tasmania, wildlife, native hen, turbo chook",
+     "page": "https://pixabay.com/videos/id-69729/",
+     "duration": 17.0
+    },
+    {
+     "n": 6,
+     "id": "227132",
+     "title": "chicken, hen, rooster, chick, dish, food, meal, nature",
+     "page": "https://pixabay.com/videos/id-227132/",
+     "duration": 5.0
+    },
+    {
+     "n": 7,
+     "id": "45789",
+     "title": "hen, rooster, fowl, cockerel, red, male",
+     "page": "https://pixabay.com/videos/id-45789/",
+     "duration": 5.0
+    },
+    {
+     "n": 8,
+     "id": "188986",
+     "title": "hen, chick, rooster, feathered animal, chicken, feathers, animal, farm",
+     "page": "https://pixabay.com/videos/id-188986/",
+     "duration": 21.0
+    },
+    {
+     "n": 9,
+     "id": "157263",
+     "title": "chicken, hen, animal, farm, egg, country",
+     "page": "https://pixabay.com/videos/id-157263/",
+     "duration": 8.0
+    },
+    {
+     "n": 10,
+     "id": "189280",
+     "title": "rooster, hen, chickens, chicks, feathers, food, animals, farm",
+     "page": "https://pixabay.com/videos/id-189280/",
+     "duration": 20.0
+    },
+    {
+     "n": 11,
+     "id": "67069",
+     "title": "hen, chick, farm, agriculture, grass, morning, eating",
+     "page": "https://pixabay.com/videos/id-67069/",
+     "duration": 15.0
+    },
+    {
+     "n": 12,
+     "id": "105226",
+     "title": "rooster, chick, hen, farm animal, crowing, rooster crowing, farm, animals",
+     "page": "https://pixabay.com/videos/id-105226/",
+     "duration": 9.0
+    },
+    {
+     "n": 13,
+     "id": "112428",
+     "title": "faucet, hen, bird, plumage, rural, meadow, poultry, wildlife, foraging",
+     "page": "https://pixabay.com/videos/id-112428/",
+     "duration": 11.0
+    },
+    {
+     "n": 14,
+     "id": "144679",
+     "title": "rooster, awakening, morning, sunrise, field, corral, hen, farm",
+     "page": "https://pixabay.com/videos/id-144679/",
+     "duration": 9.0
+    },
+    {
+     "n": 15,
+     "id": "57957",
+     "title": "faucet, white, masculine, hen, female, foraging, pasture, meadow, poultry",
+     "page": "https://pixabay.com/videos/id-57957/",
+     "duration": 13.0
+    },
+    {
+     "n": 16,
+     "id": "67070",
+     "title": "hen, farm, agriculture, grass, morning",
+     "page": "https://pixabay.com/videos/id-67070/",
+     "duration": 16.0
+    },
+    {
+     "n": 17,
+     "id": "137608",
+     "title": "hen, field, corral, liberty, breeding, animal, plumage, bird",
+     "page": "https://pixabay.com/videos/id-137608/",
+     "duration": 18.0
+    },
+    {
+     "n": 18,
+     "id": "137606",
+     "title": "rooster, hen, head, crest, eye, corral, animals, birds",
+     "page": "https://pixabay.com/videos/id-137606/",
+     "duration": 9.0
+    },
+    {
+     "n": 19,
+     "id": "190142",
+     "title": "chickens, chicks, rooster, hen, food, feathered animals, chicken feathers, winged animals, animals",
+     "page": "https://pixabay.com/videos/id-190142/",
+     "duration": 22.0
+    }
+   ]
+  }
+ ]
+}
