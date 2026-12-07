@@ -146,11 +146,10 @@
       "shots": [
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "antarctica glacier",
-            "id": "53906",
-            "start": 40
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Antarctica crevasse",
+            "id": "GSFC_20171208_Archive_e001938"
           },
           "graphics": [
             {
@@ -168,9 +167,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica iceberg",
-            "id": "213424",
-            "start": 0.5
+            "query": "antarctic ice plain",
+            "id": "147540",
+            "start": 2.0
           },
           "word": "about 100",
           "graphics": [
@@ -199,20 +198,19 @@
       "shots": [
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "antarctica ice aerial",
-            "id": "213351",
-            "start": 6
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Antarctic ice shelf",
+            "id": "GSFC_20171208_Archive_e000910"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "antarctica ice wall",
-            "id": "53906",
-            "start": 52
+            "query": "antarctic ice aerial",
+            "id": "147533",
+            "start": 12.0
           },
           "word": "All of it",
           "graphics": [
@@ -300,11 +298,10 @@
         },
         {
           "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "antarctica glacier",
-            "id": "53906",
-            "start": 30
+            "provider": "nasa",
+            "kind": "image",
+            "query": "Antarctic ice crack",
+            "id": "GSFC_20171208_Archive_e000908"
           },
           "word": "It is a canyon"
         }
