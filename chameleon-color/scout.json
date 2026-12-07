@@ -1,0 +1,383 @@
+{
+ "topic": "chameleon-color",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 1,
+   "word": "to orange",
+   "text": "A chameleon can go from green to orange in 2 minutes, right before your eyes, but it never moves a single pigment. How?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "panther chameleon orange",
+   "sheet": "hook-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "233037",
+     "title": "chameleon, reptile, animal, green, fauna, exotic, nature, colorful",
+     "page": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "216445",
+     "title": "chameleon, reptile, animal, spring, nature",
+     "page": "https://pixabay.com/videos/id-216445/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "2019",
+     "title": "chameleon, meal, hunt, caught, patience, zoo, animals, nature",
+     "page": "https://pixabay.com/videos/id-2019/",
+     "duration": 22.0
+    },
+    {
+     "n": 3,
+     "id": "72394",
+     "title": "chameleon, lizard, reptile, animal, exotarium, stavropol exotarium",
+     "page": "https://pixabay.com/videos/id-72394/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "72381",
+     "title": "lizard, iguana, chameleon, reptile, scales, animal, exotarium",
+     "page": "https://pixabay.com/videos/id-72381/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "185947",
+     "title": "trees, leaves, foliage, orange leaves, autumn, fall, nature",
+     "page": "https://pixabay.com/videos/id-185947/",
+     "duration": 35.0
+    }
+   ]
+  },
+  {
+   "scene": "layers",
+   "shot": 1,
+   "word": "each about",
+   "text": "Under its yellow pigment sit crystals of guanine, each about 127 nanometers wide.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "chameleon skin texture",
+   "sheet": "layers-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "305863",
+     "title": "chameleon, lizard, reptile, animal close up, exotic animal, wildlife, macro shot, colorful reptile, nature video, exotic wildlife, tropical animal, detailed skin, animal eye, scaly texture, color change, camouflage, rainforest animal, exotic creature, animal documentary, reptile macro, nature closeup, vivid colors, animal behavior, ai generated",
+     "page": "https://pixabay.com/videos/id-305863/",
+     "duration": 5.0
+    },
+    {
+     "n": 1,
+     "id": "233037",
+     "title": "chameleon, reptile, animal, green, fauna, exotic, nature, colorful",
+     "page": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0
+    },
+    {
+     "n": 2,
+     "id": "216445",
+     "title": "chameleon, reptile, animal, spring, nature",
+     "page": "https://pixabay.com/videos/id-216445/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "2019",
+     "title": "chameleon, meal, hunt, caught, patience, zoo, animals, nature",
+     "page": "https://pixabay.com/videos/id-2019/",
+     "duration": 22.0
+    },
+    {
+     "n": 4,
+     "id": "72394",
+     "title": "chameleon, lizard, reptile, animal, exotarium, stavropol exotarium",
+     "page": "https://pixabay.com/videos/id-72394/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "72381",
+     "title": "lizard, iguana, chameleon, reptile, scales, animal, exotarium",
+     "page": "https://pixabay.com/videos/id-72381/",
+     "duration": 19.0
+    }
+   ]
+  },
+  {
+   "scene": "calm",
+   "shot": 1,
+   "word": "Blue through",
+   "text": "At rest, they pack close and reflect blue. Blue through yellow looks green.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "green chameleon leaf",
+   "sheet": "calm-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "233037",
+     "title": "chameleon, reptile, animal, green, fauna, exotic, nature, colorful",
+     "page": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "216445",
+     "title": "chameleon, reptile, animal, spring, nature",
+     "page": "https://pixabay.com/videos/id-216445/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "2019",
+     "title": "chameleon, meal, hunt, caught, patience, zoo, animals, nature",
+     "page": "https://pixabay.com/videos/id-2019/",
+     "duration": 22.0
+    },
+    {
+     "n": 3,
+     "id": "72394",
+     "title": "chameleon, lizard, reptile, animal, exotarium, stavropol exotarium",
+     "page": "https://pixabay.com/videos/id-72394/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "72381",
+     "title": "lizard, iguana, chameleon, reptile, scales, animal, exotarium",
+     "page": "https://pixabay.com/videos/id-72381/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "7924",
+     "title": "flowers, nature, time, blossom, leaf, petal, plant, summer, green, lapse, blooming, growth, botany, gardening, season, stem, head, new, garden, bud, floral, single, stamen, life, springtime",
+     "page": "https://pixabay.com/videos/id-7924/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "rival",
+   "shot": 0,
+   "word": "(start)",
+   "text": "When a rival male appears, the crystals spread about 30 percent farther apart.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "chameleon climbing branch",
+   "sheet": "rival-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "233037",
+     "title": "chameleon, reptile, animal, green, fauna, exotic, nature, colorful",
+     "page": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "1409",
+     "title": "mountaineering, ice climbing, ice climber, ice, himalaya, clouds, mountain, ice pick, ice axe, falling, shock, adventure, climbing, extreme, mountain range, sports, cold, altitude, height, crampons, spurs, 145271222",
+     "page": "https://pixabay.com/videos/id-1409/",
+     "duration": 19.0
+    },
+    {
+     "n": 2,
+     "id": "113004",
+     "title": "blooms, tree blossoms, spring, branch, wind, blooming branch, nature, live wallpaper, slow motion",
+     "page": "https://pixabay.com/videos/id-113004/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "216445",
+     "title": "chameleon, reptile, animal, spring, nature",
+     "page": "https://pixabay.com/videos/id-216445/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "276624",
+     "title": "verba, spring, branch, wind, nature, april",
+     "page": "https://pixabay.com/videos/id-276624/",
+     "duration": 7.0
+    },
+    {
+     "n": 5,
+     "id": "33565",
+     "title": "cello, instrument, peak, mountain, landscape, nature, success, climbing, hiking, sunrise, summit, snow, sky, cliff, top, ice, adventure, canada, outdoor, rock, matterhorn",
+     "page": "https://pixabay.com/videos/id-33565/",
+     "duration": 8.0
+    }
+   ]
+  },
+  {
+   "scene": "shift",
+   "shot": 1,
+   "word": "Same skin",
+   "text": "Wider gaps reflect yellow, orange, red. Same skin, new color.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "red chameleon",
+   "sheet": "shift-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "233037",
+     "title": "chameleon, reptile, animal, green, fauna, exotic, nature, colorful",
+     "page": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "216445",
+     "title": "chameleon, reptile, animal, spring, nature",
+     "page": "https://pixabay.com/videos/id-216445/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "2019",
+     "title": "chameleon, meal, hunt, caught, patience, zoo, animals, nature",
+     "page": "https://pixabay.com/videos/id-2019/",
+     "duration": 22.0
+    },
+    {
+     "n": 3,
+     "id": "72394",
+     "title": "chameleon, lizard, reptile, animal, exotarium, stavropol exotarium",
+     "page": "https://pixabay.com/videos/id-72394/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "72381",
+     "title": "lizard, iguana, chameleon, reptile, scales, animal, exotarium",
+     "page": "https://pixabay.com/videos/id-72381/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "67500",
+     "title": "chameleon, iguana, lizard, reptile, animal, nature, exotic, head, creature, tropical",
+     "page": "https://pixabay.com/videos/id-67500/",
+     "duration": 23.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Chameleons do not repaint. They retune their crystals. Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "chameleon tongue",
+   "sheet": "close-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "233037",
+     "title": "chameleon, reptile, animal, green, fauna, exotic, nature, colorful",
+     "page": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "216445",
+     "title": "chameleon, reptile, animal, spring, nature",
+     "page": "https://pixabay.com/videos/id-216445/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "143409",
+     "title": "snake, cobra, serpent, snake tongue, reptile, animal",
+     "page": "https://pixabay.com/videos/id-143409/",
+     "duration": 29.0
+    },
+    {
+     "n": 3,
+     "id": "2019",
+     "title": "chameleon, meal, hunt, caught, patience, zoo, animals, nature",
+     "page": "https://pixabay.com/videos/id-2019/",
+     "duration": 22.0
+    },
+    {
+     "n": 4,
+     "id": "72394",
+     "title": "chameleon, lizard, reptile, animal, exotarium, stavropol exotarium",
+     "page": "https://pixabay.com/videos/id-72394/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "72381",
+     "title": "lizard, iguana, chameleon, reptile, scales, animal, exotarium",
+     "page": "https://pixabay.com/videos/id-72381/",
+     "duration": 19.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 1,
+   "word": "Follow for more",
+   "text": "Chameleons do not repaint. They retune their crystals. Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "chameleon eyes moving",
+   "sheet": "close-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "233037",
+     "title": "chameleon, reptile, animal, green, fauna, exotic, nature, colorful",
+     "page": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0
+    },
+    {
+     "n": 1,
+     "id": "3593",
+     "title": "escalator, airport, terminal, moving, transport, technology, modern, walkway, perspective",
+     "page": "https://pixabay.com/videos/id-3593/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "216445",
+     "title": "chameleon, reptile, animal, spring, nature",
+     "page": "https://pixabay.com/videos/id-216445/",
+     "duration": 13.0
+    },
+    {
+     "n": 3,
+     "id": "2019",
+     "title": "chameleon, meal, hunt, caught, patience, zoo, animals, nature",
+     "page": "https://pixabay.com/videos/id-2019/",
+     "duration": 22.0
+    },
+    {
+     "n": 4,
+     "id": "3012",
+     "title": "snail, mollusc, nature, animals, brown, shell, wildlife, exoskeleton, hardshell, life, macro, arthropod, moving, rock, small, movement, slow, slowly, yellow",
+     "page": "https://pixabay.com/videos/id-3012/",
+     "duration": 23.0
+    },
+    {
+     "n": 5,
+     "id": "72394",
+     "title": "chameleon, lizard, reptile, animal, exotarium, stavropol exotarium",
+     "page": "https://pixabay.com/videos/id-72394/",
+     "duration": 19.0
+    }
+   ]
+  }
+ ]
+}
