@@ -7,6 +7,330 @@
   "hashtags": [],
   "tags": [],
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Lizards never cross the sea, you would think. But in 1995, 15 iguanas rode a hurricane raft about 300 kilometers, and nobody saw them leave.",
+      "highlight": [
+        "never",
+        "1995,",
+        "raft",
+        "300",
+        "nobody"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "green iguana"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hurricane palm trees"
+          },
+          "word": "But in"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "driftwood floating sea"
+          },
+          "word": "rode a",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 300,
+              "prefix": "~",
+              "suffix": " km",
+              "label": "on a raft of trees",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.9
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iguana swimming"
+          },
+          "word": "and nobody"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "storm",
+      "text": "That September, 2 hurricanes tore through the Caribbean.",
+      "highlight": [
+        "September,",
+        "2",
+        "hurricanes"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hurricane storm"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Hurricanes Luis and Marilyn, 1995",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "storm waves palm"
+          },
+          "word": "tore through"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "raft",
+      "text": "A month later, a mat of uprooted trees washed up on Anguilla.",
+      "highlight": [
+        "month",
+        "uprooted",
+        "Anguilla."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "uprooted tree"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Anguilla, 4 October 1995",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "driftwood beach"
+          },
+          "word": "washed up"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "riders",
+      "text": "On it: at least 15 green iguanas, a species the island had never had.",
+      "highlight": [
+        "15",
+        "green",
+        "never"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iguana log"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 15,
+              "prefix": "",
+              "suffix": "",
+              "label": "green iguanas, at least",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.7
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iguana tree"
+          },
+          "word": "a species"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "debate",
+      "text": "For decades, many scientists called rafting unobservable. Then fishermen watched one land.",
+      "highlight": [
+        "decades,",
+        "unobservable.",
+        "fishermen"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "open ocean waves"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fishing boat caribbean"
+          },
+          "word": "Then fishermen"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "now",
+      "text": "Today they have spread across the island, and breed with its rare native iguanas.",
+      "highlight": [
+        "spread",
+        "breed",
+        "rare"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iguana rock"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "caribbean island aerial"
+          },
+          "word": "and breed",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Native iguana: critically endangered",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "One storm can move a species across the sea.",
+      "highlight": [
+        "storm",
+        "species",
+        "sea."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "storm clouds sea"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iguana beach"
+          },
+          "word": "across the"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "iguana sunbathing"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "At least 15 green iguanas arrived on Anguilla's eastern beaches on 4 October 1995 on a mat of logs and uprooted trees, some over 30 feet long with large root masses; fishermen said the mat took 2 days to pile up and reported seeing iguanas on the beach and on logs in the bay",
+      "source": "Censky, Hodge & Dudley (1998), Over-water dispersal of lizards due to hurricanes, Nature 395: 556",
+      "url": "https://www.nature.com/articles/26886"
+    },
+    {
+      "claim": "'2 hurricanes': Hurricane Luis (4-5 September 1995, Category 4) and Hurricane Marilyn (14-17 September 1995) crossed the northern Lesser Antilles; the iguanas landed about a month after the first storm ('a month later')",
+      "source": "Censky, Hodge & Dudley (1998), Over-water dispersal of lizards due to hurricanes, Nature 395: 556",
+      "url": "https://www.nature.com/articles/26886"
+    },
+    {
+      "claim": "'A species the island had never had': the green iguana did not previously occur on Anguilla; the authors suggest the animals came from Guadeloupe, judged from storm tracks, ocean currents and the species' range",
+      "source": "Censky, Hodge & Dudley (1998), Over-water dispersal of lizards due to hurricanes, Nature 395: 556",
+      "url": "https://www.nature.com/articles/26886"
+    },
+    {
+      "claim": "'For decades, many scientists called rafting unobservable': over-water dispersal had been hotly debated since early in the 20th century, and many remained skeptical, believing rafting improbable, unobservable and consequently untenable",
+      "source": "Censky, Hodge & Dudley (1998), Over-water dispersal of lizards due to hurricanes, Nature 395: 556",
+      "url": "https://www.nature.com/articles/26886"
+    },
+    {
+      "claim": "'About 300 kilometers': Ellen Censky put Guadeloupe 175 air miles (282 km) southeast of Anguilla and wrote that the iguanas were adrift for more than a month; 'the first documentation of relatively large animals rafting en masse'",
+      "source": "Carnegie Magazine (July/August 1996), An Invasion of Iguana iguana, by Ellen Censky",
+      "url": "https://carnegiemuseums.org/magazine-archive/1996/julaug/dept8.htm"
+    },
+    {
+      "claim": "'About 300 kilometers': other accounts give about 200 miles (320 km) from Guadeloupe; 15 or more green iguanas on the raft, observed by fishermen landing on Anguilla's east side; the first documented colonisation of a land mass by rafting",
+      "source": "Wikipedia, Rafting event",
+      "url": "https://en.wikipedia.org/wiki/Rafting_event"
+    },
+    {
+      "claim": "Fifteen iguanas on a tangle of waterlogged trees, tossed into the Caribbean by a hurricane, sailed about 200 miles from Guadeloupe to Anguilla",
+      "source": "Tampa Bay Times (8 October 1998), Seafaring iguanas may bolster theory on dispersal of animals",
+      "url": "https://www.tampabay.com/archive/1998/10/08/seafaring-iguanas-may-bolster-theory-on-dispersal-of-animals/"
+    },
+    {
+      "claim": "'Today, green iguanas have spread across Anguilla, and breed with its rare native iguanas': green iguanas appeared after Hurricane Luis in 1995, dispersed on flotsam, and colonised Anguilla's mainland rapidly over 23 years; of 45 iguanas caught, 10 were hybrids with the Critically Endangered Lesser Antillean iguana (Iguana delicatissima)",
+      "source": "Pounder et al. (2020), Testing for hybridisation of the Critically Endangered Iguana delicatissima on Anguilla to inform conservation efforts, Conservation Genetics 21: 405-420",
+      "url": "https://link.springer.com/article/10.1007/s10592-020-01258-6"
+    },
+    {
+      "claim": "Hurricane Luis brought green iguanas to Anguilla from nearby Guadeloupe in 1995; in less than two decades they decimated Anguilla's Lesser Antillean iguanas, and the two species breed, producing hybrids",
+      "source": "Re:wild (April 2022), Look-alike lizards threaten Critically Endangered Lesser Antillean Iguanas",
+      "url": "https://www.rewild.org/news/look-alike-lizards-threaten-critically-endangered-lesser-antillean-iguanas"
+    }
+  ]
 }
