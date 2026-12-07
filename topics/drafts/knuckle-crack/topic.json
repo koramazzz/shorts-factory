@@ -3,7 +3,407 @@
   "format": "footage",
   "ending": "follow",
   "title": "",
+  "description": "",
+  "hashtags": [],
+  "tags": [],
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "One doctor never cracked his right knuckles, but cracked his left at least 36,500 times in 50 years, to test what your mother told you.",
+      "highlight": [
+        "never",
+        "right",
+        "left",
+        "36,500",
+        "50",
+        "mother"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "cracking knuckles"
+          },
+          "graphics": [
+            {
+              "kind": "title",
+              "kicker": "Myth or fact",
+              "headline": "Cracking causes arthritis",
+              "at": 0.15
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hands fingers close up"
+          },
+          "word": "but cracked his left"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "calendar pages"
+          },
+          "word": "in 50 years"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mother child hands"
+          },
+          "word": "to test what"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "warning",
+      "text": "His mother, his aunts, and later his mother-in-law all warned it leads to arthritis.",
+      "highlight": [
+        "mother,",
+        "aunts,",
+        "mother-in-law",
+        "arthritis."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "old family photographs"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Donald Unger, doctor, California",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "elderly hands"
+          },
+          "word": "all warned"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "letter",
+      "text": "In 1998, he compared his hands. No arthritis in either one.",
+      "highlight": [
+        "1998,",
+        "compared",
+        "No",
+        "either"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "writing letter pen"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "His report: Arthritis & Rheumatism, 1998",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "two hands open palms"
+          },
+          "word": "he compared"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hand x-ray"
+          },
+          "word": "No arthritis"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "study",
+      "text": "In 2011, a study of 215 people aged 50 to 89 agreed: crackers had no more arthritis than the rest.",
+      "highlight": [
+        "2011,",
+        "215",
+        "50",
+        "89",
+        "no",
+        "more"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "x-ray doctor"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "2011 study: 215 people, aged 50 to 89",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "crowd silhouettes"
+          },
+          "word": "aged 50"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "senior hands"
+          },
+          "word": "crackers had no",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "scale": "linear",
+              "highlight": 0,
+              "items": [
+                {
+                  "label": "Knuckle crackers",
+                  "value": 18.1,
+                  "text": "18.1%"
+                },
+                {
+                  "label": "Non-crackers",
+                  "value": 21.5,
+                  "text": "21.5%"
+                }
+              ]
+            },
+            {
+              "kind": "tag",
+              "text": "Hand arthritis, any joint",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "pop",
+      "text": "So what is the pop? A 2015 MRI of a pulled finger shows it: as the joint opens, a gas bubble forms.",
+      "highlight": [
+        "pop?",
+        "2015",
+        "MRI",
+        "pulled",
+        "bubble"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hand stretching fingers"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "mri scanner"
+          },
+          "word": "A 2015 MRI",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "University of Alberta, 2015",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pulling finger"
+          },
+          "word": "as the joint"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bubbles in liquid"
+          },
+          "word": "a gas bubble"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "wait",
+      "text": "It lasts up to 20 minutes, and that knuckle won't crack again until it's gone.",
+      "highlight": [
+        "20",
+        "minutes,",
+        "won't",
+        "gone."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clock time lapse"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 20,
+              "decimals": 0,
+              "label": "minutes, at most",
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fist hand"
+          },
+          "word": "and that knuckle"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "That pop is a bubble, not your joints wearing out.",
+      "highlight": [
+        "bubble,",
+        "not",
+        "wearing"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hands typing keyboard"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Verdict: myth",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hands silhouette sunset"
+          },
+          "word": "not your joints"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hand waving"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Unger's letter (Arthritis & Rheumatism, 1998), 'Does Knuckle Cracking Lead to Arthritis of the Fingers?': during his childhood his mother, several aunts and, later, his mother-in-law told him cracking his knuckles would lead to arthritis of the fingers; 'For 50 years, the author cracked the knuckles of his left hand at least twice a day'; 'the knuckles on the left were cracked at least 36,500 times, while those on the right cracked rarely and spontaneously'; 'There was no arthritis in either hand, and no apparent differences between the two hands': 'cracked his left at least 36,500 times in 50 years', 'His mother, his aunts, and later his mother-in-law all warned it leads to arthritis', 'In 1998, he compared his hands. No arthritis in either one', overlay 'His report: Arthritis & Rheumatism, 1998'; checked 2026-12-08",
+      "source": "Scientific American, Crack Research (2009)",
+      "url": "https://www.scientificamerican.com/article/crack-research/"
+    },
+    {
+      "claim": "2009 Ig Nobel Prize in Medicine: Donald L. Unger, of Thousand Oaks, California, for investigating a possible cause of arthritis of the fingers by diligently cracking the knuckles of his left hand, but never cracking the knuckles of his right hand: 'One doctor never cracked his right knuckles', overlay 'Donald Unger, doctor, California'; checked 2026-12-08",
+      "source": "Improbable Research, Ig Nobel Prize winners (2009, Medicine)",
+      "url": "https://improbable.com/ig/winners/"
+    },
+    {
+      "claim": "Unger, a physician, cracked his left-hand knuckles at least twice a day for 50 years, about 36,500 cracks; his right hand cracked 'rarely and spontaneously'; no arthritis in either hand; a sample size of one: 'at least 36,500 times in 50 years'; checked 2026-12-08",
+      "source": "ScienceBlog, A doctor cracked one hand's knuckles for 50 years. Neither hand got arthritis",
+      "url": "https://scienceblog.com/a-doctor-cracked-one-hands-knuckles-for-50-years-neither-hand-got-arthritis/"
+    },
+    {
+      "claim": "Dr Unger MD published a letter to the editors of Arthritis and Rheumatism in 1998 after cracking his left knuckles at least twice daily over 50 years, his right hand as a control; awarded the 2009 Ig Nobel prize for Medicine: 'One doctor', 'In 1998'; checked 2026-12-08",
+      "source": "The Conversation, Monday's medical myth: cracking your knuckles causes arthritis",
+      "url": "https://theconversation.com/mondays-medical-myth-cracking-your-knuckles-causes-arthritis-2749"
+    },
+    {
+      "claim": "deWeber, Olszewski & Ortolano, Knuckle cracking and hand osteoarthritis, J Am Board Fam Med 2011;24(2):169-174: persons aged 50 to 89 years with a right-hand radiograph; 215 respondents (135 with hand OA, 80 controls); prevalence of knuckle cracking 20%; 'the prevalence of OA in any joint was similar among those who crack knuckles (18.1%) and those who do not (21.5%)'; habitual knuckle cracking 'does not seem to be a risk factor for hand OA': 'In 2011, a study of 215 people aged 50 to 89 agreed: crackers had no more arthritis than the rest', overlays '2011 study: 215 people, aged 50 to 89', 'Hand arthritis, any joint', bars 'Knuckle crackers 18.1%' and 'Non-crackers 21.5%'; checked 2026-12-08",
+      "source": "Journal of the American Board of Family Medicine, Knuckle Cracking and Hand Osteoarthritis (2011)",
+      "url": "https://www.jabfm.org/content/24/2/169"
+    },
+    {
+      "claim": "Castellanos & Axelrod, Annals of the Rheumatic Diseases 1990;49(5):308-9: 300 patients aged 45 or older, 74 habitual knuckle crackers; no increased hand arthritis in either group, but crackers more often had hand swelling and lower grip strength (not used in the script, which only claims no link to arthritis; listed so the evidence is complete); supports overlay 'Verdict: myth' for arthritis; checked 2026-12-08",
+      "source": "PubMed, Effect of habitual knuckle cracking on hand function (1990)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2344210/"
+    },
+    {
+      "claim": "University of Alberta (Kawchuk et al., PLoS ONE, 15 April 2015): each finger was placed in a tube connected to a cable that was slowly pulled until the knuckle cracked, filmed with MRI; the crack is 'associated with the rapid creation of a gas-filled cavity' within the joint fluid as the joint surfaces separate: 'A 2015 MRI of a pulled finger shows it: as the joint opens, a gas bubble forms', overlay 'University of Alberta, 2015'; checked 2026-12-08",
+      "source": "University of Alberta, 'Pull my finger!' say scientists who solve knuckle-cracking riddle (2015)",
+      "url": "https://www.ualberta.ca/en/folio/2015/04/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html"
+    },
+    {
+      "claim": "The 2015 MRI study: fluid accumulates, then 'a cavity suddenly opens, producing the pop'; 'The bubble remains for up to 20 minutes', and the joint cannot be cracked again until it goes away: 'It lasts up to 20 minutes, and that knuckle won't crack again until it's gone', overlay '20 minutes, at most'; checked 2026-12-08",
+      "source": "Science News, Researchers pull fingers to solve why knuckles crack (2015)",
+      "url": "https://www.sciencenews.org/article/researchers-pull-fingers-solve-why-knuckles-crack"
+    },
+    {
+      "claim": "After a joint cracks there is a refractory period of about 20 minutes, while the gases are slowly reabsorbed; deWeber et al. (2011) examined hand radiographs of 215 people aged 50 to 89 and concluded knuckle cracking did not cause hand osteoarthritis: 'up to 20 minutes', 'That pop is a bubble, not your joints wearing out', overlay 'Verdict: myth'; checked 2026-12-08",
+      "source": "Wikipedia, Cracking joints",
+      "url": "https://en.wikipedia.org/wiki/Cracking_joints"
+    }
+  ]
 }
