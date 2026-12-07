@@ -21,7 +21,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "navigation phone car"
+            "query": "smartphone in hands",
+            "id": "202987",
+            "start": 2
           },
           "graphics": [
             {
@@ -79,10 +81,11 @@
     },
     {
       "id": "clock",
-      "text": "Here is why: GPS is really a clock. Each satellite carries atomic clocks, and your phone finds you by timing their signals.",
+      "text": "Here is why: GPS is a clock. Atomic clocks circle 20,000 kilometers up, and your phone finds you by timing their signals.",
       "highlight": [
         "clock.",
-        "atomic",
+        "Atomic",
+        "20,000",
         "timing"
       ],
       "shots": [
@@ -97,15 +100,17 @@
         },
         {
           "broll": {
-            "provider": "nasa",
-            "kind": "image",
-            "query": "GPS satellite"
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "night sky stars timelapse",
+            "id": "14955",
+            "start": 2
           },
-          "word": "Each satellite",
+          "word": "Atomic clocks",
           "graphics": [
             {
               "kind": "tag",
-              "text": "Every GPS satellite: several atomic clocks",
+              "text": "Every GPS satellite carries several atomic clocks",
               "at": 0.2
             }
           ]
@@ -132,13 +137,13 @@
     },
     {
       "id": "towers",
-      "text": "Cell towers set their clocks by them too. Without GPS, most run on backup clocks for about 24 hours. After that, service starts to slip.",
+      "text": "Cell towers keep time by them too. Without GPS, most last about 24 hours on backup clocks. Then service starts to slip.",
       "highlight": [
         "Cell",
         "towers",
-        "backup",
         "24",
-        "hours.",
+        "hours",
+        "backup",
         "slip."
       ],
       "shots": [
@@ -166,7 +171,7 @@
             "id": "47218",
             "start": 6
           },
-          "word": "most run on",
+          "word": "most last",
           "graphics": [
             {
               "kind": "stat",
@@ -188,18 +193,18 @@
             "id": "58011",
             "start": 5
           },
-          "word": "After that,"
+          "word": "Then service"
         }
       ],
       "fx": []
     },
     {
       "id": "bill",
-      "text": "Over the month, phone networks lose almost 10 billion dollars. Ships and ports, over 10 billion. In planting season, farms add 15 billion more.",
+      "text": "Over 30 days, phone networks lose almost 10 billion dollars, ships and ports over 10 billion. In planting season, farms add 15 billion more.",
       "highlight": [
         "10",
-        "Ships",
-        "ports,",
+        "ships",
+        "ports",
         "planting",
         "15"
       ],
@@ -256,7 +261,7 @@
             "id": "24255",
             "start": 2
           },
-          "word": "Ships and"
+          "word": "ships and"
         },
         {
           "broll": {
@@ -312,7 +317,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "night sky stars timelapse"
+            "query": "earth from space",
+            "id": "732",
+            "start": 11
           },
           "graphics": [
             {
@@ -346,6 +353,11 @@
       "claim": "Each GPS satellite contains multiple atomic clocks; wireless telephone and data networks use GPS time to keep all their base stations (cell towers) in synchronization; GPS gives users the time to within 100 billionths of a second",
       "source": "GPS.gov, Timing Applications",
       "url": "https://www.gps.gov/applications/timing"
+    },
+    {
+      "claim": "GPS satellites fly in medium Earth orbit at about 20,200 km (12,550 miles), so the clocks circle about 20,000 kilometers up; each satellite circles the Earth twice a day",
+      "source": "GPS.gov, Space Segment",
+      "url": "https://www.gps.gov/systems/gps/space"
     },
     {
       "claim": "A phone's GPS receiver compares the time signals from the satellites with its own clock and, from the speed of light, works out its distance from each satellite: accurate time is the basis of GPS location",
