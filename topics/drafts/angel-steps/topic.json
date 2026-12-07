@@ -11,7 +11,7 @@
   "scenes": [
     {
       "id": "hook",
-      "text": "In 1910, 9 steps took you up to this monument. Today it takes 23, but it is no taller than before. Something else moved.",
+      "text": "In 1910, 9 steps took you up to this monument. Today it takes 23, but the column is the same as before. Something else moved.",
       "highlight": [
         "9",
         "23,",
@@ -87,12 +87,12 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "xochimilco"
+            "query": "lake island aerial"
           },
           "graphics": [
             {
               "kind": "tag",
-              "text": "Tenochtitlan, 1325",
+              "text": "1325: a city on an island",
               "at": 0.8
             }
           ]
@@ -142,7 +142,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "groundwater pump"
+            "query": "water pipe"
           }
         }
       ],
@@ -160,14 +160,14 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sponge squeeze water"
+            "query": "sponge"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "dry cracked earth"
+            "query": "cracked soil"
           },
           "word": "and it sinks."
         }
@@ -207,7 +207,8 @@
           "broll": {
             "provider": "nasa",
             "kind": "image",
-            "query": "Mexico City subsidence"
+            "query": "Mexico City",
+            "id": "sts062-84-028"
           },
           "word": "fast enough"
         }
@@ -236,9 +237,9 @@
               "value": 14,
               "prefix": "+",
               "suffix": "",
-              "label": "steps added",
+              "label": "steps added since 1910",
               "decimals": 0,
-              "at": 2.4,
+              "at": 2.5,
               "count": 0.8
             }
           ]
