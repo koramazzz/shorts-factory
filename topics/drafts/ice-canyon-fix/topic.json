@@ -1,0 +1,186 @@
+{
+  "title": "Lowest Land on Earth: 3,500 m Under Ice",
+  "description": "The lowest land on Earth is not the Dead Sea. It is a canyon under Antarctica's Denman Glacier, more than 3,500 meters below sea level, about 8 times deeper than the Dead Sea shore, and it is completely filled with ice.\nThe Dead Sea shore, about 430 meters below sea level, is the lowest land you can stand on. In 2019 the BedMachine Antarctica map, led by Mathieu Morlighem at the University of California, Irvine, filled the gaps between radar flights with the physics of how ice flows, and found the Denman canyon: about 100 km long and over 3,500 m deep below sea level. Guinness World Records lists it as the deepest point on land.",
+  "overlay": "doc",
+  "sources": [
+    {
+      "claim": "The deepest point on continental Earth is in East Antarctica, under Denman Glacier: the ice-filled canyon reaches 3.5 km (11,500 ft) below sea level, ice descending to over 3,500 m below sea level; the trough is 20 km wide and 100 km long, all filled with ice; the lowest exposed land, at the Dead Sea shore, is 413 m below sea level; for decades radar instruments have crisscrossed Antarctica but left vast areas with little or no data, and Dr Mathieu Morlighem (University of California, Irvine) used physics (mass conservation, how much ice enters a valley and how fast it moves) to plug the holes; the BedMachine Antarctica map, Nature Geoscience, 12 December 2019",
+      "source": "UC Irvine School of Physical Sciences, 'Denman Glacier: Deepest point on land found in Antarctica' (2019)",
+      "url": "https://webapps.ps.uci.edu/news/112"
+    },
+    {
+      "claim": "Deepest point on land: Denman Glacier canyon, Antarctica, 3,500 m; the trench reaches more than 3,500 metres (11,500 ft) below sea level, some 2,000 m deeper than previously estimated; record date 12 December 2019",
+      "source": "Guinness World Records, 'Deepest point on land'",
+      "url": "https://www.guinnessworldrecords.com/world-records/605292-deepest-point-on-land"
+    },
+    {
+      "claim": "Denman Glacier's bedrock lies 3,500 m (11,500 ft) below sea level; the canyon is 11 to 16 km wide and descends some 110 km (so 'about 100 kilometers long', matching UC Irvine's 100 km)",
+      "source": "Wikipedia, 'Denman Glacier'",
+      "url": "https://en.wikipedia.org/wiki/Denman_Glacier"
+    },
+    {
+      "claim": "The Dead Sea shores lie about 1,300 feet (430 m) below sea level (NOAA), the lowest point on land that is not under ice or water; used for 'the Dead Sea, 430 meters below sea level' (the level keeps falling: 413 m in UC Irvine's 2019 figure)",
+      "source": "Live Science, 'What's Earth's lowest point on land?'",
+      "url": "https://www.livescience.com/planet-earth/geology/whats-earths-lowest-point-on-land"
+    },
+    {
+      "claim": "'8 times deeper': more than 3,500 m / 430 m = 8.1 (own calculation from the two figures above; with UC Irvine's 413 m it is 8.5)",
+      "source": "Own calculation from UC Irvine / Guinness (3,500 m) and Live Science / NOAA (430 m)",
+      "url": "https://www.guinnessworldrecords.com/world-records/605292-deepest-point-on-land"
+    }
+  ],
+  "id": "ice-canyon-fix",
+  "format": "footage",
+  "scenes": [
+    {
+      "id": "depth-0-q0",
+      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "ice crevasse"
+      }
+    },
+    {
+      "id": "depth-0-q1",
+      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+      "highlight": [],
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Antarctica crevasse"
+      }
+    },
+    {
+      "id": "depth-0-q2",
+      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+      "highlight": [],
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Denman Glacier"
+      }
+    },
+    {
+      "id": "depth-1-q0",
+      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "glacier aerial"
+      }
+    },
+    {
+      "id": "depth-1-q1",
+      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+      "highlight": [],
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "East Antarctica glacier"
+      }
+    },
+    {
+      "id": "depth-1-q2",
+      "text": "There, a canyon drops more than 3,500 meters below sea level, about 100 kilometers long.",
+      "highlight": [],
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Antarctica IceBridge"
+      }
+    },
+    {
+      "id": "filled-0-q0",
+      "text": "And it is not empty. All of it is filled with ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "ice sheet"
+      }
+    },
+    {
+      "id": "filled-0-q1",
+      "text": "And it is not empty. All of it is filled with ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "antarctic ice"
+      }
+    },
+    {
+      "id": "filled-0-q2",
+      "text": "And it is not empty. All of it is filled with ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Antarctic ice sheet"
+      }
+    },
+    {
+      "id": "filled-1-q0",
+      "text": "And it is not empty. All of it is filled with ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "blue ice"
+      }
+    },
+    {
+      "id": "filled-1-q1",
+      "text": "And it is not empty. All of it is filled with ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "glacier ice closeup"
+      }
+    },
+    {
+      "id": "filled-1-q2",
+      "text": "And it is not empty. All of it is filled with ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "iceberg"
+      }
+    },
+    {
+      "id": "payoff-1-q0",
+      "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "ice canyon"
+      }
+    },
+    {
+      "id": "payoff-1-q1",
+      "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "antarctica"
+      }
+    },
+    {
+      "id": "payoff-1-q2",
+      "text": "So the lowest land on Earth is not dry ground at all. It is a canyon full of ice.",
+      "highlight": [],
+      "broll": {
+        "provider": "nasa",
+        "kind": "image",
+        "query": "Antarctica ice"
+      }
+    }
+  ]
+}

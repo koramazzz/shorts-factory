@@ -1,0 +1,66 @@
+{
+  "title": "Undersea Cables Break 200 Times a Year",
+  "description": "How does the internet cross the ocean? Over 99% of the data between continents travels through undersea cables about as wide as a garden hose, with glass fibers as thin as a hair inside.\nDo sharks bite internet cables? From 2007 to 2014, fish bites caused 0 cable faults. About 200 faults happen every year, and 2 in 3 come from fishing gear and ships' dragging anchors. Over 1.5 million kilometers of cable run under the sea, 37 times around the Earth.",
+  "overlay": "doc",
+  "sources": [
+    {
+      "claim": "Deep-sea cables are typically as wide as a garden hose; the glass fibers inside are roughly the diameter of a human hair; lasers fire down the fibers; over 1.5 million km of submarine cable in service (early 2026); roughly 200 faults a year (ICPC data); fishing vessels and dragging anchors cause two-thirds of faults; fish bites, sharks included, caused zero faults from 2007 to 2014; satellites carry just 0.37% of US international capacity",
+      "source": "TeleGeography, Submarine Cable Frequently Asked Questions (2026)",
+      "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+    },
+    {
+      "claim": "Submarine cables carry over 99% of intercontinental data traffic: TeleGeography confirms the claim as true",
+      "source": "TeleGeography, 2023 Mythbusting part 3: Do submarine cables account for over 99% of intercontinental data traffic?",
+      "url": "https://resources.telegeography.com/2023-mythbusting-part-3"
+    },
+    {
+      "claim": "Earth's equatorial radius is 6,378.137 km, so its circumference is about 40,075 km; 1,500,000 / 40,075 = 37.4, so over 1.5 million km is 37 times around the Earth",
+      "source": "NASA NSSDCA, Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+  ],
+  "id": "sea-cable-fix",
+  "format": "footage",
+  "scenes": [
+    {
+      "id": "inside-1-q0",
+      "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "fiber optic"
+      }
+    },
+    {
+      "id": "inside-1-q1",
+      "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "optical fiber light"
+      }
+    },
+    {
+      "id": "inside-1-q2",
+      "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "laser light"
+      }
+    },
+    {
+      "id": "inside-1-q3",
+      "text": "Inside are glass fibers as thin as a hair. Lasers fire light down them, and that light is your call.",
+      "highlight": [],
+      "broll": {
+        "provider": "pixabay",
+        "kind": "video",
+        "query": "laser beam"
+      }
+    }
+  ]
+}
