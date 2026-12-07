@@ -21,7 +21,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "gps navigation map screen"
+            "query": "smartphone map hand"
           },
           "graphics": [
             {
@@ -36,7 +36,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "satellite"
+            "query": "satellite solar panels space"
           },
           "word": "Lose GPS"
         },
@@ -97,7 +97,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "satellite orbit animation"
+            "query": "communication satellite"
           },
           "word": "Each satellite",
           "graphics": [
@@ -182,7 +182,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tv static noise"
+            "query": "tv static noise",
+            "id": "58011",
+            "start": 5
           },
           "word": "After that,"
         }
@@ -279,14 +281,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "map pin location"
+            "query": "map pin location",
+            "id": "33237",
+            "start": 1
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "clock face hands"
+            "query": "clock face hands",
+            "id": "15629",
+            "start": 4
           },
           "word": "You lose what"
         }
@@ -304,9 +310,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "satellite earth night",
-            "id": "20763",
-            "start": 8
+            "query": "satellite earth orbit 3d"
           },
           "graphics": [
             {
