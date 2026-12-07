@@ -2,12 +2,381 @@
   "id": "lake-drain",
   "format": "footage",
   "ending": "follow",
-  "title": "",
-  "description": "",
+  "title": "Lake Peigneur",
+  "description": "Lake Peigneur",
   "hashtags": [],
   "tags": [],
   "overlay": "doc",
   "textures": [],
-  "scenes": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A lake you can still visit drained in 3 hours, down a hole that started 36 centimeters wide. But before it was lost, it swallowed an oil rig.",
+      "highlight": [
+        "3",
+        "36",
+        "swallowed"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "calm lake aerial"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 3,
+              "suffix": " hours",
+              "label": "to drain a whole lake",
+              "decimals": 0,
+              "at": 1.0,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "water draining hole"
+          },
+          "word": "down a hole",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 36,
+              "suffix": " cm",
+              "label": "the hole it started as",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oil drilling rig"
+          },
+          "word": "But before"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "setup",
+      "text": "Louisiana, 1980. A rig was drilling for oil in a lake 3 meters deep.",
+      "highlight": [
+        "1980.",
+        "3"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "louisiana bayou cypress"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Lake Peigneur, Louisiana, 1980",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "drilling pipe rotating"
+          },
+          "word": "A rig"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "shallow lake water"
+          },
+          "word": "a lake 3",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 3,
+              "suffix": " m",
+              "label": "deep",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "mine",
+      "text": "Below, over 50 people worked in a salt mine.",
+      "highlight": [
+        "50",
+        "salt"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "underground mine tunnel"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "salt mine"
+          },
+          "word": "in a salt",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 50,
+              "prefix": "Over ",
+              "suffix": "",
+              "label": "people in the mine below",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "pierce",
+      "text": "The drill broke into the mine.",
+      "highlight": [
+        "broke"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "drill bit drilling rock"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "drain",
+      "text": "Water rushed in, dissolved the salt, and a whirlpool pulled down the rig, 11 barges and a tugboat.",
+      "highlight": [
+        "dissolved",
+        "whirlpool",
+        "11"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "water rushing"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "salt dissolving water"
+          },
+          "word": "dissolved the salt"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "whirlpool vortex"
+          },
+          "word": "and a whirlpool"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "barge river"
+          },
+          "word": "11 barges",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 11,
+              "suffix": "",
+              "label": "barges swallowed",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tugboat"
+          },
+          "word": "and a tugboat"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "canal",
+      "text": "Even a canal ran backwards, pouring in as a waterfall.",
+      "highlight": [
+        "backwards,",
+        "waterfall."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "canal water flowing"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "waterfall"
+          },
+          "word": "pouring in"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "after",
+      "text": "Every person got out alive. In 2 days the lake refilled, but salty, and 9 barges popped back up.",
+      "highlight": [
+        "alive.",
+        "2",
+        "salty,",
+        "9"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sunrise lake mist"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "No one died",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lake water level rising"
+          },
+          "word": "In 2 days",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 2,
+              "suffix": " days",
+              "label": "to refill, with salt water",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.6
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "barge floating"
+          },
+          "word": "and 9 barges",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 9,
+              "suffix": " of 11",
+              "label": "barges came back up",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.6
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "One hole in the wrong place can empty a whole lake.",
+      "highlight": [
+        "hole",
+        "empty",
+        "lake."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sinkhole"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "dry lake bed"
+          },
+          "word": "can empty"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "lake sunset"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
   "sources": []
 }
