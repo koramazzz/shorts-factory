@@ -3,8 +3,332 @@
   "format": "footage",
   "ending": "loop",
   "title": "Do Camels Store Water in Their Humps?",
-  "description": "Draft: myth or fact, is a camel's hump a water tank?",
+  "description": "Draft",
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "That hump you picture full of water never stores a drop. But a thirsty camel can drink 113 liters in 13 minutes, and almost none of it goes up there.",
+      "highlight": [
+        "hump",
+        "never",
+        "drop.",
+        "113",
+        "13",
+        "none"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel hump close up"
+          },
+          "graphics": [
+            {
+              "kind": "title",
+              "kicker": "Myth or fact",
+              "headline": "A camel's hump holds water",
+              "at": 0.15
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "dromedary camel desert"
+          },
+          "word": "never stores"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel drinking water"
+          },
+          "word": "But a thirsty",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 113,
+              "suffix": " liters",
+              "label": "in 13 minutes",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.9
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel back hump"
+          },
+          "word": "and almost none"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "fat",
+      "text": "The hump is fat, up to 36 kilograms. When food runs out, the camel lives off it, and an empty hump can flop over.",
+      "highlight": [
+        "fat,",
+        "36",
+        "kilograms.",
+        "lives",
+        "flop"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel walking side view"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 36,
+              "suffix": " kg",
+              "label": "of fat, not water",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel eating"
+          },
+          "word": "When food runs"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bactrian camel"
+          },
+          "word": "and an empty"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "blood",
+      "text": "The water floods its blood, and its red blood cells swell. In most mammals, they would burst. A camel's can double in volume.",
+      "highlight": [
+        "blood,",
+        "swell.",
+        "burst.",
+        "double"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "red blood cells"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Red blood cells",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "blood cells flowing"
+          },
+          "word": "In most mammals,"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel head close up"
+          },
+          "word": "A camel's can",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 2,
+              "suffix": "x",
+              "label": "the volume, without bursting",
+              "decimals": 0,
+              "at": 0.2,
+              "count": 0.5
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "dry",
+      "text": "It can lose over 30 percent of its body weight in water and survive. For you, 15 percent is usually fatal.",
+      "highlight": [
+        "30",
+        "percent",
+        "survive.",
+        "15",
+        "fatal."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel caravan desert"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 30,
+              "prefix": "Over ",
+              "suffix": "%",
+              "label": "of its weight in water, lost",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hot desert sun"
+          },
+          "word": "For you,",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "highlight": 0,
+              "items": [
+                {
+                  "label": "Camel: survives",
+                  "value": 30,
+                  "text": "over 30%"
+                },
+                {
+                  "label": "Human: usually fatal",
+                  "value": 15,
+                  "text": "15%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "heat",
+      "text": "It holds off sweating until its body reaches 41 degrees Celsius, and even its dung comes out dry.",
+      "highlight": [
+        "sweating",
+        "41",
+        "dung",
+        "dry."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "desert heat haze"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Sweats only at 41 °C body heat",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel sand dunes"
+          },
+          "word": "and even its"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "loop",
+      "text": "So the water rides in its blood, and",
+      "highlight": [
+        "water",
+        "blood,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "camel hump"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Verdict: myth",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Camels' humps store fatty tissue, not water; the body metabolizes the hump fat for nutrition: 'That hump you picture full of water never stores a drop', 'almost none of it goes up there', overlay 'A camel's hump holds water' and 'Verdict: myth'; checked 2026-12-08",
+      "source": "Encyclopaedia Britannica, Do Camels Store Water in Their Humps?",
+      "url": "https://www.britannica.com/story/do-camels-store-water-in-their-humps"
+    },
+    {
+      "claim": "The hump stores up to 80 pounds (36 kg) of fat; a very thirsty animal can drink 30 gallons (113.6 liters) of water in only 13 minutes: 'a thirsty camel can drink 113 liters in 13 minutes', 'up to 36 kilograms', overlays '113 liters in 13 minutes' and '36 kg of fat, not water'; checked 2026-12-08",
+      "source": "National Geographic, Arabian Camel",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/arabian-camel"
+    },
+    {
+      "claim": "Camels can gulp down 30 gallons (113 liters) of water in just 13 minutes; dehydrated humans usually die if they lose more than 15 percent of their weight in body fluids: '113 liters in 13 minutes', 'For you, 15 percent is usually fatal', bar 'Human: usually fatal 15%'; checked 2026-12-08",
+      "source": "HowStuffWorks, Camel Humps and Other Water-saving Tactics",
+      "url": "https://animals.howstuffworks.com/mammals/camel-go-without-water1.htm"
+    },
+    {
+      "claim": "A camel can store up to 80 pounds of fat in one hump: 'up to 36 kilograms'; checked 2026-12-08",
+      "source": "Cleveland Zoological Society, Truth or Tail: A Camel's Hump",
+      "url": "https://www.clevelandzoosociety.org/Z/2021/04/06/truth-or-tail-a-camels-hump"
+    },
+    {
+      "claim": "With a full hump a camel can go 4 or even 5 months without food; when the fat runs low, empty humps flop over like a deflated balloon until the camel eats enough to refill them: 'When food runs out, the camel lives off it, and an empty hump can flop over'; checked 2026-12-08",
+      "source": "Live Science, Do camels really have water in their humps?",
+      "url": "https://www.livescience.com/32366-why-do-camels-have-humps.html"
+    },
+    {
+      "claim": "Camels tolerate a loss of water equal to over 30% of body weight (Franklin, 2011), while most mammals die if they lose 15%; camels only sweat when body temperatures reach 41-42 C; dung is dry; red blood cells are oval; the domestic Bactrian hump may become flaccid and flop to one side: 'over 30 percent of its body weight in water and survive', 'until its body reaches 41 degrees Celsius', 'even its dung comes out dry', overlays 'Over 30% of its weight in water, lost', 'Sweats only at 41 C body heat'; checked 2026-12-08",
+      "source": "San Diego Zoo Wildlife Alliance Library, Camels (Extant) Fact Sheet: Physical Characteristics",
+      "url": "https://ielc.libguides.com/sdzg/factsheets/extantcamels/characteristics"
+    },
+    {
+      "claim": "Camel red cells can swell to about twice their volume without bursting; most mammalian red cells burst well before reaching that volume; red cells swell as they absorb water (refs: Perk 1966, J Exp Zool; Bogner et al. 2005, Cell Biology International): 'its red blood cells swell. In most mammals, they would burst. A camel's can double in volume', overlay '2x the volume, without bursting'; checked 2026-12-08",
+      "source": "The Blood Project, Curiosity Card 1: camel red cells",
+      "url": "https://www.thebloodproject.com/curiosity-card-1/"
+    }
+  ]
 }
