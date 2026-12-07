@@ -2,9 +2,161 @@
   "id": "wrong-resistor",
   "format": "3d",
   "ending": "loop",
-  "title": "",
-  "description": "",
+  "title": "The Pacemaker Began as a 1956 Mistake",
+  "description": "How was the pacemaker invented? By accident. In 1956, engineer Wilson Greatbatch was building a circuit to record heart sounds at the University of Buffalo. He reached into a box for a 10,000 ohm resistor and grabbed a 1 million ohm one instead, 100 times too much. On the outside, only 1 color stripe was different: the third band, green instead of orange.\nWhen he switched the circuit on, it pulsed for 1.8 milliseconds, went quiet for 1 second, and pulsed again, like a heartbeat. He realised it could drive a heart, not just record one. With surgeon William Chardack he tested it in a dog in 1958, and in 1960 his implantable pacemaker went into a 77-year-old man, who lived 18 more months. Today about 1 million pacemakers are implanted every year. The story of an accidental invention, shown in 3D.",
+  "hashtags": [
+    "#shorts",
+    "#pacemaker",
+    "#inventions",
+    "#history",
+    "#electronics"
+  ],
+  "tags": [
+    "how was the pacemaker invented",
+    "pacemaker invented by accident",
+    "wilson greatbatch",
+    "who invented the pacemaker",
+    "implantable pacemaker history",
+    "wrong resistor pacemaker",
+    "accidental inventions",
+    "inventions by mistake",
+    "resistor color code",
+    "1 megohm resistor",
+    "history of the pacemaker 1960",
+    "heart pacemaker",
+    "electronics history",
+    "invention stories",
+    "history shorts"
+  ],
   "overlay": "wrong-resistor",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "year": 1956,
+    "neededOhms": 10000,
+    "grabbedOhms": 1000000,
+    "bands": {
+      "needed": ["brown", "black", "orange"],
+      "grabbed": ["brown", "black", "green"]
+    },
+    "pulseMs": 1.8,
+    "pauseS": 1,
+    "implantYear": 1960,
+    "patientAge": 77,
+    "monthsLived": 18,
+    "perYear": 1000000,
+    "labels": {
+      "ohm": "Ω",
+      "wrongPart": "the wrong part",
+      "needed": "needed",
+      "grabbed": "grabbed",
+      "times": "×",
+      "recorder": "heart sound recorder",
+      "record": "record a heart",
+      "drive": "drive a heart",
+      "pulse": "pulse",
+      "quiet": "quiet",
+      "ms": "ms",
+      "s": "s",
+      "yearsOld": "years old",
+      "moreMonths": "more months",
+      "perYear": "a year",
+      "about": "about"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "The wrong part should make your circuit fail. But in 1956, that is how one began to beat like a heart.",
+      "highlight": ["wrong", "fail.", "1956,", "heart."],
+      "shots": [
+        { "broll": { "provider": "pixabay", "kind": "video", "query": "resistors" } },
+        { "word": "But in 1956," }
+      ]
+    },
+    {
+      "id": "setup",
+      "text": "Wilson Greatbatch was building a circuit to record heart sounds.",
+      "highlight": ["circuit", "record"]
+    },
+    {
+      "id": "needed",
+      "text": "It needed a 10,000 ohm resistor. He grabbed 1 million ohms, 100 times too much.",
+      "highlight": ["10,000", "million", "100"]
+    },
+    {
+      "id": "stripe",
+      "text": "Just 1 stripe was different, green, not orange. He never noticed.",
+      "highlight": ["stripe", "green,", "orange."]
+    },
+    {
+      "id": "pulse",
+      "text": "He switched it on: a 1.8 millisecond pulse, then 1 second of quiet, then another.",
+      "highlight": ["1.8", "1", "another."]
+    },
+    {
+      "id": "drive",
+      "text": "He saw that beat could drive a heart, not just record one.",
+      "highlight": ["drive", "heart,"]
+    },
+    {
+      "id": "implant",
+      "text": "In 1960, his pacemaker went into a 77-year-old man, who lived 18 more months.",
+      "highlight": ["1960,", "pacemaker", "77-year-old", "18"]
+    },
+    {
+      "id": "loop",
+      "text": "Now about 1 million are implanted every year. Lucky, because",
+      "highlight": ["1", "million", "lucky,"],
+      "shots": [
+        { "broll": { "provider": "pixabay", "kind": "image", "query": "pacemaker x-ray" } },
+        { "word": "Lucky," }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "In 1956 Wilson Greatbatch, an engineer at the University of Buffalo, was building an oscillator to record heart sounds: 'Wilson Greatbatch was building a circuit to record heart sounds'; he inadvertently installed a resistor with the wrong resistance and it began to pulse at a steady pace, a sound similar to a properly beating heart: 'in 1956, that is how one began to beat like a heart'; the first human implant came in 1960; checked 2026-12-08",
+      "source": "University at Buffalo, Research highlights: Internal Pacemaker",
+      "url": "https://www.buffalo.edu/research/about-us/units.host.html/content/shared/smbs/research_highlights/pacemaker.detail.html"
+    },
+    {
+      "claim": "Greatbatch connected a 1 MΩ resistor instead of a 10 kΩ resistor while working on an oscillator for recording fast heart rhythms: 'It needed a 10,000 ohm resistor. He grabbed 1 million ohms' (1,000,000 / 10,000 = 100: '100 times too much'); the device was first implanted in a human patient in 1960; checked 2026-12-08",
+      "source": "Heart Rhythm Society, 40th Anniversary: Wilson Greatbatch",
+      "url": "https://hrsonline.org/40th-Anniversary/Wilson-Greatbatch"
+    },
+    {
+      "claim": "One day in 1956 Greatbatch reached for a brown-black-orange resistor in a box of tiny components and pulled out a brown-black-green one instead; not noticing that he had a 1,000-kiloohm resistor rather than a 10-kiloohm, he installed it: 'Just 1 stripe was different, green, not orange. He never noticed'; checked 2026-12-08",
+      "source": "Buffalo Toronto Public Media (WBFO), Heritage Moments: A Clarence engineer and the invention that saved millions of lives",
+      "url": "https://www.btpm.org/heritage-moments/2016-03-28/heritage-moments-a-clarence-engineer-and-the-invention-that-saved-millions-of-lives"
+    },
+    {
+      "claim": "Resistor colour code: black = 0, brown = 1, orange = 3, green = 5, and the third band tells how many zeros to add, so brown-black-orange is 10,000 ohms and brown-black-green is 1,000,000 ohms: only the third stripe differs; checked 2026-12-08",
+      "source": "Duke University Pratt School of Engineering, PrattWiki: Resistor Color Codes",
+      "url": "https://pundit.pratt.duke.edu/wiki/Resistor_Color_Codes"
+    },
+    {
+      "claim": "He grabbed the wrong resistor from a box and plugged it into the circuit: 'The wrong part'; 'The circuit pulsed for 1.8 ms, stopped for 1 s and the sequence was then repeated': 'a 1.8 millisecond pulse, then 1 second of quiet, then another'; Greatbatch: 'I stared at the thing in disbelief and then realized that this was exactly what was needed to drive a heart': 'He saw that beat could drive a heart, not just record one'; the first successful implantation of the Greatbatch pacemaker took place in 1960 and 'the 77-year-old patient lived for 18 months after the device was implanted': 'In 1960, his pacemaker went into a 77-year-old man, who lived 18 more months'; checked 2026-12-08",
+      "source": "S. Serge Barold, Wilson Greatbatch (1919-2011), Cardiology Journal 18(6), 2011",
+      "url": "https://journals.viamedica.pl/cardiology_journal/article/download/21189/16793"
+    },
+    {
+      "claim": "As an engineer at the University of Buffalo in 1956, Greatbatch was building an oscillator to record heartbeats and unintentionally fitted it with the wrong-size resistor; the device was first implanted in a human in 1960 and kept its 77-year-old patient alive for 18 months; checked 2026-12-08",
+      "source": "The Week, Wilson Greatbatch, 1919-2011",
+      "url": "https://theweek.com/articles/481257/wilson-greatbatch-19192011"
+    },
+    {
+      "claim": "He reached into a box of resistors without looking and grabbed the wrong size; when he ran his circuit it pulsed, then stopped, then pulsed again: 'then 1 second of quiet, then another'; checked 2026-12-08",
+      "source": "National MagLab, Magnet Academy: Pacemaker, 1960",
+      "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/pacemaker-1960/"
+    },
+    {
+      "claim": "The 2009 world survey of cardiac pacing covered 1,002,664 pacemakers from 61 countries (737,840 new implants and 264,824 replacements): 'Now about 1 million are implanted every year'; checked 2026-12-08",
+      "source": "H. G. Mond and A. Proclemer, The 11th world survey of cardiac pacing and implantable cardioverter-defibrillators: calendar year 2009, Pacing and Clinical Electrophysiology 34(8), 2011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21707667/"
+    },
+    {
+      "claim": "Nearly one million pacemakers are installed annually worldwide: 'about 1 million are implanted every year'; in 1956 Greatbatch, at SUNY Buffalo, chose the wrong size resistor and the circuit emitted intermittent electrical pulses; checked 2026-12-08",
+      "source": "National Academy of Engineering, Memorial Tributes: Volume 18 (2014), Wilson Greatbatch",
+      "url": "https://www.nationalacademies.org/read/18959/chapter/22"
+    }
+  ]
 }
