@@ -64,9 +64,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "raw eggs",
-            "id": "65734",
-            "start": 3.0
+            "query": "moon night sky",
+            "id": "7093",
+            "start": 10.0
           },
           "word": "But 1 day",
           "graphics": [
@@ -76,16 +76,6 @@
               "at": 0.3
             }
           ]
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "moon night sky",
-            "id": "7093",
-            "start": 10.0
-          },
-          "word": "past halfway"
         }
       ],
       "fx": []
@@ -104,7 +94,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggs"
+            "query": "eggs cracked into bowl",
+            "id": "30706",
+            "start": 3.0
           },
           "graphics": [
             {
@@ -122,7 +114,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "egg"
+            "query": "boiled eggs",
+            "id": "58653",
+            "start": 3.0
           },
           "word": "52,000 every",
           "graphics": [
@@ -154,7 +148,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "eggshell"
+            "query": "brown eggs",
+            "id": "322655",
+            "start": 0.3
           },
           "graphics": [
             {
@@ -173,7 +169,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "boiled eggs"
+            "query": "eggs in a tray",
+            "id": "65734",
+            "start": 3.0
           },
           "word": "Line them up",
           "graphics": [
@@ -205,18 +203,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "white hen",
-            "id": "157263",
-            "start": 0.5
+            "query": "brown hen close up",
+            "id": "239623",
+            "start": 5.0
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "white hens",
-            "id": "66635",
-            "start": 5.0
+            "query": "brown hens",
+            "id": "372081",
+            "start": 6.0
           },
           "word": "Around 7.9",
           "graphics": [
@@ -309,7 +307,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "poultry farm"
+            "query": "soft boiled egg",
+            "id": "67404",
+            "start": 4.0
           },
           "graphics": [
             {
@@ -361,7 +361,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "egg yolk"
+            "query": "free range hens aerial",
+            "id": "130412",
+            "start": 3.0
           },
           "graphics": [
             {
@@ -414,7 +416,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hen house"
+            "query": "brown hen walking",
+            "id": "137608",
+            "start": 2.7
           }
         }
       ],
@@ -457,12 +461,5 @@
       "source": "Official Eiffel Tower website (SETE), Key figures",
       "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
     }
-  ],
-  "overrides": {
-    "assets": {
-      "pixabay": {
-        "max_candidates": 20
-      }
-    }
-  }
+  ]
 }
