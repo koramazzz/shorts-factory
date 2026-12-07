@@ -1,0 +1,344 @@
+{
+  "id": "pisa-tilt",
+  "format": "footage",
+  "ending": "follow",
+  "title": "Pisa's Tower",
+  "description": "Pisa's tower",
+  "hashtags": [],
+  "tags": [],
+  "overlay": "doc",
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "The tower you can climb in Pisa lost almost 100 years to war. But that lost time is the reason it still stands.",
+      "highlight": [
+        "Pisa",
+        "100",
+        "reason"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "leaning tower of pisa"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa drone"
+          },
+          "word": "almost 100",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 100,
+              "prefix": "~",
+              "suffix": "",
+              "label": "years with no building",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa tower close up"
+          },
+          "word": "But that"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "start",
+      "text": "1173. Builders began a bell tower on soft ground, with a foundation 3 meters deep.",
+      "highlight": [
+        "1173.",
+        "soft",
+        "3"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "piazza dei miracoli"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Pisa, Italy, 1173",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "wet soil ground"
+          },
+          "word": "on soft ground"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "marble column base"
+          },
+          "word": "with a foundation",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 3,
+              "prefix": "",
+              "suffix": " m",
+              "label": "of foundation",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "lean",
+      "text": "5 years later, it was leaning.",
+      "highlight": [
+        "5",
+        "leaning."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa tower"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "war",
+      "text": "Then Pisa went to war, and the work stopped.",
+      "highlight": [
+        "war,",
+        "stopped."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "medieval fortress wall"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "old stone ruins"
+          },
+          "word": "and the work"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "settle",
+      "text": "That pause let the soil settle. Without it, the tower would likely have fallen.",
+      "highlight": [
+        "settle.",
+        "fallen."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "soil close up"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tower of pisa"
+          },
+          "word": "Without it,"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "finish",
+      "text": "It was finished in 1372, still leaning.",
+      "highlight": [
+        "1372,"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa bell tower"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Finished in 1372",
+              "at": 0.3
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "closed",
+      "text": "By 1990 the lean reached 5.5 degrees, and it was closed.",
+      "highlight": [
+        "5.5",
+        "closed."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa italy"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 5.5,
+              "prefix": "",
+              "suffix": "°",
+              "label": "degrees of lean in 1990",
+              "decimals": 1,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa night"
+          },
+          "word": "and it was"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "fix",
+      "text": "Engineers pulled soil from under the high side.",
+      "highlight": [
+        "soil",
+        "high"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "drilling soil"
+          }
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "back",
+      "text": "By 2008 its top had come back 48 centimeters.",
+      "highlight": [
+        "48"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "leaning tower"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 48,
+              "prefix": "",
+              "suffix": " cm",
+              "label": "back toward straight",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "So the tower stands because its builders were forced to stop.",
+      "highlight": [
+        "stands",
+        "stop."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa sunset"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa tuscany"
+          },
+          "word": "were forced"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa cathedral"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": []
+}
