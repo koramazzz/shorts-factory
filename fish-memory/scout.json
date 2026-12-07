@@ -1,0 +1,239 @@
+{
+ "topic": "fish-memory",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "learned when dinner",
+   "text": "Everyone says your goldfish forgets you in 3 seconds. But 8 goldfish in England learned when dinner was served. How?",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "fish food",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "44534",
+     "title": "fishing, fish, fisherman, water, animal, angler, blue, salmon, lake, boat, nature, mountain lake, switzerland, fishing rod, quiet, relaxation, rowing, food",
+     "page": "https://pixabay.com/videos/id-44534/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "3625",
+     "title": "running sushi, sushi, japanese food, food, fish, asian, meal, restaurant, rice, seafood, cuisine, sashimi, traditional, salmon, dish, dinner, rolls, gourmet, diet, wasabi, culture, ginger, culinary, healthy, eat, tradition, sauce, shrimp, tuna, raw",
+     "page": "https://pixabay.com/videos/id-3625/",
+     "duration": 17.0
+    },
+    {
+     "n": 2,
+     "id": "108371",
+     "title": "sushi, food, meal, japanese, healthy, rice, fish",
+     "page": "https://pixabay.com/videos/id-108371/",
+     "duration": 11.0
+    },
+    {
+     "n": 3,
+     "id": "346606",
+     "title": "cormorant, fish, fishing, food, cormorant fishing, bird, animals, fauna, savage, the water, pond, bird watching",
+     "page": "https://pixabay.com/videos/id-346606/",
+     "duration": 40.0
+    },
+    {
+     "n": 4,
+     "id": "137",
+     "title": "shrimps, sea food, bbq, grill, barbecue, food, tasty, fresh, eat, summer, fish",
+     "page": "https://pixabay.com/videos/id-137/",
+     "duration": 18.0
+    },
+    {
+     "n": 5,
+     "id": "8466",
+     "title": "fish, food, a restaurant, café, nutrition, cooking, prepare, frying pan",
+     "page": "https://pixabay.com/videos/id-8466/",
+     "duration": 26.0
+    },
+    {
+     "n": 6,
+     "id": "246385",
+     "title": "sushi, salmon, food, restaurant, japanese, japan, nature, fish, rice, meal, seafood, rolls, dish, sashimi, dining, asia",
+     "page": "https://pixabay.com/videos/id-246385/",
+     "duration": 5.0
+    },
+    {
+     "n": 7,
+     "id": "44530",
+     "title": "fishing, fish, fisherman, water, animal, angler, blue, salmon, lake, boat, nature, mountain lake, switzerland, fishing rod, quiet, relaxation, rowing, food",
+     "page": "https://pixabay.com/videos/id-44530/",
+     "duration": 15.0
+    },
+    {
+     "n": 8,
+     "id": "44533",
+     "title": "fishing, fish, fisherman, water, animal, angler, blue, salmon, lake, boat, nature, mountain lake, switzerland, fishing rod, quiet, relaxation, rowing, food",
+     "page": "https://pixabay.com/videos/id-44533/",
+     "duration": 8.0
+    },
+    {
+     "n": 9,
+     "id": "44529",
+     "title": "fishing, fish, fisherman, water, animal, angler, blue, salmon, lake, boat, nature, mountain lake, switzerland, fishing rod, quiet, relaxation, rowing, food",
+     "page": "https://pixabay.com/videos/id-44529/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "lever",
+   "shot": 0,
+   "word": "(start)",
+   "text": "In 1994, at Plymouth University, they learned to press a lever for food.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "laboratory glassware",
+   "sheet": "lever-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1307",
+     "title": "photography, laboratory, studio, shooting, woman, chemistry, equipment, chemical, glass, bottle, flask, glassware, people, women, vintage, retro, processing, artist, creative, professional, fashion",
+     "page": "https://pixabay.com/videos/id-1307/",
+     "duration": 66.0
+    },
+    {
+     "n": 1,
+     "id": "262189",
+     "title": "laboratory, glassware, microbiology, pipette, biology, specimen, petri, science, magnify, experiment, experimental, medical, cells, vials, ocular, testing, pathology, clinical, samples, diagnostics, observation, examine, research",
+     "page": "https://pixabay.com/videos/id-262189/",
+     "duration": 29.0
+    },
+    {
+     "n": 2,
+     "id": "192281",
+     "title": "scientist, laboratory, research, space, science, technology, discussion",
+     "page": "https://pixabay.com/videos/id-192281/",
+     "duration": 15.0
+    },
+    {
+     "n": 3,
+     "id": "81170",
+     "title": "wine, drink, alcohol, beverage, red wine, glass, celebration, romantic, glassware",
+     "page": "https://pixabay.com/videos/id-81170/",
+     "duration": 30.0
+    },
+    {
+     "n": 4,
+     "id": "197489",
+     "title": "woman, chemistry, laboratory, test, experiment, technology",
+     "page": "https://pixabay.com/videos/id-197489/",
+     "duration": 28.0
+    },
+    {
+     "n": 5,
+     "id": "197483",
+     "title": "sample, laboratory, quality, science, medicine, chemistry, liquid, yellow",
+     "page": "https://pixabay.com/videos/id-197483/",
+     "duration": 8.0
+    },
+    {
+     "n": 6,
+     "id": "262464",
+     "title": "scientist, laboratory, lab, blue-collar",
+     "page": "https://pixabay.com/videos/id-262464/",
+     "duration": 21.0
+    },
+    {
+     "n": 7,
+     "id": "197485",
+     "title": "woman, sample, laboratory, quality, scientific, science, chemistry, liquid, green",
+     "page": "https://pixabay.com/videos/id-197485/",
+     "duration": 9.0
+    },
+    {
+     "n": 8,
+     "id": "45",
+     "title": "glassblower, glass, heat, glowing, hot, molten, melting, gaffer, glassware, forming, form, chemistry, craftsman, craft, create, flame",
+     "page": "https://pixabay.com/videos/id-45/",
+     "duration": 23.0
+    },
+    {
+     "n": 9,
+     "id": "40353",
+     "title": "medicine, doctor, the medicine, hospital, laboratory, medical, healthcare, scientist, clinic, health, disease, technician",
+     "page": "https://pixabay.com/videos/id-40353/",
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "scene": "lever",
+   "shot": 1,
+   "word": "they learned",
+   "text": "In 1994, at Plymouth University, they learned to press a lever for food.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "lever",
+   "sheet": "lever-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "12041",
+     "title": "gloves, glove, levers, equipment, mechanism, climb, lever arm, control, sleeve, pen, fist, gauntlet, hand, kernel, jack, location, movement, machine, car, engine, worker, operational, labor, industrial, steel, industry, mechanical, metal, heavy, details, transport, power, hose, technique, building, iron, excavator, work, bulldozer, tractor, the piston, rusty, hydraulic, cable, pressure, tool, broadcast, factory, wheel, electric, technology, danger, remote, robot, safety, production",
+     "page": "https://pixabay.com/videos/id-12041/",
+     "duration": 16.0
+    },
+    {
+     "n": 1,
+     "id": "112818",
+     "title": "steel, rust, old, lever, train, wagon, rails, transportation",
+     "page": "https://pixabay.com/videos/id-112818/",
+     "duration": 13.0
+    },
+    {
+     "n": 2,
+     "id": "112820",
+     "title": "steel, train, wagon, railway, transportation, lever",
+     "page": "https://pixabay.com/videos/id-112820/",
+     "duration": 28.0
+    }
+   ]
+  },
+  {
+   "scene": "marker",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Later, a 15-year-old in Australia fed his fish beside a marker in the water. In 3 weeks, they reached it in under 5 seconds.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "adelaide",
+   "sheet": null,
+   "candidates": []
+  },
+  {
+   "scene": "verdict",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So the 3 second memory is a myth. Goldfish can remember for months.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "fishbowl",
+   "sheet": "verdict-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "32391",
+     "title": "aquarium, fish, sea, nature, fishbowl",
+     "page": "https://pixabay.com/videos/id-32391/",
+     "duration": 23.0
+    },
+    {
+     "n": 1,
+     "id": "229520",
+     "title": "fish, animal, submarine, aquarium, swimming, swim, sea, coral, fishbowl, water, koi, betta, nature",
+     "page": "https://pixabay.com/videos/id-229520/",
+     "duration": 16.0
+    }
+   ]
+  }
+ ]
+}
