@@ -2,7 +2,165 @@
   "id": "microwave",
   "format": "3d",
   "ending": "loop",
-  "title": "How a Microwave Heats Food (Draft)",
-  "scenes": [],
-  "sources": []
+  "title": "Why Your Microwave Door Has 1 mm Holes",
+  "description": "Why does your microwave door have holes? Its metal screen is full of holes about 1 mm wide, while the microwaves inside are about 12 cm long, 120 times bigger, so they cannot get through. Light waves are far smaller, so you can still see your food.\nHow a microwave heats food, step by step: a magnetron fires 2,450 MHz microwaves, they bounce off the metal walls, and they twist every water molecule back and forth 2.45 billion times a second. That jostling is heat.\nWhy does the microwave plate turn? The bouncing waves overlap into hot spots half a wavelength apart, about 6 cm, with almost no heating between them, so the turntable carries your food through them.",
+  "hashtags": [
+    "#shorts",
+    "#microwave",
+    "#physics",
+    "#howitworks",
+    "#science"
+  ],
+  "tags": [
+    "how does a microwave work",
+    "how microwave ovens heat food",
+    "why does a microwave door have holes",
+    "microwave door mesh",
+    "microwave hot spots",
+    "why does the microwave plate turn",
+    "microwave turntable",
+    "magnetron",
+    "2.45 ghz microwave",
+    "microwave wavelength 12 cm",
+    "dielectric heating",
+    "water molecule dipole",
+    "how it works",
+    "everyday science",
+    "physics shorts"
+  ],
+  "overlay": "microwave",
+  "data": {
+    "frequencyMHz": 2450,
+    "lightMetersPerSecond": 299792458,
+    "holeMm": 1,
+    "lightMaxNm": 700,
+    "bondAngleDeg": 104.5,
+    "labels": {
+      "light": "light",
+      "microwaves": "microwaves",
+      "under": "under",
+      "about": "about",
+      "hole": "hole",
+      "magnetron": "magnetron",
+      "start": "start",
+      "perSecond": "times a second",
+      "slowed": "slowed down",
+      "heat": "heat",
+      "halfWave": "half a wave",
+      "cold": "almost no heat",
+      "even": "plate turning"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Light gets through your microwave door, but the waves cooking your food never do, and 1 millimeter is the reason.",
+      "highlight": [
+        "light",
+        "never",
+        "millimeter"
+      ],
+      "fx": []
+    },
+    {
+      "id": "magnetron",
+      "text": "Press start: a magnetron fires microwaves about 12 centimeters long.",
+      "highlight": [
+        "magnetron",
+        "12"
+      ]
+    },
+    {
+      "id": "holes",
+      "text": "120 times the size of the door's holes. Too big to fit, they bounce off the metal walls.",
+      "highlight": [
+        "120",
+        "bounce"
+      ]
+    },
+    {
+      "id": "water",
+      "text": "Every water molecule in your food has a negative end and a positive end.",
+      "highlight": [
+        "negative",
+        "positive"
+      ]
+    },
+    {
+      "id": "twist",
+      "text": "The waves twist it back and forth 2.45 billion times a second. That jostling is heat.",
+      "highlight": [
+        "2.45",
+        "heat."
+      ]
+    },
+    {
+      "id": "spots",
+      "text": "Bouncing waves overlap into hot spots, half a wave apart: about 6 centimeters. Between them, almost nothing.",
+      "highlight": [
+        "hot",
+        "6"
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So the plate carries your food through the hot spots, and you can watch it all, because",
+      "highlight": [
+        "plate",
+        "watch"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Modern microwave ovens operate at 2,450 MHz; the wavelength is about 12 cm; the holes in the metal screen on the oven door are about 1 mm in diameter, and the wavelength of the microwaves is about 120 times the size of the holes: 'Light gets through your microwave door, but the waves cooking your food never do, and 1 millimeter is the reason', '120 times the size of the door's holes'; the microwaves exert torques on the water molecules' dipole moments; checked 2026-12-07",
+      "source": "HyperPhysics (Georgia State University), Microwave Ovens",
+      "url": "https://hyperphysics.gsu.edu/hbase/waves/mwoven.html"
+    },
+    {
+      "claim": "At the microwave oven frequency (2.45 GHz) the wavelength is 12.24 cm: 'microwaves about 12 centimeters long' (also c / f = 299,792,458 / 2.45e9 = 12.24 cm, so 12.24 cm / 1 mm = 122, 'about 120 times'); the water dipole attempts to continuously reorient in the oscillating electric field: 'twist it back and forth'; checked 2026-12-07",
+      "source": "Martin Chaplin, Water Structure and Science (London South Bank University), Water and microwaves",
+      "url": "https://water.lsbu.ac.uk/water/microwave_water.html"
+    },
+    {
+      "claim": "Speed of light in vacuum 299,792,458 m/s, used with 2,450 MHz to draw the wave at 12.24 cm and the hot spots 6.12 cm apart; checked 2026-12-07",
+      "source": "NIST Reference on Constants, Units and Uncertainty: speed of light in vacuum",
+      "url": "https://physics.nist.gov/cuu/Constants/Value/c.html"
+    },
+    {
+      "claim": "Microwaves are produced inside the oven by an electron tube called a magnetron: 'a magnetron fires microwaves'; they are reflected within the metal interior of the oven where they are absorbed by food: 'they bounce off the metal walls'; microwaves cause water molecules in food to vibrate, producing heat; checked 2026-12-07",
+      "source": "U.S. Food and Drug Administration, Microwave Ovens",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+    },
+    {
+      "claim": "Most magnetrons sold for microwave heating generate 2450 MHz waves, wavelength 12.2 cm; a metal screen built into the glass of the front door makes it opaque to microwaves: 'the waves cooking your food never do' get through the door; checked 2026-12-07",
+      "source": "University of Florida, Mechanical and Aerospace Engineering, Microwave Ovens (PDF)",
+      "url": "https://web.mae.ufl.edu/uhk/MICROWAVE-OVENS.pdf"
+    },
+    {
+      "claim": "Microwaves make water molecules flip back and forth some 2.45 billion times a second: '2.45 billion times a second'; the oxygen end of the molecule bears a negative charge and the hydrogen end is positive: 'a negative end and a positive end'; the agitated molecules bump into nearby molecules and increase their random motion, and heat is that increased motion: 'That jostling is heat'; checked 2026-12-07",
+      "source": "McGill University Office for Science and Society, A device causes water molecules to flip back and forth some 2.45 billion times a second",
+      "url": "https://www.mcgill.ca/oss/article/general/device-causes-water-molecules-flip-back-and-forth-some-245-billion-times-second-what-it"
+    },
+    {
+      "claim": "The oven is sized so that standing waves form; in the nodes the food is not heated and in the antinodes heating is maximal, and the distance between two antinodes is half the wavelength: 'waves overlap into hot spots, half a wave apart', 'Between them, almost nothing'; 12.24 / 2 = 6.12 cm: 'about 6 centimeters'; to achieve somewhat even heating the food must rotate: 'So the plate carries your food through the hot spots'; checked 2026-12-07",
+      "source": "TU Delft, Show the Physics, demo 15.15: Hot spots in the microwave",
+      "url": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html"
+    },
+    {
+      "claim": "With the turntable removed, the melted spots on a food item should be around 6 cm apart, each half a wavelength, so the full wavelength is about 12 cm: 'about 6 centimeters'; checked 2026-12-07",
+      "source": "University of Arizona, Wyant College of Optical Sciences outreach, Measure the Speed of Light with a Microwave",
+      "url": "https://wp.optics.arizona.edu/oscoutreach/measure-the-speed-of-light-with-a-microwave"
+    },
+    {
+      "claim": "The human eye detects wavelengths from 380 to 700 nanometers (0.00038 to 0.0007 mm), far smaller than 1 mm holes: 'Light gets through your microwave door'; the overlay labels light 'under 0.001 mm'; checked 2026-12-07",
+      "source": "NASA Science, Visible Light",
+      "url": "https://science.nasa.gov/ems/09_visiblelight"
+    },
+    {
+      "claim": "Gas-phase water: H-O-H angle 104.474 degrees; the hydrogen atoms are partially positive and the oxygen atom partially negative: 'a negative end and a positive end'; the overlay's molecule uses the 104.5 degree angle; checked 2026-12-07",
+      "source": "Martin Chaplin, Water Structure and Science (London South Bank University), Water molecule structure",
+      "url": "https://water.lsbu.ac.uk/water/water_molecule.html"
+    }
+  ]
 }
