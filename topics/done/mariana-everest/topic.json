@@ -65,9 +65,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "abyss",
-            "id": "797",
-            "start": 4
+            "query": "diving into the deep",
+            "id": "364463",
+            "start": 3.0
           },
           "word": "how deep"
         }
@@ -132,9 +132,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ocean",
-            "id": "33194",
-            "start": 20
+            "query": "ocean horizon",
+            "id": "21175",
+            "start": 2.0
           },
           "word": "The average ocean",
           "graphics": [
@@ -284,9 +284,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "underwater",
-            "id": "797",
-            "start": 14
+            "query": "waves from below",
+            "id": "63559",
+            "start": 7.0
           },
           "graphics": [
             {
@@ -304,9 +304,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "abyss",
-            "id": "26818",
-            "start": 9
+            "query": "dark deep water",
+            "id": "338283",
+            "start": 6.0
           },
           "word": "in total darkness."
         }
