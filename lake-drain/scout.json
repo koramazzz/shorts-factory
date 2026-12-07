@@ -1,0 +1,564 @@
+{
+ "topic": "lake-drain",
+ "shots": [
+  {
+   "scene": "hook",
+   "shot": 2,
+   "word": "But before",
+   "text": "A lake you can still visit drained in 3 hours, down a hole that started 36 centimeters wide. But before it was lost, it swallowed an oil rig.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "oil platform",
+   "sheet": "hook-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1003",
+     "title": "subway, metro, train, urban, city, public transport, new york, underground, transportation, station, transport, travel, railway, transit, railroad, technology, platform, motion",
+     "page": "https://pixabay.com/videos/id-1003/",
+     "duration": 14.0
+    },
+    {
+     "n": 1,
+     "id": "13100",
+     "title": "universe, jar, colourful, experiment, close-up, particles, oil, ink, water, abstract, galaxy, pouring",
+     "page": "https://pixabay.com/videos/id-13100/",
+     "duration": 53.0
+    },
+    {
+     "n": 2,
+     "id": "32031",
+     "title": "train, israel, public transport, platform",
+     "page": "https://pixabay.com/videos/id-32031/",
+     "duration": 31.0
+    },
+    {
+     "n": 3,
+     "id": "183136",
+     "title": "ink, bubbles, drops, abstract, colours, pattern, food colouring, vintage, macro, water, close-up, visuals, experimental, colorful, oil, modern, multicolor, universe, planets, psychedelic",
+     "page": "https://pixabay.com/videos/id-183136/",
+     "duration": 43.0
+    },
+    {
+     "n": 4,
+     "id": "143799",
+     "title": "olive oil, kitchen, salt, oil, olive, health",
+     "page": "https://pixabay.com/videos/id-143799/",
+     "duration": 5.0
+    },
+    {
+     "n": 5,
+     "id": "47895",
+     "title": "firefighters, platform, fire, smoke, disaster, environment, pollution, heat, heroes, emergency",
+     "page": "https://pixabay.com/videos/id-47895/",
+     "duration": 22.0
+    }
+   ]
+  },
+  {
+   "scene": "setup",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Louisiana, 1980. A rig was drilling for oil in a lake 3 meters deep.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "cypress swamp",
+   "sheet": "setup-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "83830",
+     "title": "horses, equine, equestrian, swamp, nature",
+     "page": "https://pixabay.com/videos/id-83830/",
+     "duration": 15.0
+    },
+    {
+     "n": 1,
+     "id": "212909",
+     "title": "frog, swamp, amphibian, green, nature",
+     "page": "https://pixabay.com/videos/id-212909/",
+     "duration": 8.0
+    },
+    {
+     "n": 2,
+     "id": "216720",
+     "title": "river, swamp, trees, forest, nature",
+     "page": "https://pixabay.com/videos/id-216720/",
+     "duration": 25.0
+    },
+    {
+     "n": 3,
+     "id": "176796",
+     "title": "lake, crossroads, swamp, aerial video, vfx",
+     "page": "https://pixabay.com/videos/id-176796/",
+     "duration": 15.0
+    },
+    {
+     "n": 4,
+     "id": "83831",
+     "title": "alligators, crocodiles, reptiles, river, swamp, nature, dangerous",
+     "page": "https://pixabay.com/videos/id-83831/",
+     "duration": 15.0
+    },
+    {
+     "n": 5,
+     "id": "83827",
+     "title": "horses, equine, equestrian, swamp, nature",
+     "page": "https://pixabay.com/videos/id-83827/",
+     "duration": 19.0
+    }
+   ]
+  },
+  {
+   "scene": "setup",
+   "shot": 1,
+   "word": "A rig",
+   "text": "Louisiana, 1980. A rig was drilling for oil in a lake 3 meters deep.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "offshore drilling",
+   "sheet": "setup-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "182082",
+     "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+     "page": "https://pixabay.com/videos/id-182082/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "243879",
+     "title": "mount fuji, offshore, sagami bay, ferry, japan, landscape",
+     "page": "https://pixabay.com/videos/id-243879/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "182083",
+     "title": "fishing boat, offshore, sea, blue, panoramic, aerial, drone, nature",
+     "page": "https://pixabay.com/videos/id-182083/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "182085",
+     "title": "fishing boat, offshore, sea, blue, panoramic, aerial, drone, nature",
+     "page": "https://pixabay.com/videos/id-182085/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "189393",
+     "title": "fishermen, sea, ocean, floating, peaceful, fishing boat, seafood, agriculture, traditional, offshore, vietnam, drone",
+     "page": "https://pixabay.com/videos/id-189393/",
+     "duration": 20.0
+    },
+    {
+     "n": 5,
+     "id": "39",
+     "title": "drill, tool, metal, drilling, hole, work, craft, wimble, flint-borer, working, handicraft, craftsman",
+     "page": "https://pixabay.com/videos/id-39/",
+     "duration": 8.0
+    }
+   ]
+  },
+  {
+   "scene": "mine",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Below, over 50 people worked in a salt mine.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "salt cave",
+   "sheet": "mine-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "275593",
+     "title": "aerial view, salt lake, shoreline, nature, landscape, dry, salt, bushland, australia, dirt track",
+     "page": "https://pixabay.com/videos/id-275593/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "239675",
+     "title": "pink lake, salt lake, salt, tree, clouds, lake, pink, nature, landscape",
+     "page": "https://pixabay.com/videos/id-239675/",
+     "duration": 24.0
+    },
+    {
+     "n": 2,
+     "id": "234934",
+     "title": "cave, beach, sea, waves, sun, water, nature",
+     "page": "https://pixabay.com/videos/id-234934/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "381413",
+     "title": "salt lake, color, lake, pattern, nature, outdoors, drone video, water, australia, outback, salt, sand, barren",
+     "page": "https://pixabay.com/videos/id-381413/",
+     "duration": 17.0
+    },
+    {
+     "n": 4,
+     "id": "128689",
+     "title": "salt, uyuni, bolivia, water, drone, nature",
+     "page": "https://pixabay.com/videos/id-128689/",
+     "duration": 10.0
+    },
+    {
+     "n": 5,
+     "id": "38921",
+     "title": "lake, person, salt, landscape, sky, the picturesque, desert, horizon, dry, solo, heaven",
+     "page": "https://pixabay.com/videos/id-38921/",
+     "duration": 14.0
+    }
+   ]
+  },
+  {
+   "scene": "mine",
+   "shot": 1,
+   "word": "in a salt",
+   "text": "Below, over 50 people worked in a salt mine.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "rock salt",
+   "sheet": "mine-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "124162",
+     "title": "ocean, sea, rocks, waves, rock formation, madeira, portugal, water, stones, clouds, cloudy, dangerous, wild, salt, daylight, praia da ribeira da janela",
+     "page": "https://pixabay.com/videos/id-124162/",
+     "duration": 53.0
+    },
+    {
+     "n": 1,
+     "id": "140471",
+     "title": "rock, lake, adventure, utah, salt flats, water, scenic, sky, landscape, nature",
+     "page": "https://pixabay.com/videos/id-140471/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "124156",
+     "title": "ocean, sea, rocks, waves, rock formation, madeira, portugal, water, stones, clouds, cloudy, dangerous, wild, salt, daylight, praia da ribeira da janela",
+     "page": "https://pixabay.com/videos/id-124156/",
+     "duration": 46.0
+    },
+    {
+     "n": 3,
+     "id": "124163",
+     "title": "ocean, sea, rocks, waves, rock formation, madeira, portugal, water, stones, clouds, cloudy, dangerous, wild, salt, daylight, praia da ribeira da janela",
+     "page": "https://pixabay.com/videos/id-124163/",
+     "duration": 59.0
+    },
+    {
+     "n": 4,
+     "id": "124160",
+     "title": "ocean, sea, rocks, waves, rock formation, madeira, portugal, water, stones, clouds, cloudy, dangerous, wild, salt, daylight, praia da ribeira da janela",
+     "page": "https://pixabay.com/videos/id-124160/",
+     "duration": 61.0
+    },
+    {
+     "n": 5,
+     "id": "124161",
+     "title": "ocean, sea, rocks, waves, rock formation, madeira, portugal, water, stones, clouds, cloudy, dangerous, wild, salt, daylight, praia da ribeira da janela",
+     "page": "https://pixabay.com/videos/id-124161/",
+     "duration": 51.0
+    }
+   ]
+  },
+  {
+   "scene": "pierce",
+   "shot": 0,
+   "word": "(start)",
+   "text": "The drill broke into the mine.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "drilling",
+   "sheet": "pierce-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "39",
+     "title": "drill, tool, metal, drilling, hole, work, craft, wimble, flint-borer, working, handicraft, craftsman",
+     "page": "https://pixabay.com/videos/id-39/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "80356",
+     "title": "drill, milling, manufacturing, machine, industry, tool, metal, drilling, technology, machining, lathe, metalworking, mechanics, turn, rounding, steel, chips",
+     "page": "https://pixabay.com/videos/id-80356/",
+     "duration": 9.0
+    },
+    {
+     "n": 2,
+     "id": "106610",
+     "title": "master, work with a screwdriver, a hammer, assembly, wood work, accelerated work, man at work, a carpenter, skillful fingers, drilling",
+     "page": "https://pixabay.com/videos/id-106610/",
+     "duration": 8.0
+    },
+    {
+     "n": 3,
+     "id": "80355",
+     "title": "machine, drill, steel, cnc, manufacturing, milling, industry, tool, metal, technology, drilling, machining, lathe, metalworking, mechanics, turn, rounding, workshop, factory, chips, motor",
+     "page": "https://pixabay.com/videos/id-80355/",
+     "duration": 8.0
+    },
+    {
+     "n": 4,
+     "id": "106611",
+     "title": "master, work with a screwdriver, a hammer, assembly, wood work, accelerated work, man at work, a carpenter, skillful fingers, drilling",
+     "page": "https://pixabay.com/videos/id-106611/",
+     "duration": 8.0
+    },
+    {
+     "n": 5,
+     "id": "106615",
+     "title": "master, work with a screwdriver, a hammer, assembly, wood work, accelerated work, man at work, a carpenter, skillful fingers, drilling, scissors",
+     "page": "https://pixabay.com/videos/id-106615/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "drain",
+   "shot": 1,
+   "word": "dissolved the salt",
+   "text": "Water rushed in, dissolved the salt, and a whirlpool pulled down the rig, 11 barges and a tugboat.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "salt in water",
+   "sheet": "drain-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "275593",
+     "title": "aerial view, salt lake, shoreline, nature, landscape, dry, salt, bushland, australia, dirt track",
+     "page": "https://pixabay.com/videos/id-275593/",
+     "duration": 12.0
+    },
+    {
+     "n": 1,
+     "id": "128689",
+     "title": "salt, uyuni, bolivia, water, drone, nature",
+     "page": "https://pixabay.com/videos/id-128689/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "381413",
+     "title": "salt lake, color, lake, pattern, nature, outdoors, drone video, water, australia, outback, salt, sand, barren",
+     "page": "https://pixabay.com/videos/id-381413/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "352978",
+     "title": "salt lake, aerial view, nature, landscape, beautiful, shoreline, water, color, lake, salinity, pattern, white salt, green water",
+     "page": "https://pixabay.com/videos/id-352978/",
+     "duration": 17.0
+    },
+    {
+     "n": 4,
+     "id": "27803",
+     "title": "yellow, liquid, paint, space, motion paint, macro, abstract, slow, ink, ink in water, fluid, flow, water, arts, beautiful wallpaper, acrylic, watercolor, parallax, lines, forms, backdrop, background, colors, live wallpaper",
+     "page": "https://pixabay.com/videos/id-27803/",
+     "duration": 24.0
+    },
+    {
+     "n": 5,
+     "id": "27539",
+     "title": "running, bridge, mountains, men running, running in morning, running in winters, running on old bridge, drone view running, running aerial view, men running in morning, monsoon running, men running in hills",
+     "page": "https://pixabay.com/videos/id-27539/",
+     "duration": 8.0
+    }
+   ]
+  },
+  {
+   "scene": "drain",
+   "shot": 2,
+   "word": "and a whirlpool",
+   "text": "Water rushed in, dissolved the salt, and a whirlpool pulled down the rig, 11 barges and a tugboat.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "vortex",
+   "sheet": "drain-2.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "254450",
+     "title": "water, air bubbles, vortex, gush, underwater, torrent, wild water, nature",
+     "page": "https://pixabay.com/videos/id-254450/",
+     "duration": 39.0
+    },
+    {
+     "n": 1,
+     "id": "48671",
+     "title": "vortex, fiction, portal, time, blender, cg, 3d, universe, space",
+     "page": "https://pixabay.com/videos/id-48671/",
+     "duration": 10.0
+    },
+    {
+     "n": 2,
+     "id": "4344",
+     "title": "water, basin, drain, bathroom, flow, stream, vortex, washbasin, liquid, flowing, splashing, fluid",
+     "page": "https://pixabay.com/videos/id-4344/",
+     "duration": 42.0
+    },
+    {
+     "n": 3,
+     "id": "92430",
+     "title": "portal, mirage, forest, dream, surreal, mystic, fog, delusion, magic, dimension, spiral, whirlwind, vortex, nature, fantasy",
+     "page": "https://pixabay.com/videos/id-92430/",
+     "duration": 28.0
+    },
+    {
+     "n": 4,
+     "id": "205021",
+     "title": "rain vortex, indoor waterfall, jewel changi airport, hsbc, singapore, asia, travel, tourist attraction",
+     "page": "https://pixabay.com/videos/id-205021/",
+     "duration": 7.0
+    },
+    {
+     "n": 5,
+     "id": "36763",
+     "title": "spiral, shape, pattern, hypnosis, swirl, vortex, design, circle, artistic, round, warp, circular, creative, geometric, beyoglu, narmanlı, magic, illusion, istanbul, hulki okan tabak, misdirection, geometry",
+     "page": "https://pixabay.com/videos/id-36763/",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "scene": "canal",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Even a canal ran backwards, pouring in as a waterfall.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "swamp river aerial",
+   "sheet": "canal-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "222717",
+     "title": "river, forest, swamp, water, reflection, summer, bird's eye view, caltha palustris, aerial view, panoramic, island, drone, nature",
+     "page": "https://pixabay.com/videos/id-222717/",
+     "duration": 15.0
+    },
+    {
+     "n": 1,
+     "id": "222667",
+     "title": "river, forest, swamp, water, reflection, summer, bird's eye view, caltha palustris, aerial view, panoramic, island, drone, nature",
+     "page": "https://pixabay.com/videos/id-222667/",
+     "duration": 29.0
+    },
+    {
+     "n": 2,
+     "id": "222662",
+     "title": "river, forest, swamp, water, reflection, summer, bird's eye view, caltha palustris, aerial view, panoramic, island, drone, nature",
+     "page": "https://pixabay.com/videos/id-222662/",
+     "duration": 24.0
+    },
+    {
+     "n": 3,
+     "id": "222668",
+     "title": "river, forest, swamp, water, reflection, summer, bird's eye view, caltha palustris, aerial view, panoramic, island, drone, nature",
+     "page": "https://pixabay.com/videos/id-222668/",
+     "duration": 29.0
+    },
+    {
+     "n": 4,
+     "id": "301539",
+     "title": "river, landscape, water, forest, summer, serbia, meander, nature, lake, drone, aerial, outdoors, 4k, riverbank, swamp",
+     "page": "https://pixabay.com/videos/id-301539/",
+     "duration": 29.0
+    },
+    {
+     "n": 5,
+     "id": "216058",
+     "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+     "page": "https://pixabay.com/videos/id-216058/",
+     "duration": 33.0
+    }
+   ]
+  },
+  {
+   "scene": "after",
+   "shot": 1,
+   "word": "In 2 days",
+   "text": "Every person got out alive. In 2 days the lake refilled, but salty, and 9 barges popped back up.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "louisiana",
+   "sheet": "after-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "28809",
+     "title": "wetland, swamp, cattails, nature, landscape, moor, autumn, plant, fog, bayou, grass, lake, marsh, pond, trees, belgium, mood, water, weird, louisiana",
+     "page": "https://pixabay.com/videos/id-28809/",
+     "duration": 23.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 0,
+   "word": "(start)",
+   "text": "One hole in the wrong place can empty a whole lake.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "hole in the ground",
+   "sheet": "payoff-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "27539",
+     "title": "running, bridge, mountains, men running, running in morning, running in winters, running on old bridge, drone view running, running aerial view, men running in morning, monsoon running, men running in hills",
+     "page": "https://pixabay.com/videos/id-27539/",
+     "duration": 8.0
+    },
+    {
+     "n": 1,
+     "id": "152801",
+     "title": "rain, water, road, ground",
+     "page": "https://pixabay.com/videos/id-152801/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "214946",
+     "title": "modern architecture, tokyo international forum, hole, tokyo, japan",
+     "page": "https://pixabay.com/videos/id-214946/",
+     "duration": 27.0
+    },
+    {
+     "n": 3,
+     "id": "282086",
+     "title": "tulips, flowers, wind turbine, pink color, agricultural field, agriculture, sustainable energy, farm worker, rural scene, nature, springtime, in bloom, blossom, environment, power in nature, environmental conservation, dutch culture",
+     "page": "https://pixabay.com/videos/id-282086/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "188778",
+     "title": "winter, snow, people, walk, to stroll, landscape, winter landscape, covered in snow, trees, nature",
+     "page": "https://pixabay.com/videos/id-188778/",
+     "duration": 23.0
+    },
+    {
+     "n": 5,
+     "id": "216551",
+     "title": "rain, ground, rainy day, garden, summer",
+     "page": "https://pixabay.com/videos/id-216551/",
+     "duration": 73.0
+    }
+   ]
+  }
+ ]
+}
