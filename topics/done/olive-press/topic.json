@@ -46,9 +46,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive oil pouring fish",
-            "id": "122360",
-            "start": 1
+            "query": "olive oil on bread",
+            "id": "251115",
+            "start": 5.5
           }
         },
         {
@@ -76,9 +76,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive grove aerial",
-            "id": "223276",
-            "start": 2
+            "query": "olive grove flyover",
+            "id": "355716",
+            "start": 3
           },
           "word": "But how"
         }
@@ -234,9 +234,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "olive oil on bread",
-            "id": "251115",
-            "start": 5.5
+            "query": "olive tree by the sea",
+            "id": "234685",
+            "start": 5
           },
           "graphics": [
             {
