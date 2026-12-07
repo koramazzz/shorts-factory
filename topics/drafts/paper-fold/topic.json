@@ -1,0 +1,220 @@
+{
+  "id": "paper-fold",
+  "format": "3d",
+  "ending": "loop",
+  "title": "Fold Paper 42 Times? The Record Is 12",
+  "description": "How many times can you fold a piece of paper? Fold a sheet 42 times and, in theory, it would be about 440,000 kilometers thick, past the Moon. The world record is 12 folds.\nWhy: a sheet of paper is about 0.1 millimeters thick and every fold doubles it. 10 folds make about 10 centimeters; 23 folds, 839 meters, taller than the 828-meter Burj Khalifa; 30 folds pass the 100-kilometer edge of space; 42 folds reach 439,805 kilometers, beyond the Moon's average distance of 384,400 kilometers. The catch is length: each extra fold in one direction needs about 4 times as much paper. In January 2002, Britney Gallivan, a high-school student in California, folded a strip of paper about 1.2 kilometers (4,000 feet) long 12 times, a Guinness World Record, and worked out the formula for the paper length each fold needs. Shown in 3D, to scale.",
+  "hashtags": [
+    "#shorts",
+    "#math",
+    "#paperfolding",
+    "#science",
+    "#exponential"
+  ],
+  "tags": [
+    "how many times can you fold a paper",
+    "fold paper 42 times",
+    "paper folded 42 times reaches the moon",
+    "paper folding record",
+    "britney gallivan",
+    "fold paper 12 times",
+    "can you fold paper more than 7 times",
+    "exponential growth",
+    "paper fold moon",
+    "folding paper math",
+    "doubling",
+    "math shorts",
+    "science to scale",
+    "what if"
+  ],
+  "overlay": "paper-fold",
+  "textures": [
+    "earth",
+    "earth_night",
+    "earth_clouds"
+  ],
+  "data": {
+    "thicknessMm": 0.1,
+    "sheetMm": [
+      297,
+      210
+    ],
+    "folds": {
+      "hook": 3,
+      "ten": 10,
+      "tower": 23,
+      "space": 30,
+      "moon": 42,
+      "record": 12
+    },
+    "buildingM": 828,
+    "spaceKm": 100,
+    "earthRadiusKm": 6371,
+    "moonKm": 384400,
+    "moonRadiusKm": 1737.4,
+    "lengthFactor": 4,
+    "strips": [
+      11,
+      12,
+      13
+    ],
+    "record": {
+      "name": "Britney Gallivan",
+      "year": 2002,
+      "folds": 12,
+      "stripM": 1200
+    },
+    "labels": {
+      "fold": "Fold",
+      "folds": "folds",
+      "moon": "Moon",
+      "record": "Record",
+      "pastMoon": "past the Moon",
+      "space": "Edge of space",
+      "tower": "Tallest building",
+      "double": "×2",
+      "needs": "paper needed",
+      "strip": "strip",
+      "length": "needs a strip"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Fold your sheet of paper 42 times and it would reach past the Moon. But nobody has ever folded one more than 12 times. Why?",
+      "highlight": [
+        "42",
+        "moon.",
+        "nobody",
+        "12",
+        "why?"
+      ]
+    },
+    {
+      "id": "sheet",
+      "text": "A sheet is about 0.1 millimeters thick, and every fold doubles it.",
+      "highlight": [
+        "0.1",
+        "doubles"
+      ]
+    },
+    {
+      "id": "ten",
+      "text": "10 folds: about 10 centimeters.",
+      "highlight": [
+        "10",
+        "centimeters."
+      ]
+    },
+    {
+      "id": "tower",
+      "text": "23 folds: 839 meters, taller than any skyscraper.",
+      "highlight": [
+        "23",
+        "839",
+        "skyscraper."
+      ]
+    },
+    {
+      "id": "space",
+      "text": "30 folds: past the edge of space.",
+      "highlight": [
+        "30",
+        "space."
+      ]
+    },
+    {
+      "id": "moon",
+      "text": "42 folds: 440,000 kilometers, beyond the Moon.",
+      "highlight": [
+        "42",
+        "440,000",
+        "moon."
+      ]
+    },
+    {
+      "id": "catch",
+      "text": "The catch: each fold needs 4 times the paper.",
+      "highlight": [
+        "catch:",
+        "4",
+        "paper."
+      ]
+    },
+    {
+      "id": "record",
+      "text": "In 2002, a student used a 1.2 kilometer strip, and stopped at 12.",
+      "highlight": [
+        "2002,",
+        "1.2",
+        "12."
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "No sheet is long enough. But on paper, all you have to do is",
+      "highlight": [
+        "no",
+        "long",
+        "paper,"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Copy paper is about 0.004 inches thick; International Paper: measured thickness of 500 sheets is 51.5 mm (about 0.103 mm a sheet): 'A sheet is about 0.1 millimeters thick', data thicknessMm 0.1; checked 2026-12-07",
+      "source": "The Physics Factbook, Thickness of a Piece of Paper",
+      "url": "https://hypertextbook.com/facts/2001/JuliaSherlis.shtml"
+    },
+    {
+      "claim": "Paper may be between 0.07 and 0.18 millimetres thick: 'about 0.1 millimeters'; checked 2026-12-07",
+      "source": "Wikipedia, Paper",
+      "url": "https://en.wikipedia.org/wiki/Paper"
+    },
+    {
+      "claim": "'With each fold, the thickness doubles': 'every fold doubles it'; thickness after n folds = 0.1 mm x 2^n: 10 folds 102.4 mm ('about 10 centimeters'), 23 folds 838.9 m ('839 meters'), 30 folds 107.4 km ('past the edge of space'), 42 folds 439,805 km ('440,000 kilometers'); computed in the overlay from data and checked by hand; checked 2026-12-07",
+      "source": "Science News, Folding Paper in Half Twelve Times (2004)",
+      "url": "https://www.sciencenews.org/article/folding-paper-half-twelve-times"
+    },
+    {
+      "claim": "Burj Khalifa: 828 m architectural height, the world's tallest building: '23 folds: 839 meters, taller than any skyscraper', overlay 'Tallest building 828 m'; checked 2026-12-07",
+      "source": "CTBUH Skyscraper Center, Burj Khalifa",
+      "url": "https://www.skyscrapercenter.com/building/burj-khalifa/3"
+    },
+    {
+      "claim": "The Karman line, 100 kilometres, is a conventional definition of the edge of space, widely but not universally accepted: '30 folds: past the edge of space', overlay 'Edge of space 100 km'; checked 2026-12-07",
+      "source": "Wikipedia, Karman line",
+      "url": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line"
+    },
+    {
+      "claim": "'The Moon is an average of 238,855 miles (384,400 kilometers) away': overlay 'Moon 384,400 km'; 439,805 km at 42 folds is beyond even the Moon's farthest distance (about 405,500 km): 'it would reach past the Moon', '440,000 kilometers, beyond the Moon'; checked 2026-12-07",
+      "source": "NASA Science, Moon Facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "claim": "Moon semimajor axis 0.3844 x 10^6 km, apogee 0.4055 x 10^6 km, volumetric mean radius 1737.4 km, Earth volumetric mean radius 6371 km (data moonRadiusKm, earthRadiusKm); checked 2026-12-07",
+      "source": "NASA NSSDC, Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    {
+      "claim": "Most times to fold a piece of paper: 12, Britney Gallivan, 27 January 2002, Pomona, California, a high school student, with tissue paper 4,000 ft long; she derived the equations relating length, thickness and folds; 'you need four times the length to achieve the next fold': 'nobody has ever folded one more than 12 times', 'each fold needs 4 times the paper', 'In 2002, a student used a 1.2 kilometer strip, and stopped at 12', overlay 'Britney Gallivan'; checked 2026-12-07",
+      "source": "Guinness World Records, Most times to fold a piece of paper",
+      "url": "https://www.guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper"
+    },
+    {
+      "claim": "In January 2002, Britney Gallivan, then a junior in high school, folded a 4,000-foot-long roll of toilet paper in half 12 times; St Mark's School students later reached 13 folds only by layering the first 64 sheets, so the single-sheet record stays 12: 'nobody has ever folded one more than 12 times'; checked 2026-12-07",
+      "source": "Mental Floss, Why Can't You Fold a Piece of Paper More Than 7 Times?",
+      "url": "https://www.mentalfloss.com/article/62865"
+    },
+    {
+      "claim": "Gallivan folded a 4,000-foot-long (1,200 m) piece of toilet paper twelve times in the same direction: '1.2 kilometers'; checked 2026-12-07",
+      "source": "Wikipedia, Mathematics of paper folding",
+      "url": "https://en.wikipedia.org/wiki/Mathematics_of_paper_folding"
+    },
+    {
+      "claim": "Minimum length L = (1/6) pi t (2^n + 4)(2^n - 1) for n folds in one direction, derived by Britney Gallivan in December 2001; at t = 0.1 mm: 11 folds 220 m, 12 folds 879 m, 13 folds 3.5 km (each about 4 times the last; overlay strips), 42 folds about 1.0 x 10^18 km: 'No sheet is long enough'; computed in the overlay from data; checked 2026-12-07",
+      "source": "Wolfram MathWorld, Folding",
+      "url": "https://mathworld.wolfram.com/Folding.html"
+    }
+  ]
+}

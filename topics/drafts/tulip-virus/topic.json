@@ -77,12 +77,11 @@
     },
     {
       "id": "break",
-      "text": "Dutch tulips would suddenly break into flames of color, and nobody could make it happen on purpose.",
+      "text": "Dutch tulips would suddenly break into flames of color. Nobody could make it happen.",
       "highlight": [
         "suddenly",
         "flames",
-        "nobody",
-        "purpose."
+        "nobody"
       ],
       "shots": [
         {
@@ -106,14 +105,14 @@
             "kind": "video",
             "query": "tulip blooming time lapse"
           },
-          "word": "and nobody could"
+          "word": "Nobody could"
         }
       ],
       "fx": []
     },
     {
       "id": "rare",
-      "text": "Those striped bulbs barely multiplied, so they stayed rare.",
+      "text": "Those bulbs barely multiplied, so they stayed rare.",
       "highlight": [
         "barely",
         "multiplied,",
@@ -140,9 +139,8 @@
     },
     {
       "id": "peak",
-      "text": "On 5 February 1637, 1 of them sold for 4,203 guilders. A skilled craftsman earned about 300 a year.",
+      "text": "In February 1637, 1 sold for 4,203 guilders. A craftsman earned about 300 a year.",
       "highlight": [
-        "5",
         "february",
         "4,203",
         "guilders.",
@@ -186,7 +184,7 @@
             "kind": "video",
             "query": "woodworking hand tools"
           },
-          "word": "A skilled craftsman",
+          "word": "A craftsman",
           "graphics": [
             {
               "kind": "stat",
@@ -202,9 +200,8 @@
     },
     {
       "id": "crash",
-      "text": "Yet 2 days earlier, a sale in Haarlem had found no buyers, and within a week, prices collapsed.",
+      "text": "Days earlier, a Haarlem sale had found no buyers. Within a week, prices collapsed.",
       "highlight": [
-        "2",
         "haarlem",
         "no",
         "week,",
@@ -246,7 +243,7 @@
     },
     {
       "id": "virus",
-      "text": "In 1928, Dorothy Cayley proved the cause: a virus, carried by aphids, that breaks the color and weakens the bulb.",
+      "text": "In 1928, the cause was proven: a virus, spread by aphids, that breaks the color and weakens the bulb.",
       "highlight": [
         "1928,",
         "virus,",
@@ -275,7 +272,7 @@
             "kind": "video",
             "query": "aphids"
           },
-          "word": "carried by aphids"
+          "word": "spread by aphids"
         },
         {
           "broll": {
@@ -290,12 +287,11 @@
     },
     {
       "id": "loop",
-      "text": "Today's striped tulips are bred without it. But in 1637, for the real thing, you had to",
+      "text": "Today's stripes are bred in, virus-free. But back then, you had to",
       "highlight": [
         "bred",
-        "without",
-        "1637,",
-        "real"
+        "virus-free.",
+        "then,"
       ],
       "shots": [
         {
@@ -318,7 +314,7 @@
             "kind": "video",
             "query": "dutch windmill"
           },
-          "word": "But in 1637"
+          "word": "But back then"
         }
       ],
       "fx": []
@@ -326,27 +322,27 @@
   ],
   "sources": [
     {
-      "claim": "A Viceroy (Viseroij) bulb sold for 4,203 guilders (a heavier one; another for 3,000) at the auction in Alkmaar on 5 February 1637: 'On 5 February 1637, 1 of them sold for 4,203 guilders', overlays 'Alkmaar, 5 February 1637' and '4,203 guilders for 1 bulb'; checked 2026-12-07",
+      "claim": "A Viceroy (Viseroij) bulb sold for 4,203 guilders (a heavier one; another for 3,000) at the auction in Alkmaar on 5 February 1637: 'In February 1637, 1 sold for 4,203 guilders', overlays 'Alkmaar, 5 February 1637' and '4,203 guilders for 1 bulb'; checked 2026-12-07",
       "source": "Mike Dash, Tulipomania (1999), chapter 12",
       "url": "https://erenow.org/modern/tulipomania-the-story-of-the-worlds-most-coveted-flower/13.php"
     },
     {
-      "claim": "Viseroij (Viceroy) 'sold for 3,000 guilders (and another heavier one for 4,200)'; 'The most expensive was the Viseroij (Viceroy), the Violetten', a class of broken tulips, purple against a white ground: '1 striped tulip bulb', '1 of them'; checked 2026-12-07",
+      "claim": "Viseroij (Viceroy) 'sold for 3,000 guilders (and another heavier one for 4,200)'; 'The most expensive was the Viseroij (Viceroy), the Violetten', a class of broken tulips, purple against a white ground: '1 striped tulip bulb', '1 sold for 4,203 guilders'; checked 2026-12-07",
       "source": "Encyclopaedia Romana (University of Chicago), Tulipomania and Semper Augustus",
       "url": "https://penelope.uchicago.edu/encyclopaedia%5Fromana/aconite/tulipomania.html"
     },
     {
-      "claim": "Goldgar found that 300 guilders was 'the equivalent of what a skilled craftsman earned in a year': 'A skilled craftsman earned about 300 a year', overlay '300 guilders a year for a craftsman'; 4,203 / 300 = 14.0 years: 'Trade 14 years of your wages', title '1 bulb, 14 years of wages'; checked 2026-12-07",
+      "claim": "Goldgar found that 300 guilders was 'the equivalent of what a skilled craftsman earned in a year': 'A craftsman earned about 300 a year', overlay '300 guilders a year for a craftsman'; 4,203 / 300 = 14.0 years: 'Trade 14 years of your wages', title '1 bulb, 14 years of wages'; checked 2026-12-07",
       "source": "History.com, Tulip Mania: The Flowers That Caused an Economic Crash (Anne Goldgar)",
       "url": "https://www.history.com/articles/tulip-mania-financial-crash-holland"
     },
     {
-      "claim": "At the peak of tulip mania, in February 1637, some single bulbs sold for more than 10 times the annual income of a skilled artisan; the striped effect was produced when bulbs were infected with a tulip-specific mosaic virus; the virus progressively impairs the production of daughter bulbs; 'in February 1637 tulip bulb contract prices collapsed abruptly'; 'The collapse seems to have occurred by the end of the first week of February 1637'; location: Dutch Republic: 'within a week, prices collapsed', 'Dutch tulips'; checked 2026-12-07",
+      "claim": "At the peak of tulip mania, in February 1637, some single bulbs sold for more than 10 times the annual income of a skilled artisan; the striped effect was produced when bulbs were infected with a tulip-specific mosaic virus; the virus progressively impairs the production of daughter bulbs; 'in February 1637 tulip bulb contract prices collapsed abruptly'; 'The collapse seems to have occurred by the end of the first week of February 1637'; location: Dutch Republic: 'Within a week, prices collapsed', 'Dutch tulips'; checked 2026-12-07",
       "source": "Wikipedia, Tulip mania",
       "url": "https://en.wikipedia.org/wiki/Tulip_mania"
     },
     {
-      "claim": "'On 3 February a tulip sale in Haarlem had not gone as expected'; by the 7th bloemisten in Utrecht were meeting to discuss the crash; Haarlem was mentioned at the time as the centre of the trade: 'Yet 2 days earlier, a sale in Haarlem had found no buyers', overlay 'Haarlem, 3 February 1637'; checked 2026-12-07",
+      "claim": "'On 3 February a tulip sale in Haarlem had not gone as expected'; by the 7th bloemisten in Utrecht were meeting to discuss the crash; Haarlem was mentioned at the time as the centre of the trade: 'Days earlier, a Haarlem sale had found no buyers', overlay 'Haarlem, 3 February 1637'; checked 2026-12-07",
       "source": "Anne Goldgar, Tulipmania: An Overblown Crisis?, History Today (June 2007)",
       "url": "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis"
     },
@@ -361,32 +357,32 @@
       "url": "https://www.britannica.com/story/tulip-mania-how-a-plant-virus-fueled-a-speculative-frenzy"
     },
     {
-      "claim": "The Dutch became obsessed with 'broken' tulips; very occasionally a bulb would break into the coveted flames; the virus causes a gradual weakening of the bulb, reducing the number and strength of offsets; the difficulty of propagating broken bulbs increased their value: 'nobody could make it happen on purpose', 'Those striped bulbs barely multiplied, so they stayed rare', 'weakens the bulb'; checked 2026-12-07",
+      "claim": "The Dutch became obsessed with 'broken' tulips; very occasionally a bulb would break into the coveted flames; the virus causes a gradual weakening of the bulb, reducing the number and strength of offsets; the difficulty of propagating broken bulbs increased their value: 'Nobody could make it happen', 'Those bulbs barely multiplied, so they stayed rare', 'weakens the bulb'; checked 2026-12-07",
       "source": "Amsterdam Tulip Museum, Tulip history: a botanical mystery",
       "url": "https://amsterdamtulipmuseum.com/pages/tulip-history-botanical-mystery-tulipmania"
     },
     {
-      "claim": "When infected, 'the mother bulb is weakened. As a result, it produces few offsets'; the cause was unravelled by Dorothy Cayley, a mycologist at the John Innes Horticultural Institution: 'barely multiplied', 'Dorothy Cayley proved the cause'; checked 2026-12-07",
+      "claim": "When infected, 'the mother bulb is weakened. As a result, it produces few offsets'; the cause was unravelled by Dorothy Cayley, a mycologist at the John Innes Horticultural Institution: 'barely multiplied', overlay 'Dorothy Cayley, John Innes, 1928'; checked 2026-12-07",
       "source": "Country Life, Curious Questions: What caused tulipmania?",
       "url": "https://www.countrylife.co.uk/gardens/curious-questions-caused-tulipmania-195392"
     },
     {
-      "claim": "Dorothy Cayley published her results on tulip breaking in the Annals of Applied Biology in November 1928: 'In 1928, Dorothy Cayley proved the cause: a virus', overlay 'Dorothy Cayley, John Innes, 1928'; checked 2026-12-07",
+      "claim": "Dorothy Cayley published her results on tulip breaking in the Annals of Applied Biology in November 1928: 'In 1928, the cause was proven: a virus', overlay 'Dorothy Cayley, John Innes, 1928'; checked 2026-12-07",
       "source": "John Innes Centre, Why do tulips break?",
       "url": "https://www.jic.ac.uk/blog/why-do-tulips-break/"
     },
     {
-      "claim": "Tulip breaking virus and related viruses are vectored by aphids; modern broken-flower varieties get their patterns from stable genetic mutation, not virus infection: 'carried by aphids', 'Today's striped tulips are bred without it', overlay 'Today: virus-free, stripes bred in'; checked 2026-12-07",
+      "claim": "Tulip breaking virus and related viruses are vectored by aphids; modern broken-flower varieties get their patterns from stable genetic mutation, not virus infection: 'spread by aphids', 'Today's stripes are bred in, virus-free', overlay 'Today: virus-free, stripes bred in'; checked 2026-12-07",
       "source": "Royal Horticultural Society, Tulip viruses",
       "url": "https://www.rhs.org.uk/disease/tulip-viruses"
     },
     {
-      "claim": "McKenny Hughes (1931) showed aphids, chiefly Myzus persicae, transmit tulip breaking: 'carried by aphids'; checked 2026-12-07",
+      "claim": "McKenny Hughes (1931) showed aphids, chiefly Myzus persicae, transmit tulip breaking: 'spread by aphids'; checked 2026-12-07",
       "source": "Annals of Applied Biology 18(1), Aphides as Vectors of 'Breaking' in Tulips",
       "url": "https://scilit.com/publications/777cad4c2849bf42d6fee6438c1b8122"
     },
     {
-      "claim": "Several modern, virus-free Rembrandt-type tulips are available: 'Today's striped tulips are bred without it'; checked 2026-12-07",
+      "claim": "Several modern, virus-free Rembrandt-type tulips are available: 'Today's stripes are bred in, virus-free'; checked 2026-12-07",
       "source": "Iowa State University Extension, Are Rembrandt tulips still available?",
       "url": "https://yardandgarden.extension.iastate.edu/faq/are-rembrandt-tulips-still-available"
     }

@@ -46,7 +46,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "green chameleon"
+            "query": "green chameleon",
+            "id": "2878",
+            "start": 6
           },
           "graphics": [
             {
@@ -61,7 +63,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "panther chameleon"
+            "query": "panther chameleon orange"
           },
           "word": "to orange"
         },
@@ -69,7 +71,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon eye"
+            "query": "chameleon eye",
+            "id": "233037",
+            "start": 4
           },
           "word": "but it never"
         }
@@ -78,7 +82,7 @@
     },
     {
       "id": "layers",
-      "text": "Under its yellow pigment sit cells packed with tiny crystals of guanine, each about 127 nanometers wide.",
+      "text": "Under its yellow pigment sit crystals of guanine, each about 127 nanometers wide.",
       "highlight": [
         "yellow",
         "crystals",
@@ -90,7 +94,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon skin close up"
+            "query": "chameleon skin close up",
+            "id": "72394",
+            "start": 3
           },
           "graphics": [
             {
@@ -104,7 +110,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon macro"
+            "query": "chameleon skin texture"
           },
           "word": "each about",
           "graphics": [
@@ -123,7 +129,7 @@
     },
     {
       "id": "calm",
-      "text": "At rest, the crystals sit close together and reflect blue. Blue seen through yellow looks green.",
+      "text": "At rest, they pack close and reflect blue. Blue through yellow looks green.",
       "highlight": [
         "rest,",
         "close",
@@ -136,7 +142,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon on branch"
+            "query": "chameleon on branch",
+            "id": "216445",
+            "start": 1
           },
           "graphics": [
             {
@@ -150,19 +158,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "green chameleon leaves"
+            "query": "green chameleon leaf"
           },
-          "word": "Blue seen"
+          "word": "Blue through"
         }
       ],
       "fx": []
     },
     {
       "id": "rival",
-      "text": "When a rival male appears, the cells loosen, and the crystals spread about 30 percent farther apart.",
+      "text": "When a rival male appears, the crystals spread about 30 percent farther apart.",
       "highlight": [
         "rival",
-        "loosen,",
         "30",
         "percent",
         "apart."
@@ -172,22 +179,16 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon walking"
+            "query": "chameleon climbing branch"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon close up"
-          },
-          "word": "the cells loosen"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "colorful chameleon"
+            "query": "colorful chameleon",
+            "id": "67500",
+            "start": 3
           },
           "word": "about 30 percent",
           "graphics": [
@@ -206,7 +207,7 @@
     },
     {
       "id": "shift",
-      "text": "Wider gaps reflect longer waves: yellow, orange, red. Same skin, new color.",
+      "text": "Wider gaps reflect yellow, orange, red. Same skin, new color.",
       "highlight": [
         "wider",
         "yellow,",
@@ -219,7 +220,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "orange chameleon"
+            "query": "orange chameleon",
+            "id": "2019",
+            "start": 11
           }
         },
         {
@@ -235,7 +238,7 @@
     },
     {
       "id": "proof",
-      "text": "In a lab, stronger salt water squeezed the gaps narrower, and the skin shifted back toward blue.",
+      "text": "In a lab, salt water squeezed the gaps narrower, and the skin shifted back toward blue.",
       "highlight": [
         "lab,",
         "salt",
@@ -247,7 +250,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "laboratory petri dish"
+            "query": "laboratory petri dish",
+            "id": "262189",
+            "start": 4
           },
           "graphics": [
             {
@@ -261,27 +266,20 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "salt water drops"
+            "query": "salt water drops",
+            "id": "82043",
+            "start": 0.5
           },
           "word": "salt water"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "blue chameleon"
-          },
-          "word": "shifted back"
         }
       ],
       "fx": []
     },
     {
       "id": "close",
-      "text": "A chameleon does not repaint itself. It retunes its crystals. Follow for more.",
+      "text": "Chameleons do not repaint. They retune their crystals. Follow for more.",
       "highlight": [
-        "repaint",
-        "retunes",
+        "repaint.",
         "crystals."
       ],
       "shots": [
@@ -296,7 +294,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "chameleon rainforest"
+            "query": "chameleon eyes moving"
           },
           "word": "Follow for more",
           "graphics": [
@@ -323,22 +321,22 @@
       "url": "https://link.springer.com/article/10.1038/ncomms7368"
     },
     {
-      "claim": "Chameleons do not 'modify their hues by accumulating or dispersing pigments within their skin cells'; blue mixed with yellow makes green: 'it never moves a single pigment', 'Blue seen through yellow looks green'; checked 2026-12-07",
+      "claim": "Chameleons do not 'modify their hues by accumulating or dispersing pigments within their skin cells'; blue mixed with yellow makes green: 'it never moves a single pigment', 'Blue through yellow looks green'; checked 2026-12-07",
       "source": "Scientific American / LiveScience, The Secret to Chameleons' Ability to Change Color (2015-03-10)",
       "url": "https://www.scientificamerican.com/article/the-secret-to-chameleons-ability-to-change-color/"
     },
     {
-      "claim": "Colour change through 'active tuning of a lattice of guanine nanocrystals within a superficial thick layer of dermal iridophores'; the green background skin contains chromatophores with yellow pigments above the iridophores; upper-layer crystals have 'diameter 127.4±17.8 nm': 'Under its yellow pigment sit cells packed with tiny crystals of guanine, each about 127 nanometers wide', overlays 'Under the pigment: crystal cells' and '127 nm wide, each crystal'; checked 2026-12-07",
+      "claim": "Colour change through 'active tuning of a lattice of guanine nanocrystals within a superficial thick layer of dermal iridophores'; the green background skin contains chromatophores with yellow pigments above the iridophores; upper-layer crystals have 'diameter 127.4±17.8 nm': 'Under its yellow pigment sit crystals of guanine, each about 127 nanometers wide', overlays 'Under the pigment: crystal cells' and '127 nm wide, each crystal'; checked 2026-12-07",
       "source": "Teyssier, Saenko, van der Marel, Milinkovitch, Photonic crystals cause active colour change in chameleons, Nature Communications 6, 6368 (2015)",
       "url": "https://link.springer.com/article/10.1038/ncomms7368"
     },
     {
-      "claim": "In the calm state the nanocrystals are 'organised into a dense network and reflect the blue wavelengths'; excited, the chameleon 'loosens its lattice of nanocrystals, which allows the reflection of other colors': 'At rest, the crystals sit close together and reflect blue', overlay 'At rest: packed close, reflects blue', 'the cells loosen'; checked 2026-12-07",
+      "claim": "In the calm state the nanocrystals are 'organised into a dense network and reflect the blue wavelengths'; excited, the chameleon 'loosens its lattice of nanocrystals, which allows the reflection of other colors': 'At rest, they pack close and reflect blue', overlay 'At rest: packed close, reflects blue', 'Chameleons do not repaint. They retune their crystals'; checked 2026-12-07",
       "source": "University of Geneva, The chameleon reorganizes its nanocrystals to change colors (2015-03-10)",
       "url": "https://www.unige.ch/medias/en/2015/cdp150310-en"
     },
     {
-      "claim": "'the distance among guanine crystals is on average 30% smaller in the resting than in the excited skin'; the change was seen when a male encountered a male competitor or a potentially receptive female; the upper layer is fully developed only in adult males: 'When a rival male appears, ... the crystals spread about 30 percent farther apart', overlay '30% farther apart'; checked 2026-12-07",
+      "claim": "'the distance among guanine crystals is on average 30% smaller in the resting than in the excited skin'; the change was seen when a male encountered a male competitor or a potentially receptive female; the upper layer is fully developed only in adult males: 'When a rival male appears, the crystals spread about 30 percent farther apart', overlay '30% farther apart'; checked 2026-12-07",
       "source": "Teyssier, Saenko, van der Marel, Milinkovitch, Photonic crystals cause active colour change in chameleons, Nature Communications 6, 6368 (2015)",
       "url": "https://link.springer.com/article/10.1038/ncomms7368"
     },
@@ -348,12 +346,12 @@
       "url": "https://cordis.europa.eu/article/id/116503-trending-science-researchers-reveal-how-the-chameleon-changes-colour"
     },
     {
-      "claim": "Crystals farther apart produce colours ranging from yellow to red; combined with yellow pigments the animal appears green: 'Wider gaps reflect longer waves: yellow, orange, red'; checked 2026-12-07",
+      "claim": "Crystals farther apart produce colours ranging from yellow to red; combined with yellow pigments the animal appears green: 'Wider gaps reflect yellow, orange, red'; checked 2026-12-07",
       "source": "National Geographic, Chameleons Use Built-In Crystals to Change Color",
       "url": "https://www.nationalgeographic.com/animals/article/141112-chameleon-photonic-crystal-color-change-science"
     },
     {
-      "claim": "Excited (white or yellow) skin bathed in increasingly concentrated Ringer's salt solution (1x to 4x) showed 'a blue shift in the reflectivity of S-iridophores'; increased osmotic pressure shrinks the cells and corresponds to behavioural relaxation: 'In a lab, stronger salt water squeezed the gaps narrower, and the skin shifted back toward blue', overlay 'University of Geneva, 2015'; checked 2026-12-07",
+      "claim": "Excited (white or yellow) skin bathed in increasingly concentrated Ringer's salt solution (1x to 4x) showed 'a blue shift in the reflectivity of S-iridophores'; increased osmotic pressure shrinks the cells and corresponds to behavioural relaxation: 'In a lab, salt water squeezed the gaps narrower, and the skin shifted back toward blue', overlay 'University of Geneva, 2015'; checked 2026-12-07",
       "source": "Teyssier, Saenko, van der Marel, Milinkovitch, Photonic crystals cause active colour change in chameleons, Nature Communications 6, 6368 (2015)",
       "url": "https://link.springer.com/article/10.1038/ncomms7368"
     },
