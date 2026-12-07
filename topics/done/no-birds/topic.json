@@ -314,9 +314,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "seedling sprouting timelapse",
-            "id": "260395",
-            "start": 14
+            "query": "tree sapling forest floor"
           },
           "graphics": [
             {
