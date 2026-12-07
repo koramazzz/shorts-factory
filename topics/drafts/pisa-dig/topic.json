@@ -2,14 +2,139 @@
   "id": "pisa-dig",
   "format": "3d",
   "ending": "loop",
-  "title": "Leaning Tower of Pisa: saved by digging",
-  "description": "Draft: how engineers stopped the Leaning Tower of Pisa from falling by removing soil from under its high side.",
+  "title": "How 38 m³ of Soil Saved Pisa's Tower",
+  "description": "TBD",
   "overlay": "pisa-dig",
+  "data": {
+    "leanDeg": 5.5,
+    "fixDeg": 0.5,
+    "overhangM": 4.5,
+    "creepMmYear": 1.5,
+    "tonnes": 14500,
+    "heightM": 56,
+    "litersPerPass": [
+      15,
+      20
+    ],
+    "soilM3": 38,
+    "shiftCm": 45,
+    "closedYear": 1990,
+    "digYear": 1999,
+    "backToYear": 1838,
+    "safeYears": 200
+  },
   "scenes": [
     {
       "id": "hook",
-      "text": "Draft.",
-      "highlight": []
+      "text": "To stop a falling tower, you would never dig under it. But in 1999, that is exactly what engineers did in Pisa.",
+      "highlight": [
+        "falling",
+        "dig",
+        "1999,",
+        "pisa."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "leaning tower of pisa"
+          }
+        },
+        {
+          "word": "But in 1999,"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "lean",
+      "text": "By 1990, it leaned 5.5 degrees. Its top hung 4.5 meters out, and it was still moving.",
+      "highlight": [
+        "1990,",
+        "5.5",
+        "4.5",
+        "moving."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa drone"
+          }
+        }
+      ]
+    },
+    {
+      "id": "soil",
+      "text": "Its 14,500 tonnes stand on soft ground, and the south side is softer. That side kept sinking.",
+      "highlight": [
+        "14,500",
+        "soft",
+        "softer.",
+        "sinking."
+      ]
+    },
+    {
+      "id": "dig",
+      "text": "So drills slid in under the high side and pulled out soil, 15 to 20 liters at a time.",
+      "highlight": [
+        "drills",
+        "high",
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "settle",
+      "text": "38 cubic meters in all. The high side settled into the gaps, and the top swung back 45 centimeters.",
+      "highlight": [
+        "38",
+        "settled",
+        "45"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "piazza dei miracoli"
+          }
+        }
+      ]
+    },
+    {
+      "id": "y1838",
+      "text": "Back to where it leaned in 1838.",
+      "highlight": [
+        "1838."
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "It still leans, safe for at least 200 years. Strange, because",
+      "highlight": [
+        "leans,",
+        "200"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa tower"
+          }
+        },
+        {
+          "word": "Strange,",
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "pisa italy"
+          }
+        }
+      ]
     }
   ],
   "sources": []
