@@ -74,7 +74,7 @@
             "kind": "video",
             "query": "red and yellow tulip",
             "id": "337322",
-            "start": 4
+            "start": 6.5
           },
           "word": "but nobody knew"
         }
@@ -135,18 +135,10 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "flower bulbs"
-          }
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
             "query": "single tulip",
             "id": "159774",
             "start": 1.5
-          },
-          "word": "so they stayed"
+          }
         }
       ],
       "fx": []
@@ -220,7 +212,7 @@
     },
     {
       "id": "crash",
-      "text": "Days earlier, a Haarlem sale had found no buyers. Within a week, prices collapsed.",
+      "text": "Days earlier, a Haarlem sale found no buyers. Within a week, prices collapsed.",
       "highlight": [
         "haarlem",
         "no",
@@ -248,7 +240,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "empty old tavern"
+            "query": "empty chairs",
+            "id": "94979",
+            "start": 1
           },
           "word": "no buyers"
         },
@@ -256,7 +250,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "wilted tulips"
+            "query": "wilted flowers",
+            "id": "134512",
+            "start": 5
           },
           "word": "prices collapsed"
         }
@@ -265,12 +261,11 @@
     },
     {
       "id": "virus",
-      "text": "In 1928, the cause was found: a virus, spread by aphids, that breaks the color.",
+      "text": "In 1928, the cause was found: a virus, spread by aphids.",
       "highlight": [
         "1928,",
         "virus,",
-        "aphids,",
-        "breaks"
+        "aphids."
       ],
       "shots": [
         {
@@ -298,14 +293,6 @@
             "start": 2
           },
           "word": "spread by aphids"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "bicolor tulip"
-          },
-          "word": "that breaks"
         }
       ],
       "fx": []
@@ -371,12 +358,12 @@
       "url": "https://en.wikipedia.org/wiki/Tulip_mania"
     },
     {
-      "claim": "'On 3 February a tulip sale in Haarlem had not gone as expected'; by the 7th bloemisten in Utrecht were meeting to discuss the crash; Haarlem was mentioned at the time as the centre of the trade: 'Days earlier, a Haarlem sale had found no buyers', overlay 'Haarlem, 3 February 1637'; checked 2026-12-07",
+      "claim": "'On 3 February a tulip sale in Haarlem had not gone as expected'; by the 7th bloemisten in Utrecht were meeting to discuss the crash; Haarlem was mentioned at the time as the centre of the trade: 'Days earlier, a Haarlem sale found no buyers', overlay 'Haarlem, 3 February 1637'; checked 2026-12-07",
       "source": "Anne Goldgar, Tulipmania: An Overblown Crisis?, History Today (June 2007)",
       "url": "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis"
     },
     {
-      "claim": "'a sale of tulips at Haarlem on February 3 had failed to attract any buyers': 'had found no buyers'; checked 2026-12-07",
+      "claim": "'a sale of tulips at Haarlem on February 3 had failed to attract any buyers': 'found no buyers'; checked 2026-12-07",
       "source": "Encyclopaedia Romana (University of Chicago), Tulipomania",
       "url": "https://penelope.uchicago.edu/encyclopaedia%5Fromana/aconite/tulipomania.html"
     },
