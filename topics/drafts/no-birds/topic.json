@@ -2,12 +2,387 @@
   "id": "no-birds",
   "format": "footage",
   "ending": "follow",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "What If Birds Vanished? 40x Spiderwebs",
+  "description": "What would happen if all the birds disappeared? We cannot test it on the whole planet, but one island came close: on Guam, brown tree snakes that arrived in the 1940s wiped out 10 of its 12 native forest bird species.\nBirds eat an estimated 400 to 500 million tonnes of insects a year. Without them, Guam's forests hold up to 40 times more spiderwebs than nearby islands (in the rainy season). And about 60 to 70% of Guam's tree species relied on birds to carry their seeds: with no birds, the seeds fall under the parent tree, and for 2 native trees new seedlings dropped by an estimated 61 to 92%. Studies: Rogers et al., PLoS ONE 2012 and Nature Communications 2017; Nyffeler et al., The Science of Nature 2018.",
+  "hashtags": [
+    "#shorts",
+    "#birds",
+    "#nature",
+    "#ecology",
+    "#science"
+  ],
+  "tags": [
+    "what if birds disappeared",
+    "what if all birds disappeared",
+    "world without birds",
+    "what would happen without birds",
+    "why birds matter",
+    "Guam birds",
+    "brown tree snake Guam",
+    "Guam spiders",
+    "seed dispersal",
+    "birds plant forests",
+    "birds eat insects",
+    "ecosystem collapse",
+    "nature shorts"
+  ],
   "overlay": "doc",
   "textures": [],
-  "scenes": [],
-  "sources": []
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "What if every bird you see vanished? One island lost 10 of its 12 kinds of forest bird, but the bugs were not the only cost.",
+      "highlight": [
+        "every",
+        "bird",
+        "vanished?",
+        "10",
+        "12",
+        "bugs",
+        "only"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "flock of birds flying sky"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "empty bird nest branch"
+          },
+          "word": "vanished?"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "jungle canopy mist"
+          },
+          "word": "One island",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 10,
+              "suffix": " of 12",
+              "label": "kinds of forest bird, lost",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "caterpillar leaf macro"
+          },
+          "word": "but the bugs"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "island",
+      "text": "It is Guam. Snakes that arrived in the 1940s ate its forest birds.",
+      "highlight": [
+        "Guam.",
+        "Snakes",
+        "1940s"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "Guam"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Guam, western Pacific",
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "snake tree branch"
+          },
+          "word": "Snakes"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bird nest eggs"
+          },
+          "word": "ate its"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "feast",
+      "text": "Birds eat 400 to 500 million tonnes of insects a year.",
+      "highlight": [
+        "400",
+        "500",
+        "insects"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bird catching insect"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "prefix": "400–",
+              "value": 500,
+              "from": 500,
+              "label": "million tonnes of insects a year",
+              "decimals": 0,
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bird feeding chicks insects"
+          },
+          "word": "of insects"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "webs",
+      "text": "Without them, Guam's forests hold up to 40 times more spiderwebs than nearby islands.",
+      "highlight": [
+        "Without",
+        "40",
+        "spiderwebs"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "spider web forest dew"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "spider web sunlight"
+          },
+          "word": "up to 40",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Spiderwebs, rainy season",
+              "at": 0.1
+            },
+            {
+              "kind": "bars",
+              "at": 0.3,
+              "highlight": 1,
+              "scale": "linear",
+              "items": [
+                {
+                  "label": "Nearby islands, with birds",
+                  "value": 1,
+                  "text": "1x"
+                },
+                {
+                  "label": "Guam, without birds",
+                  "value": 40,
+                  "text": "40x"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "seeds",
+      "text": "The trees pay too. Most relied on birds to carry their seeds. Now the seeds fall under the parent, where fewer seedlings survive.",
+      "highlight": [
+        "trees",
+        "birds",
+        "seeds.",
+        "under",
+        "fewer"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tropical forest trees"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bird eating berries"
+          },
+          "word": "Most relied",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "About 60–70% of Guam's tree species",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fallen fruit forest floor"
+          },
+          "word": "Now the"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "seedling forest floor"
+          },
+          "word": "where fewer"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "drop",
+      "text": "For 2 native trees, new seedlings dropped by an estimated 61 to 92 percent.",
+      "highlight": [
+        "2",
+        "61",
+        "92"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "seedling sprouting timelapse"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "prefix": "61–",
+              "value": 92,
+              "from": 92,
+              "suffix": "%",
+              "label": "fewer new seedlings, 2 native trees",
+              "decimals": 0,
+              "at": 0.4
+            }
+          ]
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Birds do not just live in a forest. They plant it.",
+      "highlight": [
+        "live",
+        "plant"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bird in forest tree"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "forest canopy aerial sunrise"
+          },
+          "word": "They plant"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "birds flying sunset"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The brown treesnake was unintentionally introduced to Guam in the mid-1940s; it caused the complete loss of 10 of the 12 native forest bird species and the functional extirpation of the remaining 2",
+      "source": "Rogers et al., 'Effects of an invasive predator cascade to plants via mutualism disruption', Nature Communications 8, 14557 (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5344968"
+    },
+    {
+      "claim": "The world's insectivorous birds eat an estimated 400 to 500 million tonnes of insects a year (most likely at the lower end of the range); forest birds account for about 75% of it",
+      "source": "Nyffeler, Sekercioglu & Whelan, 'Insectivorous birds consume an estimated 400-500 million tons of prey annually', The Science of Nature 105, 47 (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6061143"
+    },
+    {
+      "claim": "Same estimate in plain words: birds around the world eat 400 to 500 million metric tonnes of insects per year",
+      "source": "ScienceDaily (Springer news release), 'Birds eat 400 to 500 million tonnes of insects annually' (9 July 2018)",
+      "url": "https://www.sciencedaily.com/releases/2018/07/180709100850.htm"
+    },
+    {
+      "claim": "Spider web densities in Guam's forests were 40 times greater in the wet season and 2.3 times greater in the dry season than on the nearby islands of Rota, Tinian and Saipan, which still have birds; only 2 of Guam's 10 native insectivorous forest bird species remain (so 'up to 40 times')",
+      "source": "Rogers, Hille Ris Lambers, Miller & Tewksbury, 'Natural experiment demonstrates top-down control of spiders by birds on a landscape level', PLoS ONE 7(9): e43446 (2012)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3436874"
+    },
+    {
+      "claim": "Of the roughly 40 tree species on Guam, about 60 to 70 percent once depended on birds to eat their fruits and disperse their seeds ('most')",
+      "source": "Brendan Borrell, 'Avian Silence: Without Birds to Disperse Seeds, Guam's Forest Is Changing', Scientific American",
+      "url": "https://www.scientificamerican.com/article/avian-silence-without-bir/"
+    },
+    {
+      "claim": "On Guam, seed rain declined sharply beyond the parent canopy, and seedlings of Psychotria mariana and Premna serratifolia survived better far from trees of their own species; the loss of fruit-eating birds may have caused a 61-92% decline in seedling recruitment for these 2 native trees (87-92% for Premna, 61-72% for Psychotria; a conservative model estimate, hence 'an estimated')",
+      "source": "Rogers et al., Nature Communications 8, 14557 (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5344968"
+    }
+  ]
 }
