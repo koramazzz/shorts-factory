@@ -2,9 +2,109 @@
   "id": "big-digger",
   "format": "3d",
   "ending": "follow",
-  "title": "The Heaviest Land Vehicle, to Scale",
-  "description": "Draft: scale video in 3D, the biggest bucket-wheel excavator shown at its true size next to things people know.",
+  "title": "14,196 Tonnes: The Heaviest Land Vehicle",
+  "description": "The heaviest land vehicle ever built is a digger: Bagger 293, a bucket-wheel excavator in a German coal mine, shown to scale at 14,196 tonnes, heavier than the Eiffel Tower.\nHow big is the biggest excavator in the world? Its wheel is 21.6 m across with 18 buckets, it is 220 m long (longer than 2 football pitches) and 94.5 m tall (taller than the Statue of Liberty).\nIn 1 day it can move 240,000 cubic meters of earth: a 105 x 68 m football pitch dug over 33 m deep. A crew of just 5 runs it.",
+  "hashtags": [
+    "#shorts",
+    "#engineering",
+    "#machines",
+    "#excavator",
+    "#scale"
+  ],
+  "tags": [
+    "heaviest land vehicle",
+    "biggest excavator in the world",
+    "bagger 293",
+    "bagger 288",
+    "bucket wheel excavator",
+    "largest machine in the world",
+    "biggest digger in the world",
+    "bagger 293 size comparison",
+    "biggest machines to scale",
+    "mining machines",
+    "engineering shorts"
+  ],
   "overlay": "big-digger",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "tonnes": 14196,
+    "lengthM": 220,
+    "heightM": 94.5,
+    "widthM": 46,
+    "wheelM": 21.6,
+    "buckets": 18,
+    "dailyM3": 240000,
+    "crew": 5,
+    "eiffelTonnes": 10100,
+    "pitchM": [105, 68],
+    "liberty": { "groundToTorchM": 92.99, "groundToPedestalM": 46.94 }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Stand beside this wheel and you almost disappear. But do not stop there: the digger behind it outweighs the Eiffel Tower by over 4,000 tonnes.",
+      "highlight": ["wheel", "disappear.", "eiffel", "4,000"]
+    },
+    {
+      "id": "wheel",
+      "text": "The wheel alone is 21.6 meters across, with 18 buckets.",
+      "highlight": ["21.6", "18"]
+    },
+    {
+      "id": "length",
+      "text": "End to end, it runs 220 meters, longer than 2 football pitches.",
+      "highlight": ["220", "2", "football"]
+    },
+    {
+      "id": "height",
+      "text": "Its top stands 94.5 meters high, taller than the Statue of Liberty, pedestal and all.",
+      "highlight": ["94.5", "statue", "liberty,"]
+    },
+    {
+      "id": "dig",
+      "text": "In 1 day, it digs out 240,000 cubic meters: a football pitch, dug over 33 meters deep.",
+      "highlight": ["1", "240,000", "pitch,", "33"]
+    },
+    {
+      "id": "follow",
+      "text": "The heaviest vehicle on land is a shovel, run by just 5 people. Follow for more.",
+      "highlight": ["heaviest", "shovel,", "5"]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Bagger 293, a TAKRAF bucket-wheel excavator (1995) in an open-cast coal mine in North Rhine-Westphalia, Germany, holds the record for the heaviest land vehicle at 14,196 tonnes; it is 220 m long and 94.5 m tall at its highest point, its bucket wheel is 21.6 m across with 18 buckets, and it moves 240,000 m3 of earth per day: 'the heaviest vehicle on land', '220 meters', '94.5 meters high', '21.6 meters across, with 18 buckets', '240,000 cubic meters' in '1 day'; checked 2026-12-07",
+      "source": "Guinness World Records, Heaviest land vehicle",
+      "url": "https://guinnessworldrecords.com/world-records/384401-heaviest-land-vehicle"
+    },
+    {
+      "claim": "Bagger 293 is run by just five people (one driver and four other operators), is about 46 m across and weighs 14,196 tonnes: 'run by just 5 people'; the overlay uses 46 m for the width of its crawler base; checked 2026-12-07",
+      "source": "Guinness World Records news, Taking the world's biggest digger out for a joyride (October 2026)",
+      "url": "https://www.guinnessworldrecords.com/news/2026/10/taking-the-worlds-biggest-digger-for-a-joyride"
+    },
+    {
+      "claim": "Cross-check: Wikipedia gives about 14,200 tonnes, 18 buckets and about 240,000 m3 per day, but 96 m and 225 m for the height and length; the script uses the smaller Guinness figures (94.5 m, 220 m), so both comparisons hold either way; checked 2026-12-07",
+      "source": "Wikipedia, Bagger 293",
+      "url": "https://en.wikipedia.org/wiki/Bagger_293"
+    },
+    {
+      "claim": "The Eiffel Tower's total weight is 10,100 tonnes (metal frame 7,300 tonnes); 14,196 - 10,100 = 4,096 tonnes: 'outweighs the Eiffel Tower by over 4,000 tonnes'; checked 2026-12-07",
+      "source": "Official Eiffel Tower website, Key figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    },
+    {
+      "claim": "Statue of Liberty: ground to tip of torch 305 ft 1 in (92.99 m), ground to pedestal 154 ft (46.94 m); 94.5 m > 92.99 m: 'taller than the Statue of Liberty, pedestal and all'; the overlay builds the statue to these two heights; checked 2026-12-07",
+      "source": "National Park Service, Statue of Liberty: Statue Statistics",
+      "url": "https://home.nps.gov/stli/learn/historyculture/statue-statistics.htm"
+    },
+    {
+      "claim": "FIFA's recommended field of play is 105 m x 68 m; 2 x 105 = 210 m < 220 m: 'longer than 2 football pitches'; checked 2026-12-07",
+      "source": "FIFA Football Stadiums Guidelines, 5.3 Pitch dimensions and surrounding areas",
+      "url": "https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/stadium-guidelines/pitch-dimensions-and-surrounding-areas"
+    },
+    {
+      "claim": "Arithmetic: 240,000 m3 / (105 m x 68 m = 7,140 m2) = 33.6 m: 'a football pitch, dug over 33 meters deep'; checked 2026-12-07",
+      "source": "Calculation from the Guinness and FIFA figures above",
+      "url": "https://guinnessworldrecords.com/world-records/384401-heaviest-land-vehicle"
+    }
+  ]
 }
