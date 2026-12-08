@@ -1,0 +1,373 @@
+{
+  "id": "great-stink",
+  "format": "footage",
+  "ending": "loop",
+  "title": "The Great Stink: London's 1858 Sewer Fix",
+  "description": "The Great Stink of 1858: London's river smelled so bad that Parliament soaked its curtains in lime chloride and talked about leaving the city. What came next is the sewer system London still uses.\nBefore Joseph Bazalgette's plan, London's sewers emptied straight into the Thames. In June 1858 the temperature in the shade averaged 34 to 36 °C, and the river's stench reached the Houses of Parliament, where talk turned to moving the business of government to Oxford or St Albans. That summer a bill let the Metropolitan Board of Works borrow £3 million, and the terms favoured Bazalgette's plan.\nHis system: 132 km (82 miles) of main brick sewers, fed by 1,800 km (1,100 miles) of street sewers, built from 1859 to 1875 with 318 million bricks. He doubled the diameter of the pipes his sums called for, saying \"we're only going to do this once and there's always the unforeseen\". When cholera returned in 1866, 93% of the deaths were in an East End area not yet connected to the new sewers. The Victorian tunnels are still part of London's sewer system today.\nSources: Wikipedia, Great Stink; London Museum, How Bazalgette built London's first super-sewer; Institution of Civil Engineers, London sewer system; Thames Water, History of London's sewer system.",
+  "hashtags": [
+    "#shorts",
+    "#history",
+    "#london",
+    "#engineering",
+    "#greatstink"
+  ],
+  "tags": [
+    "great stink",
+    "great stink 1858",
+    "london sewers",
+    "london sewer system history",
+    "joseph bazalgette",
+    "bazalgette sewers",
+    "river thames history",
+    "victorian london",
+    "victorian engineering",
+    "cholera london",
+    "history of sewers",
+    "how london got sewers",
+    "civil engineering history",
+    "history shorts",
+    "london history"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "pronounce": {
+    "1858": "eighteen fifty-eight",
+    "1866": "eighteen sixty-six",
+    "Bazalgette": "Bazzle-jet"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A smell in 1858 had Parliament talking about fleeing London. What came next still runs under the city, where you never look. How?",
+      "highlight": [
+        "smell",
+        "1858",
+        "fleeing",
+        "under"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "river thames westminster"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "houses of parliament london"
+          },
+          "word": "had Parliament"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "brick tunnel underground"
+          },
+          "word": "What came next"
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "text": "Back then, London's sewers emptied straight into the Thames.",
+      "highlight": [
+        "straight",
+        "thames."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "drain pipe water outflow"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "thames river london"
+          },
+          "word": "into the Thames."
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "text": "In June that year, it was 34 degrees Celsius in the shade.",
+      "highlight": [
+        "34",
+        "shade."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hot sun sky"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 34,
+              "suffix": " °C",
+              "label": "in the shade, June 1858",
+              "decimals": 0,
+              "at": 0.6,
+              "count": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curtains",
+      "text": "Parliament soaked its curtains in lime chloride against the stink. It failed.",
+      "highlight": [
+        "curtains",
+        "failed."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "curtains window"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "big ben westminster"
+          },
+          "word": "It failed."
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": "So lawmakers backed engineer Joseph Bazalgette:",
+      "highlight": [
+        "bazalgette:"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "old map"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Joseph Bazalgette, engineer",
+              "at": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tunnels",
+      "text": "132 kilometers of giant brick sewers, fed by 1,800 kilometers of street sewers.",
+      "highlight": [
+        "132",
+        "1,800"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "sewer tunnel"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 132,
+              "suffix": " km",
+              "label": "main brick sewers",
+              "decimals": 0,
+              "at": 0.1,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "manhole street"
+          },
+          "word": "fed by",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 1800,
+              "suffix": " km",
+              "label": "street sewers feeding them",
+              "decimals": 0,
+              "at": 0.3,
+              "count": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bricks",
+      "text": "318 million bricks, and pipes twice as wide as his sums said, just in case.",
+      "highlight": [
+        "318",
+        "twice"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bricks"
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 318,
+              "suffix": " million",
+              "label": "bricks",
+              "decimals": 0,
+              "at": 0.05,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "tunnel brick arch"
+          },
+          "word": "twice as wide",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Pipes 2× the width he calculated",
+              "at": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cholera",
+      "text": "In 1866, cholera struck again, almost only where the new sewers had not reached.",
+      "highlight": [
+        "cholera",
+        "not"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "microscope bacteria"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Cholera, 1866",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "old brick houses street"
+          },
+          "word": "almost only",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 93,
+              "suffix": "%",
+              "label": "of deaths: area not yet connected",
+              "decimals": 0,
+              "at": 0.4,
+              "count": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Those tunnels still carry London's waste, more than 150 years after",
+      "highlight": [
+        "still",
+        "150"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "london aerial night"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The Great Stink, July and August 1858, came from 'an ageing and inadequate sewer system that emptied directly into the Thames': 'A smell in 1858', 'London's sewers emptied straight into the Thames'; checked 2026-12-08",
+      "source": "Wikipedia, Great Stink",
+      "url": "https://en.wikipedia.org/wiki/Great_Stink"
+    },
+    {
+      "claim": "'In June 1858 the temperatures in the shade in London averaged 34-36 °C (93-97 °F)': 'In June that year, it was 34 degrees Celsius in the shade', the overlay's '34 °C'; checked 2026-12-08",
+      "source": "Wikipedia, Great Stink",
+      "url": "https://en.wikipedia.org/wiki/Great_Stink"
+    },
+    {
+      "claim": "'the curtains on the river side of the building were soaked in lime chloride to overcome the smell. The measure was not successful'; 'discussions were held about possibly moving the business of government to Oxford or St Albans': 'Parliament talking about fleeing London', 'soaked its curtains in lime chloride... It failed.'; Thames Water also says Parliament hung lime-soaked sheets; checked 2026-12-08",
+      "source": "Wikipedia, Great Stink; Thames Water, History of London's sewer system",
+      "url": "https://www.thameswater.co.uk/about-us/community/days-out/riverside-spaces/history-of-london-sewer-system"
+    },
+    {
+      "claim": "Disraeli's Metropolis Local Management Amendment Bill (tabled 15 June, law on 2 August 1858) let the Metropolitan Board of Works borrow £3 million and its terms 'favoured Bazalgette's original 1856 plan'; the authorities 'accepted a proposal from the civil engineer Joseph Bazalgette': 'So lawmakers backed engineer Joseph Bazalgette'; checked 2026-12-08",
+      "source": "Wikipedia, Great Stink",
+      "url": "https://en.wikipedia.org/wiki/Great_Stink"
+    },
+    {
+      "claim": "'1,100 miles (1,800 km) of additional street sewers ... which would feed into 82 miles (132 km) of main interconnecting sewers'; the London Museum and Thames Water give the same 82 and 1,100 miles: '132 kilometers of giant brick sewers, fed by 1,800 kilometers of street sewers'; checked 2026-12-08",
+      "source": "Wikipedia, Great Stink; London Museum, How Bazalgette built London's first super-sewer",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
+    },
+    {
+      "claim": "'The building work had required 318 million bricks' (Wikipedia; also London Museum and ICE): '318 million bricks'; checked 2026-12-08",
+      "source": "Wikipedia, Great Stink; Institution of Civil Engineers, London sewer system",
+      "url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/london-sewer-system"
+    },
+    {
+      "claim": "ICE: Bazalgette said \"We're only going to do this once and there's always the unforeseen\" and 'doubled the diameter of the pipes he wanted built'; the London Museum says he built tunnels 'far larger than were originally needed': 'pipes twice as wide as his sums said, just in case'; checked 2026-12-08",
+      "source": "Institution of Civil Engineers, London sewer system",
+      "url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/london-sewer-system"
+    },
+    {
+      "claim": "The 1866 cholera outbreak 'claimed 5,596 lives, although it was confined to an area of the East End between Aldgate and Bow'; '93 per cent of the fatalities occurred within the area', which 'had not been connected to Bazalgette's system': 'In 1866, cholera struck again, almost only where the new sewers had not reached', the overlay's '93%'; checked 2026-12-08",
+      "source": "Wikipedia, Great Stink",
+      "url": "https://en.wikipedia.org/wiki/Great_Stink"
+    },
+    {
+      "claim": "Work ran from 1859 to 1875; 'The Victorian brick-lined tunnels are still part of London's current sewer system' (London Museum); Wikipedia: 'His sewer system operates into the 21st century'; 2026 - 1858 = 168 years: 'Those tunnels still carry London's waste, more than 150 years after'; checked 2026-12-08",
+      "source": "London Museum, How Bazalgette built London's first super-sewer; Wikipedia, Great Stink",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
+    }
+  ]
+}
