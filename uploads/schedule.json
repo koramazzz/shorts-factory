@@ -783,11 +783,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 30.7 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 30.7 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    }
   },
   "wrong-resistor": {
@@ -819,11 +819,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 19.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 19.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    }
   },
   "wifi-eyes": {
@@ -838,11 +838,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 11.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 11.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    }
   },
   "camel-hump": {
@@ -857,11 +857,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 26.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 26.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    }
   },
   "krakatoa-boom": {
@@ -893,11 +893,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 41.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 41.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    }
   },
   "gps-dark": {
@@ -912,11 +912,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 41.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 41.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    }
   },
   "egg-day": {
@@ -931,11 +931,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "8 Dec: Business Suite stopped accepting video uploads (stuck at 0%) after about 25 Reels in one day; retry on the next run"
    }
   },
   "knuckle-crack": {
@@ -977,7 +977,7 @@
    }
   }
  },
- "updated": "2026-12-08T14:58:52+00:00",
+ "updated": "2026-12-08T15:00:16+00:00",
  "notes": [
   "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
   "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
