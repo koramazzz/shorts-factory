@@ -58,16 +58,18 @@
                   ["orange", "white", "brown"], ["blue", "grey", "red"], ["brown", "red", "orange"]],
             grab: { at: [-0.8, 1.15, 0.9], yaw: 0.35 } },   // the wrong one, on top of the pile (relative to the box)
     // where the two resistors float side by side for the comparison
-    compare: { needed: [17, 3.5, 9], grabbed: [17, 1.9, 9], yaw: -0.55, bob: 0.05, hz: 0.6, rise: 0.9, settle: 0.7, labelGap: 120 },
+    compare: { needed: [17, 3.5, 9], grabbed: [17, 1.9, 9], yaw: -0.55, bob: 0.05, hz: 0.6, rise: 0.9, settle: 0.7, labelGap: 120,
+               minGlide: 0.4 },
     hookLift: { height: 1.2, time: 0.8 },         // the wrong resistor rises out of the pile at the start (cm, s)
     // the grabbed resistor's trips: seconds and arc height (cm) from the box, then its drop into the circuit
     fly: { time: 0.9, arc: 2.5, drop: 3.5, dropTime: 0.6 },
     // the heart's own stage: heart size and place, the lead from below, the pacemaker can, the beat
     heart: { at: [0.8, 3, 0], size: 6.5, depth: 0.45, bevel: 0.32, color: 0x8f1323, sheen: 0x5a0a14, rough: 0.5, clearcoat: 0.3,
              clearcoatRough: 0.45, curve: 24, squeeze: 0.08, beat: 0.32, flash: 0.6, firstBeat: 0.2,
-             // the lead: from off screen (the circuit) or from the pacemaker's header, ending inside the heart's tip
-             lead: { wire: [[-7.5, -17, 1.2], [-5.8, -8, 1.4], [-2.6, -2.4, 1.4], [0.8, 0.4, 0.4]],
-                     can: [[-3.6, -3.7, 1.2], [-3.9, -2.2, 1.4], [-1.6, -1.4, 1.4], [0.8, 0.4, 0.4]],
+             // the lead from the pacemaker's header into the heart's tip; before the can docks, a tail carries it
+             // on down off screen (to the circuit)
+             lead: { can: [[-3.6, -3.7, 1.2], [-3.9, -2.2, 1.4], [-1.6, -1.4, 1.4], [0.8, 0.4, 0.4]],
+                     tail: [[-6.5, -20, 1.2], [-4.6, -10, 1.2]],
                      radius: 0.2, color: 0xa9b8c8, travel: 0.3, glow: [140, 230, 255], glowSize: 2.8 },
              can: { at: [-3.6, -6.5, 1.2], radius: 2.3, thick: 0.75, edge: 0.3, color: 0xbfc5cc, metal: 0.55, rough: 0.42,
                     header: { size: [1.9, 0.9, 0.7], color: 0xdde8ee, opacity: 0.8 }, from: [-13, -12, 1.2], slide: 0.8 },
@@ -339,8 +341,9 @@
     const glow = SPACE.glow(H.glow, 1.6);
     glow.position.set(H.at[0], H.at[1], H.at[2] - 2); glow.scale.setScalar(H.glowSize); glow.material.opacity = H.glowOpacity;
     const Ld = H.lead, leadMat = mat(Ld.color, 0.45), leads = {};
+    const pts = { wire: [...Ld.tail, ...Ld.can], can: Ld.can };
     for (const name of ["wire", "can"]) {
-      const path = new THREE.CatmullRomCurve3(Ld[name].map(p => V(p)));
+      const path = new THREE.CatmullRomCurve3(pts[name].map(p => V(p)));
       leads[name] = { path, mesh: new THREE.Mesh(new THREE.TubeGeometry(path, 80, Ld.radius, 12), leadMat) };
       scene.add(leads[name].mesh);
     }
@@ -616,17 +619,19 @@
     // It needed a 10,000 ohm resistor. He grabbed 1 million ohms, 100 times too much.
     needed(t, sc, T) {
       const tn = at(sc, "10,000", 0.6), tg = at(sc, "grabbed", 2.8), tm = at(sc, "million", 3.4), t100 = at(sc, "100", 4.6);
-      glide(S.tray, S.compare, K.seg(t, 0, tn + 0.3));
-      setNeeded(K.seg(t, tn - 0.3, tn + CFG.compare.settle - 0.3), T);
+      const shown = Math.max(CFG.compare.minGlide, tn - 0.3);   // the camera settles before the needed one appears
+      glide(S.tray, S.compare, K.seg(t, 0, shown));
+      setNeeded(K.seg(t, shown, shown + CFG.compare.settle), T);
       setGrabbed("tray", "compare", K.seg(t, tg - 0.1, tg + CFG.fly.time), T);
       scope({ mode: "sound", now: T, origin: 0 });
       benchFrame();
       bench.needed.updateMatrixWorld(); bench.grabbed.updateMatrixWorld();
-      const na = K.seg(t, tn - 0.1, tn + 0.3), ga = K.seg(t, tm - 0.2, tm + 0.2);
+      const na = K.seg(t, Math.max(shown, tn - 0.1), tn + 0.3), ga = K.seg(t, tm - 0.2, tm + 0.2);
       const [nx, ny] = project(bench.needed.position), [gx, gy] = project(bench.grabbed.position);
       const gap = CFG.compare.labelGap;
-      K.pill(`${L.needed}: ${ohms(D.neededOhms)}`, nx, ny - gap, { alpha: na, font: "label" });
-      K.pill(`${L.grabbed}: ${ohms(D.grabbedOhms)}`, gx, gy + gap, { alpha: ga, font: "label", color: "highlight" });
+      const need = `${L.needed}: ${ohms(D.neededOhms)}`, got = `${L.grabbed}: ${ohms(D.grabbedOhms)}`;
+      K.pill(need, inside(nx, K.measure(need, "label") / 2), ny - gap, { alpha: na, font: "label" });
+      K.pill(got, inside(gx, K.measure(got, "label") / 2), gy + gap, { alpha: ga, font: "label", color: "highlight" });
       stat(`${L.times}${fmt(D.grabbedOhms / D.neededOhms)}`, null, K.seg(t, t100 - 0.15, t100 + 0.2));
       dip(fadeIn(t));
     },
@@ -690,7 +695,8 @@
       const ty = at(sc, "1960,", 0.3), tp = at(sc, "pacemaker", 1.0), t77 = at(sc, "77-year-old", 2.4), t18 = at(sc, "18", 4.6);
       glide(S.heart, S.heartWide, K.seg(t, 0, tp + 0.4));
       const pulses = pulseTimes(CFG.heart.firstBeat, sc.duration + 1);
-      heartFrame(t, { pulses, can: K.seg(t, tp - 0.3, tp - 0.3 + CFG.heart.can.slide), T });
+      const can = K.seg(t, tp - 0.3, tp - 0.3 + CFG.heart.can.slide);
+      heartFrame(t, { pulses, can, lead: can < 1 ? "wire" : "can", T });
       kicker(`${D.implantYear}`, K.seg(t, ty - 0.15, ty + 0.2));
       heart.can.updateMatrixWorld();
       tag(L.pacemaker, heart.can.position, K.seg(t, tp + 0.2, tp + 0.5) * (1 - K.seg(t, t77 - 0.4, t77 - 0.1)), { side: 1, lift: 40, reach: 300 });
