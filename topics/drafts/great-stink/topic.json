@@ -118,7 +118,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "heat wave sun"
+            "query": "heat wave sun",
+            "id": "27595",
+            "start": 0.5
           },
           "graphics": [
             {
@@ -146,7 +148,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "curtain wind"
+            "query": "curtain wind",
+            "id": "122354",
+            "start": 3
           }
         },
         {
@@ -174,7 +178,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "blueprint"
+            "query": "blueprint",
+            "id": "42701",
+            "start": 20
           },
           "graphics": [
             {
@@ -188,7 +194,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "brick tunnel"
+            "query": "brick arches",
+            "id": "124170",
+            "start": 3
           },
           "graphics": [
             {
@@ -238,7 +246,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "brick wall"
+            "query": "brick wall",
+            "id": "20467",
+            "start": 1
           },
           "graphics": [
             {
@@ -256,7 +266,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "drain tunnel"
+            "query": "pipe water",
+            "id": "73977",
+            "start": 2
           },
           "word": "twice as wide",
           "graphics": [
@@ -297,7 +309,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "terraced houses"
+            "query": "thames east london",
+            "id": "202370",
+            "start": 1
           },
           "word": "almost only",
           "graphics": [
@@ -380,12 +394,5 @@
       "source": "London Museum, How Bazalgette built London's first super-sewer; Wikipedia, Great Stink",
       "url": "https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
     }
-  ],
-  "overrides": {
-    "assets": {
-      "pixabay": {
-        "max_candidates": 20
-      }
-    }
-  }
+  ]
 }

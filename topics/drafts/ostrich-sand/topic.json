@@ -181,14 +181,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ostrich lying down"
+            "query": "ostrich resting",
+            "id": "175029",
+            "start": 3
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ostrich running"
+            "query": "ostrich legs",
+            "id": "85716",
+            "start": 1
           },
           "word": "or runs",
           "graphics": [
@@ -217,7 +221,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ostrich feet"
+            "query": "ostrich male",
+            "id": "112769",
+            "start": 3
           }
         },
         {
@@ -278,12 +284,5 @@
       "source": "McGill Office for Science and Society, Ostriches, their heads and sand",
       "url": "https://www.mcgill.ca/oss/article/did-you-know/ostriches-their-heads-sand"
     }
-  ],
-  "overrides": {
-    "assets": {
-      "pixabay": {
-        "max_candidates": 20
-      }
-    }
-  }
+  ]
 }
