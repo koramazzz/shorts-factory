@@ -2,11 +2,169 @@
   "id": "wifi-eyes",
   "format": "3d",
   "ending": "loop",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "What If You Could See Wi-Fi? 675 m Pupil",
+  "description": "What if you could see Wi-Fi? Wi-Fi is light too: radio waves about 12.5 cm long at 2.4 GHz, over 200,000 times longer than the green light your eyes see best. Even with eyes that could see them, a 3 mm pupil would get only a blur.\nWhy? A lens or pupil can only tell where a wave comes from if it is much wider than the wave. To see Wi-Fi as sharply as you see this screen, your pupil would have to grow by the same factor, over 200,000 times: about 675 m wide. Even China's FAST radio telescope, the 500 m Sky Eye, is smaller, which is why radio telescopes are giant dishes.\nWhat sharp Wi-Fi vision would show: your router glowing through the wall like a lamp (drywall lets about half of the signal through) and your body casting a dark shadow, because the water in you soaks up 2.4 GHz waves.",
+  "hashtags": [
+    "#shorts",
+    "#wifi",
+    "#physics",
+    "#whatif",
+    "#science"
+  ],
+  "tags": [
+    "what if you could see wifi",
+    "can you see wifi",
+    "what does wifi look like",
+    "why can't we see wifi",
+    "wifi wavelength",
+    "2.4 ghz wavelength 12.5 cm",
+    "wifi is light",
+    "radio waves vs visible light",
+    "electromagnetic spectrum",
+    "diffraction limit",
+    "rayleigh criterion",
+    "why are radio telescopes so big",
+    "FAST telescope",
+    "sky eye 500 m",
+    "physics shorts"
+  ],
   "overlay": "wifi-eyes",
-  "scenes": [],
-  "sources": []
+  "data": {
+    "wifiGHz": 2.4,
+    "lightMetersPerSecond": 299792458,
+    "greenNm": 555,
+    "pupilMm": 3,
+    "skyEyeM": 500,
+    "wallPass": 0.5,
+    "bodyPass": 0.1,
+    "labels": {
+      "pupilNeeded": "pupil needed",
+      "hidden": "router, behind the wall",
+      "router": "router",
+      "wall": "wall: about half gets through",
+      "body": "you: water soaks it up",
+      "slowed": "slowed down",
+      "green": "green light",
+      "longer": "times longer than",
+      "pupil": "pupil",
+      "wave": "1 Wi-Fi wave",
+      "fog": "what your eyes would get",
+      "home": "your home",
+      "skyEye": "Sky Eye"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Wi-Fi is light your eyes never see. But even if they could, the blur lasts until your pupil is almost 700 meters wide.",
+      "highlight": [
+        "light",
+        "never",
+        "blur",
+        "700"
+      ]
+    },
+    {
+      "id": "glow",
+      "text": "Picture it sharp: your router glows through the wall like a lamp, and your watery body casts a shadow.",
+      "highlight": [
+        "router",
+        "wall",
+        "shadow."
+      ]
+    },
+    {
+      "id": "wave",
+      "text": "But each wave is 12.5 centimeters long, over 200,000 times longer than green light.",
+      "highlight": [
+        "12.5",
+        "200,000"
+      ]
+    },
+    {
+      "id": "fog",
+      "text": "A 3 millimeter pupil cannot tell where waves that big come from. It all melts into fog.",
+      "highlight": [
+        "3",
+        "fog."
+      ]
+    },
+    {
+      "id": "size",
+      "text": "To see it as sharply as this screen, your pupil must grow just as much: almost 700 meters.",
+      "highlight": [
+        "grow",
+        "700"
+      ]
+    },
+    {
+      "id": "sky",
+      "text": "Even China's Sky Eye, a radio dish 500 meters wide, is too small.",
+      "highlight": [
+        "Sky",
+        "500",
+        "small."
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So that glow stays hidden from you, because",
+      "highlight": [
+        "hidden",
+        "because"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "All electromagnetic radiation is light, but we can only see a small portion of it, the portion called visible light; the human eye detects wavelengths from 380 to 700 nanometers: 'Wi-Fi is light your eyes never see'; checked 2026-12-08",
+      "source": "NASA Science, Visible Light",
+      "url": "https://science.nasa.gov/ems/09_visiblelight"
+    },
+    {
+      "claim": "Wi-Fi lets nearby digital devices exchange data by radio waves and most commonly uses the 2.4 gigahertz and 5 gigahertz radio bands: Wi-Fi is electromagnetic radiation, the router's wave in the overlay uses 2.4 GHz (data.wifiGHz); checked 2026-12-08",
+      "source": "Wikipedia, Wi-Fi",
+      "url": "https://en.wikipedia.org/wiki/Wi-Fi"
+    },
+    {
+      "claim": "The wavelength of a 2.4 GHz signal is approximately 0.125 meters; a single wave cycle is about 12.5 centimeters long; the most well-known application of the band is Wi-Fi: 'each wave is 12.5 centimeters long'; checked 2026-12-08",
+      "source": "EngineerFix, What Is the Wavelength of a 2.4 GHz Signal?",
+      "url": "https://engineerfix.com/what-is-the-wavelength-of-a-2-4-ghz-signal/"
+    },
+    {
+      "claim": "Speed of light in vacuum 299,792,458 m/s (exact): 299,792,458 / 2.4e9 = 0.1249 m, the '12.5 cm' the overlay computes and draws at true size; checked 2026-12-08",
+      "source": "NIST Reference on Constants, Units and Uncertainty: speed of light in vacuum",
+      "url": "https://physics.nist.gov/cuu/Constants/Value/c.html"
+    },
+    {
+      "claim": "Daylight (photopic) vision peaks at a wavelength of 555 nm (green): 0.1249 m / 555 nm = 225,000, 'over 200,000 times longer than green light' (overlay: 200,000+, rounded down); checked 2026-12-08",
+      "source": "Wikipedia, Photopic vision",
+      "url": "https://en.wikipedia.org/wiki/Photopic_vision"
+    },
+    {
+      "claim": "Normal adult pupils measure 2 to 4 mm in diameter in bright light and 4 to 8 mm in the dark: 'A 3 millimeter pupil' is the middle of the daylight range (data.pupilMm); checked 2026-12-08",
+      "source": "Clinical Methods, 3rd edition (Walker, Hall, Hurst), chapter 58: The Pupils, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK381/"
+    },
+    {
+      "claim": "Rayleigh criterion: two points are just resolvable at the angle 1.22 wavelength / aperture diameter, provided the aperture is large compared with the wavelength; the acuity of our vision is limited because light passes through the pupil; the Arecibo radio dish, far wider than Hubble, has a poorer diffraction limit. A 3 mm pupil is about 40 times smaller than a 125 mm wave, so it resolves no direction at all: 'cannot tell where waves that big come from. It all melts into fog'. The same sharpness needs the same aperture-to-wavelength ratio, so the pupil must grow by the same factor: 3 mm x 225,000 = 675 m, 'almost 700 meters' (overlay: about 675 m); checked 2026-12-08",
+      "source": "OpenStax College Physics via Lumen Learning, 27.6 Limits of Resolution: The Rayleigh Criterion",
+      "url": "https://courses.lumenlearning.com/suny-physics/chapter/27-6-limits-of-resolution-the-rayleigh-criterion/"
+    },
+    {
+      "claim": "FAST has a 500 m diameter dish (only a 300 m circle is used at any one time), is nicknamed Tianyan, 'Sky's/Heaven's Eye', and works from 70 MHz to 3.0 GHz, which includes Wi-Fi's 2.4 GHz: 'Even China's Sky Eye, a radio dish 500 meters wide, is too small' (500 m and 300 m are both under 675 m); checked 2026-12-08",
+      "source": "Wikipedia, Five-hundred-meter Aperture Spherical Telescope",
+      "url": "https://en.wikipedia.org/wiki/Sky_Eye"
+    },
+    {
+      "claim": "Wireless signals pass through walls in a building or home; plasterboard costs about 3 dB (half the power gets through) and the human body 6 to 15 dB, because the body is mostly water (about 60%), which absorbs the signal: 'your router glows through the wall like a lamp', overlay 'wall: about half gets through' (data.wallPass 0.5), 'your watery body casts a shadow', overlay 'you: water soaks it up' (data.bodyPass 0.1, 10 dB, inside 6 to 15 dB); checked 2026-12-08",
+      "source": "NetworkAcademy.io, CCNA Wireless: Radio signals in real-world environments",
+      "url": "https://www.networkacademy.io/ccna/wireless/radio-signals-in-real-world-environments"
+    },
+    {
+      "claim": "At 2.4 GHz a drywall or light partition wall costs about 3 to 6 dB, a wooden door 3 to 4 dB: corroborates that a home's inner wall lets a large part of Wi-Fi through; checked 2026-12-08",
+      "source": "Interline, Building Materials and Wi-Fi Signal Loss at 2.4 GHz and 5 GHz",
+      "url": "https://interline.pl/Information-and-Tips/Building-Materials-and-Wi-Fi-Signal-Loss-2.4-GHz-and-5-GHz"
+    }
+  ]
 }
