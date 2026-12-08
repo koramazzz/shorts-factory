@@ -316,16 +316,13 @@
     "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
    },
    "tiktok": {
-    "status": "waiting",
-    "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    },
    "instagram": {
-    "status": "waiting",
-    "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    },
    "facebook": {
-    "status": "waiting",
-    "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    }
   },
   "fish-memory": {
@@ -1049,7 +1046,7 @@
    }
   }
  },
- "updated": "2026-12-08T13:41:59+00:00",
+ "updated": "2026-12-08T13:45:15+00:00",
  "notes": [
   "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
   "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
