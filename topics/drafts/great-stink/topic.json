@@ -50,14 +50,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "river thames westminster"
+            "query": "river thames westminster",
+            "id": "21797",
+            "start": 9
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "houses of parliament london"
+            "query": "houses of parliament london",
+            "id": "287393",
+            "start": 2
           },
           "word": "had Parliament"
         },
@@ -65,7 +69,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "brick tunnel underground"
+            "query": "brick tunnel underground",
+            "id": "14037",
+            "start": 14
           },
           "word": "What came next"
         }
@@ -73,7 +79,7 @@
     },
     {
       "id": "river",
-      "text": "Back then, London's sewers emptied straight into the Thames.",
+      "text": "London's sewers emptied straight into the Thames.",
       "highlight": [
         "straight",
         "thames."
@@ -83,14 +89,18 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "drain pipe water outflow"
+            "query": "drain pipe water outflow",
+            "id": "64161",
+            "start": 2
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "thames river london"
+            "query": "thames river london",
+            "id": "143615",
+            "start": 3
           },
           "word": "into the Thames."
         }
@@ -98,7 +108,7 @@
     },
     {
       "id": "heat",
-      "text": "In June that year, it was 34 degrees Celsius in the shade.",
+      "text": "That June, it hit 34 degrees Celsius in the shade.",
       "highlight": [
         "34",
         "shade."
@@ -108,7 +118,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hot sun sky"
+            "query": "heat wave sun"
           },
           "graphics": [
             {
@@ -126,7 +136,7 @@
     },
     {
       "id": "curtains",
-      "text": "Parliament soaked its curtains in lime chloride against the stink. It failed.",
+      "text": "Parliament soaked its curtains in lime chloride. It failed.",
       "highlight": [
         "curtains",
         "failed."
@@ -136,46 +146,26 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "curtains window"
+            "query": "curtain wind"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "big ben westminster"
+            "query": "big ben westminster",
+            "id": "291454",
+            "start": 3
           },
           "word": "It failed."
         }
       ]
     },
     {
-      "id": "plan",
-      "text": "So lawmakers backed engineer Joseph Bazalgette:",
-      "highlight": [
-        "bazalgette:"
-      ],
-      "shots": [
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "old map"
-          },
-          "graphics": [
-            {
-              "kind": "tag",
-              "text": "Joseph Bazalgette, engineer",
-              "at": 0.3
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "tunnels",
-      "text": "132 kilometers of giant brick sewers, fed by 1,800 kilometers of street sewers.",
+      "text": "So engineer Joseph Bazalgette built 132 kilometers of brick sewers, fed by 1,800 kilometers more.",
       "highlight": [
+        "bazalgette",
         "132",
         "1,800"
       ],
@@ -184,7 +174,21 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "sewer tunnel"
+            "query": "blueprint"
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Joseph Bazalgette, engineer",
+              "at": 0.3
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "brick tunnel"
           },
           "graphics": [
             {
@@ -196,13 +200,16 @@
               "at": 0.1,
               "count": 0.8
             }
-          ]
+          ],
+          "word": "132 kilometers"
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "manhole street"
+            "query": "manhole street",
+            "id": "190981",
+            "start": 3
           },
           "word": "fed by",
           "graphics": [
@@ -221,7 +228,7 @@
     },
     {
       "id": "bricks",
-      "text": "318 million bricks, and pipes twice as wide as his sums said, just in case.",
+      "text": "318 million bricks, and pipes twice as wide as his sums said.",
       "highlight": [
         "318",
         "twice"
@@ -231,7 +238,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bricks"
+            "query": "brick wall"
           },
           "graphics": [
             {
@@ -249,7 +256,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "tunnel brick arch"
+            "query": "drain tunnel"
           },
           "word": "twice as wide",
           "graphics": [
@@ -264,7 +271,7 @@
     },
     {
       "id": "cholera",
-      "text": "In 1866, cholera struck again, almost only where the new sewers had not reached.",
+      "text": "In 1866, cholera hit almost only where they had not reached.",
       "highlight": [
         "cholera",
         "not"
@@ -274,7 +281,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "microscope bacteria"
+            "query": "microscope bacteria",
+            "id": "197486",
+            "start": 1
           },
           "graphics": [
             {
@@ -288,7 +297,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "old brick houses street"
+            "query": "terraced houses"
           },
           "word": "almost only",
           "graphics": [
@@ -307,7 +316,7 @@
     },
     {
       "id": "loop",
-      "text": "Those tunnels still carry London's waste, more than 150 years after",
+      "text": "Those tunnels still work today, more than 150 years after",
       "highlight": [
         "still",
         "150"
@@ -317,7 +326,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "london aerial night"
+            "query": "london aerial night",
+            "id": "3376",
+            "start": 9
           }
         }
       ]
@@ -369,5 +380,12 @@
       "source": "London Museum, How Bazalgette built London's first super-sewer; Wikipedia, Great Stink",
       "url": "https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
     }
-  ]
+  ],
+  "overrides": {
+    "assets": {
+      "pixabay": {
+        "max_candidates": 20
+      }
+    }
+  }
 }
