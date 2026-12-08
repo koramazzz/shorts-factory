@@ -31,12 +31,12 @@
     "status": "published"
    },
    "instagram": {
-    "status": "not_posted",
-    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+    "status": "published",
+    "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
    },
    "facebook": {
-    "status": "not_posted",
-    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+    "status": "published",
+    "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
    },
    "published_title": "Sun as a Basketball: Next Star 6,930 km"
   },
@@ -76,12 +76,12 @@
     "status": "published"
    },
    "instagram": {
-    "status": "not_posted",
-    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+    "status": "published",
+    "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
    },
    "facebook": {
-    "status": "not_posted",
-    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+    "status": "published",
+    "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
    }
   },
   "lightning-sun": {
@@ -92,12 +92,12 @@
     "status": "published"
    },
    "instagram": {
-    "status": "not_posted",
-    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+    "status": "published",
+    "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
    },
    "facebook": {
-    "status": "not_posted",
-    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+    "status": "published",
+    "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
    }
   },
   "dna-thread": {
@@ -1072,9 +1072,8 @@
    }
   }
  },
- "updated": "2026-12-08T11:48:36+00:00",
+ "updated": "2026-12-08T11:57:46+00:00",
  "notes": [
-  "2026-12-08 run: only videos up to 10 MB could be uploaded; Claude in Chrome's file upload is capped at ~10.4 MB per file and Downloads was not connected. Videos marked 'waiting' need a manual upload at their planned slot, or smaller files.",
-  "iss-sunrises, sun-scale and lightning-sun are published on YouTube and TikTok but not on Instagram/Facebook; left alone."
+  "2026-12-08 run: only videos up to 10 MB could be uploaded; Claude in Chrome's file upload is capped at ~10.4 MB per file and Downloads was not connected. Videos marked 'waiting' need a manual upload at their planned slot, or smaller files."
  ]
 }
