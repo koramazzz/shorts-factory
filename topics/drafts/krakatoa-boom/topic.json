@@ -2,12 +2,214 @@
   "id": "krakatoa-boom",
   "format": "3d",
   "ending": "loop",
-  "title": "",
-  "description": "",
-  "hashtags": [],
-  "tags": [],
+  "title": "Krakatoa 1883: A Blast That Lapped Earth",
+  "description": "In 1883, Krakatoa blew up so loudly that people heard it 4,800 km away on Rodrigues Island. Its pressure wave, too low to hear, went around the whole planet, and barometers kept catching it for 5 days.\nKrakatoa sits in the Sunda Strait between Java and Sumatra. Its largest explosion came at 10:02 on the morning of 27 August 1883; the eruption destroyed most of the island, and that blast is still the loudest sound known in history. On Rodrigues, in the Indian Ocean, the chief of police logged what sounded like \"the distant roar of heavy guns\".\nMore than 50 weather stations recorded the pressure wave. It met itself on the far side of the world, near Medellín in Colombia, and rolled back; each lap of the planet took about a day and a half, and the barograph in Glasgow jumped 7 times in 5 days. The globe and distances are drawn to true scale.\nSources: the Royal Society's 1888 Krakatoa report, summarised by Thomas B. Gabrielson in Acoustics Today (2010); Wikipedia, 1883 eruption of Krakatoa.",
+  "hashtags": [
+    "#shorts",
+    "#krakatoa",
+    "#history",
+    "#volcano",
+    "#science"
+  ],
+  "tags": [
+    "krakatoa",
+    "krakatoa 1883",
+    "krakatoa eruption",
+    "krakatoa sound",
+    "loudest sound in history",
+    "loudest sound ever recorded",
+    "sound that went around the world",
+    "pressure wave",
+    "infrasound",
+    "volcano eruption",
+    "volcano history",
+    "sunda strait",
+    "rodrigues island",
+    "history shorts",
+    "geography"
+  ],
   "overlay": "krakatoa-boom",
-  "textures": [],
-  "scenes": [],
-  "sources": []
+  "textures": [
+    "earth",
+    "earth_night"
+  ],
+  "pronounce": {
+    "1883": "eighteen eighty-three"
+  },
+  "data": {
+    "year": "1883",
+    "date": "27 August 1883, 10:02",
+    "volcano": {
+      "name": "Krakatoa",
+      "lat": -6.102,
+      "lon": 105.423
+    },
+    "neighbours": [
+      {
+        "name": "Java",
+        "word": "Java",
+        "lat": -7.3,
+        "lon": 110.0
+      },
+      {
+        "name": "Sumatra",
+        "word": "Sumatra,",
+        "lat": -1.5,
+        "lon": 101.8
+      }
+    ],
+    "heard": {
+      "name": "Rodrigues Island",
+      "lat": -19.72,
+      "lon": 63.42,
+      "km": 4800
+    },
+    "stations": 50,
+    "antipode": {
+      "name": "Colombia",
+      "lat": 6.102,
+      "lon": -74.577
+    },
+    "glasgow": {
+      "name": "Glasgow",
+      "lat": 55.861,
+      "lon": -4.251,
+      "passHours": [
+        11,
+        25,
+        48,
+        59,
+        84,
+        94,
+        121
+      ]
+    },
+    "labels": {
+      "km": "km",
+      "stations": "weather stations",
+      "lap": "1.5 days",
+      "lapKicker": "for each lap of the planet",
+      "barometer": "Glasgow barometer",
+      "passes": "passes",
+      "hours": "hours after the blast"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "One island blew up so loud in 1883, you could hear it 4,800 kilometers away. But what you never heard went around the world. How?",
+      "highlight": [
+        "1883,",
+        "4,800",
+        "never",
+        "world."
+      ]
+    },
+    {
+      "id": "island",
+      "text": "Krakatoa, between Java and Sumatra, tore itself apart.",
+      "highlight": [
+        "krakatoa,",
+        "apart."
+      ]
+    },
+    {
+      "id": "heard",
+      "text": "On Rodrigues Island, a police chief logged what sounded like distant heavy guns.",
+      "highlight": [
+        "rodrigues",
+        "guns."
+      ]
+    },
+    {
+      "id": "wave",
+      "text": "Its pressure wave was too low to hear, but over 50 weather stations caught it.",
+      "highlight": [
+        "pressure",
+        "50"
+      ]
+    },
+    {
+      "id": "antipode",
+      "text": "It met itself on the far side of the world, in Colombia, and rolled back.",
+      "highlight": [
+        "far",
+        "colombia,"
+      ]
+    },
+    {
+      "id": "laps",
+      "text": "Each lap took about a day and a half. In Glasgow, the barometer jumped 7 times in 5 days,",
+      "highlight": [
+        "lap",
+        "7",
+        "5"
+      ]
+    },
+    {
+      "id": "echo",
+      "text": "each jump the same blast, still echoing from the day",
+      "highlight": [
+        "same",
+        "echoing"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Krakatoa is a caldera in the Sunda Strait between the islands of Java and Sumatra, at 6.102 S, 105.423 E: 'Krakatoa, between Java and Sumatra', the overlay's pin; checked 2026-12-08",
+      "source": "Wikipedia, Krakatoa",
+      "url": "https://en.wikipedia.org/wiki/Krakatoa"
+    },
+    {
+      "claim": "On 27 August 1883 the third and largest explosion came at 10:02 a.m. (some sources say 9:58), and the eruption destroyed over 70% of the island: 'in 1883', 'tore itself apart', the overlay's '27 August 1883, 10:02'; the page also calls it 'the loudest-known sound in history' (description only); checked 2026-12-08",
+      "source": "Wikipedia, 1883 eruption of Krakatoa",
+      "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+    },
+    {
+      "claim": "The blast was heard on Rodrigues, near Mauritius, 4,800 km (3,000 mi) away; Gabrielson calls Rodrigues 'the farthest credible report', more than 4,800 km from the volcano: 'you could hear it 4,800 kilometers away', the overlay's '4,800 km'; checked 2026-12-08",
+      "source": "Wikipedia, 1883 eruption of Krakatoa; T. B. Gabrielson, Krakatoa and the Royal Society, Acoustics Today, April 2010",
+      "url": "https://www.montana.edu/rmaher/eele217_sp12/krakatoa_sound_2010.pdf"
+    },
+    {
+      "claim": "Great-circle distance (haversine, R = 6,371 km) from Krakatoa (6.102 S, 105.423 E) to Port Mathurin, Rodrigues (19.683 S, 63.42 E) is 4,780 km, which rounds to the 4,800 km above; the overlay's arc is drawn at this true distance; checked 2026-12-08",
+      "source": "Calculation from the coordinates on Wikipedia (Krakatoa; Rodrigues)",
+      "url": "https://en.wikipedia.org/wiki/Rodrigues"
+    },
+    {
+      "claim": "James Wallis, chief of police on Rodrigues, wrote in his report for August 1883 that reports came from the east over the night of the 26th to 27th 'like the distant roar of heavy guns' (quoted from the Royal Society's report); Guinness also records the Rodrigues reports as 'the distant roar of heavy guns': 'a police chief logged what sounded like distant heavy guns'; checked 2026-12-08",
+      "source": "Futility Closet, A Noisy Exit (quoting the Royal Society's 1888 report); Guinness World Records, Farthest distance from which a volcanic eruption has been heard",
+      "url": "https://www.futilitycloset.com/2014/06/20/a-noisy-exit-2/"
+    },
+    {
+      "claim": "At long range the pressure wave's dominant period was 100 to 200 minutes (Gabrielson: 'the frequency of the wave was so low'), i.e. about 0.0001 to 0.0002 Hz, far below the 20 Hz lower limit of human hearing that defines infrasound: 'its pressure wave was too low to hear'; checked 2026-12-08",
+      "source": "T. B. Gabrielson, Acoustics Today (2010); Wikipedia, Infrasound",
+      "url": "https://en.wikipedia.org/wiki/Infrasound"
+    },
+    {
+      "claim": "'More than 50 weather stations around the world recorded the wave's passage': 'over 50 weather stations caught it', the overlay's '50+ weather stations'; checked 2026-12-08",
+      "source": "T. B. Gabrielson, Krakatoa and the Royal Society, Acoustics Today, April 2010",
+      "url": "https://www.montana.edu/rmaher/eele217_sp12/krakatoa_sound_2010.pdf"
+    },
+    {
+      "claim": "The wave converged 'through the antipodal point near Medellin, Columbia' and was seen again in New York 23 hours after the explosion; the antipode of Krakatoa is 6.102 N, 74.577 W, inside Colombia, about 110 km from Medellín: 'it met itself on the far side of the world, in Colombia, and rolled back'; Wikipedia adds that barographs saw it four times travelling away from the volcano to its antipode and three times travelling back; checked 2026-12-08",
+      "source": "T. B. Gabrielson, Acoustics Today (2010); Wikipedia, 1883 eruption of Krakatoa; calculation",
+      "url": "https://www.montana.edu/rmaher/eele217_sp12/krakatoa_sound_2010.pdf"
+    },
+    {
+      "claim": "'Roughly, the wave took a day and a half to make each complete circuit of the globe': 'each lap took about a day and a half', the overlay's '1.5 days'; checked 2026-12-08",
+      "source": "T. B. Gabrielson, Krakatoa and the Royal Society, Acoustics Today, April 2010",
+      "url": "https://www.montana.edu/rmaher/eele217_sp12/krakatoa_sound_2010.pdf"
+    },
+    {
+      "claim": "'The barograph in Glasgow recorded seven passages: at 11 hours, 25 hours, 48 hours, 59 hours, 84 hours, 94 hours, and 121 hours (5 days) after the explosion': 'in Glasgow, the barometer jumped 7 times in 5 days'; the overlay's trace puts a spike at each of these hours and moves the wave front so it crosses Glasgow (11,788 km from Krakatoa by great circle) at exactly those hours; checked 2026-12-08",
+      "source": "T. B. Gabrielson, Krakatoa and the Royal Society, Acoustics Today, April 2010",
+      "url": "https://www.montana.edu/rmaher/eele217_sp12/krakatoa_sound_2010.pdf"
+    },
+    {
+      "claim": "Several barographs recorded the wave seven times over five days, and the wave rounded the globe three and a half times: 'what you never heard went around the world', the title's 'lapped Earth'; checked 2026-12-08",
+      "source": "Wikipedia, 1883 eruption of Krakatoa",
+      "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+    }
+  ]
 }
