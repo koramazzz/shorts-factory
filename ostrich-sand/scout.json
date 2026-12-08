@@ -1,0 +1,461 @@
+{
+ "topic": "ostrich-sand",
+ "shots": [
+  {
+   "scene": "danger",
+   "shot": 0,
+   "word": "(start)",
+   "text": "In danger, it lies flat or runs at 70 kilometers an hour.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ostrich lying down",
+   "sheet": "danger-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "2957",
+     "title": "lamb, lying down, cute, sheep, white, wool, spring, livestock, farm animals",
+     "page": "https://pixabay.com/videos/id-2957/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "179207",
+     "title": "cow, meadow, pasture, animals on the farm, lying, grass, group, beef, dairy cows, wildlife",
+     "page": "https://pixabay.com/videos/id-179207/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "127621",
+     "title": "cat, kitten, kitty, feline, bed, adorable, close-up, cute, domestic, domestic cat, floor lamp, focus, animal, fur, indoors, lazy, lying, lying down, mammal, pet, relax, resting, sleeping, sleepy, tabby cat",
+     "page": "https://pixabay.com/videos/id-127621/",
+     "duration": 17.0
+    },
+    {
+     "n": 3,
+     "id": "34473",
+     "title": "woman, reading, book, bed, bedroom, lying down, relaxation, leisure, home, indoors, turning page, literature, concentration, pillow, white bedding, bracelet, brunette, casual clothing, rest, comfort",
+     "page": "https://pixabay.com/videos/id-34473/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "27367",
+     "title": "wolf, gray wolf, wildlife, wild animal, forest, tree, branch, stick, carrying, biting, sniffing, walking, lying down, predator, mammal, canine, fur, alert, woodland, nature",
+     "page": "https://pixabay.com/videos/id-27367/",
+     "duration": 53.0
+    },
+    {
+     "n": 5,
+     "id": "22139",
+     "title": "patient, hospital, stretcher, electrocardiogram, ECG, heartbeat, heart, pulse, cardiology, medical, healthcare, emergency, monitor, waveform, red, monochrome, lying-down, clinic, diagnosis, vital-sign, medical-emergency",
+     "page": "https://pixabay.com/videos/id-22139/",
+     "duration": 6.0
+    },
+    {
+     "n": 6,
+     "id": "2449",
+     "title": "cat, animal, ginger, domestic cat, longhair, sleeping, nap, resting, sleepy, fluffy, fur, close-up, lying down, pet, feline, whisker, paw, remote control, indoors, relaxation, orange",
+     "page": "https://pixabay.com/videos/id-2449/",
+     "duration": 37.0
+    },
+    {
+     "n": 7,
+     "id": "35733",
+     "title": "cat, tabby cat, sleeping, sleep, pet, domestic cat, feline, animal, nap, relaxed, lying down, striped fur, gray fur, wooden desk, indoors, laptop, computer, cozy, cute, rest",
+     "page": "https://pixabay.com/videos/id-35733/",
+     "duration": 8.0
+    },
+    {
+     "n": 8,
+     "id": "29044",
+     "title": "lion, male lion, feeding, eating, meat, raw meat, predator, carnivore, wildlife, mammal, big cat, mane, paw, tongue, jaw, zoo, captive, animal behavior, close-up, lying down",
+     "page": "https://pixabay.com/videos/id-29044/",
+     "duration": 63.0
+    },
+    {
+     "n": 9,
+     "id": "48508",
+     "title": "lamb, sheep, farm animal, livestock, wool, resting, lying down, pasture, grass, tree stump, woodland, forest, rural, nature, cute, flock, outdoors, sunlight, green, animal",
+     "page": "https://pixabay.com/videos/id-48508/",
+     "duration": 29.0
+    },
+    {
+     "n": 10,
+     "id": "15305",
+     "title": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+     "page": "https://pixabay.com/videos/id-15305/",
+     "duration": 15.0
+    },
+    {
+     "n": 11,
+     "id": "330898",
+     "title": "winter, river, forest, landscape, nature, snow, the water, water, trees, rocks, calmed down, decor, flows, calm, wellness",
+     "page": "https://pixabay.com/videos/id-330898/",
+     "duration": 16.0
+    },
+    {
+     "n": 12,
+     "id": "37131",
+     "title": "cat, calico cat, domestic cat, feline, pet, animal, resting, lying down, blinking, looking at camera, garden, foliage, greenery, wild plant, grass, stone, rock, outdoors, nature, tricolor, fur, close-up, serene, white",
+     "page": "https://pixabay.com/videos/id-37131/",
+     "duration": 25.0
+    },
+    {
+     "n": 13,
+     "id": "39010",
+     "title": "cat, white cat, domestic cat, pet, feline, resting, nap, lying down, animal, blanket, gray blanket, indoors, home, cozy, calm, close-up, soft fur, whisker, companion animal, mammal, relaxation",
+     "page": "https://pixabay.com/videos/id-39010/",
+     "duration": 11.0
+    },
+    {
+     "n": 14,
+     "id": "327359",
+     "title": "bird, kingfisher, female, down down, wind wind, water surface, winter",
+     "page": "https://pixabay.com/videos/id-327359/",
+     "duration": 30.0
+    },
+    {
+     "n": 15,
+     "id": "985",
+     "title": "cow, cattle, bovine, livestock, animal, mammal, pasture, meadow, grass, field, countryside, rural, agriculture, nature, red, brown, resting, lying-down, outdoors, coat, calm",
+     "page": "https://pixabay.com/videos/id-985/",
+     "duration": 20.0
+    },
+    {
+     "n": 16,
+     "id": "17715",
+     "title": "polar bear, bear, mammal, Arctic, wildlife, zoo, enclosure, resting, sleeping, lying down, looking up, white fur, rock, rocky habitat, animal portrait, close-up, conservation, endangered species, calm, movement",
+     "page": "https://pixabay.com/videos/id-17715/",
+     "duration": 28.0
+    },
+    {
+     "n": 17,
+     "id": "127622",
+     "title": "dog, pug, purebred, rest, pedigree, pet, close-up, cute, depth of field, dog head, domestic animal, fur, furry, animal, low angle shot, lying down, mammal, pet photography, pet portrait",
+     "page": "https://pixabay.com/videos/id-127622/",
+     "duration": 10.0
+    },
+    {
+     "n": 18,
+     "id": "18284",
+     "title": "cat, short-haired cat, domestic cat, feline, pet, gray fur, amber eye, lying down, resting, head turn, looking away, alert, whisker, cat portrait, studio lighting, black background, short-haired, fluffy, animal, cute, golden eye",
+     "page": "https://pixabay.com/videos/id-18284/",
+     "duration": 31.0
+    },
+    {
+     "n": 19,
+     "id": "147248",
+     "title": "wolf, predator, lying, dangerous, furry, wildlife",
+     "page": "https://pixabay.com/videos/id-147248/",
+     "duration": 21.0
+    }
+   ]
+  },
+  {
+   "scene": "danger",
+   "shot": 1,
+   "word": "or runs",
+   "text": "In danger, it lies flat or runs at 70 kilometers an hour.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ostrich running",
+   "sheet": "danger-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "206294",
+     "title": "horses, animals, wildlife, running, ice, nature",
+     "page": "https://pixabay.com/videos/id-206294/",
+     "duration": 15.0
+    },
+    {
+     "n": 1,
+     "id": "10809",
+     "title": "runner, jogging, beach, shoreline, aerial view, drone, sea, wave, sand, coast, person, shadow, sunlight, running, fitness, exercise, sport, outdoor, seaside, long shadow",
+     "page": "https://pixabay.com/videos/id-10809/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "127526",
+     "title": "ostrich, bird, beak, avian, animals",
+     "page": "https://pixabay.com/videos/id-127526/",
+     "duration": 11.0
+    },
+    {
+     "n": 3,
+     "id": "27539",
+     "title": "running, runner, man, bridge, old bridge, jogging, exercise, fitness, outdoor, forest, tree, fog, mist, hill, concrete, low-angle, athletic clothing, white shirt, black shorts, nature, perspective, movement, woodland",
+     "page": "https://pixabay.com/videos/id-27539/",
+     "duration": 8.0
+    },
+    {
+     "n": 4,
+     "id": "366516",
+     "title": "bird, ostrich, nature, animal",
+     "page": "https://pixabay.com/videos/id-366516/",
+     "duration": 9.0
+    },
+    {
+     "n": 5,
+     "id": "175029",
+     "title": "bird, ostrich, wings, beak, feathers, animal, nature",
+     "page": "https://pixabay.com/videos/id-175029/",
+     "duration": 24.0
+    },
+    {
+     "n": 6,
+     "id": "83405",
+     "title": "bird, nandu, emu, plumage, flightless, pond, water, animal, ostrich, wildlife",
+     "page": "https://pixabay.com/videos/id-83405/",
+     "duration": 20.0
+    },
+    {
+     "n": 7,
+     "id": "120450",
+     "title": "people, running, sprinting, sport, event, race, running race, speed, daylight, happy, men, women, health, fitness, running motivation, marathon, workout, nike, trail, crossfit, fit, exercise, lifestyle, athlete",
+     "page": "https://pixabay.com/videos/id-120450/",
+     "duration": 41.0
+    },
+    {
+     "n": 8,
+     "id": "15748",
+     "title": "running, marathon, runner, race, sport, competition, running shoe, road, asphalt, leg, foot, motion, endurance, fitness, athletic, outdoor, running event, close-up, shadow, sunlight, group",
+     "page": "https://pixabay.com/videos/id-15748/",
+     "duration": 29.0
+    },
+    {
+     "n": 9,
+     "id": "44411",
+     "title": "bird, ostrich, emu, head, animal, flightless bird, eyes, view, fun, ratite",
+     "page": "https://pixabay.com/videos/id-44411/",
+     "duration": 9.0
+    },
+    {
+     "n": 10,
+     "id": "175027",
+     "title": "birds, ostrich, wings, eggs, beak, feathers, animals, nature",
+     "page": "https://pixabay.com/videos/id-175027/",
+     "duration": 26.0
+    },
+    {
+     "n": 11,
+     "id": "80296",
+     "title": "ostrich, bird, beak, wildlife, wild, speed, tail, avian, ornithology, fauna, animal, nature",
+     "page": "https://pixabay.com/videos/id-80296/",
+     "duration": 10.0
+    },
+    {
+     "n": 12,
+     "id": "171274",
+     "title": "ostrich, wings, feathers, beak, animal, nature, park, natural, wild, zoo, portrait",
+     "page": "https://pixabay.com/videos/id-171274/",
+     "duration": 17.0
+    },
+    {
+     "n": 13,
+     "id": "167889",
+     "title": "couple, young, happy, running, smoke, sea, sunset",
+     "page": "https://pixabay.com/videos/id-167889/",
+     "duration": 9.0
+    },
+    {
+     "n": 14,
+     "id": "34091",
+     "title": "handwashing, hand, water, hygiene, cleanliness, sanitation, rinsing, rubbing, palm, finger, wrist, germ, prevention, healthcare, uniform, close-up, running-water, washing, infection-control, gold-ring",
+     "page": "https://pixabay.com/videos/id-34091/",
+     "duration": 24.0
+    },
+    {
+     "n": 15,
+     "id": "120679",
+     "title": "people, running, sprinting, sport, event, race, running race, speed, daylight, happy, men, women, health, fitness, running motivation, marathon, workout, nike, trail, crossfit, fit, exercise, lifestyle, athlete",
+     "page": "https://pixabay.com/videos/id-120679/",
+     "duration": 29.0
+    },
+    {
+     "n": 16,
+     "id": "172621",
+     "title": "eggs, ostrich, bird, mom, baby, animal, cute, nature, beak, feathers, ornithology",
+     "page": "https://pixabay.com/videos/id-172621/",
+     "duration": 28.0
+    },
+    {
+     "n": 17,
+     "id": "167888",
+     "title": "couple, young, happy, running, smoke, sea, sunset",
+     "page": "https://pixabay.com/videos/id-167888/",
+     "duration": 9.0
+    },
+    {
+     "n": 18,
+     "id": "237551",
+     "title": "ostrich, bird, feathers, beak, head, africa, neck, eyes, animal, nature",
+     "page": "https://pixabay.com/videos/id-237551/",
+     "duration": 60.0
+    },
+    {
+     "n": 19,
+     "id": "206632",
+     "title": "man, runner, jogger, running, sport, park, nature",
+     "page": "https://pixabay.com/videos/id-206632/",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "scene": "kick",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Cornered, it can kick hard enough to kill a lion.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "ostrich feet",
+   "sheet": "kick-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "127526",
+     "title": "ostrich, bird, beak, avian, animals",
+     "page": "https://pixabay.com/videos/id-127526/",
+     "duration": 11.0
+    },
+    {
+     "n": 1,
+     "id": "366516",
+     "title": "bird, ostrich, nature, animal",
+     "page": "https://pixabay.com/videos/id-366516/",
+     "duration": 9.0
+    },
+    {
+     "n": 2,
+     "id": "175029",
+     "title": "bird, ostrich, wings, beak, feathers, animal, nature",
+     "page": "https://pixabay.com/videos/id-175029/",
+     "duration": 24.0
+    },
+    {
+     "n": 3,
+     "id": "83405",
+     "title": "bird, nandu, emu, plumage, flightless, pond, water, animal, ostrich, wildlife",
+     "page": "https://pixabay.com/videos/id-83405/",
+     "duration": 20.0
+    },
+    {
+     "n": 4,
+     "id": "4722",
+     "title": "beach, feet, sand, walking, vacation, holidays, summer, foot, travel, sea, water, tropical, barefoot, relaxation, relax, ocean, people, nature, leisure, coast, person, coastline, lifestyle, outdoor, legs, walk, seaside, footprint, seashore, landscape, surf",
+     "page": "https://pixabay.com/videos/id-4722/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "44411",
+     "title": "bird, ostrich, emu, head, animal, flightless bird, eyes, view, fun, ratite",
+     "page": "https://pixabay.com/videos/id-44411/",
+     "duration": 9.0
+    },
+    {
+     "n": 6,
+     "id": "175027",
+     "title": "birds, ostrich, wings, eggs, beak, feathers, animals, nature",
+     "page": "https://pixabay.com/videos/id-175027/",
+     "duration": 26.0
+    },
+    {
+     "n": 7,
+     "id": "171274",
+     "title": "ostrich, wings, feathers, beak, animal, nature, park, natural, wild, zoo, portrait",
+     "page": "https://pixabay.com/videos/id-171274/",
+     "duration": 17.0
+    },
+    {
+     "n": 8,
+     "id": "80296",
+     "title": "ostrich, bird, beak, wildlife, wild, speed, tail, avian, ornithology, fauna, animal, nature",
+     "page": "https://pixabay.com/videos/id-80296/",
+     "duration": 10.0
+    },
+    {
+     "n": 9,
+     "id": "172621",
+     "title": "eggs, ostrich, bird, mom, baby, animal, cute, nature, beak, feathers, ornithology",
+     "page": "https://pixabay.com/videos/id-172621/",
+     "duration": 28.0
+    },
+    {
+     "n": 10,
+     "id": "237551",
+     "title": "ostrich, bird, feathers, beak, head, africa, neck, eyes, animal, nature",
+     "page": "https://pixabay.com/videos/id-237551/",
+     "duration": 60.0
+    },
+    {
+     "n": 11,
+     "id": "85716",
+     "title": "bird, ostrich, strauss, feather, plumage, beak, africa, savannah, south africa, big bird, neck, portrait",
+     "page": "https://pixabay.com/videos/id-85716/",
+     "duration": 11.0
+    },
+    {
+     "n": 12,
+     "id": "80823",
+     "title": "bird, rhea bird, ostrich, flightless, emu, head, invoice, plumage, animal, zoo, slow motion",
+     "page": "https://pixabay.com/videos/id-80823/",
+     "duration": 21.0
+    },
+    {
+     "n": 13,
+     "id": "254",
+     "title": "stairs, steps, feet, walking, people, legs, up, down, concrete, floor, walk, entry, busy, city",
+     "page": "https://pixabay.com/videos/id-254/",
+     "duration": 45.0
+    },
+    {
+     "n": 14,
+     "id": "316456",
+     "title": "beach, nature, sea, sand, summer, ocean, sunset, water, coast, landscape, joy, waves, maldives, seascape, feet, tropical, seashore, shore, dusk, vacations, holiday, legs, fun, horizon, sports",
+     "page": "https://pixabay.com/videos/id-316456/",
+     "duration": 26.0
+    },
+    {
+     "n": 15,
+     "id": "73613",
+     "title": "feet, toes, infant, baby feet, newborn, child, baby, cute, young, barefoot",
+     "page": "https://pixabay.com/videos/id-73613/",
+     "duration": 7.0
+    },
+    {
+     "n": 16,
+     "id": "74052",
+     "title": "tulips, flower, ostrich, flora, blossom, bloom, botany, time lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-74052/",
+     "duration": 5.0
+    },
+    {
+     "n": 17,
+     "id": "112769",
+     "title": "ostrich, farm, bird, animal",
+     "page": "https://pixabay.com/videos/id-112769/",
+     "duration": 25.0
+    },
+    {
+     "n": 18,
+     "id": "112763",
+     "title": "ostrich, farm animals, bird, bison, animals",
+     "page": "https://pixabay.com/videos/id-112763/",
+     "duration": 9.0
+    },
+    {
+     "n": 19,
+     "id": "46882",
+     "title": "children, kids, feet",
+     "page": "https://pixabay.com/videos/id-46882/",
+     "duration": 8.0
+    }
+   ]
+  }
+ ]
+}
