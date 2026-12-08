@@ -104,20 +104,17 @@
    "slot": "2026-12-08T17:00:00+03:00",
    "format": "3d",
    "youtube": {
-    "status": "waiting",
-    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/kzP1DMKq7ZA"
    },
    "tiktok": {
-    "status": "waiting",
-    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    },
    "instagram": {
-    "status": "waiting",
-    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    },
    "facebook": {
-    "status": "waiting",
-    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    }
   },
   "ice-ship": {
@@ -1072,7 +1069,7 @@
    }
   }
  },
- "updated": "2026-12-08T11:57:46+00:00",
+ "updated": "2026-12-08T12:11:29+00:00",
  "notes": [
   "2026-12-08 run: only videos up to 10 MB could be uploaded; Claude in Chrome's file upload is capped at ~10.4 MB per file and Downloads was not connected. Videos marked 'waiting' need a manual upload at their planned slot, or smaller files."
  ]
