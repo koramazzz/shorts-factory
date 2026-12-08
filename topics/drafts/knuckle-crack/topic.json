@@ -23,160 +23,38 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "hands"
-          }
+            "query": "hand cream",
+            "id": "38079",
+            "start": 0.5
+          },
+          "graphics": [
+            {
+              "kind": "title",
+              "kicker": "Myth or fact",
+              "headline": "Cracking causes arthritis",
+              "at": 0.15
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "fingers"
+            "query": "hand close up",
+            "id": "68056",
+            "start": 1
           },
-          "word": "50"
+          "word": "but never his right,"
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "knuckles"
+            "query": "old hands",
+            "id": "186703",
+            "start": 1
           },
-          "word": "years,"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand close up"
-          },
-          "word": "one"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand macro"
-          },
-          "word": "doctor"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "fist"
-          },
-          "word": "cracked"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand gestures"
-          },
-          "word": "his"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hands rubbing"
-          },
-          "word": "left"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand massage"
-          },
-          "word": "knuckles"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand pain"
-          },
-          "word": "but"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "arthritis"
-          },
-          "word": "never"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "wrinkled hands"
-          },
-          "word": "his"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "old hands"
-          },
-          "word": "right,"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "grandmother"
-          },
-          "word": "to"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand silhouette"
-          },
-          "word": "test"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "palm hand"
-          },
-          "word": "what"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "skeleton hand"
-          },
-          "word": "your"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand bones"
-          },
-          "word": "mother"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "anatomy"
-          },
-          "word": "told"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "radiology"
-          },
-          "word": "you."
+          "word": "to test what"
         }
       ],
       "fx": []
@@ -194,80 +72,28 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "mri"
-          }
+            "query": "old photographs",
+            "id": "115324",
+            "start": 1
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Donald Unger, doctor, California",
+              "at": 0.2,
+              "until": 2.8
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "ct scan"
+            "query": "old hands",
+            "id": "3907",
+            "start": 3
           },
-          "word": "mother"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "medical scan"
-          },
-          "word": "and"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "x-ray"
-          },
-          "word": "his"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "joint"
-          },
-          "word": "aunts"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "skeleton"
-          },
-          "word": "warned"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "photo album"
-          },
-          "word": "it"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "old photographs"
-          },
-          "word": "leads"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "vintage photos"
-          },
-          "word": "to"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "calendar"
-          },
-          "word": "arthritis."
+          "word": "it leads to"
         }
       ],
       "fx": []
@@ -286,96 +112,48 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bubbles"
-          }
+            "query": "hourglass",
+            "id": "26452",
+            "start": 1
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 36500,
+              "decimals": 0,
+              "label": "cracks, left hand only",
+              "at": 0.1,
+              "count": 1.0
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "gas bubbles"
+            "query": "senior hands",
+            "id": "63115",
+            "start": 2
           },
-          "word": "least"
+          "word": "he compared",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "His report: Arthritis & Rheumatism, 1998",
+              "at": 0.2,
+              "until": 3.0
+            }
+          ]
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "bubble macro"
+            "query": "hand x-ray",
+            "id": "177206",
+            "start": 0.5
           },
-          "word": "36,500"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "fizzy water"
-          },
-          "word": "cracks"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "soda bubbles"
-          },
-          "word": "later,"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hourglass"
-          },
-          "word": "he"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "stopwatch"
-          },
-          "word": "compared"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "microscope"
-          },
-          "word": "his"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "laboratory"
-          },
-          "word": "hands."
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "medical research"
-          },
-          "word": "No"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hands typing"
-          },
-          "word": "arthritis"
-        },
-        {
-          "broll": {
-            "provider": "pixabay",
-            "kind": "video",
-            "query": "hand waving"
-          },
-          "word": "in"
+          "word": "No arthritis"
         }
       ],
       "fx": []
@@ -390,6 +168,59 @@
         "more",
         "arthritis."
       ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "x-ray",
+            "id": "49812",
+            "start": 7
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "2011 study: 215 people, aged 50 to 89",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hands",
+            "id": "73847",
+            "start": 1
+          },
+          "word": "agreed:",
+          "graphics": [
+            {
+              "kind": "bars",
+              "at": 0.1,
+              "scale": "linear",
+              "highlight": 0,
+              "items": [
+                {
+                  "label": "Knuckle crackers",
+                  "value": 18.1,
+                  "text": "18.1%"
+                },
+                {
+                  "label": "Non-crackers",
+                  "value": 21.5,
+                  "text": "21.5%"
+                }
+              ]
+            },
+            {
+              "kind": "tag",
+              "text": "Hand arthritis, any joint",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
       "fx": []
     },
     {
@@ -402,6 +233,55 @@
         "bubble,",
         "apart."
       ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hand gestures",
+            "id": "168344",
+            "start": 1
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "skeleton hand",
+            "id": "51766",
+            "start": 8
+          },
+          "word": "A 2015 MRI",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "University of Alberta, 2015",
+              "at": 0.2,
+              "until": 2.6
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "bubbles",
+            "id": "125805",
+            "start": 1.5
+          },
+          "word": "a gas bubble,"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hand silhouette",
+            "id": "110442",
+            "start": 2
+          },
+          "word": "forming as the"
+        }
+      ],
       "fx": []
     },
     {
@@ -413,6 +293,37 @@
         "won't",
         "gone."
       ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "clock time lapse",
+            "id": "61621",
+            "start": 1
+          },
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 20,
+              "decimals": 0,
+              "label": "minutes, at most",
+              "at": 0.2,
+              "count": 0.8
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "fizzy water",
+            "id": "72943",
+            "start": 12
+          },
+          "word": "until it's gone."
+        }
+      ],
       "fx": []
     },
     {
@@ -423,6 +334,35 @@
         "not",
         "wearing"
       ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hands typing",
+            "id": "1656",
+            "start": 1
+          },
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Verdict: myth",
+              "at": 0.2,
+              "until": 3.0
+            }
+          ]
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hand gestures",
+            "id": "105758",
+            "start": 1
+          },
+          "word": "not your joints"
+        }
+      ],
       "fx": []
     },
     {
@@ -431,12 +371,30 @@
       "highlight": [
         "follow"
       ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "old hands",
+            "id": "186707",
+            "start": 2
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
       "fx": []
     }
   ],
   "sources": [
     {
-      "claim": "Unger's letter (Arthritis & Rheumatism, 1998), 'Does Knuckle Cracking Lead to Arthritis of the Fingers?': during his childhood his mother, several aunts and, later, his mother-in-law told him cracking his knuckles would lead to arthritis of the fingers; 'For 50 years, the author cracked the knuckles of his left hand at least twice a day'; 'the knuckles on the left were cracked at least 36,500 times, while those on the right cracked rarely and spontaneously'; 'There was no arthritis in either hand, and no apparent differences between the two hands': 'cracked his left at least 36,500 times in 50 years', 'His mother, his aunts, and later his mother-in-law all warned it leads to arthritis', 'In 1998, he compared his hands. No arthritis in either one', overlay 'His report: Arthritis & Rheumatism, 1998'; checked 2026-12-08",
+      "claim": "Unger's letter (Arthritis & Rheumatism, 1998), 'Does Knuckle Cracking Lead to Arthritis of the Fingers?': during his childhood his mother, several aunts and, later, his mother-in-law told him cracking his knuckles would lead to arthritis of the fingers; 'For 50 years, the author cracked the knuckles of his left hand at least twice a day'; 'the knuckles on the left were cracked at least 36,500 times, while those on the right cracked rarely and spontaneously'; 'There was no arthritis in either hand, and no apparent differences between the two hands': 'cracked his left at least 36,500 times in 50 years', 'His mother, his aunts, and later his mother-in-law all warned it leads to arthritis', 'In 1998, he compared his hands. No arthritis in either one', overlays 'cracks, left hand only' (36,500) and 'His report: Arthritis & Rheumatism, 1998'; checked 2026-12-08",
       "source": "Scientific American, Crack Research (2009)",
       "url": "https://www.scientificamerican.com/article/crack-research/"
     },
