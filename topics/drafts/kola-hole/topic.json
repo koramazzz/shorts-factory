@@ -1,0 +1,191 @@
+{
+  "id": "kola-hole",
+  "format": "3d",
+  "ending": "follow",
+  "title": "The Deepest Hole Ever Dug Is 23 cm Wide",
+  "description": "The deepest hole ever dug, the Kola Superdeep Borehole, is only 23 cm wide, narrower than a basketball, and it goes down 12,262 meters. Here it is at true scale.\nSoviet scientists began drilling on the Kola Peninsula, near Russia's border with Norway, on 24 May 1970. By 1989 the hole had reached 12,262 m: you could stack the world's tallest building, the 828 m Burj Khalifa, 14 times inside it, and it goes deeper than the deepest point of the ocean, the Challenger Deep at 10,935 m. At the bottom the rock was about 180 °C, almost twice as hot as expected, and it behaved more like plastic than rock; the heat stopped the drilling, and the project ended in 1995. Even so, the hole covers only 0.2% of the 6,371 km to Earth's center, and about a third of the way through the continental crust there.\nSources: Wikipedia, Kola Superdeep Borehole; Scientific American, How deep is the deepest hole in the world?; Atlas Obscura; NOAA (Challenger Deep); NASA Earth Fact Sheet; The National and Gulf News (Burj Khalifa, 2026).",
+  "hashtags": [
+    "#shorts",
+    "#kolasuperdeepborehole",
+    "#geology",
+    "#science",
+    "#earth"
+  ],
+  "tags": [
+    "kola superdeep borehole",
+    "deepest hole in the world",
+    "deepest hole ever dug",
+    "how deep is the deepest hole",
+    "kola borehole",
+    "deepest hole on earth",
+    "kola hole",
+    "12262 meters",
+    "deeper than the mariana trench",
+    "why did they stop drilling the kola borehole",
+    "soviet drilling project",
+    "earth's crust",
+    "geology facts",
+    "scale comparison",
+    "3d animation"
+  ],
+  "overlay": "kola-hole",
+  "textures": [
+    "earth"
+  ],
+  "pronounce": {
+    "1970": "nineteen seventy",
+    "1989": "nineteen eighty-nine"
+  },
+  "data": {
+    "depth": 12262,
+    "widthCm": 23,
+    "ballCm": 24,
+    "started": 1970,
+    "reached": 1989,
+    "tower": {
+      "height": 828,
+      "count": 14
+    },
+    "trench": 10935,
+    "tempC": 180,
+    "earthRadiusKm": 6371,
+    "percent": "0.2%",
+    "site": {
+      "lat": 69.3965,
+      "lon": 30.61
+    },
+    "labels": {
+      "width": "23 cm",
+      "ball": "basketball, 24 cm",
+      "tower": "tallest building, 828 m",
+      "trench": "deepest ocean, 10,935 m",
+      "temp": "180 °C",
+      "tempKicker": "almost twice the forecast",
+      "center": "Earth's center, 6,371 km",
+      "hole": "the hole",
+      "years": "1970 → 1989",
+      "place": "Kola Peninsula, Russia",
+      "depthUnit": "m",
+      "room": "+670 m to spare",
+      "deeper": "+1,327 m deeper",
+      "stopped": "drilling stopped",
+      "percentKicker": "of the way to the center"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A hole you could cover with a basketball goes down 12 kilometers. Why did it take 19 years, and why did it stop?",
+      "highlight": [
+        "basketball",
+        "12",
+        "19",
+        "stop?"
+      ]
+    },
+    {
+      "id": "start",
+      "text": "In 1970, the Soviets started drilling on Russia's Kola Peninsula.",
+      "highlight": [
+        "1970,",
+        "kola"
+      ]
+    },
+    {
+      "id": "towers",
+      "text": "Stack the world's tallest building 14 times inside it, and there's still room.",
+      "highlight": [
+        "14",
+        "room."
+      ]
+    },
+    {
+      "id": "trench",
+      "text": "It goes deeper than the deepest point of the ocean.",
+      "highlight": [
+        "deeper",
+        "ocean."
+      ]
+    },
+    {
+      "id": "bottom",
+      "text": "By 1989: 12,262 meters, and rock at 180 degrees Celsius,",
+      "highlight": [
+        "12,262",
+        "180"
+      ]
+    },
+    {
+      "id": "heat",
+      "text": "almost twice the forecast, too hot to keep drilling.",
+      "highlight": [
+        "twice",
+        "hot"
+      ]
+    },
+    {
+      "id": "zoom",
+      "text": "Zoom out. The center is 6,371 kilometers down. The hole covers 0.2 percent.",
+      "highlight": [
+        "center,",
+        "6,371",
+        "0.2"
+      ]
+    },
+    {
+      "id": "follow",
+      "text": "Our deepest hole barely scratches Earth. Follow for more.",
+      "highlight": [
+        "scratches",
+        "follow"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Kola Superdeep Borehole: 'five 23-centimetre-diameter (9 in) boreholes'; Scientific American: 'only nine inches in diameter (that's about 23 centimeters)': 'A hole you could cover with a basketball' (23 cm < 24 cm), the overlay's '23 cm'; checked 2026-12-08",
+      "source": "Wikipedia, Kola Superdeep Borehole; Scientific American, How deep is the deepest hole in the world?",
+      "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    },
+    {
+      "claim": "Size 7 basketball diameter about 24 cm: the overlay's 'basketball, 24 cm' and the ball beside the hole; checked 2026-12-08",
+      "source": "Dimensions.com, Basketball",
+      "url": "https://www.dimensions.com/element/basketball"
+    },
+    {
+      "claim": "'The third hole reached 12,262 metres (40,230 ft) in 1989'; 'Drilling at Kola SG-3 began on 24 May 1970'; 1989 - 1970 = 19 years: 'goes down 12 kilometers' (12.262 km), 'Why did it take 19 years', 'In 1970, the Soviets started drilling', 'By 1989: 12,262 meters'; checked 2026-12-08",
+      "source": "Wikipedia, Kola Superdeep Borehole",
+      "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    },
+    {
+      "claim": "Conducted 'by the Soviet Union in the Pechengsky District of the Kola Peninsula, near the Russian border with Norway': 'Russia's Kola Peninsula', the overlay's 'Kola Peninsula, Russia'; site coordinates 69.3965 N, 30.6100 E (69°23′47″N 30°36′36″E) from the same page; checked 2026-12-08",
+      "source": "Wikipedia, Kola Superdeep Borehole",
+      "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    },
+    {
+      "claim": "Burj Khalifa is 'the world's tallest building at 828 metres' (The National, Aug 2026); Gulf News (Oct 2026): it 'has held the record for the tallest building since 2010', Jeddah Tower is at about 466 m with completion targeted for late 2028; 14 x 828 = 11,592 m < 12,262 m (15 x 828 = 12,420 m would not fit): 'Stack the world's tallest building 14 times inside it, and there's still room'; checked 2026-12-08",
+      "source": "The National, Jeddah Tower soars past Burj Khalifa's midpoint; Gulf News, Jeddah Tower crosses 116 floors",
+      "url": "https://gulfnews.com/business/property/jeddah-tower-crosses-116-floors-completion-timeline-moves-1.500699924"
+    },
+    {
+      "claim": "Challenger Deep 10,935 m (±6 m) below mean sea level, the deepest point of the ocean; 12,262 > 10,935: 'It goes deeper than the deepest point of the ocean', the overlay's '10,935 m'; checked 2026-12-08",
+      "source": "NOAA, Revised depth of the Challenger Deep (Deep Sea Research I, 2021)",
+      "url": "https://repository.library.noaa.gov/view/noaa/33477"
+    },
+    {
+      "claim": "Temperatures 'reached 180 °C (or 356 °F) at the bottom of the hole', against 'the expected 100 °C (212 °F)' (Atlas Obscura); 'around 180 degrees Celsius ... almost twice as hot as they'd predicted' (Scientific American); Wikipedia: the fourth hole was stopped 'due to higher-than-expected temperatures of 180 °C (356 °F)': 'rock at 180 degrees Celsius, almost twice the forecast, too hot to keep drilling'; checked 2026-12-08",
+      "source": "Scientific American; Atlas Obscura, Kola Superdeep Borehole; Wikipedia",
+      "url": "https://www.atlasobscura.com/places/kola-superdeep-borehole"
+    },
+    {
+      "claim": "Earth's mean radius 6,371 km; 12.262 / 6,371 = 0.19%, rounded to 0.2%: 'The center is 6,371 kilometers down. The hole covers 0.2 percent'; the globe in the zoom shot is NASA Blue Marble imagery at true scale; checked 2026-12-08",
+      "source": "NASA Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    {
+      "claim": "Calculations: 12,262 - 14 x 828 = 670 m to spare; 12,262 - 10,935 = 1,327 m deeper than the Challenger Deep: the overlay's '+670 m to spare' and '+1,327 m deeper'; checked 2026-12-08",
+      "source": "Calculation from the figures above",
+      "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    }
+  ]
+}
