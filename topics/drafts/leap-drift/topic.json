@@ -1,0 +1,190 @@
+{
+  "id": "leap-drift",
+  "format": "3d",
+  "ending": "follow",
+  "title": "What If We Deleted Leap Day? 750 Years",
+  "description": "What if there were no leap years? The calendar would slip almost 1 day every 4 years against the seasons, and in about 750 years July would land in the middle of winter.\nThe seasons repeat every 365.2422 days, almost 6 hours more than a 365-day calendar. Leap day, February 29, collects those hours every 4 years. Delete it and the calendar drifts about 24 days a century; half a year of drift, 182.6 days, takes about 754 years, which puts July where January is now in the Northern Hemisphere. This is not only a thought experiment: the old Julian calendar was just 11 minutes 14 seconds a year too long, and by the 16th century the spring equinox had moved 10 days. So in 1582 Pope Gregory XIII dropped 10 days: 4 October 1582 was followed by 15 October.\nSources: Britannica, The Gregorian calendar; Britannica, Ten Days That Vanished; timeanddate.com, Julian to Gregorian switch.",
+  "hashtags": [
+    "#shorts",
+    "#leapyear",
+    "#calendar",
+    "#whatif",
+    "#science"
+  ],
+  "tags": [
+    "what if there were no leap years",
+    "why do we have leap years",
+    "leap day explained",
+    "leap year explained",
+    "february 29",
+    "why leap years exist",
+    "calendar drift",
+    "gregorian calendar",
+    "julian calendar",
+    "1582 calendar change",
+    "10 days missing 1582",
+    "how long is a year",
+    "tropical year",
+    "what if",
+    "3d animation"
+  ],
+  "overlay": "leap-drift",
+  "textures": [],
+  "pronounce": {
+    "1582": "fifteen eighty-two"
+  },
+  "data": {
+    "yearDays": 365.2422,
+    "extraHours": "+5 h 49 min",
+    "driftPerCentury": 24,
+    "flipYears": 754,
+    "julianError": "11 min 14 s",
+    "julianOff": 10,
+    "jump": {
+      "year": 1582,
+      "month": "October 1582",
+      "from": 4,
+      "to": 15
+    },
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "weekdays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "octoberStart": 0,
+    "labels": {
+      "yearUnit": "days",
+      "leap": "Feb 29",
+      "perCentury": "days of drift per century",
+      "noLeap": "no leap days",
+      "north": "Northern Hemisphere",
+      "julian": "too long, every year",
+      "off": "days off by 1582",
+      "perFour": "almost 1 day lost every 4 years",
+      "years": "years",
+      "day": "1 day = 24 h"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Without leap day, your calendar would lose almost 1 day every 4 years. How long until July lands in winter?",
+      "highlight": [
+        "without",
+        "1",
+        "4",
+        "july",
+        "winter?"
+      ]
+    },
+    {
+      "id": "year",
+      "text": "A year of seasons is 365 days and almost 6 hours.",
+      "highlight": [
+        "365",
+        "6"
+      ]
+    },
+    {
+      "id": "leap",
+      "text": "Every 4 years, those hours make a day: February 29.",
+      "highlight": [
+        "4",
+        "29."
+      ]
+    },
+    {
+      "id": "delete",
+      "text": "Delete it, and the calendar slips 24 days a century against the seasons.",
+      "highlight": [
+        "delete",
+        "24"
+      ]
+    },
+    {
+      "id": "flip",
+      "text": "After about 750 years, July sits in the middle of winter, up north.",
+      "highlight": [
+        "750",
+        "winter,"
+      ]
+    },
+    {
+      "id": "julian",
+      "text": "It has happened. The old calendar ran just 11 minutes a year too long,",
+      "highlight": [
+        "happened.",
+        "11"
+      ]
+    },
+    {
+      "id": "jump",
+      "text": "so by 1582 it was 10 days off. October 4 was followed by October 15.",
+      "highlight": [
+        "10",
+        "4",
+        "15."
+      ]
+    },
+    {
+      "id": "follow",
+      "text": "Leap day is the patch that keeps July in summer. Follow for more.",
+      "highlight": [
+        "patch",
+        "summer.",
+        "follow"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The correct length of the tropical year is '365.242199 days' (Britannica, The Gregorian calendar); 0.242199 x 24 h = 5.81 h = 5 h 49 min: 'A year of seasons is 365 days and almost 6 hours', the overlay's '365.2422 days' and '+5 h 49 min'; checked 2026-12-08",
+      "source": "Britannica, The Gregorian calendar",
+      "url": "https://www.britannica.com/science/calendar/The-Gregorian-calendar"
+    },
+    {
+      "claim": "Calculation from the tropical year above: a 365-day calendar falls 0.2422 days a year behind the seasons, 0.97 days every 4 years and 24.2 days a century; half a year of drift, 182.6 days, takes 182.6 / 0.2422 = 754 years: 'lose almost 1 day every 4 years', 'Every 4 years, those hours make a day', 'slips 24 days a century', 'After about 750 years, July sits in the middle of winter, up north' (July then falls where January is in the seasons); checked 2026-12-08",
+      "source": "Calculation from Britannica, The Gregorian calendar",
+      "url": "https://www.britannica.com/science/calendar/The-Gregorian-calendar"
+    },
+    {
+      "claim": "The Julian year was '11 minutes and 14 seconds longer than the tropical year'; the October 1582 change was 'to bring the vernal equinox from March 11 back to March 21'; 'the Feast of St. Francis of Assisi on October 4, 1582, was directly followed by October 15': 'The old calendar ran just 11 minutes a year too long, so by 1582 it was 10 days off. October 4 was followed by October 15', the overlay's '11 min 14 s' and October 1582 page; checked 2026-12-08",
+      "source": "Britannica, Ten Days That Vanished: The Switch to the Gregorian Calendar",
+      "url": "https://www.britannica.com/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar"
+    },
+    {
+      "claim": "'By 1545, however, the vernal equinox, which was used in determining Easter, had moved 10 days from its proper date'; the papal bull Inter gravissimas was issued on 24 February 1582 (description); the Gregorian leap-year rule skips century years not divisible by 400; timeanddate: the papal bull 'decreed that 10 days be dropped'; checked 2026-12-08",
+      "source": "Britannica, The Gregorian calendar; timeanddate.com, Julian to Gregorian switch",
+      "url": "https://www.timeanddate.com/calendar/julian-gregorian-switch.html"
+    },
+    {
+      "claim": "Weekdays continued unbroken across the switch: Python's proleptic Gregorian calendar gives Friday for 15 October 1582, so 4 October 1582 was a Thursday and 1 October a Monday; the overlay's October 1582 page starts on a Monday the 1st; checked 2026-12-08",
+      "source": "Calculation (Python datetime) from the dates in Britannica, Ten Days That Vanished",
+      "url": "https://www.britannica.com/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar"
+    }
+  ]
+}
