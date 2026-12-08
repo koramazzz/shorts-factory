@@ -150,7 +150,7 @@
     pageMesh.material.forEach(m => { m.opacity = page; });
   }
 
-  // the October 1582 page: days 5 to 14 fade out (gone 0..1), then 15 onward slide back ten cells (slide 0..1)
+  // the October 1582 page: days 5 to 14 fade out (gone 0..1), then 15 onward move back ten cells (slide 0..1)
   function drawPage(gone, slide, hot) {
     const P = CFG.page, c = pageCtx, [w, h] = P.px, J = D.jump, [gx, gy, gw, gh] = P.grid;
     c.clearRect(0, 0, w, h);
@@ -161,11 +161,16 @@
     c.font = font(700, 40); c.fillStyle = P.mute;
     D.weekdays.forEach((d, i) => c.fillText(d, gx + cw * (i + 0.5), gy - 36));
     const cell = k => [gx + cw * ((k % 7) + 0.5), gy + rh * (Math.floor(k / 7) + 0.5)];
+    // a day at its cell k with opacity alpha; the days after the gap fade from their old cells into
+    // their new ones ten cells back, rather than sliding across the rows
+    const placed = [];
     for (let d = 1; d <= 31; d++) {
       const lost = d > J.from && d < J.to, k0 = D.octoberStart + d - 1;
-      let [x, y] = cell(k0), alpha = 1;
-      if (lost) alpha = 1 - gone;
-      if (d >= J.to) { const [x1, y1] = cell(k0 - (J.to - J.from - 1)); x = K.lerp(x, x1, slide); y = K.lerp(y, y1, slide); }
+      if (d >= J.to) placed.push([d, k0, 1 - slide], [d, k0 - (J.to - J.from - 1), slide]);
+      else placed.push([d, k0, lost ? 1 - gone : 1]);
+    }
+    for (const [d, k, alpha] of placed) {
+      const lost = d > J.from && d < J.to, [x, y] = cell(k);
       if (alpha <= 0) continue;
       const key = d === J.from || d === J.to;
       c.globalAlpha = alpha;
