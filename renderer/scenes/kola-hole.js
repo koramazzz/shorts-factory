@@ -38,13 +38,15 @@
     nearShare: 0.05,                               // near clip plane as a share of the camera distance
     openNear: 60000, openFar: 600000,              // the near half is cut away closer than openNear (m)
     cut: 0.01,                                      // where the cut plane sits (m in front of the face)
+    discFrom: 2000000, slice: 3,                    // the cutaway opens between these distances (m, times discFrom)
+    siteTo: 150000,                                 // the ground and section hide beyond this camera distance (m)
     settle: 1.0, pull: 1.6, pop: 0.3,
     line: { width: 6, minPx: 6 },                   // the hole as a line, once its true width is thinner than minPx
     gauge: { offset: 150, every: 2000, tick: 26, gap: 18 },
     glow: { radius: 120, pulse: 0.25, hz: 1.4, color: [255, 120, 40] },
     stat: { y: 250, kickerGap: 100 }, tipGap: 70, labelGap: 70, pillY: 0.12, margin: 60,
   };
-  let K, D, R, scene, camera, earth, clipPlane, disc, ocean, ballMesh;
+  let K, D, R, scene, camera, earth, clipPlane, disc, ocean, ballMesh, site;
   const { V } = SPACE;
   const Rm = () => D.earthRadiusKm * 1000;
   const center = () => V([0, -Rm() - CFG.earth.sink, 0]);
@@ -148,30 +150,40 @@
     const fill = new THREE.DirectionalLight(0xcfe0ff, Lt.fillPower); fill.position.set(...Lt.fill); scene.add(fill);
     clipPlane = new THREE.Plane(V([0, 0, -1]), CFG.cut);
     earth = planet(); disc = coreDisc();
-    scene.add(earth, disc, sectionFace(), ...groundPlanes(), ...hole());
+    site = new THREE.Group(); site.add(sectionFace(), ...groundPlanes(), ...hole());
+    scene.add(earth, disc, site);
     const O = CFG.ocean;
     ocean = new THREE.Mesh(new THREE.PlaneGeometry(O.x[1] - O.x[0], D.trench),
       new THREE.MeshBasicMaterial({ color: O.color, transparent: true, opacity: 0, depthWrite: false }));
     ocean.position.set((O.x[0] + O.x[1]) / 2, -D.trench / 2, 0.01);
-    scene.add(ocean);
+    site.add(ocean);
     ballMesh = SPACE.basketball(K, CFG.ball);
     const br = D.ballCm / 200; ballMesh.scale.setScalar(br);
     ballMesh.position.set(D.widthCm / 200 + CFG.ball.gap + br, br, -br - 0.02);
-    scene.add(ballMesh);
+    site.add(ballMesh);
   };
 
   // ---------- camera ----------
   const poseOf = p => ({ eye: V(p.at).add(V(p.dir).normalize().multiplyScalar(p.dist)), target: V(p.at), up: V([0, 1, 0]), fov: CFG.fov });
   // the near half of the planet is cut away while the camera is close to the site (or always, `open`)
+  // the aim point follows the distance itself (not its log), squared, so a deep zoom keeps looking at
+  // the site, with the camera above ground, until it is far enough out to take in its next target
   function aim(a, b = a, p = 0, open = false) {
-    const pose = SPACE.blendPose(poseOf(a), poseOf(b), p);
+    const pa = poseOf(a), pb = poseOf(b), pose = SPACE.blendPose(pa, pb, p);
+    const d = pose.eye.distanceTo(pose.target), da = a.dist, db = b.dist;
+    const w = da === db ? p : K.clamp((d - da) / (db - da)) ** 2;   // squared: stay above ground on the way out
+    const target = pa.target.clone().lerp(pb.target, w);
+    pose.eye = target.clone().add(pose.eye.clone().sub(pose.target)); pose.target = target;
     SPACE.aimCamera(camera, pose);
-    const d = pose.eye.distanceTo(pose.target);
-    const far = open ? 0 : K.seg(Math.log(pose.eye.length()), Math.log(CFG.openNear), Math.log(CFG.openFar));
+    // closed while the camera is far from the site, except in the cutaway, which slices the near half
+    // away as the camera pulls out past discFrom
+    const far = open ? 1 - K.seg(Math.log(d), Math.log(CFG.discFrom), Math.log(CFG.discFrom * CFG.slice))
+                     : K.seg(Math.log(pose.eye.length()), Math.log(CFG.openNear), Math.log(CFG.openFar));
     const planetInView = open || far > 0;
     SPACE.clip(camera, d * CFG.nearShare, planetInView ? d * 20 + 2 * Rm() : d * 20);
     clipPlane.constant = CFG.cut + far * 3 * Rm();
-    disc.visible = open;
+    disc.visible = open && d > CFG.discFrom;
+    site.visible = d < CFG.siteTo;
     return d;
   }
   const glide = (from, to, t, span = CFG.settle, open = false) => aim(from, to, K.ease(K.seg(t, 0, span)), open);
