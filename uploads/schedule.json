@@ -1,0 +1,1067 @@
+{
+ "timezone": "Europe/Istanbul",
+ "slots": [
+  "14:00",
+  "17:00",
+  "20:00",
+  "23:00",
+  "02:00"
+ ],
+ "videos": {
+  "planets-gap": {
+   "youtube": {
+    "status": "published"
+   },
+   "tiktok": {
+    "status": "published"
+   },
+   "instagram": {
+    "status": "published"
+   },
+   "facebook": {
+    "status": "published"
+   },
+   "published_title": "7 Planets, 1 Moon Gap: Do They Fit?"
+  },
+  "sun-scale": {
+   "youtube": {
+    "status": "published"
+   },
+   "tiktok": {
+    "status": "published"
+   },
+   "instagram": {
+    "status": "not_posted",
+    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+   },
+   "facebook": {
+    "status": "not_posted",
+    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+   },
+   "published_title": "Sun as a Basketball: Next Star 6,930 km"
+  },
+  "water-ball": {
+   "youtube": {
+    "status": "published"
+   },
+   "tiktok": {
+    "status": "published"
+   },
+   "instagram": {
+    "status": "published"
+   },
+   "facebook": {
+    "status": "published"
+   }
+  },
+  "mariana-everest": {
+   "youtube": {
+    "status": "published"
+   },
+   "tiktok": {
+    "status": "published"
+   },
+   "instagram": {
+    "status": "published"
+   },
+   "facebook": {
+    "status": "published"
+   }
+  },
+  "iss-sunrises": {
+   "youtube": {
+    "status": "published"
+   },
+   "tiktok": {
+    "status": "published"
+   },
+   "instagram": {
+    "status": "not_posted",
+    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+   },
+   "facebook": {
+    "status": "not_posted",
+    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+   }
+  },
+  "lightning-sun": {
+   "youtube": {
+    "status": "published"
+   },
+   "tiktok": {
+    "status": "published"
+   },
+   "instagram": {
+    "status": "not_posted",
+    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+   },
+   "facebook": {
+    "status": "not_posted",
+    "note": "not found on this platform on 2026-12-08; left alone (already posted elsewhere)"
+   }
+  },
+  "dna-thread": {
+   "slot": "2026-12-08T17:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 13.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "ice-ship": {
+   "slot": "2026-12-08T20:00:00+03:00",
+   "format": "ai",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "light-tick": {
+   "slot": "2026-12-08T23:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "angel-steps": {
+   "slot": "2026-12-09T02:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 48.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 48.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 48.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 48.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "squid-eye": {
+   "slot": "2026-12-09T14:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "banana-clone": {
+   "slot": "2026-12-09T17:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 40.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 40.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 40.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 40.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "cash-stack": {
+   "slot": "2026-12-09T20:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 13.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 13.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 13.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 13.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "bee-jar": {
+   "slot": "2026-12-09T23:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 29.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 29.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 29.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 29.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "people-circle": {
+   "slot": "2026-12-10T02:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "cloud-weight": {
+   "slot": "2026-12-10T14:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 33.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 33.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 33.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 33.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "fastball": {
+   "slot": "2026-12-10T17:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "cornfield-volcano": {
+   "slot": "2026-12-10T20:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "cleo-moon": {
+   "slot": "2026-12-10T23:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 18.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "fish-memory": {
+   "slot": "2026-12-11T02:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 55.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 55.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 55.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 55.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "blind-spot": {
+   "slot": "2026-12-11T14:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 10.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 10.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 10.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 10.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "ice-canyon": {
+   "slot": "2026-12-11T17:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 24.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 24.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 24.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 24.0 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "gold-cube": {
+   "slot": "2026-12-11T20:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "iguana-raft": {
+   "slot": "2026-12-11T23:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 50.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 50.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 50.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 50.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "gravity-tunnel": {
+   "slot": "2026-12-12T02:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "long-train": {
+   "slot": "2026-12-12T14:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 37.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 37.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 37.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 37.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "microwave": {
+   "slot": "2026-12-12T17:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "no-birds": {
+   "slot": "2026-12-12T20:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 47.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 47.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 47.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 47.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "wall-moon": {
+   "slot": "2026-12-12T23:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 11.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "olive-press": {
+   "slot": "2026-12-13T02:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 23.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 23.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 23.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 23.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "shadow-earth": {
+   "slot": "2026-12-13T14:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 16.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 16.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 16.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 16.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "phantom-jam": {
+   "slot": "2026-12-13T17:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 35.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 35.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 35.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 35.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "ear-chain": {
+   "slot": "2026-12-13T20:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "proto-tower": {
+   "slot": "2026-12-13T23:00:00+03:00",
+   "format": "ai",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "ant-sized": {
+   "slot": "2026-12-14T02:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 21.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 21.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 21.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 21.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "qanat": {
+   "slot": "2026-12-14T14:00:00+03:00",
+   "format": "ai",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 41.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 41.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 41.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 41.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "pisa-dig": {
+   "slot": "2026-12-14T17:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "rainbow-ring": {
+   "slot": "2026-12-14T20:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 25.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 25.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 25.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 25.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "big-digger": {
+   "slot": "2026-12-14T23:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 15.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 15.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 15.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 15.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "rogue-wave": {
+   "slot": "2026-12-15T02:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 50.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 50.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 50.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 50.8 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "toilet-swirl": {
+   "slot": "2026-12-15T14:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 13.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 13.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 13.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 13.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "sea-cable": {
+   "slot": "2026-12-15T17:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 39.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 39.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 39.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 39.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "paper-fold": {
+   "slot": "2026-12-15T20:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 24.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 24.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 24.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 24.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "sky-river": {
+   "slot": "2026-12-15T23:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 29.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 29.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 29.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 29.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "jet-wing": {
+   "slot": "2026-12-16T02:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "steak-sear": {
+   "slot": "2026-12-16T14:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 30.7 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 30.7 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 30.7 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 30.7 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "wrong-resistor": {
+   "slot": "2026-12-16T17:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "chameleon-color": {
+   "slot": "2026-12-16T20:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 19.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 19.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 19.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 19.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "wifi-eyes": {
+   "slot": "2026-12-16T23:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 11.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 11.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 11.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 11.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "camel-hump": {
+   "slot": "2026-12-17T02:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 26.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 26.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 26.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 26.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "krakatoa-boom": {
+   "slot": "2026-12-17T14:00:00+03:00",
+   "format": "3d",
+   "youtube": {
+    "status": "planned"
+   },
+   "tiktok": {
+    "status": "planned"
+   },
+   "instagram": {
+    "status": "planned"
+   },
+   "facebook": {
+    "status": "planned"
+   }
+  },
+  "tulip-virus": {
+   "slot": "2026-12-17T17:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 41.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 41.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 41.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 41.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "gps-dark": {
+   "slot": "2026-12-17T23:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 41.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 41.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 41.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 41.4 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "egg-day": {
+   "slot": "2026-12-18T14:00:00+03:00",
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "file 24.9 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+   }
+  },
+  "knuckle-crack": {
+   "slot": null,
+   "youtube": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   }
+  },
+  "grid-pulse": {
+   "slot": null,
+   "youtube": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "no free slot within 10 days that keeps formats alternating"
+   }
+  }
+ },
+ "updated": "2026-12-08T11:13:46+00:00"
+}
