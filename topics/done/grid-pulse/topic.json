@@ -57,7 +57,7 @@
             "kind": "video",
             "query": "kettle kitchen",
             "id": "233902",
-            "start": 10
+            "start": 28.5
           },
           "word": "your kettle"
         },
@@ -188,9 +188,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "city lights turning on",
-            "id": "212404",
-            "start": 4
+            "query": "light bulb",
+            "id": "122",
+            "start": 1
           },
           "graphics": [
             {
