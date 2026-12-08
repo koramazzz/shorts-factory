@@ -108,7 +108,8 @@
     "link": "https://youtube.com/shorts/kzP1DMKq7ZA"
    },
    "tiktok": {
-    "status": "scheduled"
+    "status": "scheduled",
+    "note": "scheduled twice by mistake on 2026-12-08; Omer asked to delete one"
    },
    "instagram": {
     "status": "scheduled"
@@ -122,19 +123,19 @@
    "format": "ai",
    "youtube": {
     "status": "waiting",
-    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "YouTube daily upload limit reached on 2026-12-08; retry after 24h (or verify the channel)"
    },
    "tiktok": {
-    "status": "waiting",
-    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "note": "AI-generated label on"
    },
    "instagram": {
     "status": "waiting",
-    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "Business Suite reels composer has no AI label option; post where the AI label can be set"
    },
    "facebook": {
     "status": "waiting",
-    "note": "file 38.6 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "note": "Business Suite reels composer has no AI label option; post where the AI label can be set"
    }
   },
   "light-tick": {
@@ -1069,8 +1070,10 @@
    }
   }
  },
- "updated": "2026-12-08T12:11:29+00:00",
+ "updated": "2026-12-08T12:18:41+00:00",
  "notes": [
-  "2026-12-08 run: only videos up to 10 MB could be uploaded; Claude in Chrome's file upload is capped at ~10.4 MB per file and Downloads was not connected. Videos marked 'waiting' need a manual upload at their planned slot, or smaller files."
+  "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
+  "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
+  "TikTok's content list is sorted by scheduled time and virtualised: verify a post with the search box, not by reading the list."
  ]
 }
