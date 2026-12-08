@@ -1,0 +1,120 @@
+{
+  "id": "ostrich-sand",
+  "format": "footage",
+  "ending": "loop",
+  "title": "Ostriches Don't Hide. They Run 70 km/h",
+  "description": "Do ostriches bury their heads in the sand? No. The myth is about 2,000 years old, and it starts with the Roman writer Pliny the Elder.\nIn Book 10 of his Natural History, Pliny wrote that ostriches \"imagine, when they have thrust their head and neck into a bush, that the whole of the body is concealed\". What people really saw: ostriches lay their eggs in shallow holes dug in the ground, and both parents lower their heads into the nest to turn the eggs with their beaks several times a day. From far away the head seems to disappear. When danger comes, an ostrich lies flat with its neck stretched along the ground to blend in, or it runs, at up to 70 km/h (43 mph), and a cornered ostrich can kick hard enough to kill a lion.\nSources: Live Science, Do ostriches really bury their heads in the sand? (speed from the Smithsonian's National Zoo); McGill Office for Science and Society; BBC Science Focus; National Geographic.",
+  "hashtags": ["#shorts", "#ostrich", "#animals", "#mythbusting", "#nature"],
+  "tags": [
+    "do ostriches bury their heads in the sand",
+    "ostrich head in sand",
+    "ostrich myth",
+    "ostrich facts",
+    "why do ostriches put their heads in the ground",
+    "ostrich nest",
+    "ostrich eggs",
+    "how fast can an ostrich run",
+    "ostrich kick",
+    "pliny the elder",
+    "animal myths",
+    "myth or fact",
+    "bird facts",
+    "wildlife facts",
+    "animal facts"
+  ],
+  "overlay": "doc",
+  "textures": [],
+  "pronounce": {
+    "Pliny": "Plinny"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Ostriches hide by burying their heads in the sand. That story is 2,000 years old, but you will never catch one doing it. Why?",
+      "highlight": ["burying", "2,000", "never"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich head"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "sand desert dunes"}, "word": "That story"},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich walking"}, "word": "but you will never"}
+      ]
+    },
+    {
+      "id": "pliny",
+      "text": "It began with a Roman writer, Pliny the Elder.",
+      "highlight": ["roman", "pliny"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "roman statue"},
+         "graphics": [{"kind": "tag", "text": "Pliny the Elder, Natural History", "at": 0.6}]}
+      ]
+    },
+    {
+      "id": "bush",
+      "text": "He wrote that they push their heads into a bush and think they are hidden.",
+      "highlight": ["bush", "hidden."],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "bush shrub wind"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich close up"}, "word": "and think"}
+      ]
+    },
+    {
+      "id": "nest",
+      "text": "Here is what people really saw. The nest is a shallow hole in the ground.",
+      "highlight": ["really", "hole"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostriches savanna"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich eggs"}, "word": "The nest"}
+      ]
+    },
+    {
+      "id": "turn",
+      "text": "Both parents dip their heads in to turn the eggs, several times a day.",
+      "highlight": ["dip", "eggs,"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich pecking ground"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich head down"}, "word": "several times"}
+      ]
+    },
+    {
+      "id": "far",
+      "text": "From far away, the head seems to vanish into the sand.",
+      "highlight": ["far", "vanish"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich grazing"}}
+      ]
+    },
+    {
+      "id": "danger",
+      "text": "In danger, it lies flat with its neck on the ground, or runs at 70 kilometers an hour.",
+      "highlight": ["flat", "70"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich sitting"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich running"}, "word": "or runs",
+         "graphics": [{"kind": "stat", "value": 70, "suffix": " km/h", "label": "top speed", "decimals": 0, "at": 0.4, "count": 0.8}]}
+      ]
+    },
+    {
+      "id": "kick",
+      "text": "Cornered, it can kick hard enough to kill a lion.",
+      "highlight": ["kick", "lion."],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich legs"}},
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "lion"}, "word": "kill a lion."}
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "It never hides its head. Yet 2,000 years on, people still say",
+      "highlight": ["never", "still"],
+      "shots": [
+        {"broll": {"provider": "pixabay", "kind": "video", "query": "ostrich"}}
+      ]
+    }
+  ],
+  "sources": [
+    {"claim": "Ostriches do not bury their heads in the sand ('No, they do not, but they sometimes look like they are'); the belief 'may have been created by the Roman naturalist Pliny the Elder' 'around 2,000 years ago': 'Ostriches hide by burying their heads in the sand. That story is 2,000 years old', 'It began with a Roman writer, Pliny the Elder'; checked 2026-12-08", "source": "Live Science, Do ostriches really bury their heads in the sand?", "url": "https://www.livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand"},
+    {"claim": "Pliny, Natural History Book 10: 'they imagine, when they have thrust their head and neck into a bush, that the whole of the body is concealed' (quoted by Live Science); National Geographic calls the myth 'a threadbare, 2,000-year-old hand-me-down from the Roman naturalist Pliny': 'He wrote that they push their heads into a bush and think they are hidden'; checked 2026-12-08", "source": "Live Science; National Geographic, They may look goofy, but ostriches are nobody's fool (2020)", "url": "https://www.nationalgeographic.com/magazine/article/they-may-look-goofy-but-ostriches-are-nobodys-fool-feature"},
+    {"claim": "Ostriches 'dig shallow holes in the sand or dirt to lay their eggs' and 'Both parents rotate the eggs several times a day'; Science Focus: 'they occasionally stick their heads into the nest to rotate the eggs'; McGill: 'They routinely use their beaks to check on and turn their eggs': 'The nest is a shallow hole in the ground', 'Both parents dip their heads in to turn the eggs, several times a day', 'From far away, the head seems to vanish'; checked 2026-12-08", "source": "Live Science; BBC Science Focus, Do ostriches really bury their head in the sand?; McGill Office for Science and Society", "url": "https://www.sciencefocus.com/nature/do-ostriches-really-bury-their-head-in-the-sand"},
+    {"claim": "When threatened 'they sometimes lie extremely flat on the ground, with their necks extended, to blend in'; 'if they're in danger, ostriches often run away'; top speed '43 mph (70 km/h) according to Smithsonian's National Zoo'; 'They can even deliver a kick strong enough to kill a lion': 'it lies flat with its neck on the ground, or runs at 70 kilometers an hour', 'it can kick hard enough to kill a lion', the overlay's '70 km/h'; checked 2026-12-08", "source": "Live Science, Do ostriches really bury their heads in the sand?", "url": "https://www.livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand"},
+    {"claim": "McGill: 'ostriches do not stick their heads in the sand'; the myth 'originated in ancient Rome': 'It never hides its head'; checked 2026-12-08", "source": "McGill Office for Science and Society, Ostriches, their heads and sand", "url": "https://www.mcgill.ca/oss/article/did-you-know/ostriches-their-heads-sand"}
+  ]
+}
