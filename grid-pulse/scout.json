@@ -1,0 +1,628 @@
+{
+ "topic": "grid-pulse",
+ "shots": [
+  {
+   "scene": "match",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Supply must match use every second. The scoreboard is the current itself.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "hydroelectric turbine",
+   "sheet": "match-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "112957",
+     "title": "windmill, turbine, energy, storm clouds",
+     "page": "https://pixabay.com/videos/id-112957/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "282086",
+     "title": "tulips, flowers, wind turbine, pink color, agricultural field, agriculture, sustainable energy, farm worker, rural scene, nature, springtime, in bloom, blossom, environment, power in nature, environmental conservation, dutch culture",
+     "page": "https://pixabay.com/videos/id-282086/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "1894",
+     "title": "road, journey, route, travel, trip, way, summer, wind turbine",
+     "page": "https://pixabay.com/videos/id-1894/",
+     "duration": 36.0
+    },
+    {
+     "n": 3,
+     "id": "9416",
+     "title": "wind turbine, building, steppe",
+     "page": "https://pixabay.com/videos/id-9416/",
+     "duration": 18.0
+    },
+    {
+     "n": 4,
+     "id": "274403",
+     "title": "road, wind turbine, fog, plateau, early morning, wind power generation, motorcycle",
+     "page": "https://pixabay.com/videos/id-274403/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "180969",
+     "title": "windmill, turbine, power, electricity, sky, wind, farmland, rural, netherlands, friesland",
+     "page": "https://pixabay.com/videos/id-180969/",
+     "duration": 20.0
+    },
+    {
+     "n": 6,
+     "id": "29237",
+     "title": "erlauf, lower austria, austria, drone, nature, landscape, meadow, agriculture, dam, water power, hydroelectric power station, technology, energy, construction, reservoir, current, gorge, water, lake, industry, hydro-electric",
+     "page": "https://pixabay.com/videos/id-29237/",
+     "duration": 24.0
+    },
+    {
+     "n": 7,
+     "id": "191982",
+     "title": "windmill, field, agriculture, farm, wind, parallax, turbine, sky",
+     "page": "https://pixabay.com/videos/id-191982/",
+     "duration": 43.0
+    },
+    {
+     "n": 8,
+     "id": "79303",
+     "title": "power plant, hydroelectric power station, energy, water power, lock, transport, danube navigation, danube, port, cargo, river, water, ship, cruise, landscape",
+     "page": "https://pixabay.com/videos/id-79303/",
+     "duration": 26.0
+    },
+    {
+     "n": 9,
+     "id": "117843",
+     "title": "windmill, wind generators, environment, energy, electricity, green energy, innovation, ecology, wind, turbine",
+     "page": "https://pixabay.com/videos/id-117843/",
+     "duration": 16.0
+    },
+    {
+     "n": 10,
+     "id": "1077",
+     "title": "water power, dam, hydroelectric, electricity, reservoir, energy, water, power plant, construction, nature, supply, lake, structure, engineering, 142261884",
+     "page": "https://pixabay.com/videos/id-1077/",
+     "duration": 27.0
+    },
+    {
+     "n": 11,
+     "id": "79304",
+     "title": "power plant, hydroelectric power station, energy, water power, lock, transport, danube navigation, danube, port, cargo, river, water, ship, cruise, landscape",
+     "page": "https://pixabay.com/videos/id-79304/",
+     "duration": 18.0
+    }
+   ]
+  },
+  {
+   "scene": "pulse",
+   "shot": 0,
+   "word": "(start)",
+   "text": "It swings back and forth 50 times a second, and big turbines spin in step with it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "electric current",
+   "sheet": "pulse-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "72837",
+     "title": "solar panels, energy, renewable, electric current, solar, panel, ecological, sustainability",
+     "page": "https://pixabay.com/videos/id-72837/",
+     "duration": 41.0
+    },
+    {
+     "n": 1,
+     "id": "113",
+     "title": "light bulbs, electricity, current, light, win, dangling, outdoors, old, illuminate, electric light, electronics, shine, bright, ideas",
+     "page": "https://pixabay.com/videos/id-113/",
+     "duration": 12.0
+    },
+    {
+     "n": 2,
+     "id": "29237",
+     "title": "erlauf, lower austria, austria, drone, nature, landscape, meadow, agriculture, dam, water power, hydroelectric power station, technology, energy, construction, reservoir, current, gorge, water, lake, industry, hydro-electric",
+     "page": "https://pixabay.com/videos/id-29237/",
+     "duration": 24.0
+    },
+    {
+     "n": 3,
+     "id": "83903",
+     "title": "solar panels, energy, renewable, technology, roof, electric current, electricity, environment, ecology, house, ecological, panel, roofing",
+     "page": "https://pixabay.com/videos/id-83903/",
+     "duration": 11.0
+    },
+    {
+     "n": 4,
+     "id": "83984",
+     "title": "solar panels, energy, renewable, roof, electric current, electricity, environment, ecology, ecological, panel, roofing, technology",
+     "page": "https://pixabay.com/videos/id-83984/",
+     "duration": 12.0
+    },
+    {
+     "n": 5,
+     "id": "142828",
+     "title": "bills, plug, socket, electric current, savings, detach, light, pc, computer, technology, office",
+     "page": "https://pixabay.com/videos/id-142828/",
+     "duration": 5.0
+    },
+    {
+     "n": 6,
+     "id": "29440",
+     "title": "power plant, dam, water power, energy, current, reservoir, nature, hydro-electric, industry, lake, water",
+     "page": "https://pixabay.com/videos/id-29440/",
+     "duration": 22.0
+    },
+    {
+     "n": 7,
+     "id": "29740",
+     "title": "wind turbine, windmill, green electricity, current profit, power, power generation, electricity price, ecology, industry, wind power, sustainability, renewable energy, wind energy, environmentally friendly, energy transition",
+     "page": "https://pixabay.com/videos/id-29740/",
+     "duration": 25.0
+    },
+    {
+     "n": 8,
+     "id": "72666",
+     "title": "dam, river, waterfall, torrent, water, electric current, lake, nature, hydroelectric, outdoors, construction, architecture",
+     "page": "https://pixabay.com/videos/id-72666/",
+     "duration": 15.0
+    },
+    {
+     "n": 9,
+     "id": "29842",
+     "title": "generators, power, electricity, wind farm, electric current, renewable, environment, ecology",
+     "page": "https://pixabay.com/videos/id-29842/",
+     "duration": 13.0
+    },
+    {
+     "n": 10,
+     "id": "80399",
+     "title": "road, wind turbines, energy, wind, propeller, electric current, rotor, ecology, environment, ecological, electricity, landscape",
+     "page": "https://pixabay.com/videos/id-80399/",
+     "duration": 11.0
+    },
+    {
+     "n": 11,
+     "id": "199545",
+     "title": "beef, patty, hamburger, burger, grill, electric grill, meal, flesh, tasty, close up, food",
+     "page": "https://pixabay.com/videos/id-199545/",
+     "duration": 7.0
+    }
+   ]
+  },
+  {
+   "scene": "pulse",
+   "shot": 1,
+   "word": "and big turbines",
+   "text": "It swings back and forth 50 times a second, and big turbines spin in step with it.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "turbine hall",
+   "sheet": "pulse-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "112957",
+     "title": "windmill, turbine, energy, storm clouds",
+     "page": "https://pixabay.com/videos/id-112957/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "282086",
+     "title": "tulips, flowers, wind turbine, pink color, agricultural field, agriculture, sustainable energy, farm worker, rural scene, nature, springtime, in bloom, blossom, environment, power in nature, environmental conservation, dutch culture",
+     "page": "https://pixabay.com/videos/id-282086/",
+     "duration": 20.0
+    },
+    {
+     "n": 2,
+     "id": "1894",
+     "title": "road, journey, route, travel, trip, way, summer, wind turbine",
+     "page": "https://pixabay.com/videos/id-1894/",
+     "duration": 36.0
+    },
+    {
+     "n": 3,
+     "id": "9416",
+     "title": "wind turbine, building, steppe",
+     "page": "https://pixabay.com/videos/id-9416/",
+     "duration": 18.0
+    },
+    {
+     "n": 4,
+     "id": "274403",
+     "title": "road, wind turbine, fog, plateau, early morning, wind power generation, motorcycle",
+     "page": "https://pixabay.com/videos/id-274403/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "180969",
+     "title": "windmill, turbine, power, electricity, sky, wind, farmland, rural, netherlands, friesland",
+     "page": "https://pixabay.com/videos/id-180969/",
+     "duration": 20.0
+    },
+    {
+     "n": 6,
+     "id": "21470",
+     "title": "street, architecture, greenwich chapel, painted hall, london, england",
+     "page": "https://pixabay.com/videos/id-21470/",
+     "duration": 21.0
+    },
+    {
+     "n": 7,
+     "id": "191982",
+     "title": "windmill, field, agriculture, farm, wind, parallax, turbine, sky",
+     "page": "https://pixabay.com/videos/id-191982/",
+     "duration": 43.0
+    },
+    {
+     "n": 8,
+     "id": "117843",
+     "title": "windmill, wind generators, environment, energy, electricity, green energy, innovation, ecology, wind, turbine",
+     "page": "https://pixabay.com/videos/id-117843/",
+     "duration": 16.0
+    },
+    {
+     "n": 9,
+     "id": "6414",
+     "title": "tarmac, airport, turbine, luggage, transportation, aviation, aircraft, airplane, flight, departure, airliner, passengers, deboarding",
+     "page": "https://pixabay.com/videos/id-6414/",
+     "duration": 38.0
+    },
+    {
+     "n": 10,
+     "id": "209180",
+     "title": "windmill, clouds, 4k, energy, wind power, wind energy, wind turbine, power generation",
+     "page": "https://pixabay.com/videos/id-209180/",
+     "duration": 14.0
+    },
+    {
+     "n": 11,
+     "id": "180976",
+     "title": "windmill, turbine, power, electricity, sky, wind, farmland, farm, rural, netherlands, friesland",
+     "page": "https://pixabay.com/videos/id-180976/",
+     "duration": 26.0
+    }
+   ]
+  },
+  {
+   "scene": "slow",
+   "shot": 1,
+   "word": "and the extra",
+   "text": "Now use more than they make, and the extra comes out of their spin. They slow, and the 50 drops.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "flywheel",
+   "sheet": "slow-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "19015",
+     "title": "lake, mountain, mexico, wild, river, trails, usa, blue, freedom, flywheel, water, nature",
+     "page": "https://pixabay.com/videos/id-19015/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "126184",
+     "title": "hover fly, insect, fly, rush stalk, personal hygiene, standing fly, flywheel, syrphidae",
+     "page": "https://pixabay.com/videos/id-126184/",
+     "duration": 17.0
+    },
+    {
+     "n": 2,
+     "id": "81742",
+     "title": "parachute, paragliding, sky, mountains, sport, adventure, nature, flight, skydiving, landscape, flywheel, activities, outdoors",
+     "page": "https://pixabay.com/videos/id-81742/",
+     "duration": 16.0
+    },
+    {
+     "n": 3,
+     "id": "81740",
+     "title": "parachute, paragliding, sky, mountains, sport, adventure, nature, flight, skydiving, landscape, flywheel, activities, outdoors",
+     "page": "https://pixabay.com/videos/id-81740/",
+     "duration": 13.0
+    },
+    {
+     "n": 4,
+     "id": "81741",
+     "title": "parachute, paragliding, sky, mountains, sport, adventure, nature, flight, skydiving, landscape, flywheel, activities, outdoors",
+     "page": "https://pixabay.com/videos/id-81741/",
+     "duration": 14.0
+    }
+   ]
+  },
+  {
+   "scene": "alarm",
+   "shot": 1,
+   "word": "Batteries",
+   "text": "That drop is the alarm. Batteries answer in under 1 second, then power stations ramp up.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "energy storage",
+   "sheet": "alarm-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "1361",
+     "title": "toxic, waste, sea, pollution, ecology, hazardous, garbage, industry, environmental, environment, chemical, danger, green, energy, factory, barrel, plant, oil, poison, container, storage, disaster, industrial, radioactive, trash, electricity, treatment, dirty, energy-from-waste, substance, waste-to-energy, protection, recycle, generation, medical, clean, biohazard, ecological, symbol",
+     "page": "https://pixabay.com/videos/id-1361/",
+     "duration": 15.0
+    },
+    {
+     "n": 1,
+     "id": "47905",
+     "title": "windmill, landscape, energy, sky, france, power, green power, wind energy, farmer, green energy, live wallpaper, Nouvelle-Aquitaine, France, Saint-Félix",
+     "page": "https://pixabay.com/videos/id-47905/",
+     "duration": 38.0
+    },
+    {
+     "n": 2,
+     "id": "112957",
+     "title": "windmill, turbine, energy, storm clouds",
+     "page": "https://pixabay.com/videos/id-112957/",
+     "duration": 10.0
+    },
+    {
+     "n": 3,
+     "id": "318540",
+     "title": "sun, heaven, clouds, evening sky, evening atmosphere, windmill, wind energy, rotate, power generation",
+     "page": "https://pixabay.com/videos/id-318540/",
+     "duration": 18.0
+    },
+    {
+     "n": 4,
+     "id": "156444",
+     "title": "solar energy, sunlight, sun, energy, energy generation, energy production, renewable, renewable energy, solar, solar cells, photovoltaic",
+     "page": "https://pixabay.com/videos/id-156444/",
+     "duration": 34.0
+    },
+    {
+     "n": 5,
+     "id": "18818",
+     "title": "rustic, barrel, nails, wood, vintage, storage, abandoned",
+     "page": "https://pixabay.com/videos/id-18818/",
+     "duration": 15.0
+    },
+    {
+     "n": 6,
+     "id": "24515",
+     "title": "waterfall, water, flow, power, energy, nature, cascade, river, landscape, flowing, move, fall, mountain, magnificent, white, foam, live wallpaper, earth day",
+     "page": "https://pixabay.com/videos/id-24515/",
+     "duration": 33.0
+    },
+    {
+     "n": 7,
+     "id": "388840",
+     "title": "netherlands, wind turbine, renewable energy, wind energy, emmen, drenthe, wind power, green energy, clean energy, electricity generation, sustainable energy, wind farm, power generation",
+     "page": "https://pixabay.com/videos/id-388840/",
+     "duration": 12.0
+    },
+    {
+     "n": 8,
+     "id": "27947",
+     "title": "windmill, energy, renewable energy, wind energy, wind power, cows",
+     "page": "https://pixabay.com/videos/id-27947/",
+     "duration": 17.0
+    },
+    {
+     "n": 9,
+     "id": "388841",
+     "title": "netherlands, renewable energy, wind turbine, emmen, drenthe, wind energy, wind power, green energy, clean energy, electricity generation, sustainable energy, wind farm, power generation",
+     "page": "https://pixabay.com/videos/id-388841/",
+     "duration": 12.0
+    },
+    {
+     "n": 10,
+     "id": "164870",
+     "title": "sunset, windmills, energy, wind, energy resource",
+     "page": "https://pixabay.com/videos/id-164870/",
+     "duration": 8.0
+    },
+    {
+     "n": 11,
+     "id": "388844",
+     "title": "netherlands, renewable energy, wind power, emmen, drenthe, wind turbine, wind energy, green energy, clean energy, electricity generation, sustainable energy, wind farm, power generation",
+     "page": "https://pixabay.com/videos/id-388844/",
+     "duration": 14.0
+    }
+   ]
+  },
+  {
+   "scene": "payoff",
+   "shot": 1,
+   "word": "feels every switch",
+   "text": "Your lights stay on because spinning metal feels every switch you flip.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "power plant interior",
+   "sheet": "payoff-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "11051",
+     "title": "wind power, wind energy, wind power plants, windmill, bird's eye view, drone, blender, 3d, field, meadow, trees, the shade, dirt road, ecology, ecologically",
+     "page": "https://pixabay.com/videos/id-11051/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "47905",
+     "title": "windmill, landscape, energy, sky, france, power, green power, wind energy, farmer, green energy, live wallpaper, Nouvelle-Aquitaine, France, Saint-Félix",
+     "page": "https://pixabay.com/videos/id-47905/",
+     "duration": 38.0
+    },
+    {
+     "n": 2,
+     "id": "62922",
+     "title": "windmills, power, energy, wind power plant, poland, nature",
+     "page": "https://pixabay.com/videos/id-62922/",
+     "duration": 10.0
+    },
+    {
+     "n": 3,
+     "id": "128310",
+     "title": "climate change, industry, power plant, chemistry, landscape, energy, coal-fired power station, energy transition",
+     "page": "https://pixabay.com/videos/id-128310/",
+     "duration": 30.0
+    },
+    {
+     "n": 4,
+     "id": "65562",
+     "title": "waves, ocean, beach, turquoise, sea, water, wind, power, strong, nature, seascape",
+     "page": "https://pixabay.com/videos/id-65562/",
+     "duration": 24.0
+    },
+    {
+     "n": 5,
+     "id": "214592",
+     "title": "waves, breaking, blue, aqua, force, ocean, sea, coast, water, coastal, seaside, power, powerful, spray, foam, crash, crashing, surf, surfing, nature",
+     "page": "https://pixabay.com/videos/id-214592/",
+     "duration": 28.0
+    },
+    {
+     "n": 6,
+     "id": "318540",
+     "title": "sun, heaven, clouds, evening sky, evening atmosphere, windmill, wind energy, rotate, power generation",
+     "page": "https://pixabay.com/videos/id-318540/",
+     "duration": 18.0
+    },
+    {
+     "n": 7,
+     "id": "128312",
+     "title": "climate change, industry, power plant, chemistry, landscape, energy transition",
+     "page": "https://pixabay.com/videos/id-128312/",
+     "duration": 35.0
+    },
+    {
+     "n": 8,
+     "id": "79303",
+     "title": "power plant, hydroelectric power station, energy, water power, lock, transport, danube navigation, danube, port, cargo, river, water, ship, cruise, landscape",
+     "page": "https://pixabay.com/videos/id-79303/",
+     "duration": 26.0
+    },
+    {
+     "n": 9,
+     "id": "29234",
+     "title": "power plant, thermal power plant, industry, powerplant, energy, contamination, fireplaces, building, carbon, austria, lower austria, drone, landscape, heavy industry, smoke, environment",
+     "page": "https://pixabay.com/videos/id-29234/",
+     "duration": 56.0
+    },
+    {
+     "n": 10,
+     "id": "29413",
+     "title": "fog, steam, nuclear power, cooling tower, nuclear power plant, law, gösgen, steam column, time lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-29413/",
+     "duration": 6.0
+    },
+    {
+     "n": 11,
+     "id": "197758",
+     "title": "clouds, sun, energy, nuclear power plant, steam, fog, landscape",
+     "page": "https://pixabay.com/videos/id-197758/",
+     "duration": 17.0
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Follow for more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "generator rotor",
+   "sheet": "close-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "84623",
+     "title": "wind, windmill, environment, wind turbine, power generation, environmental engineering, wind energy, wind power, green electricity, electricity, environmentally friendly, landscape, rotor blades, ecology, clouds, energy transition",
+     "page": "https://pixabay.com/videos/id-84623/",
+     "duration": 30.0
+    },
+    {
+     "n": 1,
+     "id": "84625",
+     "title": "windmill, wind, wind power, wind energy, energy transition, wind farm, energy, green electricity, environment, wind turbine, power generation, environmental engineering, clouds, environmentally friendly, ecology, rotor blades, nature, wind power plant",
+     "page": "https://pixabay.com/videos/id-84625/",
+     "duration": 14.0
+    },
+    {
+     "n": 2,
+     "id": "84621",
+     "title": "windmill, wind, pinwheels, wind power, wind energy, energy transition, wind farm, green electricity, energy, clouds, environmentally friendly, rotor blades, landscape, wind power plant, environmental engineering, electricity, power generation",
+     "page": "https://pixabay.com/videos/id-84621/",
+     "duration": 24.0
+    },
+    {
+     "n": 3,
+     "id": "84619",
+     "title": "windmill, wind, pinwheels, wind power, wind energy, energy transition, wind farm, energy, wind turbine, environment, power generation, environmental engineering, environmentally friendly, rotor blades, ecology, wind power plant, nature, landscape",
+     "page": "https://pixabay.com/videos/id-84619/",
+     "duration": 22.0
+    },
+    {
+     "n": 4,
+     "id": "9900",
+     "title": "turbine, rotor, power, technology, energy, equipment, industry, metal, blade, machine, steel, industrial, propeller, force, generator, waterfall, water, river, electricity, generation, electric, supply, renewable, alternative, generate",
+     "page": "https://pixabay.com/videos/id-9900/",
+     "duration": 14.0
+    },
+    {
+     "n": 5,
+     "id": "41477",
+     "title": "rotor, electromotor, electric, motor, background, machine, metal, mechanical, engineering, machinery, industry, engineer, engine, accelerator, energy, looped, robot, robotic, elektro, drive, actuator, service, future, generate, technology",
+     "page": "https://pixabay.com/videos/id-41477/",
+     "duration": 8.0
+    },
+    {
+     "n": 6,
+     "id": "53418",
+     "title": "wind farm, energy, nature, sky, wind power, environment, electricity production, environmental technology, windmill, ecology, environmentally friendly, landscape, blue, wind power plant, turbine, generator, propeller, rotor",
+     "page": "https://pixabay.com/videos/id-53418/",
+     "duration": 33.0
+    },
+    {
+     "n": 7,
+     "id": "32634",
+     "title": "pinwheels, wind, horizon, electricity, move, energy, energy generation, power generation, renewable energy, green, wind power, wind energy, energy transition, heaven, environment, environmental engineering, windmill, environmentally friendly, ecology, blue, rotor blades",
+     "page": "https://pixabay.com/videos/id-32634/",
+     "duration": 19.0
+    },
+    {
+     "n": 8,
+     "id": "189072",
+     "title": "windmill, wind, wind power, wind energy, watt, clouds, rotor, rotor blades, revolution, renewable, loop, 4k, nature, technology, electricity, energy, environment",
+     "page": "https://pixabay.com/videos/id-189072/",
+     "duration": 8.0
+    },
+    {
+     "n": 9,
+     "id": "1434",
+     "title": "helicopter, flight, transport, aircraft, aviation, transportation, rotor, flying, propeller, blade, chopper, technology, pilot, aerial, machine, 146725487",
+     "page": "https://pixabay.com/videos/id-1434/",
+     "duration": 7.0
+    },
+    {
+     "n": 10,
+     "id": "133250",
+     "title": "windmill, power, energy, electricity, green electricity, climate neutral, power supply, electricity production, sustainable, environmentally friendly, turbine, rotor blades, clouds, eco",
+     "page": "https://pixabay.com/videos/id-133250/",
+     "duration": 9.0
+    },
+    {
+     "n": 11,
+     "id": "151762",
+     "title": "train, local railway, diesel generator train, coastline, winter, partly cloudy, japan sea, tohoku japan",
+     "page": "https://pixabay.com/videos/id-151762/",
+     "duration": 37.0
+    }
+   ]
+  }
+ ]
+}
