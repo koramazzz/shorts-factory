@@ -55,7 +55,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "kettle kitchen"
+            "query": "kettle kitchen",
+            "id": "233902",
+            "start": 10
           },
           "word": "your kettle"
         },
@@ -86,9 +88,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "city lights at night aerial",
-            "id": "2860",
-            "start": 10
+            "query": "hydroelectric turbine"
           }
         },
         {
@@ -106,26 +106,25 @@
     },
     {
       "id": "pulse",
-      "text": "It swings back and forth 50 times a second, and big turbines spin in step, many at 3,000 turns a minute.",
+      "text": "It swings back and forth 50 times a second, and big turbines spin in step with it.",
       "highlight": [
         "50",
         "second,",
-        "step,",
-        "3,000"
+        "step"
       ],
       "shots": [
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "oscilloscope"
+            "query": "electric current"
           }
         },
         {
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "steam turbine"
+            "query": "turbine hall"
           },
           "word": "and big turbines"
         }
@@ -134,7 +133,7 @@
     },
     {
       "id": "slow",
-      "text": "Now use more than they make, and the extra energy comes out of their spin. They slow, and the 50 drops.",
+      "text": "Now use more than they make, and the extra comes out of their spin. They slow, and the 50 drops.",
       "highlight": [
         "more",
         "spin.",
@@ -155,9 +154,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "generator"
+            "query": "flywheel"
           },
-          "word": "and the extra energy"
+          "word": "and the extra"
         },
         {
           "broll": {
@@ -195,7 +194,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "batteries"
+            "query": "energy storage"
           },
           "word": "Batteries"
         },
@@ -214,7 +213,7 @@
     },
     {
       "id": "story",
-      "text": "In 1990, a World Cup penalty shootout ended, and the grid felt over a million kettles' worth at once.",
+      "text": "In 1990, a penalty shootout ended, and the grid felt over a million kettles' worth at once.",
       "highlight": [
         "1990,",
         "penalty",
@@ -235,7 +234,9 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "kettle steam"
+            "query": "kettle steam",
+            "id": "23955",
+            "start": 3
           },
           "word": "and the grid felt"
         }
@@ -265,9 +266,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "power lines city dusk",
-            "id": "3134",
-            "start": 10
+            "query": "power plant interior"
           },
           "word": "feels every switch"
         }
@@ -285,9 +284,7 @@
           "broll": {
             "provider": "pixabay",
             "kind": "video",
-            "query": "power station sunset",
-            "id": "2151",
-            "start": 3
+            "query": "generator rotor"
           },
           "graphics": [
             {
