@@ -554,16 +554,13 @@
     "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
    },
    "tiktok": {
-    "status": "waiting",
-    "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    },
    "instagram": {
-    "status": "waiting",
-    "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    },
    "facebook": {
-    "status": "waiting",
-    "note": "file 12.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    }
   },
   "proto-tower": {
@@ -574,16 +571,15 @@
     "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
    },
    "tiktok": {
-    "status": "waiting",
-    "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled"
    },
    "instagram": {
-    "status": "waiting",
-    "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "skipped",
+    "note": "AI-generated video; the Business Suite Reels composer has no AI label, so it waits for a manual upload with the label in the Instagram/Facebook app"
    },
    "facebook": {
-    "status": "waiting",
-    "note": "file 46.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "skipped",
+    "note": "AI-generated video; the Business Suite Reels composer has no AI label, so it waits for a manual upload with the label in the Instagram/Facebook app"
    }
   },
   "ant-sized": {
@@ -1013,7 +1009,7 @@
    }
   }
  },
- "updated": "2026-12-08T14:21:25+00:00",
+ "updated": "2026-12-08T14:24:43+00:00",
  "notes": [
   "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
   "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
