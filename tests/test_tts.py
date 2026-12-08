@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from pipeline.tts import narrate, trim_silence, word_timings
+from pipeline.tts import narrate, respell, trim_silence, word_timings
 
 
 def test_word_timings_cover_the_span_in_order():
@@ -47,3 +47,34 @@ def test_narrate_lays_scenes_back_to_back(cfg):
     assert first["duration"] == pytest.approx(v["lead_in"] + 0.04 + v["tail"], abs=1e-3)
     assert second["words"][0]["t0"] == 0            # lead-in only before the first scene
     assert len(n.audio) / n.rate == pytest.approx(first["duration"] + second["duration"], abs=1e-2)
+
+
+def test_respell_reads_listed_words_and_keeps_punctuation():
+    assert respell("It blew in 1883, twice.", {"1883": "eighteen eighty-three"}) == \
+        "It blew in eighteen eighty-three, twice."
+
+
+def test_respell_leaves_other_words_and_partial_matches():
+    assert respell("1883 1,883 18830 (1883)", {"1883": "x"}) == "x 1,883 18830 (x)"
+
+
+def test_respell_without_a_map_returns_the_text():
+    assert respell("In 1883.", {}) == "In 1883."
+    assert respell("In 1883.", None) == "In 1883."
+
+
+class RecordingEngine(FakeEngine):
+    def __init__(self):
+        self.heard = []
+
+    def create(self, text, voice, speed, lang):
+        self.heard.append(text)
+        return super().create(text, voice, speed, lang)
+
+
+def test_narrate_speaks_the_respelling_but_captions_the_script(cfg):
+    engine = RecordingEngine()
+    n = narrate(cfg, [{"text": "In 1883, it blew."}], engine=engine, aligner=None,
+                pronounce={"1883": "eighteen eighty-three"})
+    assert engine.heard == ["In eighteen eighty-three, it blew."]
+    assert [w["w"] for w in n.scenes[0]["words"]] == ["In", "1883,", "it", "blew."]

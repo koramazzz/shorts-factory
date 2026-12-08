@@ -31,6 +31,18 @@ def test_unknown_ending(topic):
         validate(topic)
 
 
+def test_pronounce_map_passes(topic):
+    topic["pronounce"] = {"1883": "eighteen eighty-three"}
+    assert validate(topic) is topic
+
+
+@pytest.mark.parametrize("pronounce", [["1883"], {"1883": ""}, {"1883": 1883}])
+def test_bad_pronounce_map(topic, pronounce):
+    topic["pronounce"] = pronounce
+    with pytest.raises(TopicError, match="pronounce"):
+        validate(topic)
+
+
 def test_generated_broll_is_a_known_provider(topic):
     topic["scenes"][1]["broll"] = {"provider": "generated", "kind": "video", "query": "a prompt",
                                    "id": "t/b.mp4"}

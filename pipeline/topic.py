@@ -34,6 +34,9 @@ def validate(topic: dict) -> dict:
         raise TopicError(f"topic is missing {missing}")
     if not isinstance(topic.get("overrides", {}), dict):
         raise TopicError("overrides must be an object")
+    pronounce = topic.get("pronounce", {})
+    if not isinstance(pronounce, dict) or not all(isinstance(v, str) and v for v in pronounce.values()):
+        raise TopicError("pronounce must map script words to how the voice should read them")
     if topic.get("ending", ENDINGS[0]) not in ENDINGS:
         raise TopicError(f"unknown ending {topic['ending']!r}; use one of {ENDINGS}")
     if not topic["scenes"]:

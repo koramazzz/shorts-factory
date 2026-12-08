@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import logging
+import re
 
 import numpy as np
 
@@ -27,6 +28,22 @@ def trim_silence(audio: np.ndarray, rate: int, silence_db: float, pad: float) ->
     loud = np.where(np.abs(audio) > 10 ** (silence_db / 20) * peak)[0]
     p = int(pad * rate)
     return audio[max(0, loud[0] - p): loud[-1] + 1 + p]
+
+
+_EDGES = re.compile(r"^(\W*)(.*?)(\W*)$")
+
+
+def respell(text: str, pronounce: dict) -> str:
+    """The words the voice reads: a script word listed in `pronounce` (punctuation aside) is read as
+    its entry, e.g. a year the voice would otherwise read as a plain number. Captions and word
+    timings keep the script's own words."""
+    if not pronounce:
+        return text
+    out = []
+    for word in text.split():
+        lead, core, trail = _EDGES.match(word).groups()
+        out.append(f"{lead}{pronounce.get(core, core)}{trail}")
+    return " ".join(out)
 
 
 def word_timings(text: str, start: float, duration: float) -> list:
@@ -57,15 +74,16 @@ def timed_words(text: str, audio: np.ndarray, rate: int, lead: float, aligner) -
     return word_timings(text, lead, speech)
 
 
-def narrate(cfg, scenes: list, engine=None, aligner=False) -> Narration:
-    """aligner: a callable, None for estimated timings, or False (default) to use the configured one."""
+def narrate(cfg, scenes: list, engine=None, aligner=False, pronounce=None) -> Narration:
+    """aligner: a callable, None for estimated timings, or False (default) to use the configured one.
+    pronounce: script words the voice should read differently (see respell)."""
     v = cfg["voice"]
     engine = engine or _engine(cfg)
     if aligner is False:
         aligner = make_aligner(cfg["align"], cfg.path("models"))
     clips, out, cursor, rate = [], [], 0.0, None
     for i, scene in enumerate(scenes):
-        audio, rate = engine.create(scene["text"], voice=v["voice"], speed=v["speed"], lang=v["lang"])
+        audio, rate = engine.create(respell(scene["text"], pronounce), voice=v["voice"], speed=v["speed"], lang=v["lang"])
         audio = trim_silence(np.asarray(audio, dtype=np.float32), rate, v["silence_db"], v["trim_pad"])
         lead = v["lead_in"] if i == 0 else 0.0
         speech = len(audio) / rate

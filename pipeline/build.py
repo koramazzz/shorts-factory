@@ -24,7 +24,7 @@ def build(topic_dir: Path) -> Path:
         d.mkdir(parents=True, exist_ok=True)
 
     log.info("narration")
-    narration = tts.narrate(cfg, topic["scenes"])
+    narration = tts.narrate(cfg, topic["scenes"], pronounce=topic.get("pronounce", {}))
 
     log.info("footage")
     library = AssetLibrary(cfg)
