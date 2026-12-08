@@ -3,7 +3,264 @@
   "format": "footage",
   "ending": "follow",
   "title": "",
+  "description": "",
+  "hashtags": [],
+  "tags": [],
   "overlay": "doc",
-  "scenes": [],
-  "sources": []
+  "textures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Britain's power stations never see your kettle, but they feel it within 1 second. How?",
+      "highlight": [
+        "never",
+        "kettle,",
+        "feel",
+        "1",
+        "second."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "power station cooling towers"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "electric kettle boiling"
+          },
+          "word": "your kettle"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "high voltage power lines"
+          },
+          "word": "within 1 second"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "match",
+      "text": "Supply must match use every second. The scoreboard is the current itself.",
+      "highlight": [
+        "match",
+        "every",
+        "second.",
+        "current"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "city lights at night aerial"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "electricity pylons sunset"
+          },
+          "word": "The scoreboard"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "pulse",
+      "text": "It swings back and forth 50 times a second, and big turbines spin in step, many at 3,000 turns a minute.",
+      "highlight": [
+        "50",
+        "second,",
+        "step,",
+        "3,000"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "oscilloscope sine wave"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "power plant turbine"
+          },
+          "word": "and big turbines"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "slow",
+      "text": "Now use more than they make, and the extra energy comes out of their spin. They slow, and the 50 drops.",
+      "highlight": [
+        "more",
+        "spin.",
+        "slow,",
+        "drops."
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "light switch"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "generator spinning"
+          },
+          "word": "and the extra energy"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "electricity meter"
+          },
+          "word": "They slow"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "alarm",
+      "text": "That drop is the alarm. Batteries answer in under 1 second, then power stations ramp up.",
+      "highlight": [
+        "alarm.",
+        "Batteries",
+        "1",
+        "ramp"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "electrical substation"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "battery energy storage"
+          },
+          "word": "Batteries"
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "hydroelectric dam water"
+          },
+          "word": "then power stations"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "story",
+      "text": "In 1990, a World Cup penalty shootout ended, and the grid felt over a million kettles' worth at once.",
+      "highlight": [
+        "1990,",
+        "penalty",
+        "million",
+        "kettles'"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "football stadium night"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "kettle pouring tea"
+          },
+          "word": "and the grid felt"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "payoff",
+      "text": "Your lights stay on because spinning metal feels every switch you flip.",
+      "highlight": [
+        "lights",
+        "spinning",
+        "every",
+        "switch"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "houses windows lights night"
+          }
+        },
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "power lines city dusk"
+          },
+          "word": "feels every switch"
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "close",
+      "text": "Follow for more.",
+      "highlight": [
+        "follow"
+      ],
+      "shots": [
+        {
+          "broll": {
+            "provider": "pixabay",
+            "kind": "video",
+            "query": "power station sunset"
+          },
+          "graphics": [
+            {
+              "kind": "follow",
+              "text": "Follow for more",
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [],
+  "overrides": {
+    "assets": {
+      "pixabay": {
+        "max_candidates": 12
+      }
+    }
+  }
 }
