@@ -1,0 +1,943 @@
+{
+ "topic": "great-stink",
+ "shots": [
+  {
+   "scene": "heat",
+   "shot": 0,
+   "word": "(start)",
+   "text": "That June, it hit 34 degrees Celsius in the shade.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "heat wave sun",
+   "sheet": "heat-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "319190",
+     "title": "nature, country, river, heating, lake, view, pretty, tree, wood, sea, wave, ocean, boat, island, ship, fishing village, vietnam, village, cloud, landscape, sun, sunny",
+     "page": "https://pixabay.com/videos/id-319190/",
+     "duration": 16.0
+    },
+    {
+     "n": 1,
+     "id": "198488",
+     "title": "beach, coast, ocean, wave, coastal, coastline, horizon, island, paradise, peaceful, sand, sea, seascape, seashore, seaside, shore, sun, sunlight, sunrise, sunset, sunshine",
+     "page": "https://pixabay.com/videos/id-198488/",
+     "duration": 60.0
+    },
+    {
+     "n": 2,
+     "id": "275633",
+     "title": "sea, wave, beach, sunset, ocean, sunrise, sunlight, seascape, shore, coastline, island, cliff, coast, splashing, seacoast, light, coastal, splash, shining, stormy, rock, sun",
+     "page": "https://pixabay.com/videos/id-275633/",
+     "duration": 54.0
+    },
+    {
+     "n": 3,
+     "id": "138588",
+     "title": "sea, ocean, beach, waves, sun, dusk, sunset, nature, rest, meditation",
+     "page": "https://pixabay.com/videos/id-138588/",
+     "duration": 29.0
+    },
+    {
+     "n": 4,
+     "id": "348904",
+     "title": "wave, rock, horizon, ocean, sun, beach, sea, shore, coast, coastline, stone, seascape, sunset, peaceful, foam, coastal, cliff, shoreline, island, splash, rock texture, crash, remote, textured",
+     "page": "https://pixabay.com/videos/id-348904/",
+     "duration": 42.0
+    },
+    {
+     "n": 5,
+     "id": "1971",
+     "title": "fireplace, fire, flames, warmth, warm, heat, glowing, burning, hearth, cosy, campfire, camping",
+     "page": "https://pixabay.com/videos/id-1971/",
+     "duration": 10.0
+    },
+    {
+     "n": 6,
+     "id": "263305",
+     "title": "sea, beach, waves",
+     "page": "https://pixabay.com/videos/id-263305/",
+     "duration": 43.0
+    },
+    {
+     "n": 7,
+     "id": "27595",
+     "title": "river, sun, sunset, water, waves",
+     "page": "https://pixabay.com/videos/id-27595/",
+     "duration": 6.0
+    },
+    {
+     "n": 8,
+     "id": "267",
+     "title": "pot, cooking, steam, steaming, hot, food, kettle, preparation, kitchen, sepia, cook, heat, warm",
+     "page": "https://pixabay.com/videos/id-267/",
+     "duration": 25.0
+    },
+    {
+     "n": 9,
+     "id": "199001",
+     "title": "sunrise, sea, ocean, waves, beach, lanzarote, spain, canary islands, morning, early, sun, summer, beautiful, peaceful",
+     "page": "https://pixabay.com/videos/id-199001/",
+     "duration": 54.0
+    },
+    {
+     "n": 10,
+     "id": "152174",
+     "title": "volcano, smoke, fire, heat, flame, burn, geology, volcanology, spatter, splash, iceland, nature, lava, magma, eruption",
+     "page": "https://pixabay.com/videos/id-152174/",
+     "duration": 22.0
+    },
+    {
+     "n": 11,
+     "id": "24216",
+     "title": "ocean, sea, wave, beach, shoreline, aerial, top-down, surf, foam, sand, water, coast, breaking-wave, white, turquoise, wet-sand, nature, motion, seascape, coastline",
+     "page": "https://pixabay.com/videos/id-24216/",
+     "duration": 31.0
+    },
+    {
+     "n": 12,
+     "id": "22183",
+     "title": "ocean, sea, wave, shoreline, beach, sunset, seascape, coast, water, seafoam, sand, horizon, twilight, evening, calm, nature, landscape, gentle wave, surf, pastel color",
+     "page": "https://pixabay.com/videos/id-22183/",
+     "duration": 31.0
+    },
+    {
+     "n": 13,
+     "id": "283533",
+     "title": "wave, breaking, sea, ocean, water, coast, slow motion, slowmo",
+     "page": "https://pixabay.com/videos/id-283533/",
+     "duration": 40.0
+    },
+    {
+     "n": 14,
+     "id": "236711",
+     "title": "fire, sparks, forest, night, dark, heat, glare, flame, camp, mountain, trip, holiday, spark, wood, beautiful wallpaper, coal, nature, background",
+     "page": "https://pixabay.com/videos/id-236711/",
+     "duration": 32.0
+    },
+    {
+     "n": 15,
+     "id": "33194",
+     "title": "ocean, sea, wave, seawater, surf, whitecap, foam, horizon, seascape, sky, cloud, blue, coastal, nature, open-water, panorama, tranquil, overcast, wave-motion, coastline, wide-angle",
+     "page": "https://pixabay.com/videos/id-33194/",
+     "duration": 40.0
+    },
+    {
+     "n": 16,
+     "id": "304019",
+     "title": "water, dark, beautiful wallpaper, background, sea, deep, blue, wave, liquid, seascape, ocean, surface, aquatic, flowing, water surface, wave - water, looping",
+     "page": "https://pixabay.com/videos/id-304019/",
+     "duration": 16.0
+    },
+    {
+     "n": 17,
+     "id": "114",
+     "title": "bench, park, people, rest, pause, break, green, city, town, skyline, san francisco, usa, summer, sun, heat",
+     "page": "https://pixabay.com/videos/id-114/",
+     "duration": 15.0
+    },
+    {
+     "n": 18,
+     "id": "65560",
+     "title": "ocean, wave, beach, shoreline, sea, water, turquoise, sea-foam, surf, sand, coast, aerial, drone, overhead, seascape, nature, beachgoer, wave-motion, white-sand, tranquility",
+     "page": "https://pixabay.com/videos/id-65560/",
+     "duration": 23.0
+    },
+    {
+     "n": 19,
+     "id": "3612",
+     "title": "glass, glassworker, glassblowing, glassmaking, glass tube, burner, flame, glassworking torch, molten glass, heating, shaping, craftsmanship, artisan, hand, workshop, fire, heat, glowing, precision, flameworking",
+     "page": "https://pixabay.com/videos/id-3612/",
+     "duration": 13.0
+    }
+   ]
+  },
+  {
+   "scene": "curtains",
+   "shot": 0,
+   "word": "(start)",
+   "text": "Parliament soaked its curtains in lime chloride. It failed.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "curtain wind",
+   "sheet": "curtains-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "122355",
+     "title": "curtain, wind, silence, silent, museum",
+     "page": "https://pixabay.com/videos/id-122355/",
+     "duration": 10.0
+    },
+    {
+     "n": 1,
+     "id": "87806",
+     "title": "wedding, bride, groom, happiness, engagement, celebration, marry, marriage, beautiful, sea, nature, ocean, wave, that, view, holiday, hotel, rose flower, love, tulle, curtain, beach, annual, wind, rose, flowers",
+     "page": "https://pixabay.com/videos/id-87806/",
+     "duration": 59.0
+    },
+    {
+     "n": 2,
+     "id": "28977",
+     "title": "lantern, hanging, pergola, wooden beam, outdoor, decoration, fabric, curtain, canopy, blue sky, sunlight, breeze, wind, terrace, patio, summer, architecture, leisure, resort, white, blue",
+     "page": "https://pixabay.com/videos/id-28977/",
+     "duration": 12.0
+    },
+    {
+     "n": 3,
+     "id": "2194",
+     "title": "aurora borealis, northern lights, aurora, night sky, green, purple, star, solar wind, upper atmosphere, polar, celestial, glow, light curtain, dancing light, nature, Arctic, geomagnetic storm, darkness, sky, natural phenomenon",
+     "page": "https://pixabay.com/videos/id-2194/",
+     "duration": 7.0
+    },
+    {
+     "n": 4,
+     "id": "128321",
+     "title": "curtains, door, window, patio, movement, air, wind, terrace, sun, bright, light, warm, tranquility, beauty, calm, summer",
+     "page": "https://pixabay.com/videos/id-128321/",
+     "duration": 11.0
+    },
+    {
+     "n": 5,
+     "id": "231685",
+     "title": "curtain, fabric, breeze, wind, material",
+     "page": "https://pixabay.com/videos/id-231685/",
+     "duration": 12.0
+    },
+    {
+     "n": 6,
+     "id": "122354",
+     "title": "curtain, wind, window, room, home",
+     "page": "https://pixabay.com/videos/id-122354/",
+     "duration": 21.0
+    },
+    {
+     "n": 7,
+     "id": "131330",
+     "title": "home, wind, furniture, interior, lifestyle, door, curtain, window, plant",
+     "page": "https://pixabay.com/videos/id-131330/",
+     "duration": 16.0
+    },
+    {
+     "n": 8,
+     "id": "1000",
+     "title": "window, curtain, drape, breeze, wind, billowing, open, open-window, fresh-air, airflow, ventilation, interior, garden, shrub, greenery, daylight, sunlight, summer, home, patio, movement",
+     "page": "https://pixabay.com/videos/id-1000/",
+     "duration": 13.0
+    },
+    {
+     "n": 9,
+     "id": "51914",
+     "title": "Japanese temple bell, wind bell, hanging bell, temple, shrine, Japan, cast iron, metal, blue, traditional, ornament, rope, bell clapper, purple curtain, close-up, foreground, cultural heritage, architecture, outdoor, stillness",
+     "page": "https://pixabay.com/videos/id-51914/",
+     "duration": 8.0
+    },
+    {
+     "n": 10,
+     "id": "365514",
+     "title": "building, curtain, cinematic, dramatic, wind, wall, brick, structure, architectural, fabric, swing, fly, pessimistic, dark, mystic, concrete, unemployed, abandoned, atmosphere, stale, ruined, loneliness, rot",
+     "page": "https://pixabay.com/videos/id-365514/",
+     "duration": 7.0
+    },
+    {
+     "n": 11,
+     "id": "10060",
+     "title": "green, fabric, canopy, curtain, awning, tent, drape, textile, texture, wind, billowing, swaying, close-up, abstract, background, shade, shelter, fold, cloth, movement",
+     "page": "https://pixabay.com/videos/id-10060/",
+     "duration": 7.0
+    },
+    {
+     "n": 12,
+     "id": "384550",
+     "title": "republic of korea, nature, landscape, wind",
+     "page": "https://pixabay.com/videos/id-384550/",
+     "duration": 27.0
+    },
+    {
+     "n": 13,
+     "id": "203923",
+     "title": "grass, field, wind, flowers, nature",
+     "page": "https://pixabay.com/videos/id-203923/",
+     "duration": 21.0
+    },
+    {
+     "n": 14,
+     "id": "158384",
+     "title": "clouds, cloudscape, wind, nature, blue sky",
+     "page": "https://pixabay.com/videos/id-158384/",
+     "duration": 25.0
+    },
+    {
+     "n": 15,
+     "id": "152740",
+     "title": "reeds, grass, wind, golden sunshine, afternoon",
+     "page": "https://pixabay.com/videos/id-152740/",
+     "duration": 17.0
+    },
+    {
+     "n": 16,
+     "id": "311442",
+     "title": "fall, larches, autumn leaves, wind, autumn storm, autumn wind, windy, coniferous forest, nature, landscape, mountains, autumn colors",
+     "page": "https://pixabay.com/videos/id-311442/",
+     "duration": 50.0
+    },
+    {
+     "n": 17,
+     "id": "11051",
+     "title": "wind turbine, shadow, aerial view, farmland, field, crop, landscape, road, green, sunlight, renewable energy, wind energy, agriculture, drone, top-down, countryside, tree, wind farm, geometric pattern, wind turbine shadow, field and road, drone footage",
+     "page": "https://pixabay.com/videos/id-11051/",
+     "duration": 10.0
+    },
+    {
+     "n": 18,
+     "id": "182517",
+     "title": "cosmos, flowers, wind, field, meadow, autumn, spring",
+     "page": "https://pixabay.com/videos/id-182517/",
+     "duration": 28.0
+    },
+    {
+     "n": 19,
+     "id": "188912",
+     "title": "grass, plants, wind, sunlight, sunshine, sky, nature",
+     "page": "https://pixabay.com/videos/id-188912/",
+     "duration": 19.0
+    }
+   ]
+  },
+  {
+   "scene": "tunnels",
+   "shot": 0,
+   "word": "(start)",
+   "text": "So engineer Joseph Bazalgette built 132 kilometers of brick sewers, fed by 1,800 kilometers more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "blueprint",
+   "sheet": "tunnels-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "42701",
+     "title": "architectural plan, site plan, blueprint, building design, construction, architecture, engineering, technical drawing, floor plan, building layout, urban planning, landscape plan, property development, project, document, paper, hand, pointing, finger, map, color-coded, close-up, planning, building complex",
+     "page": "https://pixabay.com/videos/id-42701/",
+     "duration": 30.0
+    },
+    {
+     "n": 1,
+     "id": "225948",
+     "title": "co workers, office, colleagues, business, workplace, meeting, co working, desk, entrepreneurship, startup, corporate, staff, professional, teamwork, brainstorming, collaboration, architect, blueprint, engineer, lawyer, attorney, designer, accountant, report, work",
+     "page": "https://pixabay.com/videos/id-225948/",
+     "duration": 13.0
+    }
+   ]
+  },
+  {
+   "scene": "tunnels",
+   "shot": 1,
+   "word": "132 kilometers",
+   "text": "So engineer Joseph Bazalgette built 132 kilometers of brick sewers, fed by 1,800 kilometers more.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "brick tunnel",
+   "sheet": "tunnels-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "9005",
+     "title": "subway, tunnel, railway, track, rail, underground, transit, train, perspective, motion, travel, speed, infrastructure, urban, light, concrete, electric, commute, tunnel lighting, point-of-view, railway track",
+     "page": "https://pixabay.com/videos/id-9005/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "14037",
+     "title": "subway, seoul, tunnel, travel, drive, time-lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-14037/",
+     "duration": 29.0
+    },
+    {
+     "n": 2,
+     "id": "172941",
+     "title": "cars, traffic, tunnel, city, underground",
+     "page": "https://pixabay.com/videos/id-172941/",
+     "duration": 6.0
+    },
+    {
+     "n": 3,
+     "id": "231259",
+     "title": "tunnel, path, trees, walking path, park, fallen leaves, wind, autumn, bench",
+     "page": "https://pixabay.com/videos/id-231259/",
+     "duration": 19.0
+    },
+    {
+     "n": 4,
+     "id": "86378",
+     "title": "woman, girl, model, fashion, blond, tunnel, person, female, lifestyle, cute, beauty, young",
+     "page": "https://pixabay.com/videos/id-86378/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "137357",
+     "title": "lights, evening, night, city, lighting, modern, pedestrian, tunnel",
+     "page": "https://pixabay.com/videos/id-137357/",
+     "duration": 14.0
+    },
+    {
+     "n": 6,
+     "id": "47892",
+     "title": "dog, animal, pet, tunnel, sitting, cute, close up, relax, adorable",
+     "page": "https://pixabay.com/videos/id-47892/",
+     "duration": 39.0
+    },
+    {
+     "n": 7,
+     "id": "2213",
+     "title": "train, passenger train, railway, railway track, rail transport, locomotive, electric train, train carriage, passing, motion blur, speed, commute, travel, transportation, overhead wire, railway infrastructure, brick building, urban, trackside, red, gray",
+     "page": "https://pixabay.com/videos/id-2213/",
+     "duration": 13.0
+    },
+    {
+     "n": 8,
+     "id": "98660",
+     "title": "forest, path, trees, tunnel, magical, relaxing, nature, woods, green, fresh, beautiful, ecological, environment, sustainability",
+     "page": "https://pixabay.com/videos/id-98660/",
+     "duration": 31.0
+    },
+    {
+     "n": 9,
+     "id": "137359",
+     "title": "lights, evening, night, city, lighting, modern, pedestrian, tunnel",
+     "page": "https://pixabay.com/videos/id-137359/",
+     "duration": 12.0
+    },
+    {
+     "n": 10,
+     "id": "63749",
+     "title": "abandoned building, ruin, brick building, courtyard, urban decay, neglect, overgrown, weed, fence, empty, old architecture, derelict, fallen leaf, autumn, cobblestone, graffiti, exterior, decay, vacant, desolate, brick wall",
+     "page": "https://pixabay.com/videos/id-63749/",
+     "duration": 17.0
+    },
+    {
+     "n": 11,
+     "id": "204165",
+     "title": "aquarium, fish, sea, animal, ocean, exotic, tropical, nature, calm, peaceful, tunnel, submarine, coral, wild, deep",
+     "page": "https://pixabay.com/videos/id-204165/",
+     "duration": 36.0
+    },
+    {
+     "n": 12,
+     "id": "137358",
+     "title": "lights, evening, night, city, lighting, modern, pedestrian, tunnel",
+     "page": "https://pixabay.com/videos/id-137358/",
+     "duration": 9.0
+    },
+    {
+     "n": 13,
+     "id": "124170",
+     "title": "gate, door, tunnel, view, old, ancient, vista, walk, passage, architecture, tower, fortress, castle, park, trees, city, cityscape",
+     "page": "https://pixabay.com/videos/id-124170/",
+     "duration": 22.0
+    },
+    {
+     "n": 14,
+     "id": "47085",
+     "title": "street, people, tunnel, city, europe, architecture, urban, building, travel, tourism, crowd, walk, road",
+     "page": "https://pixabay.com/videos/id-47085/",
+     "duration": 38.0
+    },
+    {
+     "n": 15,
+     "id": "137378",
+     "title": "treviso, italy, city, arcades, tunnel, architecture, columns, nice, street, pedestrian, buildings",
+     "page": "https://pixabay.com/videos/id-137378/",
+     "duration": 8.0
+    },
+    {
+     "n": 16,
+     "id": "49346",
+     "title": "abandoned, outbuilding, brick, brick wall, window, chain-link fence, wire mesh, decay, derelict, weathered, dirty glass, old building, exterior, forest, woodland, overgrown, neglect, ruin, security fence, slow pan",
+     "page": "https://pixabay.com/videos/id-49346/",
+     "duration": 23.0
+    },
+    {
+     "n": 17,
+     "id": "68978",
+     "title": "tunnel, lights, neon, abstract, advertisement, big data, binary, blurred motion, cloud computing, code, communication, computer, data center, design, flowing",
+     "page": "https://pixabay.com/videos/id-68978/",
+     "duration": 10.0
+    },
+    {
+     "n": 18,
+     "id": "212393",
+     "title": "path, road, forest, leaves, park, wellness, fresh air, nature, tunnel, water, fountain, green, walk, walking, peaceful",
+     "page": "https://pixabay.com/videos/id-212393/",
+     "duration": 23.0
+    },
+    {
+     "n": 19,
+     "id": "2907",
+     "title": "ladybug, ladybird, beetle, insect, crawling, red, black spot, brick, brick wall, masonry, stone, rubble, close-up, macro, nature, outdoor, sunlight, texture, tiny, wildlife, movement",
+     "page": "https://pixabay.com/videos/id-2907/",
+     "duration": 24.0
+    }
+   ]
+  },
+  {
+   "scene": "bricks",
+   "shot": 0,
+   "word": "(start)",
+   "text": "318 million bricks, and pipes twice as wide as his sums said.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "brick wall",
+   "sheet": "bricks-0.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "199127",
+     "title": "great wall, wall, ruins, tower, mountains, summit, peak, trees, sky, futuyu, bricks, ancient, old, architecture, rural, turret, beijing, asia, drone, nature, china, landscape",
+     "page": "https://pixabay.com/videos/id-199127/",
+     "duration": 48.0
+    },
+    {
+     "n": 1,
+     "id": "63749",
+     "title": "abandoned building, ruin, brick building, courtyard, urban decay, neglect, overgrown, weed, fence, empty, old architecture, derelict, fallen leaf, autumn, cobblestone, graffiti, exterior, decay, vacant, desolate, brick wall",
+     "page": "https://pixabay.com/videos/id-63749/",
+     "duration": 17.0
+    },
+    {
+     "n": 2,
+     "id": "49346",
+     "title": "abandoned, outbuilding, brick, brick wall, window, chain-link fence, wire mesh, decay, derelict, weathered, dirty glass, old building, exterior, forest, woodland, overgrown, neglect, ruin, security fence, slow pan",
+     "page": "https://pixabay.com/videos/id-49346/",
+     "duration": 23.0
+    },
+    {
+     "n": 3,
+     "id": "2907",
+     "title": "ladybug, ladybird, beetle, insect, crawling, red, black spot, brick, brick wall, masonry, stone, rubble, close-up, macro, nature, outdoor, sunlight, texture, tiny, wildlife, movement",
+     "page": "https://pixabay.com/videos/id-2907/",
+     "duration": 24.0
+    },
+    {
+     "n": 4,
+     "id": "45132",
+     "title": "woman, portrait, smile, model, fashion, blonde hair, hairstyle, ponytail, adjusting hair, leather jacket, black jacket, urban, brick wall, outdoors, casual, beauty, candid, hair styling, female, street style, confident",
+     "page": "https://pixabay.com/videos/id-45132/",
+     "duration": 19.0
+    },
+    {
+     "n": 5,
+     "id": "7376",
+     "title": "demolition, wall, brick, sledgehammer, worker, hard-hat, safety-glasses, glove, renovation, construction, interior, home, plaster, rubble, hole, repair, hand-tool, manual-labor, dust, doorway",
+     "page": "https://pixabay.com/videos/id-7376/",
+     "duration": 60.0
+    },
+    {
+     "n": 6,
+     "id": "20467",
+     "title": "abandoned building, brick wall, window, wire mesh, moss, weathered, decay, ruin, old, shed, brick, facade, exterior, rustic, woodland, fallen leaves, abandoned place, grille, window frame, detail, slow camera movement, autumn mood",
+     "page": "https://pixabay.com/videos/id-20467/",
+     "duration": 14.0
+    },
+    {
+     "n": 7,
+     "id": "15283",
+     "title": "person, man, profile, beanie, scarf, looking, contemplation, curiosity, coast, sea, beach, breakwater, brick wall, horizon, overcast, winter, cold weather, seaside, solitude, knitwear",
+     "page": "https://pixabay.com/videos/id-15283/",
+     "duration": 7.0
+    },
+    {
+     "n": 8,
+     "id": "3147",
+     "title": "icicle, ice, frozen, melting, winter, frost, cold, thaw, droplet, roof, eave, brick-wall, hanging, crystal, transparent, close-up, weather, freezing, water, season",
+     "page": "https://pixabay.com/videos/id-3147/",
+     "duration": 31.0
+    },
+    {
+     "n": 9,
+     "id": "20466",
+     "title": "window, chain-link fence, old, weathered, wood, windowsill, glass, dirt, crack, abandoned, decay, building, wall, brick, texture, close-up, rustic, neglect, security, exterior",
+     "page": "https://pixabay.com/videos/id-20466/",
+     "duration": 9.0
+    },
+    {
+     "n": 10,
+     "id": "40496",
+     "title": "windmill, traditional, Dutch, Netherlands, panning, brick, thatched-roof, windmill-blade, sail, architecture, heritage, historic, landmark, countryside, blue-sky, sunlight, low-angle, rural-architecture, white-window, brick-wall, exterior",
+     "page": "https://pixabay.com/videos/id-40496/",
+     "duration": 26.0
+    },
+    {
+     "n": 11,
+     "id": "172545",
+     "title": "great wall, wall, ruins, tower, mountains, summit, china, nature, peak, landscape, trees, sky, futuyu, bricks, ancient, old, architecture, rural, turret, beijing, asia, dji, drone",
+     "page": "https://pixabay.com/videos/id-172545/",
+     "duration": 47.0
+    },
+    {
+     "n": 12,
+     "id": "42891",
+     "title": "alley, staircase, cobblestone, brick arch, historic, city, Italy, urban, architecture, narrow, passageway, uphill, walking, point of view, old town, wall, graffiti, stone, travel, overcast, handheld camera",
+     "page": "https://pixabay.com/videos/id-42891/",
+     "duration": 29.0
+    },
+    {
+     "n": 13,
+     "id": "3017",
+     "title": "parrot, parakeet, bird, green, yellow, tropical-bird, small-parrot, perched, standing, looking, long-tail, pink-beak, feather, wildlife, animal, nature, close-up, sunlight, brick-wall, wood",
+     "page": "https://pixabay.com/videos/id-3017/",
+     "duration": 27.0
+    },
+    {
+     "n": 14,
+     "id": "44536",
+     "title": "abandoned, broken, collapse, daytime, debris, destroyed, empty, rundown, waste, wall, structure, old, building, garbage, trash, demolition, nobody, pile, stone, brick, ruin",
+     "page": "https://pixabay.com/videos/id-44536/",
+     "duration": 16.0
+    },
+    {
+     "n": 15,
+     "id": "20266",
+     "title": "abandoned, ruin, building, interior, decay, derelict, wall, tile, brick, doorway, door, peeling-paint, rust, overgrown, vegetation, debris, neglect, daylight, camera-pan, empty",
+     "page": "https://pixabay.com/videos/id-20266/",
+     "duration": 18.0
+    },
+    {
+     "n": 16,
+     "id": "26357",
+     "title": "Korea, hanok, traditional architecture, roof tile, eave, rain, raindrop, water, dripping, brick wall, ornament, pattern, craftsmanship, heritage, close-up, architectural detail, gray, red, house, Korean culture",
+     "page": "https://pixabay.com/videos/id-26357/",
+     "duration": 25.0
+    },
+    {
+     "n": 17,
+     "id": "44528",
+     "title": "abandoned, broken, collapse, daytime, debris, destroyed, empty, rundown, waste, wall, structure, old, building, garbage, trash, demolition, nobody, pile, stone, brick, ruin",
+     "page": "https://pixabay.com/videos/id-44528/",
+     "duration": 19.0
+    },
+    {
+     "n": 18,
+     "id": "20270",
+     "title": "ruin, abandoned-building, interior, decay, derelict, wall, broken-window, brick, plaster, debris, vegetation, overgrowth, water, damp, doorway, daylight, urban-exploration, destruction, empty, house, rubble",
+     "page": "https://pixabay.com/videos/id-20270/",
+     "duration": 7.0
+    },
+    {
+     "n": 19,
+     "id": "136468",
+     "title": "path, wall, bricks, gardens, alleyway, urban, city, buildings, madeira",
+     "page": "https://pixabay.com/videos/id-136468/",
+     "duration": 65.0
+    }
+   ]
+  },
+  {
+   "scene": "bricks",
+   "shot": 1,
+   "word": "twice as wide",
+   "text": "318 million bricks, and pipes twice as wide as his sums said.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "drain tunnel",
+   "sheet": "bricks-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "9005",
+     "title": "subway, tunnel, railway, track, rail, underground, transit, train, perspective, motion, travel, speed, infrastructure, urban, light, concrete, electric, commute, tunnel lighting, point-of-view, railway track",
+     "page": "https://pixabay.com/videos/id-9005/",
+     "duration": 17.0
+    },
+    {
+     "n": 1,
+     "id": "73977",
+     "title": "tube, pipe, plumbing, drain, rain, water",
+     "page": "https://pixabay.com/videos/id-73977/",
+     "duration": 15.0
+    },
+    {
+     "n": 2,
+     "id": "2348",
+     "title": "sink, basin, drain, plug, drain-stopper, water, stream, flowing, splash, plumbing, bathroom, copper, metal, chrome, close-up, top-view, wet, faucet, washing, household",
+     "page": "https://pixabay.com/videos/id-2348/",
+     "duration": 41.0
+    },
+    {
+     "n": 3,
+     "id": "14037",
+     "title": "subway, seoul, tunnel, travel, drive, time-lapse, timelapse",
+     "page": "https://pixabay.com/videos/id-14037/",
+     "duration": 29.0
+    },
+    {
+     "n": 4,
+     "id": "172941",
+     "title": "cars, traffic, tunnel, city, underground",
+     "page": "https://pixabay.com/videos/id-172941/",
+     "duration": 6.0
+    },
+    {
+     "n": 5,
+     "id": "4344",
+     "title": "water, sink, drain, washbasin, bathroom, flow, swirl, vortex, draining, splash, liquid, plumbing, ceramic, stainless-steel, close-up, rotation, current, household, cleanliness, overhead, beige",
+     "page": "https://pixabay.com/videos/id-4344/",
+     "duration": 42.0
+    },
+    {
+     "n": 6,
+     "id": "231259",
+     "title": "tunnel, path, trees, walking path, park, fallen leaves, wind, autumn, bench",
+     "page": "https://pixabay.com/videos/id-231259/",
+     "duration": 19.0
+    },
+    {
+     "n": 7,
+     "id": "86378",
+     "title": "woman, girl, model, fashion, blond, tunnel, person, female, lifestyle, cute, beauty, young",
+     "page": "https://pixabay.com/videos/id-86378/",
+     "duration": 19.0
+    },
+    {
+     "n": 8,
+     "id": "271",
+     "title": "washbasin, plug hole, drain, efflux, sink, basin, lavatory, wash-bowl, water, flow, leakage, washing, cleaning, bathroom, clean, porcelain, metal",
+     "page": "https://pixabay.com/videos/id-271/",
+     "duration": 28.0
+    },
+    {
+     "n": 9,
+     "id": "137357",
+     "title": "lights, evening, night, city, lighting, modern, pedestrian, tunnel",
+     "page": "https://pixabay.com/videos/id-137357/",
+     "duration": 14.0
+    },
+    {
+     "n": 10,
+     "id": "47892",
+     "title": "dog, animal, pet, tunnel, sitting, cute, close up, relax, adorable",
+     "page": "https://pixabay.com/videos/id-47892/",
+     "duration": 39.0
+    },
+    {
+     "n": 11,
+     "id": "98660",
+     "title": "forest, path, trees, tunnel, magical, relaxing, nature, woods, green, fresh, beautiful, ecological, environment, sustainability",
+     "page": "https://pixabay.com/videos/id-98660/",
+     "duration": 31.0
+    },
+    {
+     "n": 12,
+     "id": "137359",
+     "title": "lights, evening, night, city, lighting, modern, pedestrian, tunnel",
+     "page": "https://pixabay.com/videos/id-137359/",
+     "duration": 12.0
+    },
+    {
+     "n": 13,
+     "id": "204165",
+     "title": "aquarium, fish, sea, animal, ocean, exotic, tropical, nature, calm, peaceful, tunnel, submarine, coral, wild, deep",
+     "page": "https://pixabay.com/videos/id-204165/",
+     "duration": 36.0
+    },
+    {
+     "n": 14,
+     "id": "137358",
+     "title": "lights, evening, night, city, lighting, modern, pedestrian, tunnel",
+     "page": "https://pixabay.com/videos/id-137358/",
+     "duration": 9.0
+    },
+    {
+     "n": 15,
+     "id": "124170",
+     "title": "gate, door, tunnel, view, old, ancient, vista, walk, passage, architecture, tower, fortress, castle, park, trees, city, cityscape",
+     "page": "https://pixabay.com/videos/id-124170/",
+     "duration": 22.0
+    },
+    {
+     "n": 16,
+     "id": "47085",
+     "title": "street, people, tunnel, city, europe, architecture, urban, building, travel, tourism, crowd, walk, road",
+     "page": "https://pixabay.com/videos/id-47085/",
+     "duration": 38.0
+    },
+    {
+     "n": 17,
+     "id": "34210",
+     "title": "hand, handwashing, faucet, sink, water, soap, hygiene, sanitation, cleanliness, rinsing, washing, bathroom, health, prevention, virus, bacterium, protection, mirror, drain, personal-care, white",
+     "page": "https://pixabay.com/videos/id-34210/",
+     "duration": 18.0
+    },
+    {
+     "n": 18,
+     "id": "137378",
+     "title": "treviso, italy, city, arcades, tunnel, architecture, columns, nice, street, pedestrian, buildings",
+     "page": "https://pixabay.com/videos/id-137378/",
+     "duration": 8.0
+    },
+    {
+     "n": 19,
+     "id": "25310",
+     "title": "hand, handwashing, water, faucet, tap, sink, bathroom, hygiene, cleanliness, personal-care, running-water, washing, basin, drain, plumbing, indoor, domestic, wet, health, routine, close-up",
+     "page": "https://pixabay.com/videos/id-25310/",
+     "duration": 12.0
+    }
+   ]
+  },
+  {
+   "scene": "cholera",
+   "shot": 1,
+   "word": "almost only",
+   "text": "In 1866, cholera hit almost only where they had not reached.",
+   "provider": "pixabay",
+   "kind": "video",
+   "query": "terraced houses",
+   "sheet": "cholera-1.jpg",
+   "candidates": [
+    {
+     "n": 0,
+     "id": "13392",
+     "title": "Vienna, Austria, cafe, arcade, arch, vaulted-ceiling, historic-architecture, evening, city-center, restaurant, terrace, outdoor-dining, table, chair, pendant-lamp, stone-column, warm-light, ornate, greenery, opera-house",
+     "page": "https://pixabay.com/videos/id-13392/",
+     "duration": 20.0
+    },
+    {
+     "n": 1,
+     "id": "1905",
+     "title": "lake, water, landscape, terrace, stone-paving, bird-sculpture, garden, flower, purple, mansion, historic-house, forest, hill, shoreline, sky, cloud, summer, panorama, camera-pan, tranquil, tourism, scenic-view",
+     "page": "https://pixabay.com/videos/id-1905/",
+     "duration": 37.0
+    },
+    {
+     "n": 2,
+     "id": "40663",
+     "title": "Zurich, Switzerland, old town, Limmat River, cityscape, architecture, historic building, church, church tower, rooftop, roof terrace, riverfront, bridge, panorama, European city, house, skyline, travel, daylight, river, Zürich, Zurich, Switzerland",
+     "page": "https://pixabay.com/videos/id-40663/",
+     "duration": 26.0
+    },
+    {
+     "n": 3,
+     "id": "49240",
+     "title": "aerial, drone, mountain, valley, river, rice-paddy, terrace, terraced-field, farm, agriculture, forest, greenery, rural, landscape, nature, cloudy, overcast, flight, village, mountain-stream, rural-house",
+     "page": "https://pixabay.com/videos/id-49240/",
+     "duration": 24.0
+    },
+    {
+     "n": 4,
+     "id": "140492",
+     "title": "stilt house, forest, pù luong, puluong, thanh hoa, thanh thanh, beautiful place, terraces, street, drone, vietnam",
+     "page": "https://pixabay.com/videos/id-140492/",
+     "duration": 32.0
+    },
+    {
+     "n": 5,
+     "id": "2424",
+     "title": "lake, terrace, stone-patio, balustrade, garden, outdoor-furniture, chair, table, house, tree, mountain, cloud, sky, water, landscape, scenic-view, camera-pan, overcast, greenery, countryside",
+     "page": "https://pixabay.com/videos/id-2424/",
+     "duration": 26.0
+    },
+    {
+     "n": 6,
+     "id": "27654",
+     "title": "harbor, boat, coastal-village, seaside, waterfront, house, hillside, terrace, ocean, bay, pier, breakwater, promenade, architecture, Portugal, coastline, travel, tourism, landscape, camera-pan",
+     "page": "https://pixabay.com/videos/id-27654/",
+     "duration": 19.0
+    },
+    {
+     "n": 7,
+     "id": "364184",
+     "title": "dirt road, mountain path, steep slope, terraced hills, farming, highlands, remote, rural, adventure, landscape, ha giang, vietnam, drone, aerial, 4k",
+     "page": "https://pixabay.com/videos/id-364184/",
+     "duration": 8.0
+    },
+    {
+     "n": 8,
+     "id": "294393",
+     "title": "mountain, vietnam, terraced fields, sapa, valley, northwest, paddy, field",
+     "page": "https://pixabay.com/videos/id-294393/",
+     "duration": 6.0
+    },
+    {
+     "n": 9,
+     "id": "306458",
+     "title": "northwest, mountain, paddy, sapa, terraced fields, rice, soil",
+     "page": "https://pixabay.com/videos/id-306458/",
+     "duration": 22.0
+    },
+    {
+     "n": 10,
+     "id": "178426",
+     "title": "terraced fields, rice fields, terraces, mountains, green, nature, field, vietnam, landscape, Vietnam, Nam Dich, Hà Giang",
+     "page": "https://pixabay.com/videos/id-178426/",
+     "duration": 20.0
+    },
+    {
+     "n": 11,
+     "id": "178427",
+     "title": "rice fields, terraced fields, mountain, green, landscape, vietnam, Vietnam, Nam Dich, Hà Giang",
+     "page": "https://pixabay.com/videos/id-178427/",
+     "duration": 13.0
+    },
+    {
+     "n": 12,
+     "id": "230060",
+     "title": "bird, sperling, house sparrow, collect nesting material, nature",
+     "page": "https://pixabay.com/videos/id-230060/",
+     "duration": 45.0
+    },
+    {
+     "n": 13,
+     "id": "370444",
+     "title": "ha giang, vietnam, drone, 4k, mist, fog, clouds, terraced fields, rice terraces, misty mountains, highlands, moody, nature, atmospheric, rural, agriculture, landscape, travel, green hills",
+     "page": "https://pixabay.com/videos/id-370444/",
+     "duration": 16.0
+    },
+    {
+     "n": 14,
+     "id": "374810",
+     "title": "ha giang, vietnam, drone, 4k, mist, fog, clouds, terraced fields, rice terraces, misty mountains, highlands, moody, nature, atmospheric, rural, agriculture, landscape, travel, green hills",
+     "page": "https://pixabay.com/videos/id-374810/",
+     "duration": 13.0
+    },
+    {
+     "n": 15,
+     "id": "370441",
+     "title": "ha giang, vietnam, drone, 4k, terraced fields, rice terraces, farming, rural village, agriculture, hillside, countryside, plateau, landscape, aerial view, travel, green slopes, highlands",
+     "page": "https://pixabay.com/videos/id-370441/",
+     "duration": 8.0
+    },
+    {
+     "n": 16,
+     "id": "10685",
+     "title": "rooster, chicken, village, farm, polygamy, country house, family, bird, natural economy, animal husbandry",
+     "page": "https://pixabay.com/videos/id-10685/",
+     "duration": 14.0
+    },
+    {
+     "n": 17,
+     "id": "326677",
+     "title": "fireworks, party, celebrate, new year, 2026, extreme, drone, celebration, fun, explosion, ascending, street, house, urban, buildings",
+     "page": "https://pixabay.com/videos/id-326677/",
+     "duration": 16.0
+    },
+    {
+     "n": 18,
+     "id": "14476",
+     "title": "house, stone, street, motorbike, old, person, architecture, building, travel, home, tourism, summer, turkey, city",
+     "page": "https://pixabay.com/videos/id-14476/",
+     "duration": 11.0
+    },
+    {
+     "n": 19,
+     "id": "225861",
+     "title": "terraced fields, agriculture, farming, field, grain, green, farm, harvest, crops, cultivation, countryside, rural, texture, hilly terrain, rural farmland, wheat, nature, landscape",
+     "page": "https://pixabay.com/videos/id-225861/",
+     "duration": 23.0
+    }
+   ]
+  }
+ ]
+}
