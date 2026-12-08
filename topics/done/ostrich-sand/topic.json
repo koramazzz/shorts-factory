@@ -89,14 +89,7 @@
             "query": "roman statue",
             "id": "72291",
             "start": 4
-          },
-          "graphics": [
-            {
-              "kind": "tag",
-              "text": "Pliny the Elder, Natural History",
-              "at": 0.6
-            }
-          ]
+          }
         },
         {
           "broll": {
@@ -106,7 +99,14 @@
             "id": "34488",
             "start": 2
           },
-          "word": "who said"
+          "word": "who said",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Pliny the Elder, Natural History",
+              "at": 0.1
+            }
+          ]
         }
       ]
     },
