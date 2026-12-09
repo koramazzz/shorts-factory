@@ -2,11 +2,13 @@ name: Meta
 
 # Posts the videos whose slot has come to Instagram and Facebook as Reels through the Graph API, then
 # records the links in the upload ledger (uploads/schedule.json on the reports branch). Instagram's
-# API cannot schedule, so this runs every 10 minutes and posts each video at its slot.
+# API cannot schedule, so this runs just after each daily slot (14:00, 17:00, 20:00, 23:00 and 02:00
+# Istanbul = 11, 14, 17, 20, 23 UTC; keep in step with the ledger's "slots") and posts what is due.
+# Three tries per slot cover GitHub's late or skipped cron runs.
 # AI-format videos are skipped: the API has no AI label, so they are posted by hand.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "2,17,32 11,14,17,20,23 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
