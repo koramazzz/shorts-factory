@@ -296,5 +296,19 @@
   },
   "writing": {
     "min_hook_verdict": 60
+  },
+  "meta": {
+    "graph": "https://graph.facebook.com/v21.0",
+    "rupload": "https://rupload.facebook.com",
+    "token_env": "META_TOKEN",
+    "page_name": "38 Seconds Of",
+    "release_url": "https://github.com/{repo}/releases/download/{id}/{id}.{ext}",
+    "platforms": ["instagram", "facebook"],
+    "skip_formats": ["ai"],
+    "late_minutes": 240,
+    "timeout": 300,
+    "poll_seconds": 10,
+    "poll_tries": 90,
+    "cache_dir": "cache/meta"
   }
 }
