@@ -785,11 +785,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "wrong-resistor": {
@@ -821,11 +821,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "wifi-eyes": {
@@ -840,11 +840,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "camel-hump": {
@@ -859,11 +859,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "krakatoa-boom": {
@@ -895,11 +895,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "gps-dark": {
@@ -914,11 +914,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "egg-day": {
@@ -933,15 +933,16 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "8 Dec: Business Suite uploads stuck at 0% after about 30 Reels that day; still stuck on the 20:45 retry; retry next run"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "knuckle-crack": {
    "slot": "2026-12-18T20:00:00+03:00",
+   "format": "footage",
    "youtube": {
     "status": "scheduled",
     "link": "https://youtube.com/shorts/iAQtK81nHes",
@@ -952,31 +953,31 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
-   },
-   "format": "footage"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
+   }
   },
   "grid-pulse": {
    "slot": null,
+   "format": "footage",
    "youtube": {
     "status": "waiting",
-    "note": "no free slot within 10 days that keeps formats alternating"
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
    },
    "tiktok": {
     "status": "waiting",
-    "note": "no free slot within 10 days that keeps formats alternating"
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
    },
    "instagram": {
     "status": "waiting",
-    "note": "no free slot within 10 days that keeps formats alternating"
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
    },
    "facebook": {
     "status": "waiting",
-    "note": "no free slot within 10 days that keeps formats alternating"
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
    }
   },
   "kola-hole": {
@@ -992,11 +993,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "leap-drift": {
@@ -1011,11 +1012,11 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    }
   },
   "pin-lock": {
@@ -1031,18 +1032,59 @@
    },
    "instagram": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
    },
    "facebook": {
     "status": "waiting",
-    "note": "9 Dec: Business Suite upload still stuck at 0%"
+    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
+   }
+  },
+  "great-stink": {
+   "slot": null,
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+   }
+  },
+  "ostrich-sand": {
+   "slot": null,
+   "format": "footage",
+   "youtube": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+   },
+   "tiktok": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+   },
+   "instagram": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+   },
+   "facebook": {
+    "status": "waiting",
+    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
    }
   }
  },
- "updated": "2026-12-09T09:18:28+00:00",
+ "updated": "2026-12-09T09:19:47+00:00",
  "notes": [
   "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
   "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
-  "TikTok's content list is sorted by scheduled time and virtualised: verify a post with the search box, not by reading the list."
+  "TikTok's content list is sorted by scheduled time and virtualised: verify a post with the search box, not by reading the list.",
+  "9 Dec: Meta Business Suite Reels uploads still stall at 0% (same as 8 Dec evening), so Instagram/Facebook are behind from steak-sear (16 Dec 14:00) on. On YouTube, ice-ship and angel-steps hold 18 Dec 17:00 and 20:00, so pin-lock and knuckle-crack went to 18 Dec 23:00 and 19 Dec 02:00 there."
  ]
 }
