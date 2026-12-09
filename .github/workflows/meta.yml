@@ -1,0 +1,50 @@
+name: Meta
+
+# Posts the videos whose slot has come to Instagram and Facebook as Reels through the Graph API, then
+# records the links in the upload ledger (uploads/schedule.json on the reports branch). Instagram's
+# API cannot schedule, so this runs every 10 minutes and posts each video at its slot.
+# AI-format videos are skipped: the API has no AI label, so they are posted by hand.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check the token and list what is due"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meta
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: reports
+          path: ledger
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python -m pipeline meta ledger/uploads/schedule.json ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+      - name: Save the ledger
+        working-directory: ledger
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "shorts-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -qam "Record Meta posts"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
