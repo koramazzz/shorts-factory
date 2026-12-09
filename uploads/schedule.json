@@ -982,8 +982,9 @@
    "slot": "2026-12-17T20:00:00+03:00",
    "format": "3d",
    "youtube": {
-    "status": "waiting",
-    "note": "9 Dec run: not uploaded yet"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/kJp20JAvOEM",
+    "note": "description: angle brackets in source math replaced with words (YouTube rejects < and >)"
    },
    "tiktok": {
     "status": "scheduled"
@@ -1036,7 +1037,7 @@
    }
   }
  },
- "updated": "2026-12-09T09:07:44+00:00",
+ "updated": "2026-12-09T09:12:09+00:00",
  "notes": [
   "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
   "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
