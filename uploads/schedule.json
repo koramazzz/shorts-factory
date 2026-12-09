@@ -724,8 +724,8 @@
    "slot": "2026-12-15T20:00:00+03:00",
    "format": "3d",
    "youtube": {
-    "status": "waiting",
-    "note": "file 24.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/mZC-3ZCnutA"
    },
    "tiktok": {
     "status": "scheduled"
@@ -741,8 +741,8 @@
    "slot": "2026-12-15T23:00:00+03:00",
    "format": "footage",
    "youtube": {
-    "status": "waiting",
-    "note": "file 29.3 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/EVp3wSWyB7A"
    },
    "tiktok": {
     "status": "scheduled"
@@ -775,8 +775,8 @@
    "slot": "2026-12-16T14:00:00+03:00",
    "format": "footage",
    "youtube": {
-    "status": "waiting",
-    "note": "file 30.7 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/VFxkqsKug7I"
    },
    "tiktok": {
     "status": "scheduled"
@@ -811,8 +811,8 @@
    "slot": "2026-12-16T20:00:00+03:00",
    "format": "footage",
    "youtube": {
-    "status": "waiting",
-    "note": "file 19.5 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/8gsbSYVvCZg"
    },
    "tiktok": {
     "status": "scheduled"
@@ -830,8 +830,8 @@
    "slot": "2026-12-16T23:00:00+03:00",
    "format": "3d",
    "youtube": {
-    "status": "waiting",
-    "note": "file 11.2 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/K4QJePRa5NI"
    },
    "tiktok": {
     "status": "scheduled"
@@ -849,8 +849,8 @@
    "slot": "2026-12-17T02:00:00+03:00",
    "format": "footage",
    "youtube": {
-    "status": "waiting",
-    "note": "file 26.1 MB is over the 10 MB browser-upload limit of Claude in Chrome; upload by hand at this slot"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/05702aE25OI"
    },
    "tiktok": {
     "status": "scheduled"
@@ -977,7 +977,7 @@
    }
   }
  },
- "updated": "2026-12-09T08:46:04+00:00",
+ "updated": "2026-12-09T08:51:17+00:00",
  "notes": [
   "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
   "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
