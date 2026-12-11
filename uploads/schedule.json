@@ -576,12 +576,12 @@
     "status": "scheduled"
    },
    "instagram": {
-    "status": "skipped",
-    "note": "AI-generated video; the Business Suite Reels composer has no AI label, so it waits for a manual upload with the label in the Instagram/Facebook app"
+    "status": "scheduled",
+    "note": "scheduled in Business Suite on 11 Dec at the 13 Dec 23:00 slot, on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
    },
    "facebook": {
-    "status": "skipped",
-    "note": "AI-generated video; the Business Suite Reels composer has no AI label, so it waits for a manual upload with the label in the Instagram/Facebook app"
+    "status": "scheduled",
+    "note": "scheduled in Business Suite on 11 Dec at the 13 Dec 23:00 slot, on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
    }
   },
   "ant-sized": {
