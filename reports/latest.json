@@ -1,134 +1,76 @@
 {
-  "report_date": "2026-12-10",
+  "report_date": "2026-12-11",
   "timezone": "Europe/Istanbul",
-  "read_at": "2026-12-11T00:20+03:00",
+  "read_at": "2026-12-12T00:30+03:00",
   "followers": {
     "youtube": 2,
-    "instagram": 3,
-    "facebook": 8,
+    "instagram": 4,
+    "facebook": 20,
     "tiktok": 1
   },
   "period_views_from_list_diff": {
-    "youtube": 295,
-    "instagram": 5870,
-    "facebook": 6719,
-    "tiktok": 568
+    "youtube": 726,
+    "instagram": 3492,
+    "facebook": 5946,
+    "tiktok": 475
   },
   "notes": [
-    "Views from each platform content list at about 00:20-00:40 on 11 Dec; YouTube likes, avg % viewed and stayed-to-watch from Studio advanced analytics (lifetime, data through 9 Dec); per-video YouTube subscribers all 0",
-    "Period views are differences between this read and the 9 Dec report read, not platform daily figures (platform analytics stop at 9 Dec)",
-    "Instagram/Facebook rows without a caption (9 Dec 20:00 to 10 Dec 23:00) were matched to topics by slot time in uploads/schedule.json",
-    "TikTok likes for older videos are carried as read in the list only where shown; older 6 Dec-8 Dec 01:00 videos still show 0 views"
+    "Views from each platform's content list at about 00:15-00:45 on 12 Dec; YouTube likes, avg % viewed and stayed-to-watch from Studio advanced analytics (lifetime, data through 10 Dec); per-video YouTube subscribers all 0",
+    "Period views are differences between this read and the 11 Dec 00:20 read (reports/latest.json of 10 Dec), not platform daily figures",
+    "Instagram/Facebook rows without a caption matched to topics by slot time in uploads/schedule.json; Instagram lightning-sun not in the Business Suite list",
+    "TikTok: the 6 Dec-8 Dec 01:00 videos still show 0 views; ice-ship is public on TikTok since 8 Dec"
   ],
   "videos": {
-    "angel-steps": {
-      "instagram": {
-        "views": 287,
-        "likes": 5,
-        "comments": 0,
-        "follows": 0
-      },
-      "facebook": {
-        "views": 284,
-        "likes": 1,
-        "comments": 0,
-        "follows": 0
-      },
-      "tiktok": {
-        "views": 106,
-        "likes": 0,
-        "comments": 0
-      }
-    },
-    "banana-clone": {
-      "youtube": {
-        "views": 42,
-        "likes": 0,
-        "comments": 0,
-        "avg_percentage_viewed": 36.7,
-        "stayed_to_watch": 1.9,
-        "analytics_through": "2026-12-09"
-      },
-      "instagram": {
-        "views": 180,
-        "likes": 1,
-        "comments": 0,
-        "follows": 0
-      },
-      "facebook": {
-        "views": 234,
-        "likes": 1,
-        "comments": 0,
-        "follows": 0
-      },
-      "tiktok": {
-        "views": 117,
-        "likes": 1,
-        "comments": 0
-      }
-    },
-    "bee-jar": {
-      "youtube": {
-        "views": 3,
-        "likes": null,
-        "comments": 0
-      },
-      "instagram": {
-        "views": 173,
-        "likes": 1,
-        "comments": 0,
-        "follows": 0
-      },
-      "facebook": {
-        "views": 147,
-        "likes": 1,
-        "comments": 0,
-        "follows": 0
-      },
-      "tiktok": {
-        "views": 99,
-        "likes": 1,
-        "comments": 0
-      }
-    },
-    "cash-stack": {
-      "youtube": {
-        "views": 104,
-        "likes": 0,
-        "comments": 0,
-        "avg_percentage_viewed": 45.7,
-        "stayed_to_watch": 42.4,
-        "analytics_through": "2026-12-09"
-      },
-      "instagram": {
-        "views": 2059,
-        "likes": 60,
-        "comments": 0,
-        "follows": 0
-      },
-      "facebook": {
-        "views": 234,
-        "likes": 2,
-        "comments": 0,
-        "follows": 0
-      },
-      "tiktok": {
-        "views": 126,
-        "likes": 4,
-        "comments": 0
-      }
-    },
-    "cleo-moon": {
+    "iguana-raft": {
       "youtube": {
         "views": 0,
-        "likes": null,
         "comments": 0
       },
-      "instagram": {
-        "views": 197,
-        "likes": 2,
+      "facebook": {
+        "views": 218,
+        "likes": 0,
         "comments": 0,
         "follows": 0
+      },
+      "instagram": {
+        "views": 156,
+        "likes": 0,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 9,
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    "gold-cube": {
+      "youtube": {
+        "views": 54,
+        "comments": 0
+      },
+      "facebook": {
+        "views": 225,
+        "likes": 0,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 1654,
+        "likes": 26,
+        "comments": 0,
+        "follows": 1
+      },
+      "tiktok": {
+        "views": 52,
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    "ice-canyon": {
+      "youtube": {
+        "views": 47,
+        "comments": 0
       },
       "facebook": {
         "views": 248,
@@ -136,23 +78,96 @@
         "comments": 0,
         "follows": 0
       },
+      "instagram": {
+        "views": 156,
+        "likes": 0,
+        "comments": 0,
+        "follows": 0
+      },
       "tiktok": {
-        "views": 28,
-        "likes": 1,
+        "views": 108,
+        "likes": 0,
         "comments": 0
       }
     },
-    "cloud-weight": {
+    "blind-spot": {
       "youtube": {
-        "views": 52,
-        "likes": null,
+        "views": 341,
         "comments": 0
       },
+      "facebook": {
+        "views": 268,
+        "likes": 0,
+        "comments": 0,
+        "follows": 0
+      },
       "instagram": {
-        "views": 157,
+        "views": 1519,
+        "likes": 11,
+        "comments": 1,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 104,
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    "fish-memory": {
+      "youtube": {
+        "views": 0,
+        "comments": 0
+      },
+      "facebook": {
+        "views": 257,
+        "likes": 7,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 143,
+        "likes": 0,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    "cleo-moon": {
+      "youtube": {
+        "views": 0,
+        "comments": 0
+      },
+      "facebook": {
+        "views": 266,
+        "likes": 1,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 429,
         "likes": 2,
         "comments": 0,
         "follows": 0
+      },
+      "tiktok": {
+        "views": 144,
+        "likes": 3,
+        "comments": 0
+      }
+    },
+    "cornfield-volcano": {
+      "youtube": {
+        "views": 53,
+        "comments": 0,
+        "likes": null,
+        "avg_percentage_viewed": 35.3,
+        "stayed_to_watch": 19.6,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
       },
       "facebook": {
         "views": 223,
@@ -160,117 +175,210 @@
         "comments": 0,
         "follows": 0
       },
-      "tiktok": {
-        "views": 99,
-        "likes": 1,
-        "comments": 0
-      }
-    },
-    "cornfield-volcano": {
-      "youtube": {
-        "views": 28,
-        "likes": null,
-        "comments": 0
-      },
       "instagram": {
         "views": 115,
         "likes": 0,
         "comments": 0,
         "follows": 0
       },
-      "facebook": {
-        "views": 220,
-        "likes": 2,
-        "comments": 0,
-        "follows": 0
-      },
       "tiktok": {
-        "views": 43,
+        "views": 116,
         "likes": 1,
-        "comments": 0
-      }
-    },
-    "dna-thread": {
-      "youtube": {
-        "views": 128,
-        "likes": 3,
-        "comments": 0,
-        "avg_percentage_viewed": 66.3,
-        "stayed_to_watch": 43.2,
-        "analytics_through": "2026-12-09"
-      },
-      "instagram": {
-        "views": 1327,
-        "likes": 31,
-        "comments": 0,
-        "follows": 0
-      },
-      "facebook": {
-        "views": 300,
-        "likes": 2,
-        "comments": 0,
-        "follows": 0
-      },
-      "tiktok": {
-        "views": 118,
-        "likes": 2,
         "comments": 0
       }
     },
     "fastball": {
       "youtube": {
-        "views": 87,
-        "likes": null,
-        "comments": 0
-      },
-      "instagram": {
-        "views": 1921,
-        "likes": 36,
+        "views": 314,
         "comments": 0,
-        "follows": 0
+        "likes": 1,
+        "avg_percentage_viewed": 55.0,
+        "stayed_to_watch": 41.3,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
       },
       "facebook": {
-        "views": 5737,
-        "likes": 27,
+        "views": 10205,
+        "likes": 69,
         "comments": 1,
         "follows": 0
       },
-      "tiktok": {
-        "views": 117,
-        "likes": 0,
-        "comments": 0
-      }
-    },
-    "ice-ship": {
-      "tiktok": {
-        "views": 91,
-        "likes": 0,
-        "comments": 0
-      }
-    },
-    "iss-sunrises": {
-      "youtube": {
-        "views": 51,
-        "likes": 0,
-        "comments": 0,
-        "avg_percentage_viewed": 24.7,
-        "stayed_to_watch": 6.3,
-        "analytics_through": "2026-12-09"
-      },
       "instagram": {
-        "views": 104,
+        "views": 1937,
+        "likes": 37,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 118,
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    "cloud-weight": {
+      "youtube": {
+        "views": 54,
+        "comments": 0,
+        "likes": 1,
+        "avg_percentage_viewed": 25.2,
+        "stayed_to_watch": 13.1,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 224,
         "likes": 2,
         "comments": 0,
         "follows": 0
       },
-      "facebook": {
-        "views": 210,
-        "likes": 0,
+      "instagram": {
+        "views": 163,
+        "likes": 2,
         "comments": 0,
         "follows": 0
       },
       "tiktok": {
-        "views": 0,
+        "views": 102,
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    "people-circle": {
+      "youtube": {
+        "views": 2,
+        "comments": 0,
+        "likes": 0,
+        "avg_percentage_viewed": null,
+        "stayed_to_watch": null,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 288,
+        "likes": 2,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 1978,
+        "likes": 25,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 106,
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    "bee-jar": {
+      "youtube": {
+        "views": 3,
+        "comments": 0,
+        "likes": null,
+        "avg_percentage_viewed": 107.3,
+        "stayed_to_watch": 33.3,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 147,
+        "likes": 1,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 173,
+        "likes": 1,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 100,
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    "cash-stack": {
+      "youtube": {
+        "views": 129,
+        "comments": 0,
+        "likes": 0,
+        "avg_percentage_viewed": 51.6,
+        "stayed_to_watch": 35.7,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 331,
+        "likes": 2,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 2060,
+        "likes": 60,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 127,
+        "likes": 4,
+        "comments": 0
+      }
+    },
+    "banana-clone": {
+      "youtube": {
+        "views": 42,
+        "comments": 0,
+        "likes": 0,
+        "avg_percentage_viewed": 36.7,
+        "stayed_to_watch": 1.9,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 234,
+        "likes": 1,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 180,
+        "likes": 1,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 117,
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    "squid-eye": {
+      "youtube": {
+        "views": 72,
+        "comments": 0,
+        "likes": 0,
+        "avg_percentage_viewed": 36.7,
+        "stayed_to_watch": 15.4,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 198,
+        "likes": 2,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 2083,
+        "likes": 33,
+        "comments": 1,
+        "follows": 1
+      },
+      "tiktok": {
+        "views": 88,
         "likes": 0,
         "comments": 0
       }
@@ -278,17 +386,12 @@
     "light-tick": {
       "youtube": {
         "views": 38,
+        "comments": 0,
         "likes": 1,
-        "comments": 0,
         "avg_percentage_viewed": 56.9,
-        "stayed_to_watch": 21.4,
-        "analytics_through": "2026-12-09"
-      },
-      "instagram": {
-        "views": 146,
-        "likes": 2,
-        "comments": 0,
-        "follows": 0
+        "stayed_to_watch": 20.5,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
       },
       "facebook": {
         "views": 248,
@@ -296,31 +399,67 @@
         "comments": 0,
         "follows": 0
       },
+      "instagram": {
+        "views": 146,
+        "likes": 2,
+        "comments": 0,
+        "follows": 0
+      },
       "tiktok": {
-        "views": 120,
+        "views": 124,
         "likes": 1,
         "comments": 0
       }
     },
-    "lightning-sun": {
+    "dna-thread": {
       "youtube": {
-        "views": 132,
-        "likes": 1,
+        "views": 128,
         "comments": 0,
-        "avg_percentage_viewed": 74.9,
-        "stayed_to_watch": 14.5,
-        "analytics_through": "2026-12-09"
+        "likes": 3,
+        "avg_percentage_viewed": 66.1,
+        "stayed_to_watch": 42.9,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
       },
-      "instagram": {
-        "views": 396,
-        "likes": 1,
+      "facebook": {
+        "views": 301,
+        "likes": 2,
         "comments": 0,
         "follows": 0
       },
+      "instagram": {
+        "views": 1327,
+        "likes": 31,
+        "comments": 0,
+        "follows": 0
+      },
+      "tiktok": {
+        "views": 119,
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    "water-ball": {
+      "youtube": {
+        "views": 319,
+        "comments": 0,
+        "likes": 7,
+        "avg_percentage_viewed": 56.6,
+        "stayed_to_watch": 26.9,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
       "facebook": {
-        "views": 280,
-        "likes": null,
-        "comments": null
+        "views": 206,
+        "likes": 2,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 189,
+        "likes": 1,
+        "comments": 0,
+        "follows": 0
       },
       "tiktok": {
         "views": 0,
@@ -331,11 +470,18 @@
     "mariana-everest": {
       "youtube": {
         "views": 236,
-        "likes": 3,
         "comments": 0,
+        "likes": 3,
         "avg_percentage_viewed": 65.5,
         "stayed_to_watch": 30.5,
-        "analytics_through": "2026-12-09"
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 223,
+        "likes": 0,
+        "comments": 0,
+        "follows": 0
       },
       "instagram": {
         "views": 178,
@@ -343,56 +489,21 @@
         "comments": 0,
         "follows": 0
       },
-      "facebook": {
-        "views": 222,
-        "likes": 0,
-        "comments": 0,
-        "follows": 0
-      },
       "tiktok": {
         "views": 0,
         "likes": 0,
         "comments": 0
       }
     },
-    "people-circle": {
-      "youtube": {
-        "views": 2,
-        "likes": null,
-        "comments": 0
-      },
-      "instagram": {
-        "views": 1975,
-        "likes": 25,
-        "comments": 0,
-        "follows": 0
-      },
-      "facebook": {
-        "views": 265,
-        "likes": 2,
-        "comments": 0,
-        "follows": 0
-      },
-      "tiktok": {
-        "views": 106,
-        "likes": 1,
-        "comments": 0
-      }
-    },
     "planets-gap": {
       "youtube": {
         "views": 339,
-        "likes": 3,
         "comments": 0,
+        "likes": 3,
         "avg_percentage_viewed": 49.8,
         "stayed_to_watch": 30.0,
-        "analytics_through": "2026-12-09"
-      },
-      "instagram": {
-        "views": 1005,
-        "likes": 6,
-        "comments": 0,
-        "follows": 0
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
       },
       "facebook": {
         "views": 272,
@@ -400,35 +511,42 @@
         "comments": 0,
         "follows": 0
       },
+      "instagram": {
+        "views": 1005,
+        "likes": 6,
+        "comments": 0,
+        "follows": 0
+      },
       "tiktok": {
         "views": 0,
         "likes": 0,
         "comments": 0
       }
     },
-    "squid-eye": {
+    "iss-sunrises": {
       "youtube": {
-        "views": 68,
-        "likes": 0,
+        "views": 51,
         "comments": 0,
-        "avg_percentage_viewed": 36.7,
-        "stayed_to_watch": 16.0,
-        "analytics_through": "2026-12-09"
-      },
-      "instagram": {
-        "views": 2081,
-        "likes": 33,
-        "comments": 1,
-        "follows": 1
+        "likes": 0,
+        "avg_percentage_viewed": 24.7,
+        "stayed_to_watch": 6.5,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
       },
       "facebook": {
-        "views": 198,
+        "views": 210,
+        "likes": 0,
+        "comments": 0,
+        "follows": 0
+      },
+      "instagram": {
+        "views": 104,
         "likes": 2,
         "comments": 0,
         "follows": 0
       },
       "tiktok": {
-        "views": 88,
+        "views": 0,
         "likes": 0,
         "comments": 0
       }
@@ -436,11 +554,18 @@
     "sun-scale": {
       "youtube": {
         "views": 159,
+        "comments": 0,
+        "likes": 0,
+        "avg_percentage_viewed": 33.9,
+        "stayed_to_watch": 25.0,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 252,
         "likes": 0,
         "comments": 0,
-        "avg_percentage_viewed": 33.9,
-        "stayed_to_watch": 24.7,
-        "analytics_through": "2026-12-09"
+        "follows": 0
       },
       "instagram": {
         "views": 687,
@@ -448,9 +573,25 @@
         "comments": 0,
         "follows": 1
       },
-      "facebook": {
-        "views": 251,
+      "tiktok": {
+        "views": 0,
         "likes": 0,
+        "comments": 0
+      }
+    },
+    "lightning-sun": {
+      "youtube": {
+        "views": 132,
+        "comments": 0,
+        "likes": 1,
+        "avg_percentage_viewed": 74.9,
+        "stayed_to_watch": 14.5,
+        "subscribers": 0,
+        "analytics_through": "2026-12-10"
+      },
+      "facebook": {
+        "views": 397,
+        "likes": 1,
         "comments": 0,
         "follows": 0
       },
@@ -460,29 +601,28 @@
         "comments": 0
       }
     },
-    "water-ball": {
-      "youtube": {
-        "views": 318,
-        "likes": 7,
-        "comments": 0,
-        "avg_percentage_viewed": 57.2,
-        "stayed_to_watch": 26.7,
-        "analytics_through": "2026-12-09"
-      },
-      "instagram": {
-        "views": 189,
+    "angel-steps": {
+      "facebook": {
+        "views": 284,
         "likes": 1,
         "comments": 0,
         "follows": 0
       },
-      "facebook": {
-        "views": 206,
-        "likes": 2,
+      "instagram": {
+        "views": 287,
+        "likes": 5,
         "comments": 0,
         "follows": 0
       },
       "tiktok": {
-        "views": 0,
+        "views": 106,
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    "ice-ship": {
+      "tiktok": {
+        "views": 91,
         "likes": 0,
         "comments": 0
       }
