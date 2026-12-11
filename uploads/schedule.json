@@ -913,12 +913,12 @@
     "status": "scheduled"
    },
    "instagram": {
-    "status": "waiting",
-    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
+    "status": "scheduled",
+    "note": "scheduled in Business Suite on 11 Dec (upload works again)"
    },
    "facebook": {
-    "status": "waiting",
-    "note": "9 Dec 12:00-12:40: Business Suite Reels upload still stuck at 0% (even a 4 MB file, no upload traffic); retry next run or upload by hand at the slot"
+    "status": "scheduled",
+    "note": "scheduled in Business Suite on 11 Dec (upload works again)"
    }
   },
   "egg-day": {
