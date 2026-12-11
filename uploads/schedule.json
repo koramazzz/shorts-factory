@@ -1062,11 +1062,12 @@
    }
   },
   "ostrich-sand": {
-   "slot": null,
+   "slot": "2026-12-19T20:00:00+03:00",
    "format": "footage",
    "youtube": {
-    "status": "waiting",
-    "note": "9 Dec: no free slot up to 10 days ahead that keeps formats alternating (only footage videos left; next 3d videos will open slots)"
+    "status": "scheduled",
+    "link": "https://youtube.com/shorts/xkCbUUGpGM8",
+    "note": "scheduled back to back with other footage videos on Omer's request"
    },
    "tiktok": {
     "status": "waiting",
