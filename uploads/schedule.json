@@ -1080,7 +1080,7 @@
    }
   }
  },
- "updated": "2026-12-11T17:45:00+00:00",
+ "updated": "2026-12-12T09:45:00+00:00",
  "notes": [
   "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
   "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
@@ -1091,6 +1091,7 @@
   "11 Dec (Omer asked to retry): Business Suite Reels uploads work again. The 11 waiting videos (steak-sear ... knuckle-crack) are now scheduled on Instagram and Facebook in Business Suite at their slots, with captions, and marked scheduled so the Meta workflow skips them. Found in the Business Suite list: 18 earlier posts (11 Dec 17:00 to 15 Dec 23:00, from ice-canyon to sky-river except the ones with a title) show as 'Reels videon' with no caption on both Instagram and Facebook.",
   "11 Dec afternoon (Omer present): captions added in Business Suite to all 36 caption-less scheduled Instagram/Facebook posts (11 Dec 17:00 to 15 Dec 23:00); the scheduled list now has no empty caption. Already published posts before 11 Dec 17:00 (e.g. blind-spot, fish-memory, cleo-moon) still show no caption on Instagram/Facebook. On Omer's request the 3 ai videos are now scheduled on Instagram/Facebook too (proto-tower 13 Dec 23:00, qanat 14 Dec 14:00, ice-ship 18 Dec 23:00), caption line 'AI-generated visuals.'; Omer adds the AI label in the app after posting. grid-pulse, great-stink and ostrich-sand (footage) still wait: Omer was asked whether to break the no-back-to-back rule for them.",
   "11 Dec: Omer said the Meta workflow is not needed: schedule Instagram/Facebook in Business Suite (it works again) and do not report the workflow's missed cron runs. The workflow only posts entries marked 'waiting' that have a slot, and none are left.",
-  "11 Dec evening, on Omer's request: grid-pulse, great-stink and ostrich-sand (footage, back to back by his choice; he said fewer than 5 a day is fine and he will fill the gaps) scheduled on all four platforms at 19 Dec 14:00, 17:00 and 20:00. Every finished release is now scheduled everywhere. ~/Downloads/38SecondsOf-uploads was emptied (all 19 mp4s and parts deleted with Omer's approval); the Downloads folder is connected with write access for later runs."
+  "11 Dec evening, on Omer's request: grid-pulse, great-stink and ostrich-sand (footage, back to back by his choice; he said fewer than 5 a day is fine and he will fill the gaps) scheduled on all four platforms at 19 Dec 14:00, 17:00 and 20:00. Every finished release is now scheduled everywhere. ~/Downloads/38SecondsOf-uploads was emptied (all 19 mp4s and parts deleted with Omer's approval); the Downloads folder is connected with write access for later runs.",
+  "12 Dec 09:35-09:45 UTC: no new releases (61 releases, all in the ledger) and the render queue is empty, so no platform was opened and nothing was scheduled. The schedule ends at 19 Dec 20:00; every free slot from 19 Dec 23:00 to 22 Dec needs new renders."
  ]
 }
