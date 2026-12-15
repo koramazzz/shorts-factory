@@ -76,7 +76,7 @@ class Branch:
                     self._run("update-index", "--force-remove", path, env=env)
                 else:
                     self._run("update-index", "--add", "--cacheinfo", f"100644,{self._blob(content)},{path}", env=env)
-            tree = self._out("write-tree", env=env)
+            tree = self._out("write-tree", "--missing-ok", env=env)   # a blobless clone lacks the old files
         return self._out("commit-tree", tree, *(["-p", base] if base else []), "-m", message)
 
     def update(self, change, message: str, attempts: int):

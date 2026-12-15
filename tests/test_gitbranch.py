@@ -101,3 +101,16 @@ def test_deleted_remote_branch_reads_as_empty(tmp_path, remote):
     b.update(lambda _: {"jobs/x.json": b"1"}, "Add", 2)
     git("branch", "-D", "jobs", cwd=remote)
     assert b.fetch() is None and b.read("jobs/x.json") is None
+
+
+def test_a_blobless_clone_pushes_without_downloading_the_old_files(tmp_path, remote):
+    seed = Branch(clone(tmp_path, remote, "seed"), "origin", "clips")
+    seed.update(lambda _: {f"old/{i}.mp4": bytes([i]) * 1000 for i in range(5)}, "Add old clips", 2)
+    git("config", "uploadpack.allowFilter", "true", cwd=remote)
+    lean = tmp_path / "lean"
+    git("clone", "-q", "--filter=blob:none", "--no-checkout", f"file://{remote}", str(lean), cwd=tmp_path)
+    b = Branch(lean, "origin", "clips")
+    b.update(lambda _: {"new/blender.mp4": b"new"}, "Add a render", 2)
+    blobs = git("cat-file", "--batch-all-objects", "--batch-check=%(objecttype)", cwd=lean).split().count("blob")
+    assert blobs == 1
+    assert git("ls-tree", "-r", "--name-only", "clips", cwd=remote).count("old/") == 5
