@@ -18,11 +18,6 @@ log = logging.getLogger("pipeline")
 def build(topic_dir: Path) -> Path:
     topic = load_topic(topic_dir)
     cfg = load_config().merged(topic.get("overrides", {}))
-    work = cfg.path("build") / topic["id"]
-    out_dir = cfg.path("out")
-    for d in (work / "overlay", work / "scenes", out_dir):
-        d.mkdir(parents=True, exist_ok=True)
-
     log.info("narration")
     narration = tts.narrate(cfg, topic["scenes"], pronounce=topic.get("pronounce", {}))
 
@@ -32,9 +27,20 @@ def build(topic_dir: Path) -> Path:
     for s, found in zip(topic["scenes"], assets):
         for a in found or [None]:
             log.info("  %-10s %s", s["id"], f"{a.provider}: {a.title[:60]}" if a else "drawn")
-    textures = {name: library.texture(name) for name in topic.get("textures", [])}
-
     tl = timeline.build(topic, narration.scenes, assets, cfg["shots"]["cut_lead"])
+    return render(topic, cfg, tl, narration.audio, narration.rate, [a for found in assets for a in found])
+
+
+def render(topic: dict, cfg, tl: dict, samples, rate: int, footage: list) -> Path:
+    """Overlay, composite, mix and metadata for a timeline whose narration and footage are ready.
+    footage: the assets the timeline's shots use, for the credits."""
+    work = cfg.path("build") / topic["id"]
+    out_dir = cfg.path("out")
+    for d in (work / "overlay", work / "scenes", out_dir):
+        d.mkdir(parents=True, exist_ok=True)
+
+    library = AssetLibrary(cfg)
+    textures = {name: library.texture(name) for name in topic.get("textures", [])}
     tl["textures"] = {k: str(v) if v else None for k, v in textures.items()}
     tl_path = work / "timeline.json"
     tl_path.write_text(json.dumps(tl, indent=1))
@@ -55,13 +61,12 @@ def build(topic_dir: Path) -> Path:
 
     log.info("audio")
     mix_path = work / "mix.wav"
-    sf.write(mix_path, audio.mix(narration.audio, narration.rate, tl, cfg), cfg["video"]["audio_rate"])
+    sf.write(mix_path, audio.mix(samples, rate, tl, cfg), cfg["video"]["audio_rate"])
 
     video = compose.finish(scene_files, mix_path, out_dir / f"{topic['id']}.mp4", cfg)
     used = [name for name, path in textures.items() if path]
-    all_assets = [a for found in assets for a in found]
-    meta = metadata.describe(topic, metadata.credits(all_assets, cfg["assets"], used, cfg["assets"]["textures"]),
-                             metadata.upload_notes(all_assets, cfg["assets"]))
+    meta = metadata.describe(topic, metadata.credits(footage, cfg["assets"], used, cfg["assets"]["textures"]),
+                             metadata.upload_notes(footage, cfg["assets"]))
     (out_dir / f"{topic['id']}.json").write_text(json.dumps(meta, indent=1))
     (out_dir / f"{topic['id']}.txt").write_text(metadata.notes(meta))
     log.info("done: %s (%.1fs)", video, tl["total"])
