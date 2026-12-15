@@ -253,6 +253,7 @@
     "renderer": "renderer",
     "scout": "scout",
     "drafts": "topics/drafts",
+    "rendering": "topics/rendering",
     "blender": "renderer/blender",
     "blender_scenes": "renderer/blender/scenes"
   },
@@ -317,5 +318,36 @@
     "poll_seconds": 10,
     "poll_tries": 90,
     "cache_dir": "cache/meta"
+  },
+  "blender": {
+    "remote": "origin",
+    "jobs_branch": "blender-jobs",
+    "clips_branch": "clips",
+    "jobs_dir": "jobs",
+    "clip_name": "blender.mp4",
+    "raw_url": "https://raw.githubusercontent.com/koramazzz/shorts-factory/{ref}/{path}",
+    "push_attempts": 4,
+    "compose": {
+      "broll": {
+        "dim": 0.1,
+        "punch_in": 0.0,
+        "motion_margin": 1.0
+      }
+    },
+    "render": {
+      "samples": 32,
+      "adaptive_threshold": 0.03,
+      "denoiser": "OPENIMAGEDENOISE",
+      "bounces": {
+        "max": 4,
+        "diffuse": 2,
+        "glossy": 2,
+        "transmission": 0
+      },
+      "motion_blur_shutter": 0.5,
+      "view_transform": "Khronos PBR Neutral",
+      "look": "None",
+      "exposure": 0.0
+    }
   }
 }

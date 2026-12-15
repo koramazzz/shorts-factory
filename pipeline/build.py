@@ -1,4 +1,8 @@
-"""Renders one topic end to end: narration, footage, overlay, composite, mix, metadata."""
+"""Renders one topic end to end: narration, footage, overlay, composite, mix, metadata.
+
+A blender-format topic gets its narration and its background from the render job the owner's PC
+finished (see blender.py); everything after that is the same as for every other format.
+"""
 import json
 import logging
 import subprocess
@@ -7,9 +11,10 @@ from pathlib import Path
 
 import soundfile as sf
 
-from . import audio, compose, metadata, timeline, tts
+from . import audio, blender, compose, metadata, timeline, tts
 from .assets import AssetLibrary
 from .config import load_config
+from .jobs import FORMAT as BLENDER
 from .topic import load_topic, shot_requests
 
 log = logging.getLogger("pipeline")
@@ -18,6 +23,11 @@ log = logging.getLogger("pipeline")
 def build(topic_dir: Path) -> Path:
     topic = load_topic(topic_dir)
     cfg = load_config().merged(topic.get("overrides", {}))
+    if topic.get("format") == BLENDER:
+        log.info("blender render")
+        tl, samples, rate = blender.rendered_timeline(topic, cfg)
+        return render(topic, cfg.merged(cfg["blender"]["compose"]), tl, samples, rate, [])
+
     log.info("narration")
     narration = tts.narrate(cfg, topic["scenes"], pronounce=topic.get("pronounce", {}))
 

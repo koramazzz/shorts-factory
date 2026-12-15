@@ -2,7 +2,10 @@
 
   python -m pipeline build <topic_dir>    render one topic to out/<id>.mp4 (+ out/<id>.json)
   python -m pipeline scout <topic_dir>    write candidate footage sheets to scout/<id>/ for picking
-  python -m pipeline next                 print the first topic waiting in the queue (or nothing)
+  python -m pipeline next                 print the topic to render next (or nothing): a blender topic
+                                          whose render has arrived, else the first in the queue
+  python -m pipeline stage <topic_dir>    print what CI does with it: "video", or "blender-job"
+  python -m pipeline job <topic_dir>      narrate a blender topic and hand its render job to the PC
   python -m pipeline meta <ledger> [--dry-run]
                                           post due videos to Instagram and Facebook, update the ledger
 """
@@ -14,11 +17,17 @@ from .config import load_config
 
 
 def next_topic() -> None:
+    from .stages import next_topic as pick     # standard library only: runs before installs
     cfg = load_config()
-    queue = cfg.path("queue")
-    waiting = sorted(p.parent for p in queue.glob("*/topic.json")) if queue.exists() else []
-    if waiting:
-        print(waiting[0].relative_to(cfg.root))
+    found = pick(cfg)
+    if found:
+        print(found.relative_to(cfg.root))
+
+
+def topic_and_config(topic_dir: Path):
+    from .topic import load_topic
+    topic = load_topic(topic_dir)
+    return topic, load_config().merged(topic.get("overrides", {}))
 
 
 def main(argv: list) -> int:
@@ -32,6 +41,13 @@ def main(argv: list) -> int:
         print(scout(topic_dir, load_config().path("scout") / topic_dir.name))
     elif argv[:1] == ["next"]:
         next_topic()
+    elif len(argv) >= 2 and argv[0] == "stage":
+        from .stages import stage
+        topic, cfg = topic_and_config(Path(argv[1]))
+        print(stage(topic, Path(argv[1]), cfg))
+    elif len(argv) >= 2 and argv[0] == "job":
+        from .blender import job
+        job(*topic_and_config(Path(argv[1])))
     elif len(argv) >= 2 and argv[0] == "meta":
         from .publish import run
         for row in run(load_config(), Path(argv[1]), dry_run="--dry-run" in argv):
