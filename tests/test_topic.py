@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 
 from pipeline.config import load_config
-from pipeline.topic import TopicError, load_topic, validate
+from pipeline.topic import TopicError, check_blender_scene, load_topic, validate
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -103,3 +103,27 @@ def test_every_topic_has_an_overlay_module():
     for path in queued_and_done_topics():
         overlay = load_topic(path.parent)["overlay"]
         assert (ROOT / "renderer" / "scenes" / f"{overlay}.js").exists(), overlay
+
+
+def blender_topic(topic):
+    del topic["scenes"][1]["broll"]
+    return {**topic, "format": "blender"}
+
+
+def test_blender_topic_without_footage_passes(topic):
+    t = blender_topic(topic)
+    assert validate(t) is t
+
+
+def test_blender_topic_takes_no_footage(topic):
+    with pytest.raises(TopicError, match="no footage"):
+        validate({**topic, "format": "blender"})
+
+
+def test_blender_topic_needs_its_scene_module(topic, tmp_path):
+    t = blender_topic(topic)
+    with pytest.raises(TopicError, match="scene module"):
+        check_blender_scene(t, tmp_path)
+    (tmp_path / "t.py").write_text("def build(timing): pass\n")
+    check_blender_scene(t, tmp_path)
+    check_blender_scene(topic, tmp_path / "missing")          # other formats need none

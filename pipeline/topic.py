@@ -3,6 +3,8 @@ import json
 from pathlib import Path
 
 from .align import normalize
+from .config import load_config
+from .jobs import FORMAT as BLENDER
 from .merge import deep_merge
 
 REQUIRED_TOPIC = ("id", "title", "description", "overlay", "scenes", "sources")
@@ -57,7 +59,15 @@ def validate(topic: dict) -> dict:
         for g in scene.get("graphics", []) + [g for s in scene.get("shots", []) for g in s.get("graphics", [])]:
             if not g.get("kind"):
                 raise TopicError(f"{scene['id']}: every graphic needs a kind")
+        if topic.get("format") == BLENDER and any(shot_requests(scene)):
+            raise TopicError(f"{scene['id']}: a blender topic takes no footage; its render is the background")
     return topic
+
+
+def check_blender_scene(topic: dict, scenes_dir: Path) -> None:
+    """A blender topic needs its scene module, <scenes_dir>/<id>.py."""
+    if topic.get("format") == BLENDER and not (Path(scenes_dir) / f"{topic['id']}.py").exists():
+        raise TopicError(f"blender topic {topic['id']!r} has no scene module {Path(scenes_dir) / topic['id']}.py")
 
 
 def _check_shots(scene: dict) -> None:
@@ -127,4 +137,6 @@ def resolve(raw: dict, topic_dir: Path) -> dict:
 
 
 def load_topic(topic_dir: Path) -> dict:
-    return validate(resolve(json.loads((Path(topic_dir) / "topic.json").read_text()), topic_dir))
+    topic = validate(resolve(json.loads((Path(topic_dir) / "topic.json").read_text()), topic_dir))
+    check_blender_scene(topic, load_config().path("blender_scenes"))
+    return topic

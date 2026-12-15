@@ -252,7 +252,9 @@
     "done": "topics/done",
     "renderer": "renderer",
     "scout": "scout",
-    "drafts": "topics/drafts"
+    "drafts": "topics/drafts",
+    "blender": "renderer/blender",
+    "blender_scenes": "renderer/blender/scenes"
   },
   "align": {
     "enabled": true,
@@ -303,8 +305,13 @@
     "token_env": "META_TOKEN",
     "page_name": "38 Seconds Of",
     "release_url": "https://github.com/{repo}/releases/download/{id}/{id}.{ext}",
-    "platforms": ["instagram", "facebook"],
-    "skip_formats": ["ai"],
+    "platforms": [
+      "instagram",
+      "facebook"
+    ],
+    "skip_formats": [
+      "ai"
+    ],
     "late_minutes": 240,
     "timeout": 300,
     "poll_seconds": 10,
