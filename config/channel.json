@@ -255,7 +255,8 @@
     "drafts": "topics/drafts",
     "rendering": "topics/rendering",
     "blender": "renderer/blender",
-    "blender_scenes": "renderer/blender/scenes"
+    "blender_scenes": "renderer/blender/scenes",
+    "worker": "cache/worker"
   },
   "align": {
     "enabled": true,
@@ -348,6 +349,46 @@
       "view_transform": "Khronos PBR Neutral",
       "look": "None",
       "exposure": 0.0
+    },
+    "worker": {
+      "local_config": "config/worker.local.json",
+      "poll_minutes": 5,
+      "claim_timeout_minutes": 240,
+      "render_timeout_minutes": 200,
+      "max_attempts": 3,
+      "blender": "",
+      "blender_globs": [
+        "C:/Program Files/Blender Foundation/Blender */blender.exe"
+      ],
+      "ffmpeg": "ffmpeg",
+      "git": "git",
+      "device": "OPTIX",
+      "denoise_on_gpu": true,
+      "resolution_percentage": 100,
+      "threads": 0,
+      "encode": {
+        "codec": "libx264",
+        "preset": "slow",
+        "crf": 16,
+        "maxrate": "10M",
+        "bufsize": "20M",
+        "pix_fmt": "yuv420p"
+      },
+      "log": {
+        "file": "worker.log",
+        "max_bytes": 1000000,
+        "backups": 3
+      },
+      "test": {
+        "timeline": "renderer/blender/demo.json",
+        "scene": "renderer/blender/demo.py",
+        "render": {
+          "samples": 16
+        },
+        "resolution_percentage": 50
+      },
+      "error_lines": 20,
+      "clip_warn_mb": 50
     }
   }
 }

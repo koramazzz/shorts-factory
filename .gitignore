@@ -7,3 +7,4 @@ __pycache__/
 .pytest_cache/
 scout/
 renderer/vendor/three.js
+config/worker.local.json
