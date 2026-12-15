@@ -59,14 +59,18 @@ channel/voice.md           the channel's voice profile for every script, title a
 .claude/skills/yt-*        vendored YouTube writing skills (see .claude/skills/README.md)
 topics/drafts/<id>/        topics being written; scout their footage here, then move to queue
 topics/queue/<id>/         topics waiting to be rendered (topic.json)
+topics/rendering/<id>/     blender topics while the owner's PC renders them
 topics/done/<id>/          rendered topics
 pipeline/                  Python: tts, assets, audio, compose, CLI
 renderer/                  Node + headless Chrome: draws the transparent overlay per scene
 renderer/scenes/<id>.js    one overlay module per topic
+renderer/blender/          Blender library (lib/, sports/), run.py, scenes/<id>.py per blender topic
+worker/                    the Blender render worker on the owner's Windows PC (see its README.md)
 .github/workflows/         render in CI, publish the video as an artifact
 latest-render (branch)     the newest video + metadata, force-pushed by every render
 scout-<id> (branches)      a topic's candidate footage sheets, force-pushed by its scout run
-clips (branch)             AI clips of "ai"-format topics, <id>/<shot>.mp4
+clips (branch)             AI clips of "ai"-format topics, <id>/<shot>.mp4; Blender renders, <id>/blender.mp4
+blender-jobs (branch)      render jobs for the owner's PC, jobs/<id>.json (+ the narration, .flac)
 releases (one per topic)   every rendered video with its upload text (title, description, tags)
 ```
 
@@ -87,8 +91,8 @@ The channel's voice profile is `channel/voice.md`; use it wherever a `yt-*` skil
 
 ## Making a video
 
-1. Write `topics/drafts/<id>/topic.json`: script, sources, `format` ("footage", "3d" or "ai", kept in the
-   metadata so the formats can be compared), `ending` (see below), and shots (each shot starts on
+1. Write `topics/drafts/<id>/topic.json`: script, sources, `format` ("footage", "3d", "ai" or "blender", kept
+   in the metadata so the formats can be compared), `ending` (see below), and shots (each shot starts on
    a word of its scene's text and asks for footage with a provider, kind and query).
 
    Endings are an A/B test, kept in the metadata like `format`. Give each new topic the ending
@@ -123,6 +127,45 @@ credits are limited, so make few, deliberate generations and never retry a clip 
 3. Commit the clips as `<id>/<shot>.mp4` on the `clips` branch (clips only, never merged into
    main, so main stays light) and push it, then queue the topic. The release notes of the video
    then start with an upload note to label it as AI-generated.
+
+## Blender-format videos
+
+The owner's choice for 3D sports Shorts: the background is rendered with Blender (Cycles) on his
+Windows PC's GPU (RTX 5070, OptiX); narration, captions, overlay and mix stay in CI.
+
+1. Write the topic as usual (script, sources, `format: "blender"`, `ending`) with no footage (no
+   broll, no shot footage): the render is every scene's background. `overlay` is the topic's own
+   `renderer/scenes/<id>.js` for labels and graphics, or "doc" for captions and doc graphics only.
+2. Write its scene module `renderer/blender/scenes/<id>.py` (a blender topic is invalid without
+   it): `CFG` at the top with every layout and look constant, and `build(timing)` that builds the
+   set, the cast and the camera from the library, then bakes the motion with
+   `rig.bake(timing, update, targets)`. Time every action to the narration with
+   `timing.at("word")` and `timing.scene(id)` (video seconds), never with fixed seconds.
+   `renderer/blender/demo.py` is the template.
+   - `lib/`: materials, lighting (`stadium_evening`), camera (depth of field, `aim`), rig (`bake`),
+     mesh, figure + poses (the generic faceless figure), motion (easing, ball `Flight`), timing.
+   - `sports/`: one kit per sport at true scale, its dimensions sourced in its docstring (baseball
+     now). Add football, basketball, hockey ... as new modules there, built on `lib/`; move what
+     two kits share into `lib/`.
+   - Check the look before queueing: render a few low-resolution stills here with `bpy`
+     (`pip install bpy`, CPU) through `renderer/blender/run.py`; the full render happens on the PC.
+3. Queue the topic. CI narrates it, puts its render job (timeline, narration, scene module, commit)
+   on `blender-jobs` and moves the topic to `topics/rendering/`. The worker on the owner's PC
+   (`worker/`, started at logon) renders 1080x1920 at 30 fps and pushes `<id>/blender.mp4` to
+   `clips`; `blender.yml` (every 15 minutes) sees it and starts the Render workflow, which makes the
+   video and its release as for every format and moves the topic to done.
+   - Renders wait while the PC is off. The job's state is in `jobs/<id>.json` on `blender-jobs`
+     (queued, claimed, rendered, composing, failed with its error).
+   - Failed render: fix the scene, then queue the topic again (move it from rendering back to the
+     queue); the new job replaces the old. Failed compose (status composing, topic still in
+     rendering): fix it, then run the Render workflow by hand with topic=topics/rendering/<id>.
+
+Sports rights (these protect the channel): no broadcast or league footage; no league, team,
+sponsor or event logos; no team names, numbers or real team colour schemes on kits; no likeness of
+real athletes (faces, signature looks): people are only the generic faceless figure in a neutral
+kit. Athletes' names, stats, dates and what happened are facts: say and show them as text, each
+one sourced in the topic's `sources`. Fields, courts, rinks and balls at true scale. Never imply a
+league endorses the channel.
 
 Run locally: `python -m pipeline build topics/queue/<id>` (needs ffmpeg, Chrome, `npm ci` in
 `renderer/`).
