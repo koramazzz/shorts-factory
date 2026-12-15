@@ -1,0 +1,37 @@
+name: Blender renders
+
+# The owner's PC renders blender-format topics (worker/) and pushes each render to the clips branch.
+# This checks every 15 minutes whether one has arrived and, unless a render run is already going
+# (it starts the next topic itself when it ends), starts the Render workflow, which makes the video.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: blender-arrivals
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the video of an arrived render
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          topic="$(python -m pipeline next)"
+          case "$topic" in
+            topics/rendering/*) ;;
+            *) echo "No Blender render waiting."; exit 0 ;;
+          esac
+          running="$(gh run list --workflow render.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')"
+          if [ "$running" != 0 ]; then echo "A render run is going; it starts $topic when it ends."; exit 0; fi
+          echo "Starting the video of $topic"
+          gh workflow run render.yml --ref main

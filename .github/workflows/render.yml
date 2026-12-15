@@ -3,6 +3,9 @@ name: Render
 # Renders the first topic waiting in topics/queue, publishes the video as a release named after the
 # topic (video plus the upload text) and on the latest-render branch (overwritten each run), moves
 # the topic to topics/done, and starts the next run while the queue is not empty.
+# A blender-format topic goes round the owner's PC: its first run narrates it, hands the render job
+# to the PC (blender-jobs branch) and moves it to topics/rendering; once the PC's render is in,
+# blender.yml starts the run that makes its video (a rendering topic whose render arrived goes first).
 # Runs when a topic is pushed, twice a day, or by hand.
 on:
   push:
@@ -116,6 +119,14 @@ jobs:
           pip install -r requirements.txt
           npm ci --prefix renderer
 
+      - name: Stage
+        id: stage
+        if: steps.pick.outputs.topic != ''
+        run: |
+          echo "stage=$(python -m pipeline stage "${{ steps.pick.outputs.topic }}")" >> "$GITHUB_OUTPUT"
+          git config user.name "shorts-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+
       - name: Cache models and footage
         if: steps.pick.outputs.topic != ''
         uses: actions/cache@v4
@@ -129,10 +140,16 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           CHROME_PATH: /usr/bin/google-chrome
-        run: python -m pipeline build "${{ steps.pick.outputs.topic }}"
+        run: |
+          topic="${{ steps.pick.outputs.topic }}"
+          if [ "${{ steps.stage.outputs.stage }}" = blender-job ]; then
+            python -m pipeline job "$topic"       # the PC renders it; blender.yml brings it back
+          else
+            python -m pipeline build "$topic"
+          fi
 
       - name: Publish video
-        if: steps.pick.outputs.topic != ''
+        if: steps.pick.outputs.topic != '' && steps.stage.outputs.stage == 'video'
         uses: actions/upload-artifact@v4
         with:
           name: video-${{ github.run_number }}
@@ -140,7 +157,7 @@ jobs:
           retention-days: 90
 
       - name: Publish latest render to its branch
-        if: steps.pick.outputs.topic != ''
+        if: steps.pick.outputs.topic != '' && steps.stage.outputs.stage == 'video'
         working-directory: out
         run: |
           git init -q -b latest-render
@@ -151,7 +168,7 @@ jobs:
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" latest-render
 
       - name: Publish the video as a release
-        if: steps.pick.outputs.topic != ''
+        if: steps.pick.outputs.topic != '' && steps.stage.outputs.stage == 'video'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -159,15 +176,21 @@ jobs:
           gh release delete "$id" --yes --cleanup-tag 2>/dev/null || true
           gh release create "$id" "out/$id.mp4" "out/$id.json" --title "$id" --notes-file "out/$id.txt"
 
-      - name: Move topic to done
-        if: steps.pick.outputs.topic != '' && startsWith(steps.pick.outputs.topic, 'topics/queue/')
+      - name: Move topic to done (or, for a Blender job, to rendering)
+        if: steps.pick.outputs.topic != '' && (startsWith(steps.pick.outputs.topic, 'topics/queue/') || startsWith(steps.pick.outputs.topic, 'topics/rendering/'))
         run: |
           topic="${{ steps.pick.outputs.topic }}"
+          id="$(basename "$topic")"
           git config user.name "shorts-factory bot"
           git config user.email "actions@users.noreply.github.com"
-          mkdir -p topics/done
-          git mv "$topic" "topics/done/$(basename "$topic")"
-          git commit -m "Mark $(basename "$topic") as rendered" -m "Rendered in run ${{ github.run_number }}."
+          if [ "${{ steps.stage.outputs.stage }}" = blender-job ]; then
+            dest=topics/rendering; subject="Hand $id to the Blender PC"; body="Render job queued in run ${{ github.run_number }}."
+          else
+            dest=topics/done; subject="Mark $id as rendered"; body="Rendered in run ${{ github.run_number }}."
+          fi
+          mkdir -p "$dest"
+          git mv "$topic" "$dest/$id"
+          git commit -m "$subject" -m "$body"
           for attempt in 1 2 3; do
             git pull -q --rebase && git push && exit 0
             echo "push failed (attempt $attempt), retrying"; sleep $((attempt * 10))
@@ -175,7 +198,7 @@ jobs:
           exit 1
 
       - name: Render the next topic in the queue
-        if: steps.pick.outputs.topic != '' && startsWith(steps.pick.outputs.topic, 'topics/queue/')
+        if: steps.pick.outputs.topic != '' && (startsWith(steps.pick.outputs.topic, 'topics/queue/') || startsWith(steps.pick.outputs.topic, 'topics/rendering/'))
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
