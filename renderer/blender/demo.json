@@ -1,0 +1,10 @@
+{
+ "id": "demo",
+ "total": 4.0,
+ "scenes": [
+  {"id": "hook", "start": 0.0, "duration": 2.0, "words": [
+   {"w": "Watch", "t0": 0.25, "t1": 0.55}, {"w": "the", "t0": 0.55, "t1": 0.65}, {"w": "pitch.", "t0": 0.65, "t1": 1.15}]},
+  {"id": "break", "start": 2.0, "duration": 2.0, "words": [
+   {"w": "It", "t0": 0.1, "t1": 0.25}, {"w": "breaks", "t0": 0.25, "t1": 0.65}, {"w": "late.", "t0": 0.65, "t1": 1.2}]}
+ ]
+}
