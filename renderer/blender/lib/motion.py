@@ -28,3 +28,35 @@ class Flight:
         """Position tau seconds after the start (held at the ends outside the flight)."""
         tau = min(self.seconds, max(0.0, tau))
         return [s + v * tau + 0.5 * a * tau * tau for s, v, a in zip(self.start, self.v0, self.accel)]
+
+
+class Bounce:
+    """A ball let go at start with a velocity, falling under gravity and bouncing on a flat floor
+    (z = floor, the height of the ball's centre when it rests). Each bounce keeps `restitution` of
+    the vertical speed and `grip` of the horizontal speed; once a bounce would rise less than
+    `settle` metres the ball rolls to a stop at once."""
+
+    def __init__(self, start, velocity, floor, restitution, grip, gravity=9.81, settle=0.01):
+        self.g = gravity
+        self.hops = []                                   # (t0, start, velocity) of each flight
+        t, p, v = 0.0, list(start), list(velocity)
+        for _ in range(64):
+            self.hops.append((t, p, v))
+            dz = p[2] - floor
+            land = (v[2] + math.sqrt(v[2] ** 2 + 2 * gravity * max(dz, 0.0))) / gravity
+            p = [p[0] + v[0] * land, p[1] + v[1] * land, floor]
+            vz = restitution * (gravity * land - v[2])
+            t += land
+            v = [v[0] * grip, v[1] * grip, vz]
+            if vz * vz / (2 * gravity) < settle:
+                break
+        self.rest_at, self.rest = t, p
+
+    def at(self, tau):
+        """Position tau seconds after the release (held at the start before it, at rest after)."""
+        if tau >= self.rest_at:
+            return list(self.rest)
+        tau = max(0.0, tau)
+        t0, p, v = [h for h in self.hops if h[0] <= tau][-1]
+        s = tau - t0
+        return [p[0] + v[0] * s, p[1] + v[1] * s, p[2] + v[2] * s - 0.5 * self.g * s * s]

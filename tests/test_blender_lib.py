@@ -74,3 +74,19 @@ def test_mix_poses_blends_and_fills_rest():
 def test_mirror_swaps_sides():
     assert poses.mirror({"shoulder_r": (150, 10, -25), "waist": (0, 5, 30)}) == \
         {"shoulder_l": (150, -10, 25), "waist": (0, -5, -30)}
+
+
+def test_bounce_lands_rises_lower_each_time_and_rests():
+    b = motion.Bounce([0, 0, 3.05], [0.5, 0, 0], floor=0.12, restitution=0.6, grip=0.5)
+    first = b.hops[1][0]                                         # free fall from 3.05 to 0.12
+    assert first == pytest.approx((2 * (3.05 - 0.12) / 9.81) ** 0.5)
+    assert b.at(first)[2] == pytest.approx(0.12) and b.at(first)[0] == pytest.approx(0.5 * first)
+    peaks = [v[2] ** 2 / (2 * 9.81) for _, _, v in b.hops[1:]]
+    assert all(a > c for a, c in zip(peaks, peaks[1:]))          # each bounce rises less
+    assert b.at(b.rest_at + 5) == b.rest and b.rest[2] == 0.12
+    assert b.at(-1) == [0, 0, 3.05]
+
+
+def test_bounce_never_goes_below_the_floor():
+    b = motion.Bounce([0, 0, 1.0], [0, 1.0, 2.0], floor=0.1, restitution=0.5, grip=0.8)
+    assert min(b.at(k / 100)[2] for k in range(400)) >= 0.1 - 1e-9
