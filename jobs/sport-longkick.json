@@ -1,14 +1,14 @@
 {
  "id": "sport-longkick",
- "status": "claimed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-longkick.py",
  "commit": "02c77f007b1663aaff52080bf6376ed010f89598",
  "created": "2026-12-16T14:49:16+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-16T17:43:48+00:00",
- "finished_at": null,
- "error": null,
+ "finished_at": "2026-12-16T18:14:01+00:00",
+ "error": "narration: python.exe did not finish in 30 minutes",
  "clip": null,
  "video": {
   "width": 1080,
