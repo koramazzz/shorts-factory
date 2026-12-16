@@ -1,9 +1,222 @@
 {
   "id": "sport-fifty-39",
-  "format": "3d",
+  "format": "blender",
   "ending": "follow",
-  "title": "",
+  "title": "50 NHL Goals in 39 Games: Who Did It?",
+  "description": "Who scored 50 NHL goals in just 39 games? Three clues, a 3-second countdown, then the answer: the fastest 50-goal start in NHL history.\nBefore December 30, 1981, the record was 50 goals in 50 games, set in 1945 and matched in 1981. That night one 20-year-old scored 5 goals, the 50th into an empty net with 3 seconds left, and finished the season with 92 goals, still the NHL single-season record.\nRecreated in 3D on a rink drawn to the NHL rulebook's true dimensions (200 by 85 feet), with a generic faceless figure: no real players' likeness, no team names or logos. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#hockey",
+    "#nhl",
+    "#hockeyquiz",
+    "#sports"
+  ],
+  "tags": [
+    "50 goals in 39 games",
+    "fastest to 50 goals nhl",
+    "50 goals in 50 games",
+    "most goals in a season nhl",
+    "92 goals in a season",
+    "nhl records",
+    "nhl quiz",
+    "hockey trivia",
+    "guess the hockey player",
+    "who scored 50 goals in 39 games",
+    "hockey history",
+    "sports quiz shorts"
+  ],
   "overlay": "sport-fifty-39",
-  "scenes": [],
-  "sources": []
+  "pronounce": {
+    "1945": "nineteen forty-five",
+    "1981": "nineteen eighty-one",
+    "30": "thirtieth"
+  },
+  "data": {
+    "kicker": "Who did this?",
+    "record": {
+      "goals": 50,
+      "games": 39
+    },
+    "oldRecord": {
+      "label": "Old record",
+      "goals": 50,
+      "games": 50,
+      "since": "Set in 1945",
+      "at": [
+        "50",
+        "1945."
+      ]
+    },
+    "clues": [
+      {
+        "scene": "clue1",
+        "label": "Clue 1",
+        "lines": [
+          {
+            "text": "1981",
+            "at": "1981."
+          },
+          {
+            "text": "Age 20",
+            "at": "20."
+          }
+        ]
+      },
+      {
+        "scene": "clue2",
+        "label": "Clue 2",
+        "lines": [
+          {
+            "text": "5 goals in one night",
+            "at": "5"
+          },
+          {
+            "text": "Goal 50: empty net, 0:03 left",
+            "at": "empty"
+          }
+        ]
+      },
+      {
+        "scene": "clue3",
+        "label": "Clue 3",
+        "lines": [
+          {
+            "text": "92 goals in one season",
+            "at": "92",
+            "count": 92
+          },
+          {
+            "text": "Still the NHL record",
+            "at": "Still"
+          }
+        ]
+      }
+    ],
+    "ask": {
+      "question": "Who was it?",
+      "beats": [
+        "3...",
+        "2...",
+        "1..."
+      ]
+    },
+    "answer": {
+      "name": "Wayne Gretzky",
+      "stat": "50 goals in 39 games",
+      "date": "December 30, 1981",
+      "at": [
+        "Wayne",
+        "50",
+        "December"
+      ]
+    },
+    "margin": {
+      "text": "11 games",
+      "line": "faster than anyone before him",
+      "at": [
+        "11",
+        "faster"
+      ]
+    },
+    "follow": "Follow for more"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Can you name the only NHL player who scored 50 goals in 39 games, before the clock hits 0?",
+      "highlight": [
+        "50",
+        "39"
+      ],
+      "fx": []
+    },
+    {
+      "id": "record",
+      "text": "The old record: 50 goals in 50 games, set in 1945.",
+      "highlight": [
+        "50",
+        "1945."
+      ]
+    },
+    {
+      "id": "clue1",
+      "text": "Clue one: 1981. He was 20.",
+      "highlight": [
+        "1981.",
+        "20."
+      ]
+    },
+    {
+      "id": "clue2",
+      "text": "Clue two: 5 goals in one night, the last into an empty net with 3 seconds left.",
+      "highlight": [
+        "5",
+        "empty",
+        "3"
+      ]
+    },
+    {
+      "id": "clue3",
+      "text": "Clue three: 92 goals that season. Still the record.",
+      "highlight": [
+        "92",
+        "record."
+      ]
+    },
+    {
+      "id": "ask",
+      "text": "Who was it? 3... 2... 1...",
+      "highlight": [
+        "who"
+      ]
+    },
+    {
+      "id": "reveal",
+      "text": "Wayne Gretzky. 50 goals in 39 games, December 30, 1981.",
+      "highlight": [
+        "gretzky.",
+        "39"
+      ]
+    },
+    {
+      "id": "follow",
+      "text": "11 games faster than anyone before him. Follow for more.",
+      "highlight": [
+        "11",
+        "faster"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "On December 30, 1981 Wayne Gretzky scored 5 goals in a 7-5 win, reaching 50 goals in 39 games; the 50th was an empty-net goal with three seconds left; the previous standard was 50 goals in 50 games (Maurice Richard, matched by Mike Bossy): 'scored 50 goals in just 39 games', 'Clue two: 5 goals in one night, the last into an empty net with 3 seconds left', 'December 30, 1981'; checked 2026-12-16",
+      "source": "UPI Archives, NHL Roundup (31 December 1981)",
+      "url": "https://www.upi.com/Archives/1981/12/31/NHL-Roundup/4920378622800/"
+    },
+    {
+      "claim": "Gretzky reached 50 goals by scoring five times on December 30, 1981, the 50th into an empty net, beating the 50-in-50 mark held by Maurice Richard and Mike Bossy; he finished the season with 92 goals, 'still the NHL single-season record'; checked 2026-12-16",
+      "source": "NHL.com, This date in NHL history: December 30",
+      "url": "https://www.nhl.com/news/this-date-in-nhl-history-december-30-285055510"
+    },
+    {
+      "claim": "Maurice Richard was the first to score 50 goals in a season, reaching 50 in the 50th game of 1944-45 on March 18, 1945 ('The old record: 50 goals in 50 games, set in 1945'); Mike Bossy matched 50 in 50 in 1980-81; 39 games is the fewest of any listed 50-goal start, so Gretzky is 'the only' player to do it in 39 and 'Before him' the fastest was 50 games: '11 games faster than anyone before him' (50 - 39 = 11); checked 2026-12-16",
+      "source": "Wikipedia, 50 goals in 50 games",
+      "url": "https://en.wikipedia.org/wiki/50_goals_in_50_games"
+    },
+    {
+      "claim": "Gretzky was born on January 26, 1961, so he was 20 on December 30, 1981 ('He was 20'); 1981-82: 80 games, 92 goals; 92 is still first on the NHL single-season goals list through the 2025-26 season ('Still the record'); checked 2026-12-16",
+      "source": "Hockey-Reference, Wayne Gretzky stats and NHL single-season leaders for goals",
+      "url": "https://www.hockey-reference.com/leaders/goals_season.html"
+    },
+    {
+      "claim": "Gretzky 'did it in 11 fewer contests' than the 50-game benchmark; 50 goals in 39 games listed among his records; checked 2026-12-16",
+      "source": "theScore, 5 Wayne Gretzky records that will never be broken",
+      "url": "https://www.thescore.com/nhl/news/945699"
+    },
+    {
+      "claim": "The rink in the 3D scene follows the NHL rulebook: 200 x 85 ft, 28 ft corner radius, boards 42 in (40 to 48), white surface and boards with a light yellow kick plate, glass 8 ft above the boards at the ends and 6 ft along the sides, goal lines 2 in wide 11 ft from the ends, blue lines 12 in wide 64 ft from the goal lines, 12 in centre red line, 15 ft face-off circles, end-zone spots 20 ft from the goal line and 22 ft either side, neutral-zone spots 5 ft from the blue lines and 44 ft apart, 6 ft goal crease with 4 ft 6 in crease lines, 10 ft referee's crease, trapezoid 8 ft from each post at the goal line and 11 ft at the end boards, goal 72 x 48 in with red posts and a 40 in deep white frame, 3 in x 1 in puck, sticks at most 63 in with a 12.5 in blade; checked 2026-12-16",
+      "source": "NHL Official Rules 2024-25, Rules 1, 2, 10 and 13",
+      "url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf"
+    }
+  ]
 }
