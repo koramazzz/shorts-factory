@@ -20,18 +20,30 @@ def _paths(target):
     return target, OBJECT_PATHS
 
 
-def bake(timing, update, targets):
-    """update(t) poses the scene for video second t; every frame of the video gets keyed."""
+def bake(timing, update, targets, cuts=()):
+    """update(t) poses the scene for video second t; every frame of the video gets keyed.
+
+    cuts: video seconds where the picture cuts to a new shot. Motion blur samples between frames,
+    so across a cut it would smear the two shots together: the last frame before a cut holds its
+    pose, and the new shot's pose is keyed half a frame later."""
     scene = bpy.context.scene
     scene.frame_start, scene.frame_end = 0, timing.frames - 1
     keyed = [_paths(t) for t in targets]
-    for f in range(timing.frames):
-        update(timing.time(f))
+    cut_frames = {timing.frame(c) for c in cuts if 0 < timing.frame(c) < timing.frames}
+
+    def key(frame, t):
+        update(t)
         for block, paths in keyed:
             for path in paths:
-                block.keyframe_insert(path, frame=f)
+                block.keyframe_insert(path, frame=frame)
+
+    for f in range(timing.frames):
+        key(f, timing.time(f))
+        if f + 1 in cut_frames:
+            key(f + 0.5, timing.time(f + 1))
     for block, _ in keyed:
         linear(block)
+        hold(block, [f - 1 for f in cut_frames])
 
 
 def _fcurves(action):
@@ -41,10 +53,19 @@ def _fcurves(action):
     return [c for layer in action.layers for strip in layer.strips for bag in strip.channelbags for c in bag.fcurves]
 
 
-def linear(block):
+def _keys(block):
     action = block.animation_data.action if block.animation_data else None
-    if action is None:
-        return
-    for curves in _fcurves(action):
-        for k in curves.keyframe_points:
-            k.interpolation = "LINEAR"
+    return [k for curves in _fcurves(action) for k in curves.keyframe_points] if action else []
+
+
+def linear(block):
+    for k in _keys(block):
+        k.interpolation = "LINEAR"
+
+
+def hold(block, frames):
+    """Keys on these frames keep their value until the next key (no blend toward it)."""
+    held = set(frames)
+    for k in _keys(block):
+        if k.co[0] in held:
+            k.interpolation = "CONSTANT"
