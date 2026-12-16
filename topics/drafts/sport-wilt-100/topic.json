@@ -1,8 +1,297 @@
 {
   "id": "sport-wilt-100",
-  "format": "3d",
+  "format": "blender",
   "ending": "loop",
-  "title": "",
-  "scenes": [],
-  "sources": []
+  "title": "Wilt's 100-Point Game Was Never on TV",
+  "description": "Wilt Chamberlain's 100-point game, March 2, 1962, is still the most points anyone has scored in one NBA game, and it was never on TV: no video of it is known to exist.\nHere is how the night went, recreated in 3D with generic figures: 23 points in the first quarter, 41 at halftime, 69 after three, 28 of 32 free throws shot underhand, and the 100th point with 46 seconds left.\nWhat survives is a radio call of the fourth quarter and a photo of a sheet of paper reading 100. The closest anyone has come since is 83, in 2026. The court is drawn to scale as it was in 1962: a 12-foot lane and no three-point line.",
+  "hashtags": [
+    "#shorts",
+    "#nba",
+    "#basketball",
+    "#wiltchamberlain",
+    "#nbahistory"
+  ],
+  "tags": [
+    "wilt chamberlain 100 point game",
+    "wilt chamberlain 100 points",
+    "is there video of wilt chamberlain 100 point game",
+    "most points in an nba game",
+    "nba scoring record",
+    "100 point game",
+    "wilt chamberlain underhand free throws",
+    "hershey 1962",
+    "nba history",
+    "basketball history shorts",
+    "nba records that will never be broken"
+  ],
+  "overlay": "sport-wilt-100",
+  "pronounce": {
+    "2": "second",
+    "1962": "nineteen sixty-two"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A game you can never watch: the NBA's only 100-point night. It was never on TV, but here is how it went.",
+      "highlight": [
+        "never",
+        "100-point",
+        "tv,"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "100-point",
+          "value": 100,
+          "from": 0,
+          "label": "points in 1 NBA game",
+          "y": 380,
+          "untilWord": "It"
+        },
+        {
+          "kind": "tag",
+          "word": "It",
+          "text": "No TV. No known video."
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "text": "March 2, 1962, Hershey, Pennsylvania. Wilt Chamberlain plays all 48 minutes.",
+      "highlight": [
+        "hershey,",
+        "48"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "March",
+          "kicker": "March 2, 1962",
+          "headline": "Hershey, Pennsylvania",
+          "y": 300,
+          "untilWord": "Wilt"
+        },
+        {
+          "kind": "title",
+          "word": "Wilt",
+          "kicker": "7 ft 1 in",
+          "headline": "Wilt Chamberlain",
+          "y": 300,
+          "untilWord": "48"
+        },
+        {
+          "kind": "stat",
+          "word": "48",
+          "value": 48,
+          "from": 0,
+          "count": 0.8,
+          "label": "of 48 minutes played",
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": "quarters",
+      "text": "23 points in the first quarter. 41 by halftime. 69 after three.",
+      "highlight": [
+        "23",
+        "41",
+        "69"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "23",
+          "value": 23,
+          "from": 0,
+          "count": 0.6,
+          "label": "after 1 quarter",
+          "y": 340,
+          "untilWord": "41"
+        },
+        {
+          "kind": "stat",
+          "word": "41",
+          "value": 41,
+          "from": 23,
+          "count": 0.6,
+          "label": "at halftime",
+          "y": 340,
+          "untilWord": "69"
+        },
+        {
+          "kind": "stat",
+          "word": "69",
+          "value": 69,
+          "from": 41,
+          "count": 0.6,
+          "label": "after 3 quarters",
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": "freethrows",
+      "text": "His weakest shot: free throws. Tonight, shot underhand, he makes 28 of 32.",
+      "highlight": [
+        "weakest",
+        "underhand,",
+        "28"
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "word": "weakest",
+          "text": "Career free throws: 51.1%",
+          "untilWord": "28"
+        },
+        {
+          "kind": "stat",
+          "word": "28",
+          "value": 28,
+          "from": 0,
+          "count": 0.8,
+          "suffix": " / 32",
+          "label": "free throws, underhand",
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": "hundred",
+      "text": "46 seconds left. A short shot: 100. Fans pour onto the floor.",
+      "highlight": [
+        "46",
+        "100."
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "word": "46",
+          "text": "0:46 left",
+          "untilWord": "100"
+        },
+        {
+          "kind": "stat",
+          "word": "100",
+          "value": 100,
+          "from": 98,
+          "count": 0.4,
+          "label": "points",
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": "All that survives: a radio call of the last quarter, and a photo of paper reading 100.",
+      "highlight": [
+        "radio",
+        "paper",
+        "100."
+      ],
+      "graphics": [
+        {
+          "kind": "tag",
+          "word": "radio",
+          "text": "Radio: 4th quarter only",
+          "untilWord": "photo"
+        },
+        {
+          "kind": "tag",
+          "word": "photo",
+          "text": "Photo: taken after the game"
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "text": "The closest anyone has come since is 83.",
+      "highlight": [
+        "closest",
+        "83."
+      ],
+      "graphics": [
+        {
+          "kind": "bars",
+          "word": "closest",
+          "scale": "linear",
+          "highlight": 0,
+          "items": [
+            {
+              "label": "Wilt Chamberlain, 1962",
+              "value": 100,
+              "text": "100"
+            },
+            {
+              "label": "Bam Adebayo, 2026",
+              "value": 83,
+              "text": "83"
+            },
+            {
+              "label": "Kobe Bryant, 2006",
+              "value": 81,
+              "text": "81"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "64 years on, it is still the record, and still",
+      "highlight": [
+        "64",
+        "record,"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Wilt Chamberlain scored 100 points on March 2, 1962, in Hershey, Pa., in a 169-147 win over the New York Knicks: 36 of 63 from the field, 28 of 32 free throws, 23 points in the first quarter, 41 by halftime, 28 in the third quarter (so 69 after three); a short shot with 46 seconds left gave him 100; fans raced onto the court; his career free throw percentage was 51.1%: 'March 2, 1962', '23 points in the first quarter. 41 by halftime. 69 after three', 'he makes 28 of 32', '46 seconds left. A short shot: 100. Fans pour onto the floor', 'Career free throws: 51.1%'; checked 2026-12-16",
+      "source": "NBA.com, NBA History Top Moments: Wilt Chamberlain scores 100 points",
+      "url": "https://www.nba.com/history/top-moments/1962-wilt-chamberlain-100-points"
+    },
+    {
+      "claim": "Box score: Philadelphia Warriors 169, New York Knicks 147, Hershey Sports Arena, Hershey, Pennsylvania, attendance 4,124; Chamberlain 48:00 minutes played, 36-63 FG, 28-32 FT, 25 rebounds, 100 points: 'plays all 48 minutes'; checked 2026-12-16",
+      "source": "Basketball-Reference.com, Philadelphia Warriors vs New York Knicks Box Score, March 2, 1962",
+      "url": "https://www.basketball-reference.com/boxscores/196203020NYK.html"
+    },
+    {
+      "claim": "Points by quarter 23, 18, 28, 31; 'The game was not televised, and no video footage of the game has been recovered'; only fourth-quarter radio audio survives (WCAU, Bill Campbell); Warriors PR man Harvey Pollack wrote '100' on a sheet of paper and AP photographer Paul Vathis photographed Chamberlain holding it; Chamberlain was 7 ft 1 in and began shooting free throws underhanded that season, free throws being his weakest skill: 'never on TV', 'a game you can never watch', 'a radio call of the last quarter', 'a photo of paper reading 100', 'His weakest shot: free throws', '7 ft 1 in'; checked 2026-12-16",
+      "source": "Wikipedia, Wilt Chamberlain's 100-point game",
+      "url": "https://en.wikipedia.org/wiki/Chamberlain%27s_100-point_game"
+    },
+    {
+      "claim": "'The game wasn't televised.' 'Only the fourth quarter of a radio broadcast remains, with Bill Campbell doing the play-by-play.' The game was in 'an old drafty gym in Hershey, Pennsylvania': 'never on TV', 'Radio: 4th quarter only'; checked 2026-12-16",
+      "source": "NPR, 50 years later, no one rivals basketball scoring record (March 2, 2012)",
+      "url": "https://www.npr.org/2012/03/02/147830374/50-years-later-no-one-rivals-basketball-scoring-record"
+    },
+    {
+      "claim": "Chamberlain 'hit 21 of 22 of his underhanded free throws in the first three quarters'; 'there was no television coverage'; the famous photo shows him in the locker room with '100' scribbled by Harvey Pollack, taken after the game: 'shot underhand', 'Photo: taken after the game'; checked 2026-12-16",
+      "source": "History.com, Christopher Klein, Wilt Chamberlain's epic evening",
+      "url": "https://www.history.com/articles/wilt-chamberlains-epic-evening"
+    },
+    {
+      "claim": "NBA single-game points leaders: Wilt Chamberlain 100 (1962-03-02), Bam Adebayo 83 (2026-03-10), Kobe Bryant 81 (2006-01-22); no one else has reached 100: 'the NBA's only 100-point night', 'The closest anyone has come since is 83', 'it is still the record'; 1962 to 2026 is 64 years: '64 years on' (true until March 2, 2027); checked 2026-12-16",
+      "source": "Basketball-Reference.com, NBA Single Game Leaders and Records for Points",
+      "url": "https://www.basketball-reference.com/leaders/pts_game.html"
+    },
+    {
+      "claim": "Adebayo's 83 points against the Wizards moved him past Kobe Bryant into second on the all-time single-game list, 'trailing just Wilt Chamberlain and his legendary 100-point game' (published March 11, 2026); checked 2026-12-16",
+      "source": "Sports Illustrated, Biggest individual scoring games in NBA history: Bam Adebayo's 83 overtakes Kobe",
+      "url": "https://www.si.com/nba/biggest-individual-scoring-games-league-history-bam-adebayo-83-shockingly-overtakes-kobe-bryant"
+    },
+    {
+      "claim": "3D court only (not narrated): the NBA widened the foul lane from 12 to 16 feet in 1964-65, so the 1962 court has a 12 ft lane; the NBA adopted the three-point line in 1979-80, so the 1962 court has none; checked 2026-12-16",
+      "source": "NBA.com, 1964-65 season recap; Wikipedia, Basketball court",
+      "url": "https://www.nba.com/history/season-recap/1964-65"
+    },
+    {
+      "claim": "3D court only (not narrated): free-throw line 15 ft from the backboard face, ring 18 in inside diameter with its upper edge 10 ft up and its inside edge 6 in from the board, backboard 6 x 3.5 ft, 24 x 18 in inner rectangle, net 18 in, 2 in lines; court 94 x 50 ft, 12 ft centre circle, 6 ft free-throw circle radius, board face 4 ft from the end line; ball 29.5 in round; checked 2026-12-16",
+      "source": "NBA Official Rules, Rule No. 1: Court Dimensions - Equipment; Wikipedia, Key (basketball) and Basketball (ball)",
+      "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/"
+    }
+  ]
 }
