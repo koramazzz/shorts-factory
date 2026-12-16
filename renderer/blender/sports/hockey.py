@@ -1,0 +1,591 @@
+"""Hockey kit: an NHL rink at true scale inside an empty arena (ice with its painted markings under
+scuffs and skate scratches, white boards with the yellow kick plate, the glass, seat bowls and the
+light banks with their lamps), the goals with their nets and goal lamps, a puck, sticks, and the skater's kit (helmet,
+gloves, sleeves and skates) for the generic figure. No logos anywhere: the centre circle is bare.
+
+Coordinates: metres, Z up, centre ice at the origin, the rink's length along Y (the goals toward
+-Y and +Y) and its width along X.
+
+Sizes are the NHL Official Rules 2024-25 (media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf):
+rule 1.2, 200 x 85 ft with corners of 28 ft radius; 1.3, boards 42 in (40 to 48) above the ice,
+white with a light yellow kick plate, glass 8 ft above the boards at the ends and at least 6 ft
+along the sides; 1.5, goal lines 2 in wide, 11 ft from each end, blue lines 12 in wide, 64 ft from
+the goal lines, centre red line 12 in; 1.7, goal crease of 6 ft radius with 4 ft 6 in crease lines
+(1 ft outside the posts), referee's crease 10 ft radius; 1.8, the trapezoid 8 ft from each post at the
+goal line and 11 ft at the end boards; 1.9, centre spot 12 in and circle 15 ft radius (blue), end
+zone spots 2 ft across, 20 ft from the goal line and 22 ft either side of centre, circles 15 ft
+radius, hash marks 2 ft long and 5 ft 7 in apart, neutral zone spots 5 ft from the blue lines and
+44 ft apart; rule 2, goal 72 x 48 in inside, posts of 2 3/8 in pipe, 40 in deep, red posts and
+crossbar and white frame, white nylon net; rule 10, sticks at most 63 in with a blade of 12.5 in
+by 2 to 3 in; rule 13, the puck 3 in across and 1 in thick, black vulcanised rubber."""
+import math
+
+import bpy
+import numpy as np
+from mathutils import Vector
+
+from lib import lighting, mesh
+from lib.figure import LOOK as FIGURE_LOOK, PROPORTIONS, kit_material
+from lib.nodes import material
+
+FT, IN = 0.3048, 0.0254
+
+DIMENSIONS = {
+    "lengthM": 200 * FT, "widthM": 85 * FT, "cornerRadiusM": 28 * FT,
+    "boardsM": 42 * IN, "glassEndM": 8 * FT, "glassSideM": 6 * FT,
+    "goalLineFromEndM": 11 * FT, "goalLineM": 2 * IN, "blueFromGoalLineM": 64 * FT, "wideLineM": 12 * IN,
+    "thinLineM": 2 * IN, "circleRadiusM": 15 * FT, "centreSpotM": 12 * IN, "spotM": 2 * FT,
+    "endSpotFromGoalLineM": 20 * FT, "endSpotSideM": 22 * FT, "hashM": 2 * FT, "hashApartM": 5 * FT + 7 * IN,
+    "neutralSpotFromBlueM": 5 * FT, "neutralSpotsApartM": 44 * FT,
+    "creaseRadiusM": 6 * FT, "creaseLineM": 4.5 * FT, "creaseOutsidePostM": 1 * FT, "refereeCreaseM": 10 * FT,
+    "trapezoidGoalLineM": 8 * FT, "trapezoidEndM": 11 * FT,
+    "goalWidthM": 72 * IN, "goalHeightM": 48 * IN, "goalDepthM": 40 * IN, "postM": 2.375 * IN,
+    "stickM": 63 * IN, "bladeM": (12.5 * IN, 2.5 * IN), "puckM": (3 * IN, 1 * IN),
+}
+
+LOOK = {
+    "cornerSegments": 18, "panelM": 1.5, "lineSegments": 160,
+    "lift": {"paint": 0.0008, "line": 0.0012},
+    "ice": {"color": (0.70, 0.75, 0.80), "snow": (0.86, 0.88, 0.90), "cloudScale": 0.12, "snowEdge": (0.5, 0.8),
+            "scratchScale": 3.0, "scratchStretch": 22.0, "scratchColor": (0.92, 0.94, 0.96), "scratchBand": 0.012, "scratchMix": 0.55,
+            "roughClean": 0.06, "roughScuffed": 0.42, "bump": 0.05, "frost": 0.06},
+    "paint": {"red": (0.62, 0.010, 0.025), "blue": (0.015, 0.07, 0.30), "creaseFill": (0.22, 0.45, 0.70)},
+    "boards": {"color": (0.78, 0.78, 0.76), "kick": (0.80, 0.66, 0.18), "kickM": 0.25, "capM": 0.10,
+               "cap": (0.62, 0.63, 0.64), "markScale": 9.0, "mark": (0.22, 0.22, 0.23), "rough": 0.32},
+    "glass": {"tint": (0.85, 0.92, 0.95), "rough": 0.03, "ior": 1.5, "seamM": 0.012, "seam": (0.55, 0.58, 0.6)},
+    "stands": {"frontM": 2.2, "wallM": 2.4, "decks": [{"rows": 16, "depthM": 0.85, "riseM": 0.42},
+                                                       {"rows": 12, "depthM": 0.85, "riseM": 0.58}],
+               "concourseM": (0.6, 3.5), "suiteM": (3.0, 2.0), "fasciaM": 5.0,
+               "seat": (0.030, 0.034, 0.042), "riser": (0.07, 0.07, 0.072), "seatM": (0.52, 0.42), "wall": (0.02, 0.02, 0.022),
+               "suites": (1.0, 0.86, 0.66), "suitesStrength": 0.9, "suiteWindowM": (2.6, 1.1), "rough": 0.7},
+    "lightBanks": {"heightM": 24.0, "grid": (5, 12), "spacingM": (5.0, 5.5), "sizeM": (1.0, 0.6),
+                   "color": (1.0, 0.97, 0.92), "strength": 30.0, "watts": 200.0, "belowM": 0.05},
+    "goal": {"red": (0.6, 0.02, 0.025), "white": (0.8, 0.8, 0.8), "topDepthM": 0.45, "rings": 10, "arc": 28,
+             "cellM": 0.06, "cordM": 0.006, "net": (0.85, 0.85, 0.83)},
+    "lamp": {"radiusM": 0.13, "aboveGlassM": 0.35, "off": (0.18, 0.02, 0.02), "on": (1.0, 0.02, 0.01),
+             "strength": 6.0, "lightW": 400.0, "lightM": 0.3},
+    "puck": {"color": (0.012, 0.012, 0.013), "rough": 0.55, "segments": 48},
+    "stick": {"shaftM": (0.032, 0.021), "shaft": (0.03, 0.03, 0.032), "tape": (0.75, 0.74, 0.70),
+              "bladeThickM": 0.011, "curveM": 0.75 * IN, "bladeSegments": 12, "rough": 0.45},
+    "kit": {"helmet": (0.03, 0.03, 0.035), "helmetScale": 1.22, "helmetRough": 0.3, "glove": (0.04, 0.04, 0.045),
+            "gloveR": 0.032, "gloveM": 0.16, "sleeve": 1.25, "steel": (0.7, 0.72, 0.74),
+            "bladeM": (0.29, 0.004, 0.045), "holderM": (0.26, 0.018, 0.035), "holder": (0.03, 0.03, 0.03),
+            "bulk": {"waist": 1.14, "shoulder": 1.2, "hips": 1.08, "hip": 1.18, "knee": 1.1}},
+}
+
+
+# ---- the rink's shape ----
+
+def half_length():
+    return DIMENSIONS["lengthM"] / 2
+
+
+def goal_line_y():
+    """Distance of each goal line from centre ice."""
+    return half_length() - DIMENSIONS["goalLineFromEndM"]
+
+
+def _corner_centres():
+    D = DIMENSIONS
+    return D["widthM"] / 2 - D["cornerRadiusM"], D["lengthM"] / 2 - D["cornerRadiusM"]
+
+
+def half_width(y):
+    """Half the ice's width at y (narrower round the corners)."""
+    cx, cy = _corner_centres()
+    r, over = DIMENSIONS["cornerRadiusM"], abs(y) - cy
+    return cx + r if over <= 0 else cx + math.sqrt(max(0.0, r * r - over * over))
+
+
+def outline(offset=0.0):
+    """(x, y) points counter-clockwise round the boards, pushed out by offset metres: arcs in the
+    corners and straight runs cut into glass-panel lengths (same count for every offset)."""
+    L = LOOK
+    cx, cy = _corner_centres()
+    r = DIMENSIONS["cornerRadiusM"] + offset
+    signs = ((1, 1), (-1, 1), (-1, -1), (1, -1))
+    pts = []
+    for i, (sx, sy) in enumerate(signs):
+        a0 = i * math.pi / 2
+        pts += [(sx * cx + r * math.cos(a0 + math.pi / 2 * j / L["cornerSegments"]),
+                 sy * cy + r * math.sin(a0 + math.pi / 2 * j / L["cornerSegments"])) for j in range(L["cornerSegments"])]
+        nx, ny = signs[(i + 1) % 4]
+        a1 = a0 + math.pi / 2
+        start = (sx * cx + r * math.cos(a1), sy * cy + r * math.sin(a1))
+        end = (nx * cx + r * math.cos(a1), ny * cy + r * math.sin(a1))
+        n = max(1, round(math.dist(start, end) / L["panelM"]))
+        pts += [(start[0] + (end[0] - start[0]) * k / n, start[1] + (end[1] - start[1]) * k / n) for k in range(n)]
+    return pts
+
+
+# ---- materials ----
+
+def _ice_finish(g, color):
+    """Rink ice over a colour: snowy patches, crossing skate scratches, glossy where clean."""
+    L = LOOK["ice"]
+    co = g.coords()
+    cloud = g.noise(co, L["cloudScale"], 4, 0.5)
+    snow = g.ramp((cloud, "Factor"), [(L["snowEdge"][0], (0, 0, 0)), (L["snowEdge"][1], (1, 1, 1))])
+    col = g.mix((snow, 0), tuple(color) + (1,), L["snow"] + (1,))
+    scratches = None
+    for stretch in ((L["scratchStretch"], 1, 1), (1, L["scratchStretch"], 1), (0.7 * L["scratchStretch"], 0.7 * L["scratchStretch"], 1)):
+        mapped = g.node("ShaderNodeMapping", {"Vector": co, "Scale": stretch})
+        n = g.noise((mapped, "Vector"), L["scratchScale"], 3, 0.6)
+        b = L["scratchBand"]
+        line = g.ramp((n, "Factor"), [(0.5 - b, (0, 0, 0)), (0.5, (1, 1, 1)), (0.5 + b, (0, 0, 0))])
+        scratches = line if scratches is None else g.math("MAXIMUM", (scratches, 0), (line, 0))
+    col = g.mix((g.math("MULTIPLY", (scratches, 0), L["scratchMix"]), 0), col, L["scratchColor"] + (1,))
+    wear = g.math("MAXIMUM", (snow, 0), (scratches, 0))
+    rough = g.node("ShaderNodeMapRange", {"Value": (wear, 0), "To Min": L["roughClean"], "To Max": L["roughScuffed"]})
+    bump = g.bump((scratches, 0), L["bump"], 0.0005)
+    return g.principled(Base_Color=col, Roughness=(rough, 0), Normal=(bump, "Normal"))
+
+
+def ice():
+    return material("ice", lambda g: _ice_finish(g, LOOK["ice"]["color"]))
+
+
+def paint(name, color):
+    """Paint under the ice: the colour a little frosted, with the ice's scratches over it."""
+    f = LOOK["ice"]["frost"]
+    frosted = tuple(c + (w - c) * f for c, w in zip(color, LOOK["ice"]["color"]))
+    return material(name, lambda g: _ice_finish(g, frosted))
+
+
+def plain(name, color, rough, **extra):
+    return material(name, lambda g: g.principled(Base_Color=tuple(color) + (1,), Roughness=rough, **extra))
+
+
+def boards():
+    """White board panels with dark puck marks."""
+    L = LOOK["boards"]
+
+    def build(g):
+        marks = g.noise(g.coords(), L["markScale"], 6, 0.6)
+        col = g.mix((g.ramp((marks, "Factor"), [(0.68, (0, 0, 0)), (0.75, (1, 1, 1))]), 0), L["color"] + (1,), L["mark"] + (1,))
+        return g.principled(Base_Color=col, Roughness=L["rough"])
+
+    return material("boards", build)
+
+
+def glass():
+    """Clear acrylic: see-through with a fresnel reflection (no refraction, so it costs no
+    transmission bounces)."""
+    L = LOOK["glass"]
+
+    def build(g):
+        see = g.node("ShaderNodeBsdfTransparent", {"Color": L["tint"] + (1,)})
+        shine = g.node("ShaderNodeBsdfGlossy", {"Roughness": L["rough"]})
+        fresnel = g.node("ShaderNodeFresnel", {"IOR": L["ior"]})
+        mix = g.node("ShaderNodeMixShader")
+        g.tree.links.new(fresnel.outputs[0], mix.inputs[0])
+        g.tree.links.new(see.outputs[0], mix.inputs[1])
+        g.tree.links.new(shine.outputs[0], mix.inputs[2])
+        return mix
+
+    return material("glass", build)
+
+
+def seats():
+    """Rows of empty seats: a grid of seat backs on the risers."""
+    L = LOOK["stands"]
+
+    def build(g):
+        xyz = g.node("ShaderNodeSeparateXYZ", {"Vector": g.coords()})
+        along = g.math("ADD", (xyz, "X"), (xyz, "Y"))
+        uv = g.node("ShaderNodeCombineXYZ", {"X": (along, 0), "Y": (xyz, "Z")})
+        grid = g.node("ShaderNodeTexBrick", {"Vector": (uv, "Vector"), "Scale": 1.0, "Color1": L["seat"] + (1,),
+                                             "Color2": L["seat"] + (1,), "Mortar": L["riser"] + (1,), "Mortar Size": 0.06,
+                                             "Brick Width": L["seatM"][0], "Row Height": L["seatM"][1]})
+        return g.principled(Base_Color=(grid, "Color"), Roughness=L["rough"])
+
+    return material("seats", build)
+
+
+def suites():
+    """The suites' windows: warm lit panes in dark frames round the arena."""
+    L = LOOK["stands"]
+
+    def build(g):
+        xyz = g.node("ShaderNodeSeparateXYZ", {"Vector": g.coords()})
+        uv = g.node("ShaderNodeCombineXYZ", {"X": (g.math("ADD", (xyz, "X"), (xyz, "Y")), 0), "Y": (xyz, "Z")})
+        grid = g.node("ShaderNodeTexBrick", {"Vector": (uv, "Vector"), "Scale": 1.0, "Color1": L["suites"] + (1,),
+                                             "Color2": tuple(c * 0.55 for c in L["suites"]) + (1,), "Mortar": (0, 0, 0, 1),
+                                             "Mortar Size": 0.18, "Brick Width": L["suiteWindowM"][0],
+                                             "Row Height": L["suiteWindowM"][1]}, offset=0.0)
+        return g.node("ShaderNodeEmission", {"Color": (grid, "Color"), "Strength": L["suitesStrength"]})
+
+    return material("suites", build)
+
+
+def emitter(name, color, strength):
+    return material(name, lambda g: g.node("ShaderNodeEmission", {"Color": tuple(color) + (1,), "Strength": strength}))
+
+
+def net():
+    """White nylon cord in a square mesh; the holes are see-through."""
+    L = LOOK["goal"]
+
+    def build(g):
+        xyz = g.node("ShaderNodeSeparateXYZ", {"Vector": g.coords()})
+        cord = None
+        for axis in ("X", "Y", "Z"):
+            cell = g.math("FRACT", (g.math("DIVIDE", (xyz, axis), L["cellM"]), 0))
+            line = g.math("LESS_THAN", (cell, 0), L["cordM"] / L["cellM"])
+            cord = line if cord is None else g.math("MAXIMUM", (cord, 0), (line, 0))
+        hole = g.node("ShaderNodeBsdfTransparent")
+        nylon = g.principled(Base_Color=L["net"] + (1,), Roughness=0.8, Sheen_Weight=0.3)
+        mix = g.node("ShaderNodeMixShader")
+        g.tree.links.new(cord.outputs[0], mix.inputs[0])
+        g.tree.links.new(hole.outputs[0], mix.inputs[1])
+        g.tree.links.new(nylon.outputs[0], mix.inputs[2])
+        return mix
+
+    return material("net", build)
+
+
+# ---- mesh helpers ----
+
+def _band(name, pts, z0, z1, mat):
+    """A closed vertical wall along pts from height z0 to z1 (numbers, or functions of (x, y))."""
+    def h(z, p):
+        return z(*p) if callable(z) else z
+    verts = [v for p in pts for v in ((p[0], p[1], h(z0, p)), (p[0], p[1], h(z1, p)))]
+    n = len(pts)
+    faces = [(2 * i, 2 * ((i + 1) % n), 2 * ((i + 1) % n) + 1, 2 * i + 1) for i in range(n)]
+    return mesh.mesh_object(name, verts, faces, mat, smooth=False)
+
+
+def _loft(name, profile, mats):
+    """Rings of the board outline at (offset, height) steps, each face with the material named by
+    the step it rises to: the arena bowl."""
+    rings = [outline(off) for off, _, _ in profile]
+    n = len(rings[0])
+    verts = [(x, y, z) for ring, (_, z, _) in zip(rings, profile) for x, y in ring]
+    faces, index = [], []
+    keys = sorted({k for _, _, k in profile[1:]})
+    for r in range(len(profile) - 1):
+        for i in range(n):
+            j = (i + 1) % n
+            faces.append((r * n + i, r * n + j, (r + 1) * n + j, (r + 1) * n + i))
+            index.append(keys.index(profile[r + 1][2]))
+    o = mesh.mesh_object(name, verts, faces, mats[keys[0]], smooth=False)
+    for k in keys[1:]:
+        o.data.materials.append(mats[k])
+    for p, k in zip(o.data.polygons, index):
+        p.material_index = k
+    return o
+
+
+def _circle(name, centre, radius, mat):
+    """A painted 2 in circle outline."""
+    mesh.arc(name, centre, radius, 0, 360, DIMENSIONS["thinLineM"], LOOK["lift"]["line"], mat, LOOK["lineSegments"])
+
+
+def _spot(name, centre, diameter, z, mat):
+    return mesh.disc(name, centre, diameter / 2, lambda r: z, 48, 1, mat)
+
+
+def _tube(name, points, radius, mat):
+    """A round tube along a polyline of (x, y, z) points."""
+    curve = bpy.data.curves.new(name, "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = radius
+    curve.bevel_resolution = 3
+    curve.use_fill_caps = True
+    spline = curve.splines.new("POLY")
+    spline.points.add(len(points) - 1)
+    for p, q in zip(spline.points, points):
+        p.co = (*q, 1.0)
+    curve.materials.append(mat)
+    return mesh.link(bpy.data.objects.new(name, curve))
+
+
+# ---- the rink ----
+
+def rink():
+    """The ice with its markings, boards, glass, the arena bowl and the light banks."""
+    mats = {"ice": ice(), "red": paint("red paint", LOOK["paint"]["red"]), "blue": paint("blue paint", LOOK["paint"]["blue"]),
+            "crease": paint("crease paint", LOOK["paint"]["creaseFill"])}
+    mesh.mesh_object("ice", [(x, y, 0.0) for x, y in outline()], [tuple(range(len(outline())))], mats["ice"])
+    _markings(mats)
+    _boards_and_glass()
+    _arena()
+
+
+def _across(name, y, width, mat):
+    w = half_width(y)
+    mesh.strip(name, (-w, y), (w, y), width, LOOK["lift"]["line"], mat)
+
+
+def _markings(m):
+    D, z = DIMENSIONS, LOOK["lift"]["line"]
+    gl, blue = goal_line_y(), goal_line_y() - D["blueFromGoalLineM"]
+    _across("centre line", 0.0, D["wideLineM"], m["red"])
+    _circle("centre circle", (0, 0), D["circleRadiusM"], m["blue"])
+    _spot("centre spot", (0, 0), D["centreSpotM"], z + 0.0002, m["blue"])
+    mesh.arc("referee crease", (-D["widthM"] / 2, 0), D["refereeCreaseM"], -90, 90, D["thinLineM"], z, m["red"],
+             LOOK["lineSegments"])
+    for end in (-1, 1):
+        _across(f"blue line {end}", end * blue, D["wideLineM"], m["blue"])
+        _across(f"goal line {end}", end * gl, D["goalLineM"], m["red"])
+        for side in (-1, 1):
+            spot = (side * D["neutralSpotsApartM"] / 2, end * (blue - D["neutralSpotFromBlueM"]))
+            _spot(f"neutral spot {end} {side}", spot, D["spotM"], z, m["red"])
+            _faceoff_circle(f"circle {end} {side}", (side * D["endSpotSideM"], end * (gl - D["endSpotFromGoalLineM"])), m["red"])
+            post = D["goalWidthM"] / 2
+            a = (side * (post + D["trapezoidGoalLineM"]), end * gl)
+            b = (side * (post + D["trapezoidEndM"]), end * half_length())
+            mesh.strip(f"trapezoid {end} {side}", a, b, D["thinLineM"], z, m["red"])
+        _crease(end, m)
+
+
+def _faceoff_circle(name, centre, mat):
+    D, z = DIMENSIONS, LOOK["lift"]["line"]
+    r = D["circleRadiusM"]
+    _circle(name, centre, r, mat)
+    _spot(f"{name} spot", centre, D["spotM"], z, mat)
+    cx, cy = centre
+    for side in (-1, 1):
+        for row in (-1, 1):
+            y = cy + row * D["hashApartM"] / 2
+            x0 = cx + side * math.sqrt(r * r - (y - cy) ** 2)
+            mesh.strip(f"{name} hash {side} {row}", (x0, y), (x0 + side * D["hashM"], y), D["thinLineM"], z, mat)
+
+
+def _crease(end, m):
+    """The goal crease: a 6 ft arc cut off by the crease lines, filled light blue, edged in red."""
+    D, L = DIMENSIONS, LOOK
+    gl, r = end * goal_line_y(), D["creaseRadiusM"]
+    x = D["goalWidthM"] / 2 + D["creaseOutsidePostM"]
+    a = math.asin(x / r)
+    arc = [(r * math.sin(t), gl - end * r * math.cos(t)) for t in np.linspace(-a, a, 40)]
+    edge = [(-x, gl)] + arc + [(x, gl)]
+    if end < 0:
+        edge = edge[::-1]
+    mesh.mesh_object(f"crease {end}", [(px, py, L["lift"]["paint"]) for px, py in edge], [tuple(range(len(edge)))], m["crease"])
+    for i, (p, q) in enumerate(zip(edge, edge[1:])):
+        mesh.strip(f"crease edge {end} {i}", p, q, D["thinLineM"], L["lift"]["line"], m["red"])
+
+
+def _boards_and_glass():
+    D, B, G = DIMENSIONS, LOOK["boards"], LOOK["glass"]
+    pts, h = outline(), D["boardsM"]
+    _band("kick plate", pts, 0.0, B["kickM"], plain("kick plate", B["kick"], B["rough"]))
+    _band("boards", pts, B["kickM"], h, boards())
+    cap = outline(B["capM"])
+    verts = [(x, y, h) for x, y in pts] + [(x, y, h) for x, y in cap]
+    n = len(pts)
+    mesh.mesh_object("board cap", verts, [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)],
+                     plain("board cap", B["cap"], B["rough"]), smooth=False)
+    _band("board backs", cap, 0.0, h, plain("board backs", B["cap"], B["rough"]))
+    _, cy = _corner_centres()
+
+    def top(x, y):
+        return h + (D["glassEndM"] if abs(y) > cy else D["glassSideM"])
+
+    rim = outline(B["capM"] / 2)
+    _band("glass", rim, h, top, glass())
+    seam = plain("glass seams", G["seam"], 0.3)
+    for i, (x, y) in enumerate(rim):
+        _tube(f"seam {i}", [(x, y, h), (x, y, top(x, y))], G["seamM"], seam)
+
+
+def _stands_profile():
+    """(offset from the boards, height, material) up the lower bowl, the concourse and suites,
+    the upper bowl and the fascia under the roof."""
+    S = LOOK["stands"]
+    prof = [(S["frontM"], 0.0, None), (S["frontM"], S["wallM"], "wall")]
+    for i, deck in enumerate(S["decks"]):
+        if i:
+            d, z, _ = prof[-1]
+            up, across = S["concourseM"]
+            sh, sd = S["suiteM"]
+            prof += [(d, z + up, "wall"), (d + across, z + up, "wall"), (d + across, z + up + sh, "suites"),
+                     (d + across + sd, z + up + sh, "wall")]
+        for _ in range(deck["rows"]):
+            d, z, _ = prof[-1]
+            prof += [(d, z + deck["riseM"], "seats"), (d + deck["depthM"], z + deck["riseM"], "seats")]
+    d, z, _ = prof[-1]
+    return prof + [(d, z + S["fasciaM"], "wall")]
+
+
+def _arena():
+    S, Lb = LOOK["stands"], LOOK["lightBanks"]
+    mats = {"seats": seats(), "wall": plain("arena walls", S["wall"], S["rough"]),
+            "suites": suites()}
+    _loft("arena", _stands_profile(), mats)
+    lamp = emitter("light banks", Lb["color"], Lb["strength"])
+    cols, rows = Lb["grid"]
+    sx, sy = Lb["sizeM"]
+    for i in range(cols):
+        for j in range(rows):
+            x, y = (i - (cols - 1) / 2) * Lb["spacingM"][0], (j - (rows - 1) / 2) * Lb["spacingM"][1]
+            z = Lb["heightM"]
+            mesh.mesh_object(f"light bank {i} {j}", [(x - sx / 2, y - sy / 2, z), (x - sx / 2, y + sy / 2, z),
+                                                     (x + sx / 2, y + sy / 2, z), (x + sx / 2, y - sy / 2, z)],
+                             [(0, 1, 2, 3)], lamp, smooth=False)
+
+
+def lights():
+    """The arena's light: the shared indoor rig with a lamp just under every light bank."""
+    B = LOOK["lightBanks"]
+    lamps = {"grid": B["grid"], "spacingM": B["spacingM"], "heightM": B["heightM"] - B["belowM"], "sizeM": B["sizeM"],
+             "watts": B["watts"]}
+    return lighting.indoor_arena({**lighting.INDOOR_ARENA, "lamps": lamps, "color": B["color"]})
+
+
+# ---- goals ----
+
+def goal(end):
+    """The goal on the +Y (end=1) or -Y (end=-1) goal line, opening toward centre ice. Returns the
+    point at the middle of the back of the net, just above the ice, where a goal ends up."""
+    D, L = DIMENSIONS, LOOK["goal"]
+    gl, r = end * goal_line_y(), D["postM"] / 2
+    x0, hgt, depth = D["goalWidthM"] / 2 + r, D["goalHeightM"], D["goalDepthM"]
+    red, white = plain("goal red", L["red"], 0.35), plain("goal white", L["white"], 0.4)
+    _tube(f"goal frame {end}", [(-x0, gl, 0.0), (-x0, gl, hgt + r), (x0, gl, hgt + r), (x0, gl, 0.0)], r, red)
+
+    def back_depth(z):
+        return depth + (L["topDepthM"] - depth) * z / hgt
+
+    def at(t, z):
+        """Net point: t in 0..pi round the back from one post to the other, at height z."""
+        return (-x0 * math.cos(t), gl + end * back_depth(z) * math.sin(t), z)
+
+    arc = np.linspace(0.0, math.pi, L["arc"])
+    _tube(f"goal base {end}", [at(t, r) for t in arc], r, white)
+    _tube(f"goal top {end}", [at(t, hgt) for t in arc], r * 0.8, white)
+    rings = [hgt * k / L["rings"] for k in range(L["rings"] + 1)]
+    verts = [at(t, z) for z in rings for t in arc] + [(0.0, gl, hgt)]
+    n = len(arc)
+    faces = [(k * n + i, k * n + i + 1, (k + 1) * n + i + 1, (k + 1) * n + i) for k in range(len(rings) - 1) for i in range(n - 1)]
+    top = len(verts) - 1
+    faces += [((len(rings) - 1) * n + i, (len(rings) - 1) * n + i + 1, top) for i in range(n - 1)]
+    mesh.mesh_object(f"net {end}", verts, faces, net(), smooth=True)
+    return (0.0, gl + end * depth * 0.8, D["puckM"][1] / 2)
+
+
+def goal_lamp(end):
+    """The red goal lamp on top of the glass behind a goal: (lit dome, unlit dome, light). Key the
+    domes' hide_render and the light's energy to switch it."""
+    D, L = DIMENSIONS, LOOK["lamp"]
+    z = D["boardsM"] + D["glassEndM"] + L["aboveGlassM"]
+    y = end * (half_length() + LOOK["boards"]["capM"] / 2)
+    domes = []
+    for name, mat in (("lit", emitter("goal lamp lit", L["on"], L["strength"])),
+                      ("unlit", plain("goal lamp unlit", L["off"], 0.2))):
+        d = mesh.disc(f"goal lamp {name} {end}", (0.0, y), L["radiusM"],
+                      lambda r, R=L["radiusM"]: z + math.sqrt(max(0.0, R * R - r * r)), 32, 8, mat)
+        domes.append(d)
+    light = bpy.data.lights.new(f"goal lamp light {end}", "POINT")
+    light.color, light.shadow_soft_size = L["on"], L["lightM"]
+    obj = mesh.link(bpy.data.objects.new(light.name, light))
+    obj.location = (0.0, y - end * 0.4, z + L["radiusM"])
+    return domes[0], domes[1], light
+
+
+# ---- puck and stick ----
+
+def puck():
+    """A regulation puck, origin at its centre."""
+    D, L = DIMENSIONS, LOOK["puck"]
+    r, h = D["puckM"][0] / 2, D["puckM"][1] / 2
+    return mesh.lathe("puck", [(-h, 0.0), (-h, r), (h, r), (h, 0.0)], L["segments"], plain("puck rubber", L["color"], L["rough"]))
+
+
+class Stick:
+    """A stick: a shaft from the top hand down to the heel of a taped blade lying on the ice."""
+
+    def __init__(self, name):
+        D, L = DIMENSIONS, LOOK["stick"]
+        w, d = L["shaftM"]
+        self.shaft = mesh.box(f"{name} shaft", (0.0, 0.0, -0.5), (w, d, 1.0), plain(f"{name} shaft", L["shaft"], L["rough"]))
+        self.blade = self._blade(name)
+        self.length = D["stickM"]
+
+    @staticmethod
+    def _blade(name):
+        D, L = DIMENSIONS, LOOK["stick"]
+        length, height = D["bladeM"]
+        t, n = L["bladeThickM"], L["bladeSegments"]
+        verts = []
+        for i in range(n + 1):
+            k = i / n
+            bow = L["curveM"] * 4 * k * (1 - k)
+            for y in (bow - t / 2, bow + t / 2):
+                verts += [(length * k, y, 0.0), (length * k, y, height)]
+        faces = []
+        for i in range(n):
+            a, b = 4 * i, 4 * (i + 1)
+            faces += [(a, b, b + 1, a + 1), (a + 2, a + 3, b + 3, b + 2), (a + 1, b + 1, b + 3, a + 3), (a, a + 2, b + 2, b)]
+        faces += [(0, 1, 3, 2), (4 * n, 4 * n + 2, 4 * n + 3, 4 * n + 1)]
+        return mesh.mesh_object(f"{name} blade", verts, faces, plain(f"{name} tape", L["tape"], 0.85), smooth=False)
+
+    def hold(self, top, heel, toe):
+        """Shaft from top (x, y, z) to heel (x, y, 0); the blade lies along toe, a unit (x, y)."""
+        top, heel = Vector(top), Vector(heel)
+        self.shaft.location = top
+        self.shaft.rotation_euler = (heel - top).to_track_quat("-Z", "Y").to_euler()
+        self.shaft.scale = (1.0, 1.0, (heel - top).length)
+        self.blade.location = heel
+        self.blade.rotation_euler = (0.0, 0.0, math.atan2(toe[1], toe[0]))
+
+    def heel_toward(self, top, direction):
+        """The point on the ice a shaft from top reaches when it leans along direction (unit x, y)."""
+        reach = math.sqrt(max(0.0, self.length ** 2 - top[2] ** 2))
+        return (top[0] + direction[0] * reach, top[1] + direction[1] * reach, 0.0)
+
+    def blade_middle(self, heel, toe):
+        half = DIMENSIONS["bladeM"][0] / 2
+        return (heel[0] + toe[0] * half, heel[1] + toe[1] * half)
+
+    def targets(self):
+        return [(self.shaft, ("location", "rotation_euler", "scale")), (self.blade, ("location", "rotation_euler"))]
+
+
+# ---- the skater's kit ----
+
+def skate_height():
+    """How far skates lift a figure: the figure's root goes this high above the ice."""
+    return LOOK["kit"]["holderM"][2] + LOOK["kit"]["bladeM"][2]
+
+
+def _limb(figure, joint):
+    return bpy.data.objects[f"{figure.name} {joint} mesh"]
+
+
+def dress(figure, pants):
+    """Hockey kit on a generic figure (its kit colour is the jersey): bulky padded pants of the
+    pants colour, padded shoulders, helmet, gloves, jersey sleeves and skates, parented to its joints."""
+    K, h = LOOK["kit"], figure.h
+    pants_mat = kit_material(f"{figure.name} pants", pants)
+    for joint in ("hips", "hip_l", "hip_r"):
+        _limb(figure, joint).data.materials[0] = pants_mat
+    for joint in ("waist", "shoulder_l", "shoulder_r", "hips", "hip_l", "hip_r", "knee_l", "knee_r"):
+        part, bulk = _limb(figure, joint), K["bulk"][joint.split("_")[0]]
+        part.scale = (part.scale[0] * bulk, part.scale[1] * bulk, part.scale[2])
+    helmet = plain(f"{figure.name} helmet", K["helmet"], K["helmetRough"])
+    glove = plain(f"{figure.name} gloves", K["glove"], 0.7)
+    steel = plain(f"{figure.name} steel", K["steel"], 0.2, Metallic=1.0)
+    holder = plain(f"{figure.name} holder", K["holder"], 0.5)
+    r = FIGURE_LOOK["headR"] * h * K["helmetScale"]
+    cap = mesh.capsule(f"{figure.name} helmet", FIGURE_LOOK["headLen"] * h, r, r * 0.95, helmet)
+    cap.parent = figure.joints["head"]
+    cap.rotation_euler = (math.pi, 0.0, 0.0)
+    cap.location = (0.0, 0.0, FIGURE_LOOK["headLen"] * h * 0.2)
+    for side in ("_l", "_r"):
+        g = mesh.capsule(f"{figure.name} glove{side}", K["gloveM"], K["gloveR"], K["gloveR"] * 0.9, glove)
+        g.parent = figure.joints[f"wrist{side}"]
+        g.location = (0.0, 0.0, K["gloveM"] * 0.3)
+        fr = FIGURE_LOOK["forearmR"]
+        sleeve = mesh.capsule(f"{figure.name} sleeve{side}", PROPORTIONS["forearm"] * h * 0.8,
+                              fr[0] * h * K["sleeve"], fr[1] * h * K["sleeve"], figure.mats["kit"])
+        sleeve.parent = figure.joints[f"elbow{side}"]
+        foot_mid = (FIGURE_LOOK["heel"] - (PROPORTIONS["foot"] - FIGURE_LOOK["heel"]) / 2) * h
+        sole = -PROPORTIONS["ankle"] * h
+        hl, hw, hh = K["holderM"]
+        bl, bw, bh = K["bladeM"]
+        for name, size, z, mat in (("holder", (hw, hl, hh), sole - hh / 2, holder), ("blade", (bw, bl, bh), sole - hh - bh / 2, steel)):
+            part = mesh.box(f"{figure.name} skate {name}{side}", (0.0, foot_mid, z), size, mat)
+            part.parent = figure.joints[f"ankle{side}"]
