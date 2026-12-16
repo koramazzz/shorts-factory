@@ -1,6 +1,6 @@
 {
  "id": "sport-fifty-39",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-fifty-39.py",
  "commit": "a593573696bb8674274c76ae8c746e986951a932",
  "created": "2026-12-16T14:46:55+00:00",
@@ -343,5 +343,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-16T17:58:30+00:00"
 }
