@@ -7,6 +7,7 @@ anthropometric table (Winter, Biomechanics and Motor Control of Human Movement, 
 import math
 
 import bpy
+from mathutils import Matrix, Vector
 
 from . import mesh
 from .nodes import material
@@ -126,12 +127,40 @@ class Figure:
     def position(self, joint: str) -> list:
         """World position of a joint as posed now, from the pose values themselves (the depsgraph
         would report the last baked frame's pose, not the one just set)."""
-        obj = self.joints[joint]
+        return list(self._world(self.joints[joint]).translation)
+
+    def reach(self, side: str, target, pole):
+        """Bend one arm (side "_l" or "_r") so its wrist lands on target (a world point), with the
+        elbow pointing toward pole (a world direction): two-bone inverse kinematics. Pose the body
+        first; this sets only that arm's shoulder and elbow. A target out of reach is reached for."""
+        P = PROPORTIONS
+        a, b = P["upperArm"] * self.h, P["forearm"] * self.h
+        shoulder = self.joints[f"shoulder{side}"]
+        frame = self._world(shoulder.parent) @ Matrix.Translation(shoulder.location)
+        to = Vector(target) - frame.translation
+        d = min(to.length, (a + b) * 0.999)
+        n = to.normalized()
+        p = Vector(pole) - Vector(pole).dot(n) * n
+        p = p.normalized() if p.length > 1e-6 else n.orthogonal().normalized()
+        cos_a = (a * a + d * d - b * b) / (2 * a * d)
+        upper = n * cos_a + p * math.sqrt(max(0.0, 1 - cos_a * cos_a))
+        fore = (n * d - upper * a).normalized()
+        to_local = frame.to_3x3().inverted()
+        u, f = (to_local @ upper).normalized(), (to_local @ fore).normalized()
+        across = f - f.dot(u) * u
+        y = -(across.normalized() if across.length > 1e-6 else u.orthogonal().normalized())
+        z = -u
+        shoulder.rotation_euler = Matrix((y.cross(z), y, z)).transposed().to_euler("XYZ")
+        self.joints[f"elbow{side}"].rotation_euler = (-u.angle(f), 0.0, 0.0)
+
+    @staticmethod
+    def _world(obj):
+        """World matrix of obj from its own and its parents' pose values."""
         m = obj.matrix_basis
         while obj.parent:
             obj = obj.parent
             m = obj.matrix_basis @ m
-        return list(m.translation)
+        return m
 
     def targets(self):
         """What rig.bake keys for this figure: where it stands and every joint's rotation."""
