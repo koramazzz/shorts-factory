@@ -1,15 +1,19 @@
 {
  "id": "sport-longkick",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-longkick.py",
  "commit": "02c77f007b1663aaff52080bf6376ed010f89598",
  "created": "2026-12-16T14:49:16+00:00",
  "attempts": 2,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-16T18:21:42+00:00",
- "finished_at": "2026-12-16T18:14:01+00:00",
+ "finished_at": "2026-12-16T19:32:55+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-longkick/blender.mp4",
+  "ref": "c651f88633553571712cd7c93b992b07d8c45058",
+  "render_seconds": 4154.1
+ },
  "video": {
   "width": 1080,
   "height": 1920,
