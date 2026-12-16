@@ -1,6 +1,7 @@
 """Procedural materials shared by every sport kit: mown grass, infield clay, chalk, plain surfaces,
 ball leather with its seam groove, stitching thread, stadium seating and floodlight panes.
-Colours are linear RGB; LOOK holds every material's look constants."""
+Colours are linear RGB; LOOK holds every material's look constants, and a kit can change any of
+them for its own copy of a material (grass(stripeM=4.572) for a football field's 5-yard stripes)."""
 from .nodes import material
 
 LOOK = {
@@ -24,8 +25,8 @@ LOOK = {
 }
 
 
-def grass():
-    L = LOOK["grass"]
+def grass(**changes):
+    L = {**LOOK["grass"], **changes}
 
     def build(g):
         co = g.coords()
@@ -69,9 +70,9 @@ def clay():
     return material("clay", build)
 
 
-def chalk():
+def chalk(**changes):
     """Chalk with grain and scuffs where the clay shows through."""
-    L = LOOK["chalk"]
+    L = {**LOOK["chalk"], **changes}
 
     def build(g):
         co = g.coords()
@@ -89,9 +90,9 @@ def plain(name, key):
     return material(name, lambda g: g.principled(Base_Color=L["color"] + (1,), Roughness=L["rough"]))
 
 
-def leather():
+def leather(**changes):
     """Ball leather; the mesh carries a 'seam' attribute: metres from the seam's centre line."""
-    L = LOOK["leather"]
+    L = {**LOOK["leather"], **changes}
 
     def build(g):
         co = g.coords()
