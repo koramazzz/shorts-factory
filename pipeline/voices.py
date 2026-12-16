@@ -1,7 +1,9 @@
 """Speech engines behind one interface: speak(text) -> (mono float32 samples, sample rate).
 
-config voice.engine names the engine; voice.engines.<name> holds its own settings. Each engine
-imports its own packages only when it is made.
+config voice.engine names the engine; voice.engines.<name> holds its own settings. Kokoro (ONNX, CPU)
+narrates in CI; Chatterbox (PyTorch, GPU) narrates blender topics on the owner's PC, in its own
+Python environment. Each engine imports its own packages only when it is made, so neither
+environment needs the other's.
 """
 from pathlib import Path
 
@@ -27,7 +29,35 @@ class Kokoro:
         return f"kokoro-onnx {version('kokoro-onnx')}"
 
 
-ENGINES = {"kokoro": Kokoro}
+class Chatterbox:
+    """Chatterbox's built-in voice. Every line starts from the same seed, so a line narrated again
+    sounds the same."""
+
+    def __init__(self, settings: dict, models: Path, timeout: float):
+        from chatterbox.tts import ChatterboxTTS
+        self.settings, self.model = settings, ChatterboxTTS.from_pretrained(device=settings["device"])
+
+    def speak(self, text: str) -> tuple:
+        import torch
+        s = self.settings
+        torch.manual_seed(s["seed"])
+        wav = self.model.generate(text, exaggeration=s["exaggeration"], cfg_weight=s["cfg_weight"])
+        return wav.squeeze(0).cpu().numpy().astype(np.float32), self.model.sr
+
+    @staticmethod
+    def probe(settings: dict) -> str:
+        """The engine's packages and device, without loading the model; raises when either is missing."""
+        import chatterbox
+        import torch
+        device = settings["device"]
+        if device.startswith("cuda") and not torch.cuda.is_available():
+            raise RuntimeError(f"torch {torch.__version__} sees no CUDA GPU")
+        torch.ones(1, device=device).add_(1)        # fails when this torch build has no kernels for the GPU
+        where = torch.cuda.get_device_name(device) if device.startswith("cuda") else device
+        return f"chatterbox {chatterbox.__version__}, torch {torch.__version__} on {where}"
+
+
+ENGINES = {"kokoro": Kokoro, "chatterbox": Chatterbox}
 
 
 def engine_class(cfg):

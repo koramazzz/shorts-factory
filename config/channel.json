@@ -18,6 +18,12 @@
         "voice": "am_michael",
         "speed": 1.05,
         "lang": "en-us"
+      },
+      "chatterbox": {
+        "device": "cuda",
+        "exaggeration": 0.7,
+        "cfg_weight": 0.4,
+        "seed": 38
       }
     },
     "lead_in": 0.25,
