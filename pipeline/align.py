@@ -1,11 +1,11 @@
 """Word timestamps for generated narration.
 
-Kokoro gives no timings, so a speech recogniser (faster-whisper) listens to each clip and the words
-it hears are matched back to the script. Script words it heard differently ("twenty-four" heard as
-"24") are placed between their matched neighbours, so every script word gets a time and cuts and
-captions land on the spoken word. When words do not fit between their neighbours at a speakable
-rate, the recogniser missed them, its times around them are wrong, and the clip falls back to
-estimated timings.
+The speech engines give no timings, so a speech recogniser (faster-whisper) listens to each clip
+and the words it hears are matched back to the script. Script words it heard differently
+("twenty-four" heard as "24") are placed between their matched neighbours, so every script word
+gets a time and cuts and captions land on the spoken word. When words do not fit between their
+neighbours at a speakable rate, the recogniser missed them, its times around them are wrong, and
+the clip falls back to estimated timings.
 """
 import logging
 import re

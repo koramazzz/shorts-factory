@@ -1,7 +1,6 @@
-"""Narration with Kokoro (offline, free): one clip per scene, trimmed, with word timings that are
-aligned by speech recognition when available and estimated otherwise."""
+"""Narration: one clip per scene from the configured speech engine (voices.py), trimmed, with word
+timings that are aligned by speech recognition when available and estimated otherwise."""
 from dataclasses import dataclass
-from pathlib import Path
 
 import logging
 import re
@@ -9,7 +8,7 @@ import re
 import numpy as np
 
 from .align import make_aligner
-from .net import download
+from .voices import make_engine
 
 log = logging.getLogger(__name__)
 
@@ -47,20 +46,12 @@ def respell(text: str, pronounce: dict) -> str:
 
 
 def word_timings(text: str, start: float, duration: float) -> list:
-    """Spread the words over the spoken duration, weighted by length (Kokoro gives no timestamps)."""
+    """Spread the words over the spoken duration, weighted by length (the engines give no timestamps)."""
     words = text.split()
     weights = np.array([len(w) + 2 for w in words], dtype=float)
     edges = np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * duration + start
     return [{"w": w, "t0": round(float(edges[i]), 3), "t1": round(float(edges[i + 1]), 3)}
             for i, w in enumerate(words)]
-
-
-def _engine(cfg):
-    from kokoro_onnx import Kokoro
-    voice, models, timeout = cfg["voice"], cfg.path("models"), cfg["assets"]["timeout"]
-    model = download(voice["model_url"], models / Path(voice["model_url"]).name, timeout)
-    voices = download(voice["voices_url"], models / Path(voice["voices_url"]).name, timeout)
-    return Kokoro(str(model), str(voices))
 
 
 def timed_words(text: str, audio: np.ndarray, rate: int, lead: float, aligner) -> list:
@@ -75,15 +66,16 @@ def timed_words(text: str, audio: np.ndarray, rate: int, lead: float, aligner) -
 
 
 def narrate(cfg, scenes: list, engine=None, aligner=False, pronounce=None) -> Narration:
-    """aligner: a callable, None for estimated timings, or False (default) to use the configured one.
+    """engine: a speech engine (voices.py), default the configured one.
+    aligner: a callable, None for estimated timings, or False (default) to use the configured one.
     pronounce: script words the voice should read differently (see respell)."""
     v = cfg["voice"]
-    engine = engine or _engine(cfg)
+    engine = engine or make_engine(cfg)
     if aligner is False:
         aligner = make_aligner(cfg["align"], cfg.path("models"))
     clips, out, cursor, rate = [], [], 0.0, None
     for i, scene in enumerate(scenes):
-        audio, rate = engine.create(respell(scene["text"], pronounce), voice=v["voice"], speed=v["speed"], lang=v["lang"])
+        audio, rate = engine.speak(respell(scene["text"], pronounce))
         audio = trim_silence(np.asarray(audio, dtype=np.float32), rate, v["silence_db"], v["trim_pad"])
         lead = v["lead_in"] if i == 0 else 0.0
         speech = len(audio) / rate

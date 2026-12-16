@@ -15,9 +15,10 @@ def test_deep_merge_nested_and_replace():
 
 
 def test_config_merged_keeps_root(cfg):
-    m = cfg.merged({"voice": {"voice": "bm_george"}})
+    m = cfg.merged({"voice": {"engines": {"kokoro": {"voice": "bm_george"}}}})
     assert isinstance(m, Config) and m.root == cfg.root
-    assert m["voice"]["voice"] == "bm_george" and m["voice"]["speed"] == cfg["voice"]["speed"]
+    kokoro = m["voice"]["engines"]["kokoro"]
+    assert kokoro["voice"] == "bm_george" and kokoro["speed"] == cfg["voice"]["engines"]["kokoro"]["speed"]
 
 
 def test_scene_overrides_merge_and_delete():

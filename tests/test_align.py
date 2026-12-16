@@ -132,7 +132,7 @@ def test_make_aligner_disabled(tmp_path):
 
 
 class Engine:
-    def create(self, text, voice, speed, lang):
+    def speak(self, text):
         return np.ones(1000, dtype=np.float32), 1000
 
 

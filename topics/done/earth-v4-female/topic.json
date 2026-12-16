@@ -4,8 +4,12 @@
   "variant_note": "As v1, female narrator, bold uppercase captions in the middle (no bounce, no colour).",
   "overrides": {
     "voice": {
-      "voice": "af_heart",
-      "speed": 1.0
+      "engines": {
+        "kokoro": {
+          "voice": "af_heart",
+          "speed": 1.0
+        }
+      }
     },
     "style": {
       "fonts": {

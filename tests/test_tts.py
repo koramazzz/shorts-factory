@@ -33,7 +33,7 @@ def test_trim_silence_on_silence_is_noop():
 class FakeEngine:
     rate = 1000
 
-    def create(self, text, voice, speed, lang):
+    def speak(self, text):
         return np.ones(len(text) * 10, dtype=np.float32), self.rate
 
 
@@ -67,9 +67,9 @@ class RecordingEngine(FakeEngine):
     def __init__(self):
         self.heard = []
 
-    def create(self, text, voice, speed, lang):
+    def speak(self, text):
         self.heard.append(text)
-        return super().create(text, voice, speed, lang)
+        return super().speak(text)
 
 
 def test_narrate_speaks_the_respelling_but_captions_the_script(cfg):

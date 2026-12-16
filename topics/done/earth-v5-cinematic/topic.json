@@ -4,7 +4,11 @@
   "variant_note": "Cinematic: footage only, slower voice, darker grade, quieter music, no pops, small captions.",
   "overrides": {
     "voice": {
-      "speed": 0.92
+      "engines": {
+        "kokoro": {
+          "speed": 0.92
+        }
+      }
     },
     "broll": {
       "dim": 0.4,

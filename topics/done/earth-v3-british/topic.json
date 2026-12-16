@@ -4,9 +4,13 @@
   "variant_note": "As v1, British narrator, subtitles on a dark box.",
   "overrides": {
     "voice": {
-      "voice": "bm_george",
-      "lang": "en-gb",
-      "speed": 0.98
+      "engines": {
+        "kokoro": {
+          "voice": "bm_george",
+          "lang": "en-gb",
+          "speed": 0.98
+        }
+      }
     },
     "style": {
       "caption": {
