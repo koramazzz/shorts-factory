@@ -70,7 +70,8 @@ worker/                    the Blender render worker on the owner's Windows PC (
 latest-render (branch)     the newest video + metadata, force-pushed by every render
 scout-<id> (branches)      a topic's candidate footage sheets, force-pushed by its scout run
 clips (branch)             AI clips of "ai"-format topics, <id>/<shot>.mp4; Blender renders, <id>/blender.mp4
-blender-jobs (branch)      render jobs for the owner's PC, jobs/<id>.json (+ the narration, .flac)
+                           (+ <id>/narration.flac and <id>/timeline.json the render was timed to)
+blender-jobs (branch)      render jobs for the owner's PC, jobs/<id>.json
 releases (one per topic)   every rendered video with its upload text (title, description, tags)
 ```
 
@@ -130,8 +131,9 @@ credits are limited, so make few, deliberate generations and never retry a clip 
 
 ## Blender-format videos
 
-The owner's choice for 3D sports Shorts: the background is rendered with Blender (Cycles) on his
-Windows PC's GPU (RTX 5070, OptiX); narration, captions, overlay and mix stay in CI.
+The owner's choice for 3D sports Shorts: the narration (Chatterbox, its built-in voice) and the
+background (Blender, Cycles) are made on his Windows PC's GPU (RTX 5070, OptiX); captions, overlay
+and mix stay in CI. Every other format keeps Kokoro in CI.
 
 1. Write the topic as usual (script, sources, `format: "blender"`, `ending`) with no footage (no
    broll, no shot footage): the render is every scene's background. `overlay` is the topic's own
@@ -149,14 +151,18 @@ Windows PC's GPU (RTX 5070, OptiX); narration, captions, overlay and mix stay in
      two kits share into `lib/`.
    - Check the look before queueing: render a few low-resolution stills here with `bpy`
      (`pip install bpy`, CPU) through `renderer/blender/run.py`; the full render happens on the PC.
-3. Queue the topic. CI narrates it, puts its render job (timeline, narration, scene module, commit)
-   on `blender-jobs` and moves the topic to `topics/rendering/`. The worker on the owner's PC
-   (`worker/`, started at logon) renders 1080x1920 at 30 fps and pushes `<id>/blender.mp4` to
-   `clips`; `blender.yml` (every 15 minutes) sees it and starts the Render workflow, which makes the
-   video and its release as for every format and moves the topic to done.
+3. Queue the topic. CI puts its render job (the topic, the voice settings, scene module, commit) on
+   `blender-jobs` and moves the topic to `topics/rendering/`. The worker on the owner's PC
+   (`worker/`, started at logon) narrates it with Chatterbox (`voice.engines.chatterbox`; the
+   engine for blender topics is `blender.narration`), aligns the words with faster-whisper, renders
+   1080x1920 at 30 fps timed to that narration and pushes `<id>/blender.mp4`,
+   `<id>/narration.flac` and `<id>/timeline.json` to `clips`; `blender.yml` (every 15 minutes) sees
+   it and starts the Render workflow, which makes the video with exactly that narration and timing,
+   and its release, as for every format, and moves the topic to done.
    - Renders wait while the PC is off. The job's state is in `jobs/<id>.json` on `blender-jobs`
      (queued, claimed, rendered, composing, failed with its error).
-   - Failed render: fix the scene, then queue the topic again (move it from rendering back to the
+   - A failed narration or render is retried up to `max_attempts`; after the last, fix the scene
+     (or the voice settings), then queue the topic again (move it from rendering back to the
      queue); the new job replaces the old. Failed compose (status composing, topic still in
      rendering): fix it, then run the Render workflow by hand with topic=topics/rendering/<id>.
 

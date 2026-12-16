@@ -1,10 +1,12 @@
 # Blender render worker (Windows PC)
 
-Renders the background of every `blender`-format topic on this PC's GPU. CI narrates a queued
-topic and puts a render job on the `blender-jobs` branch; this worker polls that branch, claims one
-job at a time, renders it headless with Blender (Cycles, OptiX, denoised on the GPU), encodes it
-with ffmpeg, pushes it to the `clips` branch as `<id>/blender.mp4` and marks the job rendered. CI
-then makes the video (`.github/workflows/blender.yml`).
+Narrates and renders the background of every `blender`-format topic on this PC's GPU. CI puts a
+queued topic's render job on the `blender-jobs` branch; this worker polls that branch, claims one
+job at a time, narrates it with Chatterbox (its built-in voice, in its own Python environment),
+times the words with faster-whisper, renders the scene to that timing headless with Blender (Cycles,
+OptiX, denoised on the GPU), encodes it with ffmpeg, pushes `<id>/blender.mp4`, `<id>/narration.flac`
+and `<id>/timeline.json` to the `clips` branch and marks the job rendered. CI then makes the video
+with exactly that narration and timing (`.github/workflows/blender.yml`).
 
 ## Install (once)
 
@@ -15,28 +17,43 @@ Needs Python 3.12+, Git (signed in to GitHub, so `git push` works), ffmpeg and B
     winget install Gyan.FFmpeg
     winget install BlenderFoundation.Blender
 
+and Chatterbox in its own virtual environment (PyTorch with CUDA for the RTX 5070), with the word
+aligner beside it:
+
+    <venv>\Scripts\python.exe -m pip install "faster-whisper>=1.1"
+
+Tell the worker where that Python is, in `config/worker.local.json`:
+
+    {"voice_python": "C:/path/to/chatterbox-venv/Scripts/python.exe"}
+
 Then, in a new terminal, in this repository:
 
     git pull
     python -m worker check                                     # every line should say OK
-    python -m worker test                                      # renders the demo: cache\worker\test\demo.mp4
+    python -m worker test                                      # narrates and renders the demo (cache\worker\test\)
     powershell -ExecutionPolicy Bypass -File worker\install.ps1   # start at every logon, and now
 
 ## Settings
 
-`config/channel.json` → `blender.worker` (poll interval, claim timeout, device, encoding) and
-`blender.render` (samples, bounces, motion blur: the same for every machine). Settings for this
-PC only go in `config/worker.local.json` (not committed), e.g. a Blender that auto-detect misses:
+`config/channel.json` → `blender.worker` (poll interval, claim and narration timeouts, device,
+encoding), `blender.render` (samples, bounces, motion blur: the same for every machine) and
+`voice.engines.chatterbox` (exaggeration, cfg_weight, seed; `blender.narration` picks Chatterbox for
+blender topics, every other format keeps Kokoro in CI). Each job carries the voice settings CI had
+when it queued it. Settings for this PC only go in `config/worker.local.json` (not committed): the
+narration Python, and e.g. a Blender that auto-detect misses:
 
-    {"blender": "D:/Blender 5.3/blender.exe"}
+    {"voice_python": "C:/path/to/chatterbox-venv/Scripts/python.exe", "blender": "D:/Blender 5.3/blender.exe"}
 
 ## Running
 
-- Log: `cache\worker\worker.log`; each job's Blender and ffmpeg output: `cache\worker\jobs\<id>\`.
-- `python -m worker once` renders at most one job and stops (handy to watch a render).
+- Log: `cache\worker\worker.log`; each job's narration, Blender and ffmpeg output:
+  `cache\worker\jobs\<id>\` (`narration.log`, `narration\`, `blender.log`, `ffmpeg.log`).
+- `python -m worker once` narrates and renders at most one job and stops (handy to watch a render).
 - The PC must be on and awake to render: set sleep to "never" while plugged in.
 - A render cut off by a restart or sleep is claimed again after `claim_timeout_minutes` (at once
-  when this worker starts idle), up to `max_attempts` times; a failed render's error is in the job.
+  when this worker starts idle), up to `max_attempts` times; a failed narration or render goes back
+  to the queue the same way, its error in the job.
 - After `git pull` with worker changes, restart it: `Stop-ScheduledTask` / `Start-ScheduledTask`
   with `-TaskName "shorts-factory Blender worker"`. Scene code needs no restart: every job renders
-  the code of the commit that queued it.
+  the code of the commit that queued it. Narration runs this checkout's `pipeline/` in a fresh
+  process per job, so it follows `git pull` at once.
