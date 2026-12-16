@@ -1,8 +1,283 @@
 {
   "id": "sport-curveball",
-  "format": "3d",
+  "format": "blender",
   "ending": "loop",
-  "title": "",
-  "scenes": [],
-  "sources": []
+  "title": "Why a Curveball Drops 1 Foot Late",
+  "description": "Why does a curveball curve? Topspin, about 2,500 turns a minute, throws the air up off the back of the ball, and the air pushes the ball down: the Magnus effect. It adds a foot or more of drop on top of gravity's 3-plus feet.\nThe ball covers the 60 feet 6 inches from the rubber to home plate in about half a second at 80 mph, spinning about 20 times on the way. Because the push keeps building, most of the drop comes late: a swing takes about 0.15 seconds, so the bat starts with about half of that extra foot still to come.\nRecreated in 3D at true scale with generic figures; numbers from MLB.com Statcast, Science News Explores and Alan Nathan (University of Illinois).",
+  "hashtags": [
+    "#shorts",
+    "#baseball",
+    "#curveball",
+    "#physics",
+    "#mlb"
+  ],
+  "tags": [
+    "curveball",
+    "why does a curveball curve",
+    "how does a curveball work",
+    "curveball physics",
+    "magnus effect baseball",
+    "magnus effect",
+    "curveball spin rate",
+    "curveball break",
+    "why curveballs break late",
+    "physics of baseball",
+    "pitching physics",
+    "60 feet 6 inches",
+    "sports science shorts"
+  ],
+  "overlay": "doc",
+  "data": {
+    "rubberToPlateM": 18.44,
+    "extensionM": 1.85,
+    "releaseMph": 80,
+    "speedLoss": 0.08,
+    "spinRpm": 2545,
+    "magnusDropM": 0.305,
+    "swingS": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Swing where this curveball seems to be heading, and you miss by a foot. But the reason spins 20 times before it reaches you.",
+      "highlight": [
+        "Swing",
+        "heading,",
+        "foot.",
+        "20"
+      ],
+      "fx": []
+    },
+    {
+      "id": "trip",
+      "text": "60 feet 6 inches, rubber to plate: about half a second at 80 miles an hour.",
+      "highlight": [
+        "60",
+        "half",
+        "80"
+      ],
+      "shots": [
+        {
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "60 ft 6 in  ·  18.44 m"
+            }
+          ]
+        },
+        {
+          "word": "about",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "About 0.5 s at 80 mph"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spin",
+      "text": "It leaves the hand with topspin: about 2,500 turns a minute.",
+      "highlight": [
+        "topspin,",
+        "2,500"
+      ],
+      "shots": [
+        {
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Topspin"
+            }
+          ]
+        },
+        {
+          "word": "about",
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 2500,
+              "from": 0,
+              "suffix": " rpm",
+              "label": "About 20 turns per pitch",
+              "y": 380
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "text": "Spin throws air up off the back. The air shoves the ball down.",
+      "highlight": [
+        "up",
+        "down."
+      ],
+      "shots": [
+        {
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Air thrown up"
+            }
+          ]
+        },
+        {
+          "word": "The air",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Ball pushed down"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "text": "Gravity drops it over 3 feet. The Magnus effect adds about a foot.",
+      "highlight": [
+        "3",
+        "Magnus",
+        "foot."
+      ],
+      "shots": [
+        {
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Gravity: over 3 ft"
+            }
+          ]
+        },
+        {
+          "word": "The Magnus",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Magnus effect: about +1 ft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": "That push keeps building, so most of it comes late.",
+      "highlight": [
+        "building,",
+        "late."
+      ],
+      "shots": [
+        {},
+        {
+          "word": "most",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "3/4 of the drop: 2nd half"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bat",
+      "text": "A swing takes 0.15 seconds, so it starts with half that foot to come.",
+      "highlight": [
+        "0.15",
+        "half"
+      ],
+      "shots": [
+        {
+          "graphics": [
+            {
+              "kind": "stat",
+              "value": 0.15,
+              "from": 0,
+              "decimals": 2,
+              "suffix": " s",
+              "label": "One swing",
+              "y": 380
+            }
+          ]
+        },
+        {
+          "word": "half",
+          "graphics": [
+            {
+              "kind": "tag",
+              "text": "Half the extra foot still to come"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So however sharp your eyes are,",
+      "highlight": [
+        "sharp"
+      ],
+      "fx": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The pitcher's rubber is 60 feet 6 inches (18.44 m) from home plate, and the ball is released a few feet in front of it (extension): '60 feet 6 inches, rubber to plate'; checked 2026-12-16",
+      "source": "MLB.com Statcast glossary, Extension",
+      "url": "https://www.mlb.com/glossary/statcast/extension"
+    },
+    {
+      "claim": "Average release extension about 6.4 feet (1.95 m) for all pitches; the 3D scene and the flight-time calculation use 1.85 m for a curveball (results change by under 1% across 1.7 to 2.0 m); checked 2026-12-16",
+      "source": "Omni Calculator, A hitter gets about two blinks to decide on a 100 mph fastball (citing MLB.com, July 2025)",
+      "url": "https://www.omnicalculator.com/insights/sports/a-hitter-gets-about-two-blinks-to-decide-on-a-100-mph-fastball"
+    },
+    {
+      "claim": "The average MLB curveball was about 80.5 mph in the 2025 season; typical curveballs at the college level and above average 65 to 80 mph: 'at 80 miles an hour'; checked 2026-12-16",
+      "source": "Wikipedia, Curveball",
+      "url": "https://en.wikipedia.org/wiki/Curveball"
+    },
+    {
+      "claim": "Example curveball speeds: Dylan Cease's curveball averaged 79.9 mph; curveballs drop about 60 to 67 inches in total with gravity (Seth Lugo 60.8 in, Cease 61.7 in, Wainwright 66.5 in), the slower ones 'giving it more time to drop'; checked 2026-12-16",
+      "source": "MLB.com Statcast glossary, Pitch Movement",
+      "url": "https://www.mlb.com/glossary/statcast/pitch-movement"
+    },
+    {
+      "claim": "'The average spin rate on a Major League curveball this past season was 2545 rpm' (2024 season): 'about 2,500 turns a minute'; spin rate is measured at release in revolutions per minute; checked 2026-12-16",
+      "source": "MLB.com, Braves No. 17 prospect showcases elite spin rates in Fall League (13 November 2024)",
+      "url": "https://www.mlb.com/news/braves-adam-maier-delivers-elite-spin-rates-in-fall-league"
+    },
+    {
+      "claim": "Topspin shifts the ball's wake up, above its centre (air is 'sped along behind the ball and upward by the ball's spin'), and by Newton's third law the air pushes the ball down: the Magnus effect, 'Spin throws air up off the back. The air shoves the ball down'; pitches descend about 1 m (about 3 feet) under gravity alone; 'Curveballs typically drop another 30 centimeters (1 foot) or more due to the Magnus effect': 'The Magnus effect adds about a foot', 'you miss by a foot'; checked 2026-12-16",
+      "source": "Science News Explores, How to make a pitched ball curve to your will (Wendy Orlando, 18 September 2025)",
+      "url": "https://www.snexplores.org/article/pitch-physics-curve-baseball-softball-cricket"
+    },
+    {
+      "claim": "A swing takes about 150 ms: 'Any new information obtained in the last 150 ms is useless. The body can't react.' (Alan Nathan, University of Illinois): 'A swing takes 0.15 seconds'; checked 2026-12-16",
+      "source": "Physics Today, Three baseball myths debunked by physics",
+      "url": "https://physicstoday.aip.org/opinion/three-baseball-myths-debunked-by-physics"
+    },
+    {
+      "claim": "A pitch loses about 9 to 10% of its speed on the way to the plate (Alan Nathan); the calculation below uses 6 to 10% for a curveball; checked 2026-12-16",
+      "source": "Baseball America, The measure of a fastball has changed over the years",
+      "url": "https://www.baseballamerica.com/?p=43306"
+    },
+    {
+      "claim": "Calculation: 80 mph = 35.8 m/s at release over 18.44 - 1.85 = 16.59 m, losing 6 to 10% of its speed on the way (average speed 95 to 97% of release): flight 0.478 to 0.488 s, 'about half a second' (0.537 s over the full 60 feet 6 inches); 2,545 rpm = 42.4 turns a second, so 20.3 to 20.7 turns in flight: 'spins 20 times before it reaches you'; gravity alone drops it 0.5 x 9.81 x T^2 = 1.12 to 1.17 m (3.7 to 3.8 feet) below its line of release: 'Gravity drops it over 3 feet'; checked 2026-12-16",
+      "source": "Calculation from the MLB.com, Wikipedia, Omni Calculator and Baseball America figures above",
+      "url": "https://www.mlb.com/glossary/statcast/extension"
+    },
+    {
+      "claim": "Calculation: a steady sideways push (the Magnus force, nearly constant over one pitch) moves the ball away from its no-spin path by an amount that grows with the square of time, so after half the flight it has moved only 1/4 of the way: 3/4 of the extra drop comes in the second half, 'most of the drop comes late' (the same holds for gravity's drop below the line of release); with the swing starting 0.15 s before the ball arrives (flight 0.478 to 0.488 s), 1 - ((T - 0.15) / T)^2 = 52 to 53% of the extra drop is still to come: 'so it starts with half that foot to come'; checked 2026-12-16",
+      "source": "Calculation (constant-acceleration kinematics) from the Science News Explores and Physics Today figures above",
+      "url": "https://physicstoday.aip.org/opinion/three-baseball-myths-debunked-by-physics"
+    },
+    {
+      "claim": "Field and ball sizes for the 3D model only (not narrated): 60 ft 6 in rubber to plate, mound 18 ft across and 10 in high, home plate 17 in wide, batter's boxes 4 x 6 ft, ball 9 to 9.25 in around with 108 double stitches (renderer/blender/sports/baseball.py); bat at most 2.61 in (6.6 cm) across at its thickest and 42 in (106.7 cm) long, modelled as a 34 in (86 cm) bat; checked 2026-12-16",
+      "source": "MLB Official Baseball Rules (2.01, 3.01, 3.02), via Wikipedia, Baseball bat",
+      "url": "https://en.wikipedia.org/wiki/Baseball_bat"
+    }
+  ]
 }
