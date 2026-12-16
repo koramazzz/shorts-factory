@@ -162,7 +162,8 @@ and mix stay in CI. Every other format keeps Kokoro in CI.
    also checks every line says its script, `voice.fidelity`: a line with added or dropped words is
    read again with the next seed, up to the engine's `takes`, else the narration fails), renders
    1080x1920 at 30 fps timed to that narration and pushes `<id>/blender.mp4`,
-   `<id>/narration.flac` and `<id>/timeline.json` to `clips`; `blender.yml` (every 15 minutes) sees
+   `<id>/narration.flac` and `<id>/timeline.json` to `clips`; `blender.yml` (started by each push of the PC to
+   `blender-jobs`, through that branch's copy of `blender-arrived.yml`, and every 15 minutes) sees
    it and starts the Render workflow, which makes the video with exactly that narration and timing,
    and its release, as for every format, and moves the topic to done.
    - Renders wait while the PC is off. The job's state is in `jobs/<id>.json` on `blender-jobs`
