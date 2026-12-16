@@ -169,6 +169,11 @@ def test_a_word_misheard_as_a_close_word_and_another_is_not_extra_speech(check):
     assert result.extra == [] and result.misheard == [("Folded", "Fold it")] and reasons == []
 
 
+def test_a_symbol_the_recogniser_adds_to_a_number_is_noise(check):
+    result, reasons = run("Ports lose over 10 billion.", spread("Ports lose over $10 billion."), check)
+    assert result.extra == [] and result.noise == ["$10"] and reasons == []
+
+
 def test_sound_tags_are_not_words(check):
     for tag in ("[BUZZER]", "(buzzer buzzes)"):
         result, reasons = run("Then it pulled the plug.", spread(f"Then it pulled the plug. {tag}"), check)

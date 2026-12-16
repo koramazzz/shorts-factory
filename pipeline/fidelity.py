@@ -9,7 +9,8 @@ change to the speech:
   words (config symbols: "50%" is "50 percent"), and every number, in digits or in words, its value:
   "24" and "twenty-four", "1883" and "eighteen eighty-three", "2" and "second" match.
 - A heard word the script does not have is extra speech only when its span holds voiced audio
-  (min_word_seconds); without, the recogniser made it up (noise).
+  (min_word_seconds); without, the recogniser made it up (noise). So is a symbol the recogniser
+  adds to a number ("$10 billion" for "10 billion"): it has no audio of its own.
 - A script word that was not heard was missed by the recogniser (unheard) when voiced audio between
   its heard neighbours leaves room for it; with no room, the voice dropped it (missing).
 - A heard word spelled close to a script word (similar_ratio: "brakes" for "breaks", "there" for
@@ -55,6 +56,7 @@ class Token:
     text: str
     t0: float = 0.0
     t1: float = 0.0
+    symbol: bool = False       # a symbol's word ("$10" -> "dollars"): the number's audio, not its own
 
 
 @dataclass
@@ -233,7 +235,7 @@ def tokens(words: list, symbols: dict, times: list = None) -> list:
         a, b = owner[first], owner[end - 1]
         text = " ".join(words[a: b + 1]).strip()
         t0, t1 = (times[a][0], times[b][1]) if times else (0.0, 0.0)
-        out.append(Token(key, text, float(t0), float(t1)))
+        out.append(Token(key, text, float(t0), float(t1), pieces[first][0] == "symbol"))
     return out
 
 
@@ -293,7 +295,8 @@ def compare(text: str, heard: list, duration: float, voiced, cfg: dict) -> Compa
 
     def inserted(run: list):
         for t in run:
-            (result.extra if voiced(t.t0, t.t1) >= least else result.noise).append(t.text)
+            spoken = not t.symbol and voiced(t.t0, t.t1) >= least
+            (result.extra if spoken else result.noise).append(t.text)
 
     matcher = SequenceMatcher(None, [t.key for t in script], [t.key for t in heard_tokens], autojunk=False)
     for op, i1, i2, j1, j2 in matcher.get_opcodes():
