@@ -145,10 +145,14 @@ and mix stay in CI. Every other format keeps Kokoro in CI.
    `timing.at("word")` and `timing.scene(id)` (video seconds), never with fixed seconds.
    `renderer/blender/demo.py` is the template.
    - `lib/`: materials, lighting (`stadium_evening`), camera (depth of field, `aim`), rig (`bake`),
-     mesh, figure + poses (the generic faceless figure), motion (easing, ball `Flight`), timing.
-   - `sports/`: one kit per sport at true scale, its dimensions sourced in its docstring (baseball
-     now). Add football, basketball, hockey ... as new modules there, built on `lib/`; move what
-     two kits share into `lib/`.
+     mesh, motion (easing, ball `Flight`), timing, and the figure: `figure` (the owner's look B,
+     "Stilize": a satin-vinyl body with an egg head, no face, on a real armature; kit tint and
+     accent per figure, never team colours), `skeleton` + `poses` (joint angles, `reach`,
+     `plant`), `gear` (helmets, cages, mitts). The body is baked CC0 MakeHuman data in
+     `assets/figure` (see its NOTICE); `tools/bake_figure.py` rebakes it.
+   - `sports/`: one kit per sport at true scale, its dimensions sourced in its docstring, with its
+     players' outfit, gear (`dress`) and `POSES`. Add a sport as a new module there, built on
+     `lib/`; move what two kits share into `lib/`.
    - Check the look before queueing: render a few low-resolution stills here with `bpy`
      (`pip install bpy`, CPU) through `renderer/blender/run.py`; the full render happens on the PC.
 3. Queue the topic. CI puts its render job (the topic, the voice settings, scene module, commit) on
