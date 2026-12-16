@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from pipeline.tts import narrate, respell, trim_silence, word_timings
+from pipeline.tts import NarrationError, narrate, respell, trim_silence, word_timings
 
 
 def test_word_timings_cover_the_span_in_order():
@@ -33,7 +33,7 @@ def test_trim_silence_on_silence_is_noop():
 class FakeEngine:
     rate = 1000
 
-    def speak(self, text):
+    def speak(self, text, take=0):
         return np.ones(len(text) * 10, dtype=np.float32), self.rate
 
 
@@ -67,9 +67,9 @@ class RecordingEngine(FakeEngine):
     def __init__(self):
         self.heard = []
 
-    def speak(self, text):
+    def speak(self, text, take=0):
         self.heard.append(text)
-        return super().speak(text)
+        return super().speak(text, take)
 
 
 def test_narrate_speaks_the_respelling_but_captions_the_script(cfg):
@@ -78,3 +78,80 @@ def test_narrate_speaks_the_respelling_but_captions_the_script(cfg):
                 pronounce={"1883": "eighteen eighty-three"})
     assert engine.heard == ["In eighteen eighty-three, it blew."]
     assert [w["w"] for w in n.scenes[0]["words"]] == ["In", "1883,", "it", "blew."]
+
+
+# ---- fidelity: retakes until a take says the script ----
+
+class TakesEngine:
+    """Speaks 0.3 seconds of sound per word, and notes each take."""
+
+    def __init__(self):
+        self.takes = []
+
+    def speak(self, text, take=0):
+        self.takes.append(take)
+        return np.ones(300 * (len(text.split()) + 1), dtype=np.float32), 1000
+
+
+def with_engine(cfg, name):
+    cfg.data["voice"]["engine"] = name
+    return cfg
+
+
+def heard(text):
+    return [(w, 0.3 * i, 0.3 * (i + 1)) for i, w in enumerate(text.split())]
+
+
+SCRIPT = "Watch the pitch. It breaks late."
+WITH_AND = heard("Watch the pitch, and it breaks late")
+
+
+def test_a_take_with_extra_words_is_read_again(cfg, recogniser, caplog):
+    engine, listener = TakesEngine(), recogniser([WITH_AND, heard(SCRIPT)])
+    with caplog.at_level("INFO"):
+        narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=engine, aligner=listener)
+    assert engine.takes == [0, 1]
+    assert "scene 1 take 1/3: heard 6/6 words; extra: and -> extra words: and" in caplog.text
+    assert "scene 1 take 2/3: heard 6/6 words -> says the script" in caplog.text
+
+
+def test_no_faithful_take_fails_the_narration(cfg, recogniser):
+    engine = TakesEngine()
+    with pytest.raises(NarrationError, match=r"scene 1 .*no take of 3 says the script.*extra: and"):
+        narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=engine, aligner=recogniser([WITH_AND] * 3))
+    assert engine.takes == [0, 1, 2]
+
+
+def test_a_one_take_engine_is_checked_once(cfg, recogniser):
+    engine = TakesEngine()
+    with pytest.raises(NarrationError):
+        narrate(with_engine(cfg, "kokoro"), [{"text": SCRIPT}], engine=engine, aligner=recogniser([WITH_AND]))
+    assert engine.takes == [0]
+
+
+def test_a_checked_voice_needs_a_listener(cfg):
+    with pytest.raises(NarrationError, match="must be checked"):
+        narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=TakesEngine(), aligner=None)
+
+
+def test_a_checked_voice_fails_when_listening_fails(cfg, recogniser):
+    class Broken(recogniser):
+        def hear(self, audio, rate, script_words):
+            raise RuntimeError("model crashed")
+
+    with pytest.raises(NarrationError, match="could not listen"):
+        narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=TakesEngine(), aligner=Broken())
+
+
+def test_the_check_can_be_turned_off(cfg, recogniser):
+    cfg.data["voice"]["fidelity"]["enabled"] = False
+    engine = TakesEngine()
+    narrate(with_engine(cfg, "kokoro"), [{"text": SCRIPT}], engine=engine, aligner=recogniser([WITH_AND]))
+    assert engine.takes == [0]
+
+
+def test_a_respelled_word_heard_as_respelled_passes(cfg, recogniser):
+    listener = recogniser([heard("Bazzle jet built it.")])
+    n = narrate(with_engine(cfg, "chatterbox"), [{"text": "Bazalgette built it."}], engine=TakesEngine(),
+                aligner=listener, pronounce={"Bazalgette": "Bazzle-jet"})
+    assert [w["w"] for w in n.scenes[0]["words"]] == ["Bazalgette", "built", "it."]

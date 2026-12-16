@@ -72,18 +72,18 @@ class FakeEngine:
     def __init__(self):
         self.heard = []
 
-    def speak(self, text):
+    def speak(self, text, take=0):
         self.heard.append(text)
         return np.linspace(-0.5, 0.5, 2400, dtype=np.float32), self.rate
 
 
-def test_narrate_job_writes_the_narration_and_its_timeline(cfg, blender_topic, tmp_path):
+def test_narrate_job_writes_the_narration_and_its_timeline(cfg, blender_topic, tmp_path, recogniser):
     topic = {**blender_topic, "pronounce": {"world": "planet"}}
     job = jobs.new_job(topic, "s.py", "abc", jobs.narration_config(cfg.data), cfg["video"], {}, jobs.now_utc())
     job["config"]["voice"]["tail"] = 0.5                       # the job's config, not the PC's, decides
     engine = FakeEngine()
 
-    tl = blender.narrate_job(job, cfg, tmp_path / "out", engine=engine, aligner=None)
+    tl = blender.narrate_job(job, cfg, tmp_path / "out", engine=engine, aligner=recogniser())
 
     b = cfg["blender"]
     assert engine.heard == ["Hello there planet.", "Second line."]

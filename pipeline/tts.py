@@ -1,5 +1,11 @@
 """Narration: one clip per scene from the configured speech engine (voices.py), trimmed, with word
-timings that are aligned by speech recognition when available and estimated otherwise."""
+timings that are aligned by speech recognition when available and estimated otherwise.
+
+The recogniser's hearing also checks every clip against its script (fidelity.py): a take that adds
+or drops words is read again (engine setting "takes"), and a scene with no faithful take fails the
+narration, so a wrong narration never reaches a video. An engine with "require_check" fails the
+narration when nothing can listen.
+"""
 from dataclasses import dataclass
 
 import logging
@@ -8,7 +14,8 @@ import re
 import numpy as np
 
 from .align import make_aligner
-from .voices import make_engine
+from .fidelity import judge, score, verdict
+from .voices import engine_settings, make_engine
 
 log = logging.getLogger(__name__)
 
@@ -18,6 +25,17 @@ class Narration:
     audio: np.ndarray          # mono float32, all scenes back to back
     rate: int
     scenes: list               # per scene: start, duration, words
+
+
+class NarrationError(RuntimeError):
+    """The voice did not say a scene's script, or nothing could listen to check it."""
+
+
+@dataclass
+class Take:
+    audio: np.ndarray          # mono float32, trimmed
+    rate: int
+    heard: list                # [(word, t0, t1)] the recogniser heard, or None when nothing listened
 
 
 def trim_silence(audio: np.ndarray, rate: int, silence_db: float, pad: float) -> np.ndarray:
@@ -54,35 +72,73 @@ def word_timings(text: str, start: float, duration: float) -> list:
             for i, w in enumerate(words)]
 
 
-def timed_words(text: str, audio: np.ndarray, rate: int, lead: float, aligner) -> list:
-    words, speech = text.split(), len(audio) / rate
-    if aligner:
+def listen(aligner, audio: np.ndarray, rate: int, words: list, required: bool):
+    """What the recogniser hears in the clip, or None when there is no recogniser or it failed."""
+    if not aligner:
+        return None
+    try:
+        return aligner.hear(audio, rate, words)
+    except Exception as exc:
+        if required:
+            raise NarrationError(f"could not listen to the narration of {' '.join(words)[:40]!r}: {exc}") from exc
+        log.warning("listening failed for %r, estimating: %s", " ".join(words)[:40], exc)
+        return None
+
+
+def speak_scene(cfg, engine, aligner, text: str, spoken: str, number: int) -> Take:
+    """The scene's first take that says its script (text, or the respelled text the voice reads)."""
+    v, settings = cfg["voice"], engine_settings(cfg)
+    check, required = v["fidelity"], settings["require_check"]
+    checking = check["enabled"] and aligner
+    if required and not checking:
+        raise NarrationError(f"voice {v['engine']!r} must be checked, but the fidelity check or the aligner is off")
+    takes, best = settings["takes"] if checking else 1, None
+    for take in range(takes):
+        audio, rate = engine.speak(spoken, take)
+        audio = trim_silence(np.asarray(audio, dtype=np.float32), rate, v["silence_db"], v["trim_pad"])
+        heard = listen(aligner, audio, rate, text.split(), required)
+        if not checking or heard is None:
+            return Take(audio, rate, heard)
+        result = judge([text, spoken], heard, audio, rate, check)
+        reasons = verdict(result, check)
+        log.info("scene %d take %d/%d: %s -> %s", number, take + 1, takes, result.summary(),
+                 "; ".join(reasons) or "says the script")
+        if not reasons:
+            return Take(audio, rate, heard)
+        best = max(best or result, result, key=lambda c: score(c, check))
+    raise NarrationError(f"scene {number} {text!r}: no take of {takes} says the script; the best: "
+                         f"{best.summary()} ({'; '.join(verdict(best, check))})")
+
+
+def timed_words(text: str, take: Take, lead: float, aligner) -> list:
+    words, speech = text.split(), len(take.audio) / take.rate
+    if take.heard is not None:
         try:
-            times = aligner.times(aligner.hear(audio, rate, words), words, speech)
+            times = aligner.times(take.heard, words, speech)
             return [{"w": w, "t0": round(lead + t0, 3), "t1": round(lead + t1, 3)} for w, (t0, t1) in zip(words, times)]
-        except Exception as exc:
+        except ValueError as exc:
             log.warning("alignment failed for %r, estimating: %s", text[:40], exc)
     return word_timings(text, lead, speech)
 
 
 def narrate(cfg, scenes: list, engine=None, aligner=False, pronounce=None) -> Narration:
     """engine: a speech engine (voices.py), default the configured one.
-    aligner: a recogniser (align.WhisperAligner: hear, times), None for estimated timings, or False
-    (default) to use the configured one.
-    pronounce: script words the voice should read differently (see respell)."""
+    aligner: a recogniser (align.WhisperAligner: hear, times), None for estimated timings and no
+    check, or False (default) to use the configured one.
+    pronounce: script words the voice should read differently (see respell).
+    Raises NarrationError when a scene's narration does not say its script."""
     v = cfg["voice"]
     engine = engine or make_engine(cfg)
     if aligner is False:
         aligner = make_aligner(cfg["align"], cfg.path("models"))
     clips, out, cursor, rate = [], [], 0.0, None
     for i, scene in enumerate(scenes):
-        audio, rate = engine.speak(respell(scene["text"], pronounce))
-        audio = trim_silence(np.asarray(audio, dtype=np.float32), rate, v["silence_db"], v["trim_pad"])
+        take = speak_scene(cfg, engine, aligner, scene["text"], respell(scene["text"], pronounce), i + 1)
+        rate = take.rate
         lead = v["lead_in"] if i == 0 else 0.0
-        speech = len(audio) / rate
-        duration = lead + speech + v["tail"]
+        duration = lead + len(take.audio) / rate + v["tail"]
         out.append({"start": round(cursor, 3), "duration": round(duration, 3),
-                    "words": timed_words(scene["text"], audio, rate, lead, aligner)})
-        clips.append(np.concatenate([np.zeros(int(lead * rate)), audio, np.zeros(int(v["tail"] * rate))]))
+                    "words": timed_words(scene["text"], take, lead, aligner)})
+        clips.append(np.concatenate([np.zeros(int(lead * rate)), take.audio, np.zeros(int(v["tail"] * rate))]))
         cursor += duration
     return Narration(np.concatenate(clips).astype(np.float32), rate, out)
