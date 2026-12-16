@@ -24,6 +24,11 @@ CFG = {
     "defenders": [{"height": 1.98, "kit": (0.05, 0.055, 0.07)}, {"height": 2.03, "kit": (0.05, 0.055, 0.07)}],
     "fans": {"count": 8, "height": (1.66, 1.86), "kits": [(0.16, 0.11, 0.07), (0.07, 0.08, 0.11), (0.22, 0.21, 0.19),
                                                            (0.10, 0.10, 0.10), (0.18, 0.06, 0.05), (0.06, 0.10, 0.07)],
+             # street clothes: long sleeves and trousers (garments as in lib/figure LOOK["outfit"])
+             "outfit": {"jersey": {"from": 0.532, "sleeve": 0.95, "collarDrop": 0.016, "offset": 0.0162, "smooth": 160,
+                                   "gap": 0.0038, "folds": (0.0030, 14.0), "solid": 0.0016},
+                        "pants": {"top": 0.573, "hem": 0.06, "offset": 0.0141, "smooth": 50, "gap": 0.0054,
+                                  "folds": (0.0032, 14.8), "solid": 0.0016}},
              "fromX": 9.6, "spreadY": (8.0, 13.2), "ringM": (1.1, 2.6), "runS": 2.4, "strideHz": 2.6, "seed": 1962},
     "gravity": 9.81,
     # (scene, phrase[, at its end]) of every moment the animation follows; "@<scene>" is a scene's start
@@ -89,33 +94,10 @@ CFG = {
         ("closest", 0.0, (0.05, -0.5, 1.35), (0.04, 0.14, 0.0), 40, False),     # paper low, under the bars
         ("@loop", 0.0, (0.05, -0.45, 1.7), (0.04, 0.16, 0.0), 40, False),
     ],
-    "poses": {
-        "stand": {"shoulder_l": (5, -8, 0), "shoulder_r": (5, 8, 0), "elbow_l": (-15, 0, 0), "elbow_r": (-15, 0, 0)},
-        "hold": {"shoulder_l": (-35, 0, 0), "shoulder_r": (-35, 0, 0), "elbow_l": (-85, 0, 0), "elbow_r": (-85, 0, 0),
-                 "hip_l": (-8, 0, 0), "hip_r": (-8, 0, 0), "knee_l": (14, 0, 0), "knee_r": (14, 0, 0)},
-        "load": {"shoulder_l": (-60, 0, 0), "shoulder_r": (-60, 0, 0), "elbow_l": (-105, 0, 0), "elbow_r": (-105, 0, 0),
-                 "hip_l": (-45, 0, 0), "hip_r": (-45, 0, 0), "knee_l": (75, 0, 0), "knee_r": (75, 0, 0),
-                 "ankle_l": (-28, 0, 0), "ankle_r": (-28, 0, 0), "waist": (18, 0, 0)},
-        "release": {"shoulder_l": (-150, -10, 0), "shoulder_r": (-172, 0, 0), "elbow_l": (-35, 0, 0),
-                    "elbow_r": (-12, 0, 0), "ankle_l": (35, 0, 0), "ankle_r": (35, 0, 0)},
-        "underLow": {"shoulder_l": (-12, 0, 0), "shoulder_r": (-12, 0, 0), "elbow_l": (-12, 0, 0), "elbow_r": (-12, 0, 0),
-                     "hip_l": (-50, 0, 0), "hip_r": (-50, 0, 0), "knee_l": (70, 0, 0), "knee_r": (70, 0, 0),
-                     "ankle_l": (-20, 0, 0), "ankle_r": (-20, 0, 0), "waist": (32, 0, 0), "neck": (-20, 0, 0)},
-        "underRelease": {"shoulder_l": (-125, 0, 0), "shoulder_r": (-125, 0, 0), "elbow_l": (-8, 0, 0),
-                         "elbow_r": (-8, 0, 0), "ankle_l": (25, 0, 0), "ankle_r": (25, 0, 0)},
-        "guard": {"shoulder_l": (-30, -55, 0), "shoulder_r": (-30, 55, 0), "elbow_l": (-40, 0, 0), "elbow_r": (-40, 0, 0),
-                  "hip_l": (-30, 0, 0), "hip_r": (-30, 0, 0), "knee_l": (50, 0, 0), "knee_r": (50, 0, 0),
-                  "ankle_l": (-18, 0, 0), "ankle_r": (-18, 0, 0), "waist": (14, 0, 0)},
-        "contest": {"shoulder_l": (-175, -5, 0), "shoulder_r": (-160, 10, 0), "elbow_l": (-10, 0, 0),
-                    "elbow_r": (-20, 0, 0), "ankle_l": (20, 0, 0), "ankle_r": (20, 0, 0)},
-        "lane": {"shoulder_l": (-20, -12, 0), "shoulder_r": (-20, 12, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0),
-                 "hip_l": (-22, 0, 0), "hip_r": (-22, 0, 0), "knee_l": (38, 0, 0), "knee_r": (38, 0, 0),
-                 "ankle_l": (-14, 0, 0), "ankle_r": (-14, 0, 0), "waist": (12, 0, 0)},
-        "cheer": {"shoulder_l": (-165, -20, 0), "shoulder_r": (-165, 20, 0), "elbow_l": (-25, 0, 0), "elbow_r": (-25, 0, 0)},
-        "stride": {"hip": 38.0, "knee": (20.0, 75.0), "shoulder": 35.0, "elbow": -70.0, "lean": 12.0},
-    },
+    "stride": {"hip": 38.0, "knee": (20.0, 75.0), "shoulder": 35.0, "elbow": -70.0, "lean": 12.0},   # fans running
 }
 
+POSES = {**bb.POSES, "stand": poses.STAND, "cheer": poses.CELEBRATE}
 HIDDEN = (0.0, 0.0, -50.0)        # where a figure or prop waits before its moment, under the floor
 
 
@@ -155,7 +137,7 @@ def fans(rand):
     F = CFG["fans"]
     out = []
     for i in range(F["count"]):
-        f = Figure(f"fan {i}", height=lerp(*F["height"], rand()), kit=F["kits"][i % len(F["kits"])])
+        f = Figure(f"fan {i}", height=lerp(*F["height"], rand()), kit=F["kits"][i % len(F["kits"])], outfit=F["outfit"])
         side = 1 if i % 2 else -1
         start = (side * F["fromX"], lerp(*F["spreadY"], rand()), 0.0)
         a, r = rand() * 2 * math.pi, lerp(*F["ringM"], rand())
@@ -188,7 +170,7 @@ def hand_ball(fig):
 
 def jump_pose(k):
     """Jump shot, k in 0..1 over load, flight and landing: crouch, rise to the release, come down."""
-    P = CFG["poses"]
+    P = POSES
     if k < 0.3:
         return poses.mix(P["hold"], P["load"], ease(k / 0.3))
     if k < 0.6:
@@ -198,7 +180,7 @@ def jump_pose(k):
 
 def under_pose(k):
     """Underhand free throw: dip with the ball low between the knees, then swing it up and out."""
-    P = CFG["poses"]
+    P = POSES
     if k < 0.5:
         return poses.mix(P["hold"], P["underLow"], ease(k / 0.5))
     if k < 0.8:
@@ -208,7 +190,7 @@ def under_pose(k):
 
 def run_pose(phase, k_cheer):
     """A running stride at this phase (radians), blending into arms-up cheering as k_cheer goes to 1."""
-    S, P = CFG["poses"]["stride"], CFG["poses"]
+    S, P = CFG["stride"], POSES
     s = math.sin(phase)
     stride = {"hip_l": (-S["hip"] * s, 0, 0), "hip_r": (S["hip"] * s, 0, 0),
               "knee_l": (lerp(*S["knee"], max(0.0, -s)), 0, 0), "knee_r": (lerp(*S["knee"], max(0.0, s)), 0, 0),
@@ -283,13 +265,14 @@ def build(timing):
     watts = [lamp.data.energy for lamp in lamps]
     ball = bb.ball()
     sheet = paper()
-    wilt = Figure("wilt", height=CFG["wilt"]["height"], kit=CFG["wilt"]["kit"])
-    defenders = [Figure(f"defender {i}", height=d["height"], kit=d["kit"]) for i, d in enumerate(CFG["defenders"])]
+    wilt = Figure("wilt", height=CFG["wilt"]["height"], kit=CFG["wilt"]["kit"], outfit=bb.OUTFIT)
+    defenders = [Figure(f"defender {i}", height=d["height"], kit=d["kit"], outfit=bb.OUTFIT)
+                 for i, d in enumerate(CFG["defenders"])]
     crowd = fans(_rng(CFG["fans"]["seed"]))
     focus = mesh.link(bpy.data.objects.new("focus", None))
     cam = camera.create(focus=focus, fstop=CFG["fStop"])
 
-    P, L, J = CFG["poses"], CFG["lights"], CFG["jump"]
+    P, L, J = POSES, CFG["lights"], CFG["jump"]
     plan = shot_plan(m)
     m.update({name: release for name, _, _, release, _, _ in plan})
     m["passEnd"] = m["pass"] + CFG["passS"]
@@ -330,14 +313,14 @@ def build(timing):
             lift = J["heightM"] * math.sin(math.pi * progress(motion[1], 0.3, 0.75))
         else:
             wilt.pose(P["hold"] if holder(t) == "hands" else P["stand"])
-        x, y, _ = wilt.root.location
-        wilt.root.location = (x, y, lift)
+        wilt.plant(lift)
 
     def pose_defenders(t, sid):
         motion = shot_motion(t)
         k = math.sin(math.pi * motion[1]) if motion and motion[0] == "jump" else 0.0
         for d in defenders:
             d.pose(P["lane"] if sid in ("hook", "freethrows") else poses.mix(P["guard"], P["contest"], k))
+            d.plant()
 
     def ball_at(t):
         h = holder(t)
@@ -373,6 +356,7 @@ def build(timing):
             fig.place((lerp(x0, x1, ease(run)), lerp(y0, y1, ease(run)), 0.0),
                       math.degrees(math.atan2(x1 - x0, -(y1 - y0))))
             fig.pose(run_pose(2 * math.pi * F["strideHz"] * (t - go), ease(progress(run, 0.8, 1.0))))
+            fig.plant()
 
     def update(t):
         tt = min(t, freeze)

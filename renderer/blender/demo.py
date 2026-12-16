@@ -35,6 +35,7 @@ def build(timing):
     lighting.stadium_evening()
     ball = baseball.ball()
     pitcher = Figure("pitcher")
+    baseball.dress(pitcher, "pitcher")
     pitcher.place(baseball.rubber_front())
     cam = camera.create(focus=ball, fstop=CFG["fStop"])
 

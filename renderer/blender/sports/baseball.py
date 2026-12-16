@@ -13,7 +13,8 @@ import bmesh
 import bpy
 import numpy as np
 
-from lib import materials, mesh
+from lib import gear, materials, mesh
+from lib.figure import body
 from lib.nodes import material
 
 DIMENSIONS = {
@@ -42,6 +43,107 @@ LOOK = {
             "segments": 48, "wood": (0.55, 0.38, 0.20), "grain": (0.33, 0.20, 0.09), "grainScale": 90.0,
             "grainWarp": 4.0, "rough": 0.28},
 }
+
+# the players' gear round the figure (metres round its skull and hand; pads as fractions of height)
+GEAR = {
+    "batHelmet": {"pad": (0.017, 0.019, 0.016), "cut": [(0, 0.012), (40, 0.008), (62, -0.045), (90, -0.085),
+                                                         (125, -0.075), (180, -0.06)],
+                  "brim": [(0, 0.075), (45, 0.055), (70, 0.0)], "rows": 24, "segments": 64, "thickM": 0.007},
+    "catHelmet": {"pad": (0.02, 0.022, 0.018), "cut": [(0, 0.055), (55, 0.045), (75, -0.10), (180, -0.11)],
+                  "brim": [(0, 0.0)], "rows": 24, "segments": 64, "thickM": 0.007},
+    "cage": {"gap": 0.04, "side": 0.01, "barsZ": (-0.115, -0.08, -0.045, -0.01, 0.025),
+             "barsDeg": (-50, -28, -9, 9, 28, 50), "spanDeg": 64, "spanZ": (-0.125, 0.04), "wire": 0.0048},
+    "chest": {"offset": 0.0243, "smooth": 30, "gap": 0.0162, "solid": 0.0065, "halfWidth": (0.070, 0.092),
+              "from": 0.551, "belowNeck": 0.011, "front": -0.15},
+    "shins": {"offset": 0.0162, "smooth": 30, "gap": 0.0108, "solid": 0.0043, "from": 0.07, "to": 0.33, "front": -0.15},
+    "mitt": {"size": (0.29, 0.31, 0.14), "along": 0.07, "out": 0.04, "rim": 0.011},
+    "glove": {"size": (0.21, 0.27, 0.08), "along": 0.08, "out": 0.03, "rim": 0.008},
+}
+
+# poses for the figure (see lib/skeleton.py: joint angles in degrees; positions in metres in the
+# player's own frame, facing -Y with his left at +X)
+POSES = {
+    "pitch": {
+        # the delivery: k 0 set, 1 release, then the finish; stride is how far the body has moved
+        # toward the plate, as a share of the stride at release (the scene sets that stride);
+        # drop lowers him (m); hands are wrist targets in his own frame
+        "keys": [
+            {"k": 0.0, "stride": 0.0, "drop": 0.0, "body": {"head": (5, 0, 0)},
+             "hands": {"_r": (-0.06, -0.27, 1.22), "_l": (0.06, -0.27, 1.22)}},
+            {"k": 0.45, "stride": 0.05, "drop": 0.0, "body": {"hip_l": (-80, 0, 0), "knee_l": (95, 0, 0), "waist": (0, 0, -25)},
+             "hands": {"_r": (-0.04, -0.22, 1.30), "_l": (0.08, -0.22, 1.30)}},
+            {"k": 0.75, "stride": 0.65, "drop": 0.08, "body": {"hip_l": (-50, 0, 0), "knee_l": (45, 0, 0), "hip_r": (25, 0, 0),
+                                                         "knee_r": (30, 0, 0), "waist": (5, 0, -30)},
+             "hands": {"_r": (-0.55, 0.35, 1.50), "_l": (0.45, -0.40, 1.35)}},
+            {"k": 1.0, "stride": 1.0, "drop": 0.14, "body": {"hip_l": (-45, 0, 0), "knee_l": (35, 0, 0), "hip_r": (45, 0, 0),
+                                                          "knee_r": (45, 0, 0), "waist": (30, 0, 15)},
+             "hands": {"_r": (-0.28, -0.75, 1.55), "_l": (0.25, -0.15, 1.05)}},
+            {"k": 1.4, "stride": 1.12, "drop": 0.22, "body": {"hip_l": (-50, 0, 0), "knee_l": (55, 0, 0), "hip_r": (55, 0, 0),
+                                                          "knee_r": (75, 0, 0), "waist": (45, 0, 35)},
+             "hands": {"_r": (0.35, -0.55, 0.70), "_l": (0.30, 0.0, 1.00)}},
+        ],
+        "poles": {"_r": (-1.0, 0.3, -0.4), "_l": (1.0, 0.0, -0.6)},
+        "grip": (45, 30, 0),                # the throwing hand's fingers round the ball
+    },
+    "swing": {
+        "legs": {"hip_l": (-12, -10, 0), "knee_l": (22, 0, 0), "hip_r": (-18, 10, 0), "knee_r": (30, 0, 0)},
+        "grip": (75, 45, 0),                  # finger curl and thumb round the handle
+        # the swing, s 0..1 (s "contact" is where the bat crosses the plate, its hands and direction
+        # set by the scene): hands in the batter's frame (the pitcher is at +X), the bat's direction
+        # from the hands, the turn, the lean over the plate and how far he sinks into his legs
+        "keys": [
+            {"s": 0.0, "hands": (-0.17, -0.12, 1.36), "dir": (-0.30, 0.45, 0.84), "waist": -10, "hips": 0, "lean": 15, "sink": 8},
+            {"s": 0.5, "hands": (-0.02, -0.32, 1.12), "dir": (-0.80, -0.45, 0.25), "waist": 30, "hips": 20, "lean": 20, "sink": 14},
+            {"s": 0.75, "hands": None, "dir": None, "waist": 70, "hips": 45, "lean": 28, "sink": 20},
+            {"s": 1.0, "hands": (0.25, -0.05, 1.35), "dir": (0.55, 0.60, 0.50), "waist": 110, "hips": 60, "lean": 12, "sink": 10},
+        ],
+        "contact": 0.75,
+        "grips": {"_l": 0.05, "_r": 0.14},    # each hand's place along the bat from the knob (m)
+        "wristFromGripM": 0.07,
+        "poles": {"_l": (0.3, 0.0, -1.0), "_r": (-0.5, -0.5, -1.0)},
+        "headTurn": 75,                       # degrees the head turns to watch the pitcher
+    },
+    # the catcher's crouch, on his heels with his knees wide, a fist for the free hand
+    "catcher": {"hip_l": (-100, -25, 0), "knee_l": (125, 0, 0), "hip_r": (-100, 25, 0), "knee_r": (125, 0, 0),
+                "ankle_l": (-25, 0, 0), "ankle_r": (-25, 0, 0), "waist": (25, 0, 0), "head": (-15, 0, 0),
+                "fingers_r": (80, 50, 0)},
+}
+
+
+def dress(fig, role):
+    """A figure's gear for its role: "batter" (batting helmet), "catcher" (helmet with face cage,
+    chest protector, shin guards and the mitt on his left hand) or "pitcher" (a glove on his left)."""
+    G, accent = GEAR, fig.mats["accent"]
+    if role == "batter":
+        gear.helmet(fig, "helmet", G["batHelmet"], accent)
+    elif role == "catcher":
+        _, centre, radii = gear.helmet(fig, "helmet", G["catHelmet"], accent)
+        gear.cage(fig, "cage", centre, radii, G["cage"], accent)
+        fig.shell("chest protector", _chest(), G["chest"], accent)
+        fig.shell("shin guards", _shins(), G["shins"], accent)
+        gear.mitt(fig, "_l", G["mitt"], accent)
+    elif role == "pitcher":
+        gear.mitt(fig, "_l", G["glove"], accent)
+    else:
+        raise KeyError(f"no baseball role {role!r}")
+
+
+def _chest():
+    """The body under a catcher's chest protector: the front of the torso from the belt to below
+    the neck, narrowing toward the belt."""
+    C, d = GEAR["chest"], body()
+    v, z = d["verts"], d["verts"][:, 2]
+    lo, hi = C["from"], d["bone_head"][d["bone_names"].index("neck01")][2] - C["belowNeck"]
+    k = np.clip((z - lo) / (hi - lo), 0.0, 1.0)
+    w0, w1 = C["halfWidth"]
+    half = w0 + (w1 - w0) * np.sqrt(k) * (1 - 0.6 * k ** 6)
+    return d["regions"]["torso"] & (d["normals"][:, 1] < C["front"]) & (z > lo) & (z < hi) & (np.abs(v[:, 0]) < half)
+
+
+def _shins():
+    C, d = GEAR["shins"], body()
+    z = d["verts"][:, 2]
+    return d["regions"]["leg"] & (d["normals"][:, 1] < C["front"]) & (z > C["from"]) & (z < C["to"])
 
 
 # ---- field ----
@@ -152,11 +254,12 @@ def _wood():
     return material("bat wood", build)
 
 
-def bat():
-    """A wooden bat lying along +Z from its knob end, the origin (held at its handle)."""
+def bat(mat=None):
+    """A bat lying along +Z from its knob end, the origin (held at its handle): wood, or mat (a
+    figure's accent, so the gear matches)."""
     D, B = DIMENSIONS, LOOK["bat"]
     profile = [(f * D["batLengthM"], k * D["batBarrelM"] / 2) for f, k in B["profile"]]
-    return mesh.lathe("bat", profile, B["segments"], _wood())
+    return mesh.lathe("bat", profile, B["segments"], mat or _wood())
 
 
 # ---- ball ----

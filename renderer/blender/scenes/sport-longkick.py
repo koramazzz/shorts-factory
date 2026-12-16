@@ -26,33 +26,14 @@ CFG = {
     "glow": {"color": (1.0, 0.69, 0.075), "strength": 5.0, "widthM": 0.5, "lineM": 0.35, "liftM": 0.012,
              "growS": 0.6},
     "trail": {"radiusM": 0.045, "color": (1.0, 0.86, 0.55), "strength": 6.0, "startS": 0.35},
-    "kit": (0.05, 0.055, 0.07),
+    "kit": None,                      # the body's own vinyl: a plain kit, nothing like either team's colours
     "heightM": 1.85,
     "kicker": {"stanceBackM": 2.3, "stanceSideM": 1.5, "plantBackM": 0.32, "plantSideM": 0.3,
                "backswingS": 0.16, "followS": 0.35},
     "holder": {"sideM": 0.55, "wristAboveTipM": 0.05,
                "search": {"waist": (15, 55, 9), "shoulderX": (-70, 10, 9), "shoulderY": (-50, 0, 6)}},
     "line": {"count": 7, "spacingM": 0.95, "backM": 0.55, "wingBackM": 1.3, "wingOutM": 1.0},
-    "poses": {
-        "stance": {"waist": (8, 0, 0), "shoulder_l": (0, -12, 0), "shoulder_r": (0, 12, 0), "elbow_l": (-15, 0, 0),
-                   "elbow_r": (-15, 0, 0), "knee_l": (8, 0, 0), "knee_r": (8, 0, 0), "hip_l": (-6, 0, 0), "hip_r": (-6, 0, 0)},
-        "strideL": {"hip_l": (-35, 0, 0), "knee_l": (20, 0, 0), "hip_r": (25, 0, 0), "knee_r": (55, 0, 0),
-                    "waist": (12, 0, 0), "shoulder_l": (25, -20, 0), "shoulder_r": (-30, 20, 0), "elbow_l": (-30, 0, 0), "elbow_r": (-30, 0, 0)},
-        "strideR": {"hip_r": (-35, 0, 0), "knee_r": (20, 0, 0), "hip_l": (25, 0, 0), "knee_l": (55, 0, 0),
-                    "waist": (12, 0, 0), "shoulder_l": (-30, -20, 0), "shoulder_r": (25, 20, 0), "elbow_l": (-30, 0, 0), "elbow_r": (-30, 0, 0)},
-        "plant": {"hip_l": (-25, 0, 0), "knee_l": (25, 0, 0), "hip_r": (45, 0, 0), "knee_r": (115, 0, 0),
-                  "waist": (5, 0, 10), "shoulder_l": (0, -75, 0), "shoulder_r": (20, 45, 0), "elbow_l": (-10, 0, 0)},
-        "contact": {"hip_l": (-15, 0, 0), "knee_l": (20, 0, 0), "hip_r": (-40, 0, 0), "knee_r": (15, 0, 0),
-                    "waist": (0, 0, -10), "shoulder_l": (0, -80, 0), "shoulder_r": (-10, 40, 0), "elbow_l": (-10, 0, 0)},
-        "follow": {"hip_l": (-5, 0, 0), "knee_l": (10, 0, 0), "hip_r": (-105, 0, 0), "knee_r": (5, 0, 0),
-                   "waist": (-12, 0, -20), "shoulder_l": (-40, -60, 0), "shoulder_r": (40, 30, 0), "elbow_l": (-20, 0, 0)},
-        "kneel": {"hip_r": (-90, 0, 0), "knee_r": (88, 0, 0), "hip_l": (8, 0, 0), "knee_l": (95, 0, 0), "ankle_l": (-60, 0, 0),
-                  "shoulder_r": (-55, 15, 0), "elbow_r": (-20, 0, 0)},
-        "block": {"hip_l": (-45, 0, 0), "knee_l": (60, 0, 0), "hip_r": (-45, 0, 0), "knee_r": (60, 0, 0), "waist": (35, 0, 0),
-                  "shoulder_l": (-70, -10, 0), "shoulder_r": (-70, 10, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0)},
-    },
     "kneelRootDropM": 0.475,          # the kneeling holder's root sits this far below the ground
-    "blockRootDropM": 0.22,
     "fStop": 4.0,
     # Camera keys: when (see _when), eye, look (a point, or "ball"), vertical fov; "cut" jumps to the
     # key instead of gliding into it.
@@ -118,8 +99,9 @@ class Glow:
 def _holder(spot, ball_top):
     """The kneeling holder beside the ball, facing the snapper, his left hand on the ball's top tip:
     the arm and lean are searched so the wrist reaches the tip, then he is placed there."""
-    H, P = CFG["holder"], CFG["poses"]
-    fig = Figure("holder", CFG["heightM"], CFG["kit"], facing_deg=90)
+    H, P = CFG["holder"], football.POSES
+    fig = Figure("holder", CFG["heightM"], CFG["kit"], facing_deg=90, outfit=football.OUTFIT)
+    football.dress(fig)
     drop = CFG["kneelRootDropM"]
     target_z = ball_top + H["wristAboveTipM"]
     best = None
@@ -147,14 +129,16 @@ def _steps(lo, hi, n):
 
 def _line(snap_x):
     """The protection: a line of blockers centred on the snap, facing downfield, and two wings."""
-    L, P = CFG["line"], CFG["poses"]
+    L, P = CFG["line"], football.POSES
     n = L["count"]
     spots = [(snap_x - L["backM"], (i - (n - 1) / 2) * L["spacingM"]) for i in range(n)]
     edge = (n - 1) / 2 * L["spacingM"] + L["wingOutM"]
     spots += [(snap_x - L["wingBackM"], -edge), (snap_x - L["wingBackM"], edge)]
     for i, (x, y) in enumerate(spots):
-        f = Figure(f"blocker {i}", CFG["heightM"], CFG["kit"], location=(x, y, -CFG["blockRootDropM"]), facing_deg=90)
+        f = Figure(f"blocker {i}", CFG["heightM"], CFG["kit"], location=(x, y, 0.0), facing_deg=90, outfit=football.OUTFIT)
+        football.dress(f)
         f.pose(P["block"])
+        f.plant()
 
 
 class Camera:
@@ -214,7 +198,8 @@ def build(timing):
     _holder(spot, 2 * half * math.cos(tilt))
     _line(snap_x)
     K = CFG["kicker"]
-    kicker = Figure("kicker", CFG["heightM"], CFG["kit"])
+    kicker = Figure("kicker", CFG["heightM"], CFG["kit"], outfit=football.OUTFIT)
+    football.dress(kicker)
     stance = (spot[0] - K["stanceBackM"], spot[1] + K["stanceSideM"], 0.0)
     plant = (spot[0] - K["plantBackM"], spot[1] + K["plantSideM"], 0.0)
     stance_facing = 90 + math.degrees(math.atan2(spot[1] - stance[1], spot[0] - stance[0]))
@@ -225,7 +210,7 @@ def build(timing):
 
     W = {k: _when(timing, v) for k, v in CFG["kickWords"].items()}
     show = {k: _when(timing, v) for k, v in CFG["glows"].items()}
-    F, P = CFG["flight"], CFG["poses"]
+    F, P = CFG["flight"], football.POSES
     bar = football.crossbar_top()
     flight = Flight(rest, (bar[0], 0.0, bar[2] + F["barClearM"]), (0, 0, -CFG["gravity"]), F["seconds"])
     _trace(trail_curve, flight, F["seconds"] + F["afterS"])
@@ -253,6 +238,7 @@ def build(timing):
         pos, facing, pose = kick(t)
         kicker.place(pos, facing)
         kicker.pose(pose)
+        kicker.plant()
         tau = max(0.0, (t - W["contact"]) * pace)
         if t < W["contact"]:
             ball.location, ball.rotation_euler = rest, (0.0, -tilt, 0.0)

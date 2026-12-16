@@ -24,7 +24,7 @@ import math
 import bpy
 import numpy as np
 
-from lib import materials, mesh
+from lib import gear, materials, mesh
 from lib.nodes import material
 
 FT, IN, YD = 0.3048, 0.0254, 0.9144
@@ -64,6 +64,53 @@ LOOK = {
                          "scuffScale": 60.0, "rough": 0.55},
              "lace": {"color": (0.82, 0.80, 0.74), "rough": 0.7}},
 }
+
+
+# the players: a short-sleeved jersey standing out over shoulder pads, pants to the knee (lengths fractions of
+# height); a helmet with its face mask (metres round the skull)
+OUTFIT = {
+    "jersey": {"from": 0.532, "sleeve": 0.3, "collarDrop": 0.016, "offset": 0.0162, "smooth": 160,
+               "gap": 0.0038, "folds": (0.0024, 16.7), "solid": 0.0016,
+               "pads": {"from": 0.70, "to": 0.80, "extra": 0.022}},
+    "pants": {"top": 0.573, "hem": 0.27, "offset": 0.0141, "smooth": 50, "gap": 0.0054,
+              "folds": (0.0032, 14.8), "solid": 0.0016},
+}
+# poses for the figure (lib/skeleton.py: joint angles in degrees): the kicker's stance, run-up
+# strides, plant, contact and follow-through; the holder kneeling; a lineman blocking
+POSES = {
+    "stance": {"waist": (8, 0, 0), "shoulder_l": (0, -12, 0), "shoulder_r": (0, 12, 0), "elbow_l": (-15, 0, 0),
+               "elbow_r": (-15, 0, 0), "knee_l": (8, 0, 0), "knee_r": (8, 0, 0), "hip_l": (-6, 0, 0), "hip_r": (-6, 0, 0)},
+    "strideL": {"hip_l": (-35, 0, 0), "knee_l": (20, 0, 0), "hip_r": (25, 0, 0), "knee_r": (55, 0, 0),
+                "waist": (12, 0, 0), "shoulder_l": (25, -20, 0), "shoulder_r": (-30, 20, 0), "elbow_l": (-30, 0, 0), "elbow_r": (-30, 0, 0)},
+    "strideR": {"hip_r": (-35, 0, 0), "knee_r": (20, 0, 0), "hip_l": (25, 0, 0), "knee_l": (55, 0, 0),
+                "waist": (12, 0, 0), "shoulder_l": (-30, -20, 0), "shoulder_r": (25, 20, 0), "elbow_l": (-30, 0, 0), "elbow_r": (-30, 0, 0)},
+    "plant": {"hip_l": (-25, 0, 0), "knee_l": (25, 0, 0), "hip_r": (45, 0, 0), "knee_r": (115, 0, 0),
+              "waist": (5, 0, 10), "shoulder_l": (0, -75, 0), "shoulder_r": (20, 45, 0), "elbow_l": (-10, 0, 0)},
+    "contact": {"hip_l": (-15, 0, 0), "knee_l": (20, 0, 0), "hip_r": (-40, 0, 0), "knee_r": (15, 0, 0),
+                "waist": (0, 0, -10), "shoulder_l": (0, -80, 0), "shoulder_r": (-10, 40, 0), "elbow_l": (-10, 0, 0)},
+    "follow": {"hip_l": (-5, 0, 0), "knee_l": (10, 0, 0), "hip_r": (-105, 0, 0), "knee_r": (5, 0, 0),
+               "waist": (-12, 0, -20), "shoulder_l": (-40, -60, 0), "shoulder_r": (40, 30, 0), "elbow_l": (-20, 0, 0)},
+    "kneel": {"hip_r": (-90, 0, 0), "knee_r": (88, 0, 0), "hip_l": (8, 0, 0), "knee_l": (95, 0, 0), "ankle_l": (-60, 0, 0),
+              "waist": (28, 0, 12), "neck": (15, 0, 10), "shoulder_r": (-45, 15, 0), "elbow_r": (-35, 0, 0),
+              "fingers_l": (6, 25, 0), "fingers_r": (25, 15, 0)},
+    "block": {"hip_l": (-45, 0, 0), "knee_l": (60, 0, 0), "hip_r": (-45, 0, 0), "knee_r": (60, 0, 0), "waist": (35, 0, 0),
+              "shoulder_l": (-70, -10, 0), "shoulder_r": (-70, 10, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0)},
+}
+GEAR = {
+    "helmet": {"pad": (0.026, 0.03, 0.024), "cut": [(0, 0.03), (45, 0.02), (70, -0.07), (100, -0.125), (150, -0.10),
+                                                     (180, -0.095)],
+               "brim": [(0, 0.008), (40, 0.0)], "rows": 24, "segments": 64, "thickM": 0.01},
+    "mask": {"gap": 0.05, "side": 0.0, "barsZ": (-0.11, -0.075, -0.035), "barsDeg": (-24, 24), "spanDeg": 70,
+             "spanZ": (-0.115, -0.03), "wire": 0.006},
+}
+
+
+def dress(fig):
+    """Football gear on a figure dressed in OUTFIT (its jersey stands out over shoulder pads): a
+    helmet and face mask in its accent."""
+    G, accent = GEAR, fig.mats["accent"]
+    _, centre, radii = gear.helmet(fig, "helmet", G["helmet"], accent)
+    gear.cage(fig, "face mask", centre, radii, G["mask"], accent)
 
 
 def _solid(name, color, rough):

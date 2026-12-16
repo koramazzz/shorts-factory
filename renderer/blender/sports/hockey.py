@@ -1,7 +1,7 @@
 """Hockey kit: an NHL rink at true scale inside an empty arena (ice with its painted markings under
 scuffs and skate scratches, white boards with the yellow kick plate, the glass, seat bowls and the
 light banks with their lamps), the goals with their nets and goal lamps, a puck, sticks, and the skater's kit (helmet,
-gloves, sleeves and skates) for the generic figure. No logos anywhere: the centre circle is bare.
+gloves and skates, and its outfit) for the generic figure. No logos anywhere: the centre circle is bare.
 
 Coordinates: metres, Z up, centre ice at the origin, the rink's length along Y (the goals toward
 -Y and +Y) and its width along X.
@@ -25,7 +25,8 @@ import numpy as np
 from mathutils import Vector
 
 from lib import lighting, mesh
-from lib.figure import LOOK as FIGURE_LOOK, PROPORTIONS, kit_material
+from lib import gear
+from lib.figure import body
 from lib.nodes import material
 
 FT, IN = 0.3048, 0.0254
@@ -67,10 +68,38 @@ LOOK = {
     "puck": {"color": (0.012, 0.012, 0.013), "rough": 0.55, "segments": 48},
     "stick": {"shaftM": (0.032, 0.021), "shaft": (0.03, 0.03, 0.032), "tape": (0.75, 0.74, 0.70),
               "bladeThickM": 0.011, "curveM": 0.75 * IN, "bladeSegments": 12, "rough": 0.45},
-    "kit": {"helmet": (0.03, 0.03, 0.035), "helmetScale": 1.22, "helmetRough": 0.3, "glove": (0.04, 0.04, 0.045),
-            "gloveR": 0.032, "gloveM": 0.16, "sleeve": 1.25, "steel": (0.7, 0.72, 0.74),
-            "bladeM": (0.29, 0.004, 0.045), "holderM": (0.26, 0.018, 0.035), "holder": (0.03, 0.03, 0.03),
-            "bulk": {"waist": 1.14, "shoulder": 1.2, "hips": 1.08, "hip": 1.18, "knee": 1.1}},
+    # the skater: long sleeves over padded shoulders and elbows, bulky padded pants to above the
+    # knee (lengths fractions of height); helmet (metres round the skull), gauntlet gloves, skates
+    "outfit": {
+        "jersey": {"from": 0.532, "sleeve": 0.97, "collarDrop": 0.016, "offset": 0.0216, "smooth": 160,
+                   "gap": 0.0054, "folds": (0.0030, 14.0), "solid": 0.0016},
+        "pants": {"top": 0.60, "hem": 0.36, "offset": 0.0297, "smooth": 80, "gap": 0.016,
+                  "folds": (0.0024, 10.0), "solid": 0.0022},
+    },
+    "kit": {"helmet": {"pad": (0.02, 0.024, 0.02), "cut": [(0, 0.045), (50, 0.035), (75, -0.06), (110, -0.07),
+                                                             (180, -0.075)],
+                       "brim": [(0, 0.012), (40, 0.008), (60, 0.0)], "rows": 24, "segments": 64, "thickM": 0.009},
+            "glove": {"lengthM": 0.25, "radii": (0.068, 0.07), "backM": 0.08},
+            "steel": (0.7, 0.72, 0.74), "bladeM": (0.004, 0.29, 0.045), "holderM": (0.018, 0.26, 0.035)},
+}
+
+
+# poses for the figure (lib/skeleton.py: joint angles in degrees): skating with the puck (carry,
+# and push_l: the left leg's push, mirrored for the right), a wrist shot (windup, follow) and gliding
+POSES = {
+    "carry": {"hips": (25, 0, 0), "waist": (28, 0, 8), "neck": (-35, 0, 0), "hip_l": (-73, 0, 0), "knee_l": (72, 0, 0),
+              "ankle_l": (-22, 0, 0), "hip_r": (-73, 0, 0), "knee_r": (72, 0, 0), "ankle_r": (-22, 0, 0),
+              "shoulder_r": (-35, 0, -25), "elbow_r": (-55, 0, 0), "shoulder_l": (-55, 0, 10), "elbow_l": (-25, 0, 0),
+              "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)},
+    "push_l": {"hip_l": (-45, -24, 0), "knee_l": (42, 0, 0), "ankle_l": (-5, 0, 0)},
+    "windup": {"waist": (25, 0, 40), "shoulder_r": (-20, 0, -10), "elbow_r": (-70, 0, 0),
+               "shoulder_l": (-10, 0, 45), "elbow_l": (-20, 0, 0)},
+    "follow": {"waist": (20, 0, -35), "shoulder_r": (-70, 0, -30), "elbow_r": (-20, 0, 0),
+               "shoulder_l": (-85, 0, -10), "elbow_l": (-5, 0, 0)},
+    "glide": {"hips": (18, 0, 0), "waist": (22, 0, 0), "neck": (-28, 0, 0), "hip_l": (-55, 0, 0), "knee_l": (55, 0, 0),
+              "ankle_l": (-18, 0, 0), "hip_r": (-55, 0, 0), "knee_r": (55, 0, 0), "ankle_r": (-18, 0, 0),
+              "shoulder_r": (-60, 0, -20), "elbow_r": (-40, 0, 0), "shoulder_l": (-70, 0, 15), "elbow_l": (-15, 0, 0),
+              "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)},
 }
 
 
@@ -497,10 +526,12 @@ def puck():
 class Stick:
     """A stick: a shaft from the top hand down to the heel of a taped blade lying on the ice."""
 
-    def __init__(self, name):
+    def __init__(self, name, mat=None):
+        """mat: the shaft's material (a figure's accent, so the gear matches), or plain black."""
         D, L = DIMENSIONS, LOOK["stick"]
         w, d = L["shaftM"]
-        self.shaft = mesh.box(f"{name} shaft", (0.0, 0.0, -0.5), (w, d, 1.0), plain(f"{name} shaft", L["shaft"], L["rough"]))
+        self.shaft = mesh.box(f"{name} shaft", (0.0, 0.0, -0.5), (w, d, 1.0),
+                              mat or plain(f"{name} shaft", L["shaft"], L["rough"]))
         self.blade = self._blade(name)
         self.length = D["stickM"]
 
@@ -547,45 +578,23 @@ class Stick:
 # ---- the skater's kit ----
 
 def skate_height():
-    """How far skates lift a figure: the figure's root goes this high above the ice."""
+    """How far skates lift a figure: its soles sit this high above the ice."""
     return LOOK["kit"]["holderM"][2] + LOOK["kit"]["bladeM"][2]
 
 
-def _limb(figure, joint):
-    return bpy.data.objects[f"{figure.name} {joint} mesh"]
-
-
-def dress(figure, pants):
-    """Hockey kit on a generic figure (its kit colour is the jersey): bulky padded pants of the
-    pants colour, padded shoulders, helmet, gloves, jersey sleeves and skates, parented to its joints."""
-    K, h = LOOK["kit"], figure.h
-    pants_mat = kit_material(f"{figure.name} pants", pants)
-    for joint in ("hips", "hip_l", "hip_r"):
-        _limb(figure, joint).data.materials[0] = pants_mat
-    for joint in ("waist", "shoulder_l", "shoulder_r", "hips", "hip_l", "hip_r", "knee_l", "knee_r"):
-        part, bulk = _limb(figure, joint), K["bulk"][joint.split("_")[0]]
-        part.scale = (part.scale[0] * bulk, part.scale[1] * bulk, part.scale[2])
-    helmet = plain(f"{figure.name} helmet", K["helmet"], K["helmetRough"])
-    glove = plain(f"{figure.name} gloves", K["glove"], 0.7)
-    steel = plain(f"{figure.name} steel", K["steel"], 0.2, Metallic=1.0)
-    holder = plain(f"{figure.name} holder", K["holder"], 0.5)
-    r = FIGURE_LOOK["headR"] * h * K["helmetScale"]
-    cap = mesh.capsule(f"{figure.name} helmet", FIGURE_LOOK["headLen"] * h, r, r * 0.95, helmet)
-    cap.parent = figure.joints["head"]
-    cap.rotation_euler = (math.pi, 0.0, 0.0)
-    cap.location = (0.0, 0.0, FIGURE_LOOK["headLen"] * h * 0.2)
-    for side in ("_l", "_r"):
-        g = mesh.capsule(f"{figure.name} glove{side}", K["gloveM"], K["gloveR"], K["gloveR"] * 0.9, glove)
-        g.parent = figure.joints[f"wrist{side}"]
-        g.location = (0.0, 0.0, K["gloveM"] * 0.3)
-        fr = FIGURE_LOOK["forearmR"]
-        sleeve = mesh.capsule(f"{figure.name} sleeve{side}", PROPORTIONS["forearm"] * h * 0.8,
-                              fr[0] * h * K["sleeve"], fr[1] * h * K["sleeve"], figure.mats["kit"])
-        sleeve.parent = figure.joints[f"elbow{side}"]
-        foot_mid = (FIGURE_LOOK["heel"] - (PROPORTIONS["foot"] - FIGURE_LOOK["heel"]) / 2) * h
-        sole = -PROPORTIONS["ankle"] * h
-        hl, hw, hh = K["holderM"]
-        bl, bw, bh = K["bladeM"]
-        for name, size, z, mat in (("holder", (hw, hl, hh), sole - hh / 2, holder), ("blade", (bw, bl, bh), sole - hh - bh / 2, steel)):
-            part = mesh.box(f"{figure.name} skate {name}{side}", (0.0, foot_mid, z), size, mat)
-            part.parent = figure.joints[f"ankle{side}"]
+def dress(fig):
+    """Hockey gear on a figure dressed in LOOK["outfit"]: helmet, gauntlet gloves and skates (a
+    holder and a steel blade under each boot), all in its accent but the steel."""
+    K, accent = LOOK["kit"], fig.mats["accent"]
+    gear.helmet(fig, "helmet", K["helmet"], accent)
+    steel = plain(f"{fig.name} steel", K["steel"], 0.2, Metallic=1.0)
+    d = body()
+    for side, S in (("_l", ".L"), ("_r", ".R")):
+        gear.hand_pad(fig, side, "glove", K["glove"], accent)
+        foot = d["verts"][d["regions"]["foot"] & (np.sign(d["verts"][:, 0]) == (1 if side == "_l" else -1))] * fig.h
+        mid = (foot.min(axis=0) + foot.max(axis=0)) / 2
+        z = foot[:, 2].min()
+        for part, size, mat in (("holder", K["holderM"], accent), ("blade", K["bladeM"], steel)):
+            z -= size[2]
+            box = mesh.box(f"{fig.name} skate {part}{side}", (mid[0], mid[1], z + size[2] / 2), size, mat)
+            fig.hang(box, f"foot{S}")

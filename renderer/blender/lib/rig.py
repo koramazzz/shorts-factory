@@ -2,9 +2,9 @@
 calls it on every frame and keys what it moved. Keys are linear, so motion blur follows the real
 path between frames.
 
-A target is an object or data block, optionally with the properties to key, e.g.
+A target is an object, data block or pose bone, optionally with the properties to key, e.g.
 (ball, ["location", "rotation_euler"]); a bare object keys location, rotation and scale, and a
-camera's data keys its lens.
+camera's data keys its lens. A pose bone's keys live in its armature object's action.
 """
 import bpy
 
@@ -42,9 +42,10 @@ def bake(timing, update, targets, cuts=()):
         key(f, timing.time(f))
         if f + 1 in cut_frames:
             key(f + 0.5, timing.time(f + 1))
-    for block, _ in keyed:
-        linear(block)
-        hold(block, [f - 1 for f in cut_frames])
+    owners = {block.id_data.as_pointer(): block.id_data for block, _ in keyed}
+    for owner in owners.values():
+        linear(owner)
+        hold(owner, [f - 1 for f in cut_frames])
 
 
 def _fcurves(action):

@@ -2,6 +2,7 @@
 flat strips (chalk lines), tapered capsules (limbs) and turned shapes (bats, arrows). Blender coordinates: metres, Z up."""
 import math
 
+import bmesh
 import bpy
 import numpy as np
 
@@ -111,3 +112,12 @@ def arc(name, center, radius, a0_deg, a1_deg, width, z, mat, segments):
             verts.append((cx + r * math.cos(a), cy + r * math.sin(a), z))
     faces = [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(segments)]
     return mesh_object(name, verts, faces, mat, smooth=False)
+
+
+def weld(obj, dist=1e-6):
+    """Merge coincident vertices (a turned shape's poles)."""
+    bm = bmesh.new()
+    bm.from_mesh(obj.data)
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=dist)
+    bm.to_mesh(obj.data)
+    bm.free()

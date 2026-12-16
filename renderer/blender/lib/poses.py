@@ -1,8 +1,13 @@
 """Poses for the generic figure: joint name -> (x, y, z) rotation in degrees from the rest pose
-(standing straight, arms hanging, facing -Y). Pure Python, so pose blending is testable.
-Joints: hips, waist, neck, head, and shoulder/elbow/wrist/hip/knee/ankle with _l or _r."""
+(standing straight, arms hanging, facing -Y), see skeleton.py. Pure Python, so pose blending is
+testable. Joints: hips, waist, neck, head, and shoulder/elbow/wrist/hip/knee/ankle with _l or _r;
+fingers_l / fingers_r are (curl, thumb, 0). The sports kits hold their own sports' poses; these
+are the ones every sport shares."""
 
 REST = {}
+STAND = {"shoulder_l": (5, -8, 0), "shoulder_r": (5, 8, 0), "elbow_l": (-15, 0, 0), "elbow_r": (-15, 0, 0)}
+CELEBRATE = {"shoulder_l": (-165, -20, 0), "shoulder_r": (-165, 20, 0), "elbow_l": (-25, 0, 0), "elbow_r": (-25, 0, 0),
+             "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)}
 
 
 def mix(a: dict, b: dict, k: float) -> dict:

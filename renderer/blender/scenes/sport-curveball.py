@@ -32,56 +32,20 @@ CFG = {
     "mphToMs": 0.44704,
     "strike": (0.0, 0.43, 0.50),            # where the curveball crosses the front of the plate (knee high)
     "batterAt": (-0.98, 0.216, 0.004),      # a right-handed batter in the third-base box
-    "catcherAt": (0.0, -1.05, -0.43),       # crouched: his origin (his feet) sinks as his knees bend
+    "catcherAt": (0.0, -1.05, 0.004),       # where he squats (on the clay), behind the plate
     "pitcher": {
         "height": 1.88,
-        # the delivery: k 0 set, 1 release, then the finish; stride is how far the body has moved
-        # toward the plate, as a share of the stride at release (which puts the hand where the
-        # topic's extension says); drop lowers it (m); hands are wrist targets in the pitcher's own
-        # frame (he faces -Y, his left is +X)
-        "keys": [
-            {"k": 0.0, "stride": 0.0, "drop": 0.0, "body": {"head": (5, 0, 0)},
-             "hands": {"_r": (-0.06, -0.27, 1.22), "_l": (0.06, -0.27, 1.22)}},
-            {"k": 0.45, "stride": 0.05, "drop": 0.0, "body": {"hip_l": (-80, 0, 0), "knee_l": (95, 0, 0), "waist": (0, 0, -25)},
-             "hands": {"_r": (-0.04, -0.22, 1.30), "_l": (0.08, -0.22, 1.30)}},
-            {"k": 0.75, "stride": 0.65, "drop": 0.08, "body": {"hip_l": (-50, 0, 0), "knee_l": (45, 0, 0), "hip_r": (25, 0, 0),
-                                                         "knee_r": (30, 0, 0), "waist": (5, 0, -30)},
-             "hands": {"_r": (-0.55, 0.35, 1.50), "_l": (0.45, -0.40, 1.35)}},
-            {"k": 1.0, "stride": 1.0, "drop": 0.14, "body": {"hip_l": (-45, 0, 0), "knee_l": (35, 0, 0), "hip_r": (45, 0, 0),
-                                                          "knee_r": (45, 0, 0), "waist": (30, 0, 15)},
-             "hands": {"_r": (-0.28, -0.75, 1.55), "_l": (0.25, -0.15, 1.05)}},
-            {"k": 1.4, "stride": 1.12, "drop": 0.22, "body": {"hip_l": (-50, 0, 0), "knee_l": (55, 0, 0), "hip_r": (55, 0, 0),
-                                                          "knee_r": (75, 0, 0), "waist": (45, 0, 35)},
-             "hands": {"_r": (0.35, -0.55, 0.70), "_l": (0.30, 0.0, 1.00)}},
-        ],
-        "poles": {"_r": (-1.0, 0.3, -0.4), "_l": (1.0, 0.0, -0.6)},
         "afterS": 0.25,                     # real seconds from release to the finish key (k 1.4)
     },
     "batter": {
         "height": 1.85,
-        "legs": {"hip_l": (-12, -10, 0), "knee_l": (22, 0, 0), "hip_r": (-18, 10, 0), "knee_r": (30, 0, 0)},
-        "lean": 12,                          # degrees the torso leans over the plate
-        # the swing, s 0..1 (s "contact" is where the bat crosses the plate): hands in the batter's
-        # frame (he faces -Y, the pitcher is at +X), the bat's direction from the hands, and the turn
-        "keys": [
-            {"s": 0.0, "hands": (-0.12, -0.25, 1.35), "dir": (-0.45, 0.25, 0.85), "waist": -10, "hips": 0},
-            {"s": 0.5, "hands": (0.0, -0.30, 1.10), "dir": (-0.80, -0.45, 0.25), "waist": 30, "hips": 20},
-            {"s": 0.75, "hands": None, "dir": None, "waist": 70, "hips": 45},
-            {"s": 1.0, "hands": (0.25, -0.05, 1.35), "dir": (0.55, 0.60, 0.50), "waist": 110, "hips": 60},
-        ],
-        "contact": 0.75,
+        "facingDeg": 90.0,
         "sweetSpotM": 0.70,                   # from the knob to where the bat should meet the ball
-        "contactDir": (0.10, -0.97, -0.20),   # the bat's direction as it crosses the plate
-        "grips": {"_l": 0.05, "_r": 0.14},    # each hand's place along the bat from the knob (m)
-        "wristFromGripM": 0.07,
-        "poles": {"_l": (0.3, 0.0, -1.0), "_r": (-0.5, -0.5, -1.0)},
-        "headTurn": 75,                       # degrees the head turns to watch the pitcher
+        "contactDir": (0.10, -0.90, -0.42),   # the bat's direction as it crosses the plate
         "afterS": 0.06,                       # real seconds the follow-through takes after contact
     },
     "catcher": {
         "height": 1.83,
-        "pose": {"hip_l": (-100, -25, 0), "knee_l": (125, 0, 0), "hip_r": (-100, 25, 0), "knee_r": (125, 0, 0),
-                 "ankle_l": (-25, 0, 0), "ankle_r": (-25, 0, 0), "waist": (25, 0, 0), "head": (-15, 0, 0)},
         "mitt": (0.05, -0.45, 0.60), "free": (-0.30, -0.80, 0.55),      # world wrist targets
         "poles": {"_l": (1.0, 0.0, -0.5), "_r": (-1.0, 0.0, -0.5)},
     },
@@ -314,23 +278,27 @@ def _angles(a, b, k):
     return {j: tuple(lerp(x, y, k) for x, y in zip(a.get(j, zero), b.get(j, zero))) for j in joints}
 
 
+PITCH, SWING = baseball.POSES["pitch"], baseball.POSES["swing"]
+
+
 class Pitcher:
     """The faceless pitcher on the rubber; pose(k) sets his delivery, k 0 set, 1 release, FINISH."""
 
     def __init__(self, release_y):
         """release_y: where along the field (m from the plate) his hand lets the ball go."""
         self.fig = Figure("pitcher", height=CFG["pitcher"]["height"])
+        baseball.dress(self.fig, "pitcher")
         self.home = Vector(baseball.rubber_front())
         self.stride = 0.0
         self.pose(1.0)
         self.stride = self.hand()[1] - release_y
 
     def pose(self, k):
-        P = CFG["pitcher"]
+        P = PITCH
         a, b, w = _blend(P["keys"], k, "k")
         fwd, drop = self.stride * lerp(a["stride"], b["stride"], w), lerp(a["drop"], b["drop"], w)
         self.fig.place(self.home + Vector((0.0, -fwd, -drop)))
-        self.fig.pose(_angles(a["body"], b["body"], w))
+        self.fig.pose({**_angles(a["body"], b["body"], w), "fingers_r": P["grip"]})
         root = self.fig.root.matrix_basis
         for side in ("_r", "_l"):
             target = root @ Vector(lerp3(a["hands"][side], b["hands"][side], w))
@@ -346,34 +314,39 @@ class Batter:
     def __init__(self, aim):
         """aim: where (world) the bat's sweet spot crosses the plate: where he thinks the ball goes."""
         B = CFG["batter"]
-        self.fig = Figure("batter", height=B["height"], location=CFG["batterAt"], facing_deg=90.0)
-        self.bat = baseball.bat()
-        self.bat.parent = self.fig.root
+        self.fig = Figure("batter", height=B["height"], location=CFG["batterAt"], facing_deg=B["facingDeg"])
+        baseball.dress(self.fig, "batter")
+        self.bat = baseball.bat(self.fig.mats["accent"])
+        self.box = self.fig.root.matrix_basis.copy()        # his frame in the box (he sinks; it does not)
         d = Vector(B["contactDir"]).normalized()
-        hands = self.fig.root.matrix_basis.inverted() @ Vector(aim) - d * (B["sweetSpotM"] - B["wristFromGripM"])
+        hands = self.box.inverted() @ Vector(aim) - d * (B["sweetSpotM"] - SWING["wristFromGripM"])
         self.contact = {"hands": tuple(hands), "dir": tuple(d)}
 
     def _key(self, k):
         return {**k, **({"hands": self.contact["hands"], "dir": self.contact["dir"]} if k["hands"] is None else {})}
 
     def pose(self, s):
-        B = CFG["batter"]
+        B = SWING
         keys = [self._key(k) for k in B["keys"]]
         a, b, w = _blend(keys, s, "s")
-        waist = lerp(a["waist"], b["waist"], w)
-        body = {**B["legs"], "waist": (B["lean"], 0.0, waist), "hips": (0.0, 0.0, lerp(a["hips"], b["hips"], w)),
-                "head": (0.0, 0.0, B["headTurn"] - waist)}
+        waist, sink = lerp(a["waist"], b["waist"], w), lerp(a["sink"], b["sink"], w)
+        legs = {j: (x - sink if j.startswith("hip") else x + 2 * sink, y, z) for j, (x, y, z) in B["legs"].items()}
+        body = {**legs, "waist": (lerp(a["lean"], b["lean"], w), 0.0, waist),
+                "hips": (0.0, 0.0, lerp(a["hips"], b["hips"], w)), "head": (0.0, 0.0, B["headTurn"] - waist),
+                "fingers_l": B["grip"], "fingers_r": B["grip"]}
+        self.fig.place(CFG["batterAt"])
         self.fig.pose(body)
+        self.fig.plant(CFG["batterAt"][2])
         hands = Vector(lerp3(a["hands"], b["hands"], w))
         d = Vector(a["dir"]).normalized().slerp(Vector(b["dir"]).normalized(), w)
-        self.bat.location = hands - d * B["wristFromGripM"]
-        self.bat.rotation_euler = Vector((0, 0, 1)).rotation_difference(d).to_euler()
-        root = self.fig.root.matrix_basis
-        knob, along = root @ self.bat.location, root.to_3x3() @ d
+        turn = self.box.to_3x3()
+        knob, along = self.box @ (hands - d * B["wristFromGripM"]), turn @ d
+        self.bat.location = knob
+        self.bat.rotation_euler = Vector((0, 0, 1)).rotation_difference(along).to_euler()
         for side, at in B["grips"].items():
             grip = knob + along * at
             shoulder = Vector(self.fig.position(f"shoulder{side}"))
-            self.fig.reach(side, grip + (shoulder - grip).normalized() * B["wristFromGripM"], root.to_3x3() @ Vector(B["poles"][side]))
+            self.fig.reach(side, grip + (shoulder - grip).normalized() * B["wristFromGripM"], turn @ Vector(B["poles"][side]))
 
     def targets(self):
         return self.fig.targets() + [(self.bat, ("location", "rotation_euler"))]
@@ -382,7 +355,9 @@ class Batter:
 def catcher():
     C = CFG["catcher"]
     fig = Figure("catcher", height=C["height"], location=CFG["catcherAt"], facing_deg=180.0)
-    fig.pose(C["pose"])
+    baseball.dress(fig, "catcher")
+    fig.pose(baseball.POSES["catcher"])
+    fig.plant(CFG["catcherAt"][2])
     fig.reach("_l", C["mitt"], C["poles"]["_l"])
     fig.reach("_r", C["free"], C["poles"]["_r"])
     return fig
@@ -393,11 +368,11 @@ def catcher():
 def swing_progress(t, contact_t, swing_s, real_to_video):
     """The batter's swing s at video second t, the bat crossing the plate at contact_t; the swing's
     real seconds (swing_s) are stretched by real_to_video like the pitch."""
-    B = CFG["batter"]
+    contact = SWING["contact"]
     start = contact_t - swing_s * real_to_video
     if t < contact_t:
-        return B["contact"] * progress(t, start, contact_t) ** 1.6
-    return lerp(B["contact"], 1.0, progress(t, contact_t, contact_t + B["afterS"] * real_to_video))
+        return contact * progress(t, start, contact_t) ** 1.6
+    return lerp(contact, 1.0, progress(t, contact_t, contact_t + CFG["batter"]["afterS"] * real_to_video))
 
 
 def build(timing):
@@ -467,7 +442,7 @@ def build(timing):
     loop0, loop1 = timing.scene("loop")
     cuts = [h_macro, trip0, spin0, air0, drop0, bat0, loop0]
 
-    finish = CFG["pitcher"]["keys"][-1]["k"]
+    finish = PITCH["keys"][-1]["k"]
 
     def after_release(tau):
         """The pitcher's k tau real seconds after he let the ball go."""

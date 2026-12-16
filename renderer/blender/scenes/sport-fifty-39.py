@@ -11,7 +11,7 @@ import bpy
 from mathutils import Vector
 
 from lib import camera, poses, rig
-from lib.figure import PROPORTIONS, Figure
+from lib.figure import Figure
 from lib.motion import Flight, ease, lerp, lerp3
 from lib.path import Path
 from lib.timing import progress
@@ -20,8 +20,8 @@ from sports import hockey
 CFG = {
     "end": 1,                                   # the goal he scores on: +Y
     "skaters": {
-        "attacker": {"height": 1.83, "jersey": (0.045, 0.05, 0.06), "pants": (0.012, 0.012, 0.014)},
-        "chaser": {"height": 1.88, "jersey": (0.62, 0.62, 0.60), "pants": (0.012, 0.012, 0.014)},
+        "attacker": {"height": 1.83, "kit": (0.045, 0.05, 0.06)},
+        "chaser": {"height": 1.88, "kit": (0.62, 0.62, 0.60)},
     },
     # the attacker's route (rink metres): up the ice, round behind the net, out to the slot
     "route": [(-7.0, -27.0), (-6.5, -12.0), (1.5, 4.0), (8.0, 17.0), (9.0, 24.5), (5.5, 29.0), (0.0, 29.6),
@@ -38,19 +38,6 @@ CFG = {
     "turnToNetDeg": 55.0,                       # how far he turns toward the net as he shoots
     "words": {"windup": "the last", "release": "empty", "scene": "clue2"},
     "puckSpeedMs": 28.0, "gravity": (0.0, 0.0, -9.81), "netHitZ": 0.35, "settleS": 0.35,
-    "poses": {
-        "carry": {"hips": (25, 0, 0), "waist": (28, 0, 8), "neck": (-35, 0, 0), "hip_l": (-73, 0, 0), "knee_l": (72, 0, 0),
-                  "ankle_l": (-22, 0, 0), "hip_r": (-73, 0, 0), "knee_r": (72, 0, 0), "ankle_r": (-22, 0, 0),
-                  "shoulder_r": (-35, 0, -25), "elbow_r": (-55, 0, 0), "shoulder_l": (-55, 0, 10), "elbow_l": (-25, 0, 0)},
-        "push_l": {"hip_l": (-45, -24, 0), "knee_l": (42, 0, 0), "ankle_l": (-5, 0, 0)},
-        "windup": {"waist": (25, 0, 40), "shoulder_r": (-20, 0, -10), "elbow_r": (-70, 0, 0),
-                   "shoulder_l": (-10, 0, 45), "elbow_l": (-20, 0, 0)},
-        "follow": {"waist": (20, 0, -35), "shoulder_r": (-70, 0, -30), "elbow_r": (-20, 0, 0),
-                   "shoulder_l": (-85, 0, -10), "elbow_l": (-5, 0, 0)},
-        "glide": {"hips": (18, 0, 0), "waist": (22, 0, 0), "neck": (-28, 0, 0), "hip_l": (-55, 0, 0), "knee_l": (55, 0, 0),
-                  "ankle_l": (-18, 0, 0), "hip_r": (-55, 0, 0), "knee_r": (55, 0, 0), "ankle_r": (-18, 0, 0),
-                  "shoulder_r": (-60, 0, -20), "elbow_r": (-40, 0, 0), "shoulder_l": (-70, 0, 15), "elbow_l": (-15, 0, 0)},
-    },
     "settleToGlideS": 1.2,
     "lampLagS": 0.25,                           # the goal judge's lamp comes on just after the puck lands
     "lampW": 400.0,
@@ -88,10 +75,9 @@ class Skater:
     """A dressed figure with a stick, skating a route; its root height follows its bent legs."""
 
     def __init__(self, name, spec):
-        self.fig = Figure(name, height=spec["height"], kit=spec["jersey"])
-        hockey.dress(self.fig, spec["pants"])
-        self.stick = hockey.Stick(name)
-        self.ankle = PROPORTIONS["ankle"] * self.fig.h + hockey.skate_height()
+        self.fig = Figure(name, height=spec["height"], kit=spec["kit"], outfit=hockey.LOOK["outfit"])
+        hockey.dress(self.fig)
+        self.stick = hockey.Stick(name, self.fig.mats["accent"])
 
     def set(self, xy, heading, pose, stick_deg):
         """Stand at xy facing heading (unit x, y) in pose; the stick, held at its top by the right
@@ -100,8 +86,7 @@ class Skater:
         f = self.fig
         f.place((xy[0], xy[1], 0.0), _facing_deg(heading))
         f.pose(pose)
-        low = min(f.position("ankle_l")[2], f.position("ankle_r")[2])
-        f.place((xy[0], xy[1], self.ankle - low))
+        f.plant(hockey.skate_height())
         top = f.position("wrist_r")
         lean = _turn(heading, stick_deg)
         heel = self.stick.heel_toward(top, lean)
@@ -119,7 +104,7 @@ class Skater:
 def _stride(base, t, hz, amount=1.0):
     """The skating stride over a base pose: each leg in turn pushes out and back."""
     s = math.sin(2 * math.pi * hz * t) * amount
-    push_l = CFG["poses"]["push_l"]
+    push_l = hockey.POSES["push_l"]
     pose = poses.mix(base, {**base, **push_l}, max(0.0, s))
     return poses.mix(pose, {**pose, **poses.mirror(push_l)}, max(0.0, -s))
 
@@ -169,7 +154,7 @@ def build(timing):
     bpy.context.scene.collection.objects.link(focus)
     cam = camera.create(focus=focus, fstop=CFG["fStop"])
 
-    W, P = CFG["words"], CFG["poses"]
+    W, P = CFG["words"], hockey.POSES
     windup = timing.at(W["windup"], W["scene"])
     release = timing.at(W["release"], W["scene"])
     route, glide = Path(CFG["route"]), Path(CFG["glide"])

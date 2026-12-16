@@ -68,6 +68,45 @@ LOOK = {
 
 # ---- where things are ----
 
+# the players' outfit: a sleeveless jersey and shorts to mid-thigh, as in 1962 (fractions of height)
+OUTFIT = {
+    "jersey": {"from": 0.532, "sleeve": 0.0, "armhole": 0.092, "collarDrop": 0.03, "offset": 0.0108, "smooth": 160,
+               "gap": 0.0032, "folds": (0.0020, 16.7), "solid": 0.0014},
+    "pants": {"top": 0.573, "hem": 0.42, "offset": 0.0162, "smooth": 50, "gap": 0.0054,
+              "folds": (0.0032, 14.8), "solid": 0.0016},
+}
+# poses for the figure (lib/skeleton.py: joint angles in degrees): holding the ball, a jump shot
+# (load, release), an underhand free throw (low, release), a dribble, and defence (guard,
+# contesting a shot, waiting on the lane during a free throw)
+POSES = {
+    "hold": {"shoulder_l": (-35, 0, 0), "shoulder_r": (-35, 0, 0), "elbow_l": (-85, 0, 0), "elbow_r": (-85, 0, 0),
+             "fingers_l": (30, 20, 0), "fingers_r": (30, 20, 0),
+             "hip_l": (-8, 0, 0), "hip_r": (-8, 0, 0), "knee_l": (14, 0, 0), "knee_r": (14, 0, 0)},
+    "load": {"shoulder_l": (-60, 0, 0), "shoulder_r": (-60, 0, 0), "elbow_l": (-105, 0, 0), "elbow_r": (-105, 0, 0),
+             "hip_l": (-45, 0, 0), "hip_r": (-45, 0, 0), "knee_l": (75, 0, 0), "knee_r": (75, 0, 0),
+             "ankle_l": (-28, 0, 0), "ankle_r": (-28, 0, 0), "waist": (18, 0, 0)},
+    "release": {"shoulder_l": (-150, -10, 0), "shoulder_r": (-172, 0, 0), "elbow_l": (-35, 0, 0),
+                "elbow_r": (-12, 0, 0), "ankle_l": (35, 0, 0), "ankle_r": (35, 0, 0)},
+    "underLow": {"shoulder_l": (-12, 0, 0), "shoulder_r": (-12, 0, 0), "elbow_l": (-12, 0, 0), "elbow_r": (-12, 0, 0),
+                 "hip_l": (-50, 0, 0), "hip_r": (-50, 0, 0), "knee_l": (70, 0, 0), "knee_r": (70, 0, 0),
+                 "ankle_l": (-20, 0, 0), "ankle_r": (-20, 0, 0), "waist": (32, 0, 0), "neck": (-20, 0, 0)},
+    "underRelease": {"shoulder_l": (-125, 0, 0), "shoulder_r": (-125, 0, 0), "elbow_l": (-8, 0, 0),
+                     "elbow_r": (-8, 0, 0), "ankle_l": (25, 0, 0), "ankle_r": (25, 0, 0)},
+    "guard": {"shoulder_l": (-30, -55, 0), "shoulder_r": (-30, 55, 0), "elbow_l": (-40, 0, 0), "elbow_r": (-40, 0, 0),
+              "hip_l": (-30, 0, 0), "hip_r": (-30, 0, 0), "knee_l": (50, 0, 0), "knee_r": (50, 0, 0),
+              "ankle_l": (-18, 0, 0), "ankle_r": (-18, 0, 0), "waist": (14, 0, 0)},
+    "contest": {"shoulder_l": (-175, -5, 0), "shoulder_r": (-160, 10, 0), "elbow_l": (-10, 0, 0),
+                "elbow_r": (-20, 0, 0), "ankle_l": (20, 0, 0), "ankle_r": (20, 0, 0)},
+    "lane": {"shoulder_l": (-20, -12, 0), "shoulder_r": (-20, 12, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0),
+             "hip_l": (-22, 0, 0), "hip_r": (-22, 0, 0), "knee_l": (38, 0, 0), "knee_r": (38, 0, 0),
+             "ankle_l": (-14, 0, 0), "ankle_r": (-14, 0, 0), "waist": (12, 0, 0)},
+    "dribble": {"hips": (10, 0, 0), "waist": (18, 0, 0), "neck": (-15, 0, 0), "hip_l": (-30, 0, 0), "knee_l": (45, 0, 0),
+                "hip_r": (-20, 0, 0), "knee_r": (35, 0, 0), "ankle_l": (-10, 0, 0), "shoulder_r": (-20, 12, 0),
+                "elbow_r": (-55, 0, 0), "wrist_r": (30, 0, 0), "shoulder_l": (-25, -15, 0), "elbow_l": (-60, 0, 0),
+                "fingers_r": (15, 10, 0)},
+}
+
+
 def baseline_y(end=1):
     return end * DIMENSIONS["courtM"][1] / 2
 
