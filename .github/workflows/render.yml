@@ -3,9 +3,10 @@ name: Render
 # Renders the first topic waiting in topics/queue, publishes the video as a release named after the
 # topic (video plus the upload text) and on the latest-render branch (overwritten each run), moves
 # the topic to topics/done, and starts the next run while the queue is not empty.
-# A blender-format topic goes round the owner's PC: its first run narrates it, hands the render job
-# to the PC (blender-jobs branch) and moves it to topics/rendering; once the PC's render is in,
-# blender.yml starts the run that makes its video (a rendering topic whose render arrived goes first).
+# A blender-format topic goes round the owner's PC: its first run hands the render job to the PC
+# (blender-jobs branch) and moves it to topics/rendering; the PC narrates and renders it and pushes
+# the render with its narration and timeline to the clips branch; then blender.yml starts the run
+# that makes its video (a rendering topic whose render arrived goes first).
 # Runs when a topic is pushed, twice a day, or by hand.
 on:
   push:
@@ -143,7 +144,7 @@ jobs:
         run: |
           topic="${{ steps.pick.outputs.topic }}"
           if [ "${{ steps.stage.outputs.stage }}" = blender-job ]; then
-            python -m pipeline job "$topic"       # the PC renders it; blender.yml brings it back
+            python -m pipeline job "$topic"       # the PC narrates and renders it; blender.yml brings it back
           else
             python -m pipeline build "$topic"
           fi

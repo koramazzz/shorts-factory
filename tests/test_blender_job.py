@@ -1,6 +1,7 @@
 """The pipeline's side of blender-format videos: handing the job over and attaching the render."""
 import json
 import subprocess
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -8,7 +9,6 @@ import soundfile as sf
 
 from pipeline import blender, jobs
 from pipeline.gitbranch import Branch
-from pipeline.tts import Narration
 
 
 def test_scene_module_is_a_repository_path(cfg):
@@ -37,27 +37,91 @@ def remote(tmp_path, monkeypatch):
     return work
 
 
-def test_job_hands_timeline_and_narration_to_the_jobs_branch(cfg, topic, remote, monkeypatch):
-    topic = {**topic, "format": "blender"}
+@pytest.fixture
+def jobs_branch(cfg, remote, monkeypatch):
+    branch = Branch(remote, "origin", cfg["blender"]["jobs_branch"])
+    monkeypatch.setattr(blender, "jobs_branch", lambda c: branch)
+    return branch
+
+
+@pytest.fixture
+def blender_topic(topic):
+    topic = {**topic, "format": "blender", "scenes": [dict(s) for s in topic["scenes"]]}
     del topic["scenes"][1]["broll"]
-    words = [[{"w": w, "t0": 0.1 * i, "t1": 0.1 * i + 0.1} for i, w in enumerate(s["text"].split())]
-             for s in topic["scenes"]]
-    audio = np.linspace(-0.5, 0.5, 2400, dtype=np.float32)
-    narration = Narration(audio, 24000, [{"start": 0.0, "duration": 1.0, "words": words[0]},
-                                         {"start": 1.0, "duration": 1.5, "words": words[1]}])
-    monkeypatch.setattr(blender.tts, "narrate", lambda *a, **k: narration)
+    return topic
+
+
+def test_job_hands_the_topic_to_the_pc_without_narrating_it(cfg, blender_topic, jobs_branch, monkeypatch):
+    monkeypatch.setattr(blender.tts, "narrate", lambda *a, **k: pytest.fail("CI must not narrate blender topics"))
     monkeypatch.setattr(blender, "head_commit", lambda root: "abc123")
     b = cfg["blender"]
-    branch = Branch(remote, "origin", b["jobs_branch"])
-    monkeypatch.setattr(blender, "jobs_branch", lambda c: branch)
 
-    made = blender.job(topic, cfg)
+    made = blender.job(blender_topic, cfg)
 
-    pushed = json.loads(branch.read(jobs.job_file(b, "t")))
+    pushed = json.loads(jobs_branch.read(jobs.job_file(b, "t")))
     assert pushed == made and pushed["status"] == jobs.QUEUED and pushed["commit"] == "abc123"
-    assert pushed["timeline"]["total"] == 2.5 and pushed["timeline"]["scenes"][1]["words"] == words[1]
+    assert pushed["topic"] == blender_topic and pushed["timeline"] is None
+    assert pushed["config"] == jobs.narration_config(cfg.data)
     assert pushed["render"] == b["render"] and pushed["scene"] == blender.scene_module(cfg, "t")
-    flac = cfg.root / "back.flac"
-    flac.write_bytes(branch.read(jobs.narration_file(b, "t")))
-    back, rate = sf.read(flac, dtype="float32")
-    assert rate == 24000 and np.allclose(back, audio, atol=1e-5)
+    assert jobs_branch.list(b["jobs_dir"]) == [jobs.job_file(b, "t")]       # the job only: no narration
+
+
+class FakeEngine:
+    rate = 24000
+
+    def __init__(self):
+        self.heard = []
+
+    def speak(self, text):
+        self.heard.append(text)
+        return np.linspace(-0.5, 0.5, 2400, dtype=np.float32), self.rate
+
+
+def test_narrate_job_writes_the_narration_and_its_timeline(cfg, blender_topic, tmp_path):
+    topic = {**blender_topic, "pronounce": {"world": "planet"}}
+    job = jobs.new_job(topic, "s.py", "abc", jobs.narration_config(cfg.data), cfg["video"], {}, jobs.now_utc())
+    job["config"]["voice"]["tail"] = 0.5                       # the job's config, not the PC's, decides
+    engine = FakeEngine()
+
+    tl = blender.narrate_job(job, cfg, tmp_path / "out", engine=engine, aligner=None)
+
+    b = cfg["blender"]
+    assert engine.heard == ["Hello there planet.", "Second line."]
+    assert json.loads((tmp_path / "out" / b["timeline_name"]).read_text()) == tl
+    assert [s["id"] for s in tl["scenes"]] == ["a", "b"] and tl["id"] == "t"
+    lead = job["config"]["voice"]["lead_in"]
+    assert tl["scenes"][0]["duration"] == pytest.approx(lead + 0.1 + 0.5, abs=1e-3)
+    assert [w["w"] for w in tl["scenes"][0]["words"]] == ["Hello", "there", "world."]
+    assert all(s["shots"] == [] for s in tl["scenes"])
+    audio, rate = sf.read(tmp_path / "out" / b["narration_name"], dtype="float32")
+    assert rate == 24000 and len(audio) / rate == pytest.approx(tl["total"], abs=1e-3)
+
+
+def test_rendered_timeline_composes_with_the_pcs_narration_and_timeline(cfg, jobs_branch, tmp_path, monkeypatch):
+    b = cfg["blender"]
+    tl = {"id": "t", "total": 1.0, "scenes": [{"id": "a", "start": 0.0, "duration": 1.0, "shots": []}]}
+    audio = np.linspace(-0.5, 0.5, 2400, dtype=np.float32)
+    sf.write(tmp_path / "n.flac", audio, 24000, format="FLAC", subtype="PCM_24")
+    served = {jobs.clip_file(b, "t"): b"mp4", jobs.narration_file(b, "t"): (tmp_path / "n.flac").read_bytes(),
+              jobs.timeline_file(b, "t"): json.dumps(tl).encode()}
+    job = jobs.rendered(jobs.new_job({"id": "t"}, "s.py", "abc", {}, cfg["video"], {}, jobs.now_utc()),
+                        jobs.now_utc(), jobs.clip_file(b, "t"), "f00d", 1.0)
+    jobs_branch.update(lambda _: {jobs.job_file(b, "t"): json.dumps(job).encode()}, "job", 1)
+    fetched = []
+
+    def download(url, dest, timeout):
+        fetched.append(url)
+        path = url.removeprefix(b["raw_url"].format(ref="f00d", path=""))
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(served[path])
+        return dest
+
+    monkeypatch.setattr(blender, "download", download)
+
+    out, samples, rate = blender.rendered_timeline({"id": "t"}, cfg)
+
+    assert sorted(fetched) == sorted(b["raw_url"].format(ref="f00d", path=p) for p in served)
+    assert rate == 24000 and np.allclose(samples, audio, atol=1e-5)
+    clip = out["scenes"][0]["shots"][0]["path"]
+    assert Path(clip).read_bytes() == b"mp4" and out["total"] == 1.0
+    assert json.loads(jobs_branch.read(jobs.job_file(b, "t")))["status"] == jobs.COMPOSING

@@ -1,5 +1,6 @@
 """The worker's settings: config/channel.json blender.worker, with this machine's own overrides from
-the local config file (gitignored) on top, and the tools it runs resolved to paths."""
+the local config file (gitignored) on top, and the tools it runs resolved to paths (the narration
+Python, voice_python, is machine-only: it is set in the local config)."""
 import glob
 import json
 import re
@@ -51,6 +52,13 @@ class Settings:
 
     def blender(self) -> str:
         return find_blender(self.worker["blender"], self.worker["blender_globs"])
+
+    def voice_python(self) -> str:
+        """The Python of the speech engine's own environment, which narrates the jobs."""
+        if not self.worker["voice_python"]:
+            raise FileNotFoundError('no narration Python: put {"voice_python": "<the speech engine venv>/Scripts/python.exe"} '
+                                    "in the local config (blender.worker.local_config)")
+        return self.worker["voice_python"]
 
     def machine(self, test: bool = False) -> dict:
         """What run.py needs to know about this machine (device, size), for a job or a test."""

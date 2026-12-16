@@ -36,11 +36,12 @@ def tail(path: Path, lines: int) -> str:
     return "\n".join(text.splitlines()[-lines:])
 
 
-def run_logged(cmd: list, log_path: Path, timeout: float, error_lines: int) -> None:
+def run_logged(cmd: list, log_path: Path, timeout: float, error_lines: int, cwd: Path = None) -> None:
     """Run cmd with its output in log_path; a failure carries the log's last lines."""
     with open(log_path, "wb") as fh:
         try:
-            done = subprocess.run(cmd, stdout=fh, stderr=subprocess.STDOUT, timeout=timeout, creationflags=NO_WINDOW)
+            done = subprocess.run(cmd, stdout=fh, stderr=subprocess.STDOUT, timeout=timeout, cwd=cwd,
+                                  creationflags=NO_WINDOW)
         except subprocess.TimeoutExpired:
             raise RenderError(f"{Path(cmd[0]).name} did not finish in {timeout / 60:.0f} minutes")
     if done.returncode:

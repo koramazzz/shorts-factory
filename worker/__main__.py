@@ -1,9 +1,10 @@
 """The Blender render worker (run from the repository root):
 
   python -m worker run      poll the jobs branch for ever (what the logon task starts)
-  python -m worker once     one round: render at most one job, then stop
-  python -m worker test     render the demo scene at test quality, touching no branch
-  python -m worker check    check git, ffmpeg, Blender and push access, and print what was found
+  python -m worker once     one round: narrate and render at most one job, then stop
+  python -m worker test     narrate the demo and render its scene at test quality, touching no branch
+  python -m worker check    check git, ffmpeg, Blender, the narration Python (speech engine, GPU,
+                            aligner) and push access, and print what was found
 """
 import logging
 import subprocess
@@ -15,6 +16,7 @@ from .lock import AlreadyRunning, SingleInstance
 from .service import Worker, test_render
 
 MIN_PYTHON = (3, 12)
+CHECK_TIMEOUT = 120      # seconds a probe may take (the narration one imports torch)
 
 
 def setup_logging(s) -> None:
@@ -27,11 +29,15 @@ def setup_logging(s) -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", handlers=handlers)
 
 
-def first_line(cmd: list) -> str:
-    done = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+def output_lines(cmd: list, cwd=None) -> list:
+    done = subprocess.run(cmd, capture_output=True, text=True, timeout=CHECK_TIMEOUT, cwd=cwd)
     if done.returncode:
-        raise RuntimeError(done.stderr.strip() or f"exited {done.returncode}")
-    return (done.stdout.strip().splitlines() or [""])[0]
+        raise RuntimeError((done.stderr.strip().splitlines() or [f"exited {done.returncode}"])[-1])
+    return done.stdout.strip().splitlines() or [""]
+
+
+def first_line(cmd: list) -> str:
+    return output_lines(cmd)[0]
 
 
 def python_version() -> str:
@@ -47,6 +53,7 @@ def check(s) -> bool:
         "git": lambda: first_line([w["git"], "--version"]),
         "ffmpeg": lambda: first_line([w["ffmpeg"], "-version"]),
         "blender": lambda: f"{s.blender()}: {first_line([s.blender(), '-b', '--factory-startup', '--version'])}",
+        "narration": lambda: output_lines([s.voice_python(), "-m", "pipeline", "voice-check"], cwd=s.cfg.root)[-1],
         "repository": lambda: first_line([w["git"], "-C", str(s.cfg.root), "remote", "get-url", remote]),
         "access": lambda: first_line([w["git"], "-C", str(s.cfg.root), "push", "--dry-run", "--quiet", remote,
                                       f"HEAD:refs/heads/{s.blender_cfg['clips_branch']}-access-check"]) or "push allowed",
@@ -69,7 +76,7 @@ def main(argv: list) -> int:
         return 0 if check(s) else 1
     setup_logging(s)
     if command == "test":
-        print(test_render(s))
+        print(*test_render(s), sep="\n")
         return 0
     if command not in ("run", "once"):
         print(__doc__)

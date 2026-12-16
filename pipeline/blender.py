@@ -1,10 +1,11 @@
-"""Blender-format videos are made in two halves around the owner's PC:
+"""Blender-format videos are made in three steps around the owner's PC:
 
-1. job(topic_dir): narration and timeline as for any video, handed to the PC as a render job on the
-   jobs branch (the timeline, so the 3D animation can follow the narration word by word, and the
-   narration itself, so the video is mixed with exactly the audio the animation was timed to).
-2. rendered_timeline(topic, cfg): once the PC's worker has pushed the render to the clips branch,
-   the job's timeline with the render as every scene's full-frame background, for build.render.
+1. job(topic, cfg), in CI: the topic's render job, handed to the PC on the jobs branch.
+2. narrate_job(job, cfg, out_dir), on the PC (the worker runs `python -m pipeline narrate` with the
+   speech engine's Python): the narration with the PC's engine, and the timeline timed to it, so the
+   3D animation follows the narration word by word. The worker pushes both next to the render.
+3. rendered_timeline(topic, cfg), in CI once the render is in: that timeline with the render as every
+   scene's full-frame background, and that narration, for build.render.
 """
 import json
 import logging
@@ -13,7 +14,7 @@ from pathlib import Path
 
 import soundfile as sf
 
-from . import jobs, timeline, tts
+from . import jobs, timeline, tts, voices
 from .gitbranch import Branch
 from .net import download
 from .topic import shot_requests
@@ -37,25 +38,36 @@ def scene_module(cfg, topic_id: str) -> str:
 
 
 def job(topic: dict, cfg) -> dict:
-    """Narrate the topic and hand its render job to the PC; returns the job."""
-    log.info("narration")
-    narration = tts.narrate(cfg, topic["scenes"], pronounce=topic.get("pronounce", {}))
-    no_footage = [[None] * len(shot_requests(s)) for s in topic["scenes"]]
-    tl = timeline.build(topic, narration.scenes, no_footage, cfg["shots"]["cut_lead"])
+    """Hand the topic's render job to the PC; returns the job."""
     b = cfg["blender"]
-    new = jobs.new_job(topic["id"], scene_module(cfg, topic["id"]), head_commit(cfg.root), tl, cfg["video"],
-                       b["render"], jobs.now_utc())
-
-    out = cfg.path("out") / b["jobs_dir"]
-    out.mkdir(parents=True, exist_ok=True)
-    job_path, flac_path = out / f"{topic['id']}.json", out / f"{topic['id']}.flac"
-    job_path.write_text(json.dumps(new, indent=1))
-    sf.write(flac_path, narration.audio, narration.rate, format="FLAC", subtype="PCM_24")
-
+    new = jobs.new_job(topic, scene_module(cfg, topic["id"]), head_commit(cfg.root), jobs.narration_config(cfg.data),
+                       cfg["video"], b["render"], jobs.now_utc())
     log.info("handing the job to the Blender PC (%s branch)", b["jobs_branch"])
-    jobs_branch(cfg).update(lambda _: {jobs.job_file(b, topic["id"]): job_path, jobs.narration_file(b, topic["id"]): flac_path},
+    jobs_branch(cfg).update(lambda _: {jobs.job_file(b, topic["id"]): json.dumps(new, indent=1).encode()},
                             f"Queue the Blender render of {topic['id']}", b["push_attempts"])
     return new
+
+
+def narrate_job(job: dict, cfg, out_dir: Path, engine=None, aligner=False) -> dict:
+    """Narrate the job's topic with the job's config into out_dir (config blender.narration_name),
+    with the timeline timed to it (blender.timeline_name); returns the timeline.
+    engine, aligner: as for tts.narrate."""
+    cfg, topic, b = cfg.merged(job["config"]), job["topic"], cfg["blender"]
+    narration = tts.narrate(cfg, topic["scenes"], engine=engine, aligner=aligner, pronounce=topic.get("pronounce", {}))
+    no_footage = [[None] * len(shot_requests(s)) for s in topic["scenes"]]
+    tl = timeline.build(topic, narration.scenes, no_footage, cfg["shots"]["cut_lead"])
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    sf.write(out_dir / b["narration_name"], narration.audio, narration.rate, format="FLAC", subtype="PCM_24")
+    (out_dir / b["timeline_name"]).write_text(json.dumps(tl, indent=1))
+    return tl
+
+
+def check_narration(cfg) -> str:
+    """What the PC narrates blender jobs with (engine, device, aligner); raises when any is missing."""
+    import faster_whisper
+    cfg = cfg.merged(jobs.narration_config(cfg.data))
+    return f"{voices.probe(cfg)}; aligner faster-whisper {faster_whisper.__version__}"
 
 
 def attach_render(tl: dict, clip: Path) -> dict:
@@ -66,8 +78,9 @@ def attach_render(tl: dict, clip: Path) -> dict:
 
 
 def rendered_timeline(topic: dict, cfg) -> tuple:
-    """(timeline with the render attached, narration samples, rate) of a topic the PC has rendered.
-    Marks the job composing, so the arrival check does not start another video from it."""
+    """(timeline with the render attached, narration samples, rate) of a topic the PC has rendered:
+    the render, narration and timeline of the clips-branch commit the job names. Marks the job
+    composing, so the arrival check does not start another video from it."""
     b, branch = cfg["blender"], jobs_branch(cfg)
     path = jobs.job_file(b, topic["id"])
 
@@ -80,15 +93,15 @@ def rendered_timeline(topic: dict, cfg) -> tuple:
         return {path: json.dumps(jobs.composing(current, jobs.now_utc()), indent=1).encode()}
 
     branch.update(take, f"Compose the Blender render of {topic['id']}", b["push_attempts"])
-    done = json.loads(branch.read(path))
-    work = cfg.path("build") / topic["id"]
-    work.mkdir(parents=True, exist_ok=True)
-    narration = work / "narration.flac"
-    narration.write_bytes(branch.read(jobs.narration_file(b, topic["id"])))
-    samples, rate = sf.read(narration, dtype="float32")
+    ref = json.loads(branch.read(path))["clip"]["ref"]
+    cache = cfg.root / cfg["assets"]["cache_dir"] / "blender" / ref
 
-    clip = done["clip"]
-    cache = cfg.root / cfg["assets"]["cache_dir"] / "blender" / clip["ref"] / Path(clip["path"]).name
-    url = b["raw_url"].format(ref=clip["ref"], path=clip["path"])
-    log.info("render: %s", url)
-    return attach_render(done["timeline"], download(url, cache, cfg["assets"]["timeout"])), samples, rate
+    def fetch(file: str) -> Path:
+        url = b["raw_url"].format(ref=ref, path=file)
+        log.info("  %s", url)
+        return download(url, cache / Path(file).name, cfg["assets"]["timeout"])
+
+    clip = fetch(jobs.clip_file(b, topic["id"]))
+    samples, rate = sf.read(fetch(jobs.narration_file(b, topic["id"])), dtype="float32")
+    tl = json.loads(fetch(jobs.timeline_file(b, topic["id"])).read_text())
+    return attach_render(tl, clip), samples, rate

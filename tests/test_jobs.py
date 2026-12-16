@@ -6,32 +6,51 @@ from pipeline import jobs
 
 T0 = datetime(2026, 12, 16, 10, 0, tzinfo=timezone.utc)
 HOUR = timedelta(hours=1)
-B = {"jobs_dir": "jobs", "clip_name": "blender.mp4"}
+B = {"jobs_dir": "jobs", "clip_name": "blender.mp4", "narration_name": "narration.flac",
+     "timeline_name": "timeline.json"}
+CONFIG = {"voice": {"engine": "chatterbox"}, "align": {"enabled": True}, "shots": {"cut_lead": 0.08}}
 
 
 def make(topic_id="a", created=T0, **changes):
-    timeline = {"total": 2.5, "scenes": []}
-    job = jobs.new_job(topic_id, f"renderer/blender/scenes/{topic_id}.py", "abc123", timeline,
+    job = jobs.new_job({"id": topic_id, "scenes": []}, f"renderer/blender/scenes/{topic_id}.py", "abc123", CONFIG,
                        {"width": 1080, "height": 1920, "fps": 30, "crf": 18}, {"samples": 32}, created)
     return {**job, **changes}
 
 
-def test_new_job_is_queued_with_what_the_render_needs():
+def test_new_job_is_queued_with_what_the_narration_and_render_need():
     job = make()
+    assert job["id"] == "a" and job["topic"] == {"id": "a", "scenes": []} and job["config"] == CONFIG
     assert job["status"] == jobs.QUEUED and job["attempts"] == 0 and job["clip"] is None
     assert job["video"] == {"width": 1080, "height": 1920, "fps": 30}      # only what Blender needs
     assert job["scene"] == "renderer/blender/scenes/a.py" and job["commit"] == "abc123"
     assert job["created"] == "2026-12-16T10:00:00+00:00"
+    assert job["timeline"] is None                                         # it comes with the narration
 
 
-def test_frame_count_rounds_total_seconds_to_frames():
-    assert jobs.frame_count(make()) == 75
+def test_narrated_adds_the_timeline_and_frame_count_follows_it():
+    job = jobs.narrated(make(), {"total": 2.5, "scenes": []})
+    assert job["timeline"]["total"] == 2.5 and make()["timeline"] is None
+    assert jobs.frame_count(job) == 75
+
+
+def test_narration_config_takes_the_blender_settings_over_the_channel_ones():
+    cfg = {"voice": {"engine": "kokoro", "tail": 0.3}, "align": {"enabled": True}, "shots": {"cut_lead": 0.1},
+           "music": {"gain": 1}, "blender": {"narration": {"voice": {"engine": "chatterbox"}}}}
+    assert jobs.narration_config(cfg) == {"voice": {"engine": "chatterbox", "tail": 0.3},
+                                          "align": {"enabled": True}, "shots": {"cut_lead": 0.1}}
+    assert cfg["voice"]["engine"] == "kokoro"
+
+
+def test_blender_jobs_narrate_with_chatterbox_and_the_rest_with_kokoro(cfg):
+    assert cfg["voice"]["engine"] == "kokoro"
+    assert jobs.narration_config(cfg.data)["voice"]["engine"] == "chatterbox"
 
 
 def test_branch_paths():
     assert jobs.job_file(B, "a") == "jobs/a.json"
-    assert jobs.narration_file(B, "a") == "jobs/a.flac"
     assert jobs.clip_file(B, "a") == "a/blender.mp4"
+    assert jobs.narration_file(B, "a") == "a/narration.flac"       # beside the clip it was timed to
+    assert jobs.timeline_file(B, "a") == "a/timeline.json"
 
 
 def test_pick_takes_the_oldest_queued_job():

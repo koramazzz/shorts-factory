@@ -1,6 +1,7 @@
 name: Blender renders
 
-# The owner's PC renders blender-format topics (worker/) and pushes each render to the clips branch.
+# The owner's PC narrates and renders blender-format topics (worker/) and pushes each render, with
+# its narration and timeline, to the clips branch.
 # This checks every 15 minutes whether one has arrived and, unless a render run is already going
 # (it starts the next topic itself when it ends), starts the Render workflow, which makes the video.
 on:

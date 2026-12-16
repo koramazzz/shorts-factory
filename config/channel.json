@@ -337,8 +337,15 @@
     "clips_branch": "clips",
     "jobs_dir": "jobs",
     "clip_name": "blender.mp4",
+    "narration_name": "narration.flac",
+    "timeline_name": "timeline.json",
     "raw_url": "https://raw.githubusercontent.com/koramazzz/shorts-factory/{ref}/{path}",
     "push_attempts": 4,
+    "narration": {
+      "voice": {
+        "engine": "chatterbox"
+      }
+    },
     "compose": {
       "broll": {
         "dim": 0.1,
@@ -366,11 +373,13 @@
       "poll_minutes": 5,
       "claim_timeout_minutes": 240,
       "render_timeout_minutes": 200,
+      "narrate_timeout_minutes": 30,
       "max_attempts": 3,
       "blender": "",
       "blender_globs": [
         "C:/Program Files/Blender Foundation/Blender */blender.exe"
       ],
+      "voice_python": "",
       "ffmpeg": "ffmpeg",
       "git": "git",
       "device": "OPTIX",

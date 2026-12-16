@@ -1,5 +1,6 @@
 {
  "id": "demo",
+ "overlay": "doc",
  "total": 4.0,
  "scenes": [
   {"id": "hook", "start": 0.0, "duration": 2.0, "words": [

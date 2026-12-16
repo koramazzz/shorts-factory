@@ -1,6 +1,7 @@
 """The worker's loop: every few minutes, fetch the jobs branch; take the oldest job it may take
-(pipeline/jobs.py has the rules), claim it with a push (so it is never rendered twice), render it
-with the code of the commit that queued it, push the clip to the clips branch, and mark the job
+(pipeline/jobs.py has the rules), claim it with a push (so it is never rendered twice), narrate it
+with this PC's speech engine, render it timed to that narration with the code of the commit that
+queued it, push the clip with the narration and the timeline to the clips branch, and mark the job
 rendered (or failed, with the error).
 
 It works in its own clone in the data folder: blobless and never checked out, so it fetches only
@@ -20,7 +21,7 @@ from pipeline import jobs
 from pipeline.gitbranch import NO_WINDOW, Branch
 from pipeline.merge import deep_merge
 
-from . import render
+from . import narrate, render
 
 log = logging.getLogger("worker")
 
@@ -117,24 +118,27 @@ class Worker:
         job = self._claim(job)
         if job is None:
             return True                       # it changed under us: look again
-        log.info("%s: rendering (attempt %d, commit %s)", job["id"], job["attempts"], job["commit"][:7])
-        started = time.monotonic()
+        log.info("%s: narrating and rendering (attempt %d, commit %s)", job["id"], job["attempts"], job["commit"][:7])
+        started, work = time.monotonic(), self.s.data / "jobs" / job["id"]
         try:
-            clip = render.render(job, self.export(job["commit"]), self.s.data / "jobs" / job["id"], self.s)
-            self._push_clip(job, clip, time.monotonic() - started)
+            job, narration = narrate.narrate(job, work, self.s)
+            clip = render.render(job, self.export(job["commit"]), work, self.s)
+            self._push_clip(job, clip, narration, time.monotonic() - started)
         except Exception as exc:
-            log.exception("%s: render failed", job["id"])
+            log.exception("%s: narration or render failed", job["id"])
             self._write(job, lambda cur: jobs.failed(cur, jobs.now_utc(), str(exc)[-4000:], w["max_attempts"]),
                         f"Record the failed Blender render of {job['id']}")
         return True
 
-    def _push_clip(self, job: dict, clip: Path, seconds: float) -> None:
+    def _push_clip(self, job: dict, clip: Path, narration: dict, seconds: float) -> None:
+        """narration: {clips-branch path: file} of the narration and timeline the clip was timed to."""
         b, w = self.s.blender_cfg, self.s.worker
         size_mb = clip.stat().st_size / 1e6
         if size_mb > w["clip_warn_mb"]:
             log.warning("%s: the clip is %.0f MB; GitHub refuses files over 100 MB", job["id"], size_mb)
         path = jobs.clip_file(b, job["id"])
-        ref = self.clips.update(lambda _: {path: clip}, f"Add the Blender render of {job['id']}", b["push_attempts"])
+        ref = self.clips.update(lambda _: {path: clip, **narration}, f"Add the Blender render of {job['id']}",
+                                b["push_attempts"])
         self._write(job, lambda cur: jobs.rendered(cur, jobs.now_utc(), path, ref, seconds),
                     f"Mark the Blender render of {job['id']} done")
         log.info("%s: rendered in %.0f s, pushed %s (%.1f MB)", job["id"], seconds, path, size_mb)
@@ -152,15 +156,26 @@ class Worker:
                 time.sleep(self.s.worker["poll_minutes"] * 60)
 
 
-def test_render(settings) -> Path:
-    """Render the demo scene at test quality from this checkout, without touching any branch."""
+def demo_topic(timeline: dict) -> dict:
+    """The demo timeline's script as a topic, so the test narrates the very words its scene is timed to."""
+    scenes = [{"id": s["id"], "text": " ".join(w["w"] for w in s["words"]), "highlight": []} for s in timeline["scenes"]]
+    return {"id": timeline["id"], "overlay": timeline["overlay"], "scenes": scenes}
+
+
+def test_render(settings) -> tuple:
+    """Narrate the demo with this PC's speech engine and render its scene at test quality from this
+    checkout, without touching any branch; returns (clip, narration)."""
     cfg, t = settings.cfg, settings.worker["test"]
-    timeline = json.loads((cfg.root / t["timeline"]).read_text())
-    job = jobs.new_job(timeline["id"], t["scene"], "working copy", timeline, cfg["video"],
+    demo = json.loads((cfg.root / t["timeline"]).read_text())
+    job = jobs.new_job(demo_topic(demo), t["scene"], "working copy", jobs.narration_config(cfg.data), cfg["video"],
                        deep_merge(cfg["blender"]["render"], t["render"]), jobs.now_utc())
+    work = settings.data / "test"
     started = time.monotonic()
-    clip = render.render(job, cfg.root, settings.data / "test", settings, test=True)
+    job, narration = narrate.narrate(job, work, settings)
+    log.info("test narration: %.1f s of speech narrated in %.0f s", job["timeline"]["total"], time.monotonic() - started)
+    started = time.monotonic()
+    clip = render.render(job, cfg.root, work, settings, test=True)
     seconds = time.monotonic() - started
     log.info("test render: %s, %d frames in %.0f s (%.2f s a frame)", clip, jobs.frame_count(job), seconds,
              seconds / jobs.frame_count(job))
-    return clip
+    return clip, narration[jobs.narration_file(cfg["blender"], job["id"])]

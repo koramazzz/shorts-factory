@@ -5,10 +5,15 @@
   python -m pipeline next                 print the topic to render next (or nothing): a blender topic
                                           whose render has arrived, else the first in the queue
   python -m pipeline stage <topic_dir>    print what CI does with it: "video", or "blender-job"
-  python -m pipeline job <topic_dir>      narrate a blender topic and hand its render job to the PC
+  python -m pipeline job <topic_dir>      hand a blender topic's render job to the PC
+  python -m pipeline narrate <job.json> <out_dir>
+                                          narrate a blender job and write its timeline (the PC's worker
+                                          runs this with the speech engine's Python)
+  python -m pipeline voice-check          print what blender jobs are narrated with, or fail
   python -m pipeline meta <ledger> [--dry-run]
                                           post due videos to Instagram and Facebook, update the ledger
 """
+import json
 import logging
 import sys
 from pathlib import Path
@@ -48,6 +53,12 @@ def main(argv: list) -> int:
     elif len(argv) >= 2 and argv[0] == "job":
         from .blender import job
         job(*topic_and_config(Path(argv[1])))
+    elif len(argv) >= 3 and argv[0] == "narrate":
+        from .blender import narrate_job
+        narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))
+    elif argv[:1] == ["voice-check"]:
+        from .blender import check_narration
+        print(check_narration(load_config()))
     elif len(argv) >= 2 and argv[0] == "meta":
         from .publish import run
         for row in run(load_config(), Path(argv[1]), dry_run="--dry-run" in argv):
