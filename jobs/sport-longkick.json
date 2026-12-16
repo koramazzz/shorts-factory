@@ -1,6 +1,6 @@
 {
  "id": "sport-longkick",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-longkick.py",
  "commit": "02c77f007b1663aaff52080bf6376ed010f89598",
  "created": "2026-12-16T14:49:16+00:00",
@@ -417,5 +417,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-16T20:02:32+00:00"
 }
