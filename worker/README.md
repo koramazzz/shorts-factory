@@ -53,6 +53,11 @@ narration Python, and e.g. a Blender that auto-detect misses:
 - A render cut off by a restart or sleep is claimed again after `claim_timeout_minutes` (at once
   when this worker starts idle), up to `max_attempts` times; a failed narration or render goes back
   to the queue the same way, its error in the job.
+- Every narrated line is checked against its script by what faster-whisper hears
+  (`voice.fidelity` in `config/channel.json`; the log shows each take, e.g. `scene 2 take 1/3:
+  heard 6/6 words; extra: and -> extra words: and`). A line with extra or dropped words is read
+  again with the next seed, up to `voice.engines.chatterbox.takes`; when no take says the script
+  the narration fails with the scene and the best take, and the job is retried with new seeds.
 - After `git pull` with worker changes, restart it: `Stop-ScheduledTask` / `Start-ScheduledTask`
   with `-TaskName "shorts-factory Blender worker"`. Scene code needs no restart: every job renders
   the code of the commit that queued it. Narration runs this checkout's `pipeline/` in a fresh

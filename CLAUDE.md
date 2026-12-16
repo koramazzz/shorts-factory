@@ -158,7 +158,9 @@ and mix stay in CI. Every other format keeps Kokoro in CI.
 3. Queue the topic. CI puts its render job (the topic, the voice settings, scene module, commit) on
    `blender-jobs` and moves the topic to `topics/rendering/`. The worker on the owner's PC
    (`worker/`, started at logon) narrates it with Chatterbox (`voice.engines.chatterbox`; the
-   engine for blender topics is `blender.narration`), aligns the words with faster-whisper, renders
+   engine for blender topics is `blender.narration`), aligns the words with faster-whisper (which
+   also checks every line says its script, `voice.fidelity`: a line with added or dropped words is
+   read again with the next seed, up to the engine's `takes`, else the narration fails), renders
    1080x1920 at 30 fps timed to that narration and pushes `<id>/blender.mp4`,
    `<id>/narration.flac` and `<id>/timeline.json` to `clips`; `blender.yml` (every 15 minutes) sees
    it and starts the Render workflow, which makes the video with exactly that narration and timing,
