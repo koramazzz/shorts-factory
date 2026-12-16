@@ -85,8 +85,9 @@ def listen(aligner, audio: np.ndarray, rate: int, words: list, required: bool):
         return None
 
 
-def speak_scene(cfg, engine, aligner, text: str, spoken: str, number: int) -> Take:
-    """The scene's first take that says its script (text, or the respelled text the voice reads)."""
+def speak_scene(cfg, engine, aligner, text: str, spoken: str, number: int, first_take: int = 0) -> Take:
+    """The scene's first take that says its script (text, or the respelled text the voice reads);
+    takes are numbered from first_take."""
     v, settings = cfg["voice"], engine_settings(cfg)
     check, required = v["fidelity"], settings["require_check"]
     checking = check["enabled"] and aligner
@@ -94,7 +95,7 @@ def speak_scene(cfg, engine, aligner, text: str, spoken: str, number: int) -> Ta
         raise NarrationError(f"voice {v['engine']!r} must be checked, but the fidelity check or the aligner is off")
     takes, best = settings["takes"] if checking else 1, None
     for take in range(takes):
-        audio, rate = engine.speak(spoken, take)
+        audio, rate = engine.speak(spoken, first_take + take)
         audio = trim_silence(np.asarray(audio, dtype=np.float32), rate, v["silence_db"], v["trim_pad"])
         heard = listen(aligner, audio, rate, text.split(), required)
         if not checking or heard is None:
@@ -121,11 +122,12 @@ def timed_words(text: str, take: Take, lead: float, aligner) -> list:
     return word_timings(text, lead, speech)
 
 
-def narrate(cfg, scenes: list, engine=None, aligner=False, pronounce=None) -> Narration:
+def narrate(cfg, scenes: list, engine=None, aligner=False, pronounce=None, first_take: int = 0) -> Narration:
     """engine: a speech engine (voices.py), default the configured one.
     aligner: a recogniser (align.WhisperAligner: hear, times), None for estimated timings and no
     check, or False (default) to use the configured one.
     pronounce: script words the voice should read differently (see respell).
+    first_take: the engine's first take of every line (a narration made again reads other takes).
     Raises NarrationError when a scene's narration does not say its script."""
     v = cfg["voice"]
     engine = engine or make_engine(cfg)
@@ -133,7 +135,7 @@ def narrate(cfg, scenes: list, engine=None, aligner=False, pronounce=None) -> Na
         aligner = make_aligner(cfg["align"], cfg.path("models"))
     clips, out, cursor, rate = [], [], 0.0, None
     for i, scene in enumerate(scenes):
-        take = speak_scene(cfg, engine, aligner, scene["text"], respell(scene["text"], pronounce), i + 1)
+        take = speak_scene(cfg, engine, aligner, scene["text"], respell(scene["text"], pronounce), i + 1, first_take)
         rate = take.rate
         lead = v["lead_in"] if i == 0 else 0.0
         duration = lead + len(take.audio) / rate + v["tail"]

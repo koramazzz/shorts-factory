@@ -70,10 +70,11 @@ class FakeEngine:
     rate = 24000
 
     def __init__(self):
-        self.heard = []
+        self.heard, self.takes = [], []
 
     def speak(self, text, take=0):
         self.heard.append(text)
+        self.takes.append(take)
         return np.linspace(-0.5, 0.5, 2400, dtype=np.float32), self.rate
 
 
@@ -95,6 +96,13 @@ def test_narrate_job_writes_the_narration_and_its_timeline(cfg, blender_topic, t
     assert all(s["shots"] == [] for s in tl["scenes"])
     audio, rate = sf.read(tmp_path / "out" / b["narration_name"], dtype="float32")
     assert rate == 24000 and len(audio) / rate == pytest.approx(tl["total"], abs=1e-3)
+
+
+def test_a_job_claimed_again_narrates_with_new_takes(cfg, blender_topic, tmp_path, recogniser):
+    job = jobs.new_job(blender_topic, "s.py", "abc", jobs.narration_config(cfg.data), cfg["video"], {}, jobs.now_utc())
+    engine, takes = FakeEngine(), job["config"]["voice"]["engines"]["chatterbox"]["takes"]
+    blender.narrate_job({**job, "attempts": 2}, cfg, tmp_path / "out", engine=engine, aligner=recogniser())
+    assert engine.takes == [takes, takes]                   # one faithful take per scene, after attempt 1's
 
 
 def test_rendered_timeline_composes_with_the_pcs_narration_and_timeline(cfg, jobs_branch, tmp_path, monkeypatch):

@@ -51,9 +51,12 @@ def job(topic: dict, cfg) -> dict:
 def narrate_job(job: dict, cfg, out_dir: Path, engine=None, aligner=False) -> dict:
     """Narrate the job's topic with the job's config into out_dir (config blender.narration_name),
     with the timeline timed to it (blender.timeline_name); returns the timeline.
-    engine, aligner: as for tts.narrate."""
+    engine, aligner: as for tts.narrate. A job claimed again reads every line with takes its earlier
+    attempts did not try."""
     cfg, topic, b = cfg.merged(job["config"]), job["topic"], cfg["blender"]
-    narration = tts.narrate(cfg, topic["scenes"], engine=engine, aligner=aligner, pronounce=topic.get("pronounce", {}))
+    first_take = max(job["attempts"] - 1, 0) * voices.engine_settings(cfg)["takes"]
+    narration = tts.narrate(cfg, topic["scenes"], engine=engine, aligner=aligner, pronounce=topic.get("pronounce", {}),
+                            first_take=first_take)
     no_footage = [[None] * len(shot_requests(s)) for s in topic["scenes"]]
     tl = timeline.build(topic, narration.scenes, no_footage, cfg["shots"]["cut_lead"])
     out_dir = Path(out_dir)
