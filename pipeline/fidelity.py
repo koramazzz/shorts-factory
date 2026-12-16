@@ -99,7 +99,7 @@ def _kind(word: str):
 
 
 def _pieces(word: str, symbols: dict) -> list:
-    """A raw word as pieces: ("digits", Decimal) or ("word", normalised); symbols as their words."""
+    """A raw word as pieces: ("digits", Decimal), ("word", normalised) or ("symbol", its word)."""
     out = []
     for part in SPLITS.split(word):
         spoken = [name for sym, name in symbols.items() if sym in part]
@@ -111,7 +111,7 @@ def _pieces(word: str, symbols: dict) -> list:
             out.append(("digits", Decimal((ordinal.group(1) if ordinal else core).replace(",", ""))))
         elif normalize(core):
             out.append(("word", normalize(core)))
-        out.extend(("word", normalize(name)) for name in spoken)
+        out.extend(("symbol", normalize(name)) for name in spoken)
     return out
 
 
@@ -162,16 +162,22 @@ class _Number:
 
 
 def _numbers(pieces: list) -> list:
-    """The pieces as (key, first piece, end piece); a number's key is NUMBER_MARK and its value."""
-    items, number = [], _Number()
+    """The pieces as (key, first piece, end piece); a number's key is NUMBER_MARK and its value. A
+    symbol's word follows the whole number ("$1 billion" is "1 billion dollars")."""
+    items, number, symbols = [], _Number(), []
 
     def flush():
         nonlocal number
         if number.first is not None:
             items.append(number)
+        items.extend(symbols)
         number = _Number()
+        symbols.clear()
 
     for i, (kind, value) in enumerate(pieces):
+        if kind == "symbol":
+            symbols.append((value, i, i + 1))
+            continue
         step, ordinal = ("digits", value), False
         if kind == "word":
             base, ordinal = _ordinal_base(value)

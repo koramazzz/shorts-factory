@@ -43,6 +43,7 @@ def run(text, heard, check, voiced=everywhere, duration=None):
     ("100", "a hundred"),
     ("50%", "fifty percent"),
     ("$5", "five dollars"),
+    ("1 billion dollars", "$1 billion"),
     ("2", "second"),
     ("30", "thirtieth"),
     ("21st", "twenty-first"),
@@ -50,6 +51,11 @@ def run(text, heard, check, voiced=everywhere, duration=None):
 def test_numbers_match_in_digits_or_words(script, heard, check):
     assert keys(script, check)[-1:] == keys(heard, check)[-1:]
     assert len(keys(script, check)) <= len(keys(heard, check))
+
+
+def test_a_symbol_is_read_after_the_whole_number(check):
+    assert keys("$1 billion a day, 50% of it", check) == ["#1000000000", "dollars", "a", "day", "#50", "percent",
+                                                          "of", "it"]
 
 
 def test_and_is_never_part_of_a_number(check):
@@ -164,8 +170,9 @@ def test_a_word_misheard_as_a_close_word_and_another_is_not_extra_speech(check):
 
 
 def test_sound_tags_are_not_words(check):
-    result, reasons = run("Then it pulled the plug.", spread("Then it pulled the plug. [BUZZER]"), check)
-    assert result.extra == [] and reasons == []
+    for tag in ("[BUZZER]",):
+        result, reasons = run("Then it pulled the plug.", spread(f"Then it pulled the plug. {tag}"), check)
+        assert result.extra == [] and reasons == [], tag
 
 
 def test_hyphenated_and_compound_words_match(check):
