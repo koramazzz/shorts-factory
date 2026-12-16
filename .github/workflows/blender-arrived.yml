@@ -1,0 +1,22 @@
+name: Blender arrivals
+
+# The owner's PC pushes every job state (claimed, rendered, failed) to the blender-jobs branch. A push
+# runs the workflows of the pushed branch, so blender-jobs carries a copy of this file: each push by
+# the PC starts the "Blender renders" check on main at once, instead of waiting for its schedule,
+# which GitHub often skips for hours. Pushes made with CI's own token start no workflows.
+on:
+  push:
+    branches: [blender-jobs]
+
+permissions:
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Start the Blender renders check on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run blender.yml --ref main --repo "${{ github.repository }}"
