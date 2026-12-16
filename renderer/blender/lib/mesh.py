@@ -98,3 +98,16 @@ def lathe(name, profile, segments, mat):
     faces = [(i * segments + j, i * segments + (j + 1) % segments, (i + 1) * segments + (j + 1) % segments,
               (i + 1) * segments + j) for i in range(len(profile) - 1) for j in range(segments)]
     return mesh_object(name, verts, faces, mat)
+
+
+def arc(name, center, radius, a0_deg, a1_deg, width, z, mat, segments):
+    """A flat painted arc (part of a court circle) round (x, y) from angle a0 to a1 (degrees,
+    counter-clockwise from +X), radius to the middle of the line, at height z."""
+    cx, cy = center
+    verts = []
+    for i in range(segments + 1):
+        a = math.radians(a0_deg + (a1_deg - a0_deg) * i / segments)
+        for r in (radius - width / 2, radius + width / 2):
+            verts.append((cx + r * math.cos(a), cy + r * math.sin(a), z))
+    faces = [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(segments)]
+    return mesh_object(name, verts, faces, mat, smooth=False)
