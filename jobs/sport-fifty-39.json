@@ -1,15 +1,19 @@
 {
  "id": "sport-fifty-39",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-fifty-39.py",
  "commit": "a593573696bb8674274c76ae8c746e986951a932",
  "created": "2026-12-16T14:46:55+00:00",
  "attempts": 2,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-16T16:06:11+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-16T17:43:38+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-fifty-39/blender.mp4",
+  "ref": "a6458f86cd89572dfbe87fc47f4fef92931f437f",
+  "render_seconds": 5820.1
+ },
  "video": {
   "width": 1080,
   "height": 1920,
