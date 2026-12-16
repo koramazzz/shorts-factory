@@ -41,10 +41,11 @@ CFG = {
     "settleToGlideS": 1.2,
     "lampLagS": 0.25,                           # the goal judge's lamp comes on just after the puck lands
     "lampW": 400.0,
-    # camera: one shot per scene; eye and aim are offsets from the shot's subject (skater, net or
-    # ice: a fixed point), eye moving from "eye" to "eyeEnd" through the scene; or an orbit
-    # round the subject: radius, height and angle (degrees from +X) from start to end; or behind the
-    # subject on the line from the net (side: metres to its right), aiming part way toward the net
+    # camera: one shot per scene; eye and aim are offsets from the shot's subject (skater: where
+    # he stands; body: the middle of his trunk, wherever he leans; net; or ice: a fixed point), eye
+    # moving from "eye" to "eyeEnd" through the scene; or an orbit round the subject: radius, height
+    # and angle (degrees from +X) from start to end; or behind the subject on the line from the net
+    # (side: metres to its right), aiming part way toward the net
     "shots": {
         "hook": {"subject": "skater", "eye": (3.2, 7.5, 0.55), "eyeEnd": (2.4, 5.6, 0.45), "aim": (0.0, 0.0, 1.3), "fov": (38, 34)},
         "record": {"subject": "skater", "eye": (-16.0, -15.0, 13.0), "eyeEnd": (-11.0, -9.0, 17.0), "aim": (0.0, 5.0, 0.0), "fov": (44, 46)},
@@ -52,7 +53,7 @@ CFG = {
         "clue2": {"subject": "skater", "behind": {"distance": (4.6, 3.6), "side": (-1.2, -0.8), "height": (1.6, 1.4)},
                   "aim": (0.0, 0.0, 1.5), "towardNet": 0.45, "fov": (42, 38)},
         "clue3": {"subject": "skater", "orbit": {"radius": (6.8, 6.2), "height": (1.2, 1.0), "deg": (250, 320)}, "aim": (0.0, 0.0, 1.5), "fov": (38, 36)},
-        "ask": {"subject": "skater", "orbit": {"radius": (8.5, 7.0), "height": (0.5, 0.5), "deg": (135, 150)}, "aim": (0.0, 0.0, 1.5), "fov": (30, 28)},
+        "ask": {"subject": "body", "orbit": {"radius": (8.5, 7.0), "height": (0.5, 0.5), "deg": (135, 150)}, "aim": (0.0, 0.0, 0.0), "fov": (30, 28)},
         "reveal": {"subject": "net", "eye": (2.6, -8.5, 1.3), "eyeEnd": (1.9, -7.0, 1.1), "aim": (0.0, 1.0, 0.4), "fov": (46, 42)},
         "follow": {"subject": "ice", "point": (0.0, 12.0, 0.0), "eye": (12.0, -10.0, 12.0), "eyeEnd": (15.0, -20.0, 22.0), "aim": (0.0, 0.0, 0.0), "fov": (42, 44)},
     },
@@ -180,6 +181,7 @@ def build(timing):
 
     subjects = {
         "skater": lambda: [*attacker.fig.root.location[:2], 0.0],
+        "body": lambda: list((Vector(attacker.fig.position("waist")) + Vector(attacker.fig.position("neck"))) / 2),
         "net": lambda: mouth,
     }
     shots = [Shot(CFG["shots"][sid], timing.scene(sid), subjects) for sid in timing.scenes]
