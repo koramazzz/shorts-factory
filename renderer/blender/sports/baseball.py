@@ -5,7 +5,8 @@ Coordinates: metres, Z up, the tip of home plate at the origin, the pitcher's mo
 (fair territory is +Y, the backstop is -Y). Sizes are MLB's Official Baseball Rules (rule 2.01 and
 appendix 2.01: 60 ft 6 in rubber to plate, 18 ft mound circle 10 in high, 13 ft home circle, 17 in
 plate, 4 x 6 ft batter's boxes 6 in from the plate, 3 in chalk lines, 60 ft backstop; rule 3.01:
-the ball's 9 to 9 1/4 in circumference, 108 double stitches)."""
+the ball's 9 to 9 1/4 in circumference, 108 double stitches; rule 3.02: a round wooden bat at most
+2.61 in thick and 42 in long, made as a common 34 in, 2.5 in barrel, about 15/16 in handle)."""
 import math
 
 import bmesh
@@ -13,11 +14,13 @@ import bpy
 import numpy as np
 
 from lib import materials, mesh
+from lib.nodes import material
 
 DIMENSIONS = {
     "rubberToPlateM": 18.44, "moundDiameterM": 5.49, "moundHeightM": 0.254, "rubberBehindMoundCenterM": 0.457,
     "moundPlateauM": 1.52, "rubberM": (0.61, 0.15), "plateWidthM": 0.432, "homeCircleRadiusM": 3.96,
     "boxM": (1.22, 1.83), "boxGapM": 0.152, "chalkM": 0.076, "backstopBehindPlateM": 18.3, "ballDiameterM": 0.074,
+    "batLengthM": 0.864, "batBarrelM": 0.0635,
 }
 
 LOOK = {
@@ -32,6 +35,12 @@ LOOK = {
                 "roofSetbackM": 2.0, "roofClearM": 3.5, "roofM": 1.4, "roofDepthM": 14.0},
     "ball": {"subdiv": 6, "waist": 0.36, "seamSamples": 4000, "stitches": 108, "stitchHalfWidthM": 0.0034,
              "stitchRunM": 0.0016, "threadM": 0.00055, "liftM": 0.00025},
+    # the bat's turned profile: (fraction of its length from the knob, fraction of the barrel's
+    # diameter: handle 0.38, knob 0.57); its wood: pale ash with darker grain lines along the bat, under clear lacquer
+    "bat": {"profile": [(0.0, 0.0), (0.0, 0.50), (0.015, 0.57), (0.03, 0.44), (0.05, 0.38), (0.30, 0.39),
+                        (0.45, 0.50), (0.60, 0.80), (0.70, 0.97), (0.95, 1.0), (0.985, 0.92), (1.0, 0.0)],
+            "segments": 48, "wood": (0.55, 0.38, 0.20), "grain": (0.33, 0.20, 0.09), "grainScale": 90.0,
+            "grainWarp": 4.0, "rough": 0.28},
 }
 
 
@@ -124,6 +133,30 @@ def _stadium(mats):
     seg_mat = [keys.index(prof[i + 1][2]) for i in range(n - 1)]
     for f, p in enumerate(o.data.polygons):
         p.material_index = seg_mat[f % (n - 1)]
+
+
+# ---- bat ----
+
+def _wood():
+    B = LOOK["bat"]
+
+    def build(g):
+        co = g.coords()
+        warp = g.noise(co, B["grainWarp"], 3)
+        rings = g.node("ShaderNodeTexWave", {"Vector": co, "Scale": B["grainScale"], "Distortion": 6.0,
+                                             "Detail": 2.0}, wave_type="RINGS", rings_direction="Z")
+        g.set(rings, "Phase Offset", (warp, "Factor"))
+        col = g.mix((g.ramp((rings, "Factor"), [(0.6, (0, 0, 0)), (0.95, (1, 1, 1))]), 0), B["wood"] + (1,), B["grain"] + (1,))
+        return g.principled(Base_Color=col, Roughness=B["rough"], Coat_Weight=0.6)
+
+    return material("bat wood", build)
+
+
+def bat():
+    """A wooden bat lying along +Z from its knob end, the origin (held at its handle)."""
+    D, B = DIMENSIONS, LOOK["bat"]
+    profile = [(f * D["batLengthM"], k * D["batBarrelM"] / 2) for f, k in B["profile"]]
+    return mesh.lathe("bat", profile, B["segments"], _wood())
 
 
 # ---- ball ----
