@@ -1,0 +1,420 @@
+"""American football kit: a pro field at true scale with every painted mark, the goalposts at both
+ends, an empty stadium bowl round it, and a regulation ball with its laces. No league or team logo,
+no end-zone name, no midfield emblem.
+
+Coordinates: metres, Z up, the centre of the 50-yard line at the origin, the field's length along X
+(+X is one end zone, -X the other), the sidelines at y = +-80 ft.
+
+Sizes are the NFL's Official Playing Rules (Rule 1, The Field, and Rule 2, The Ball; the 2021 book
+at operations.nfl.com, and its Field Markings list): a field 360 x 160 ft (120 x 53 1/3 yd) with
+10-yard end zones, rimmed by a solid white border 6 ft wide; yard lines every 5 yards and lines
+4 in wide, goal lines 8 in; inbounds (hash) marks 70 ft 9 in from each sideline and sideline marks
+8 in inside the sideline, both 2 ft long at every yard; 1-yard marks 2 yards out from the middle of
+each goal line; yard numbers (multiples of 10) 2 yards tall with their bottoms 12 yards from the
+sideline, each with an arrow toward the nearer goal (not the 50) whose long sides are 36 in and
+crossfield side 18 in, starting 15 in below the number's top and 6 in from its goal-line edge.
+Goalposts: a crossbar 18 ft 6 in long, its top 10 ft above the ground, centred over the end line;
+bright-gold single-standard posts offset behind the end line, uprights 3 to 4 in thick reaching
+35 ft above the crossbar, a 4 x 42 in orange ribbon at the top of each. The ball: a prolate spheroid
+11 to 11 1/4 in long, 28 to 28 1/2 in round the long way and 21 to 21 1/4 in the short way, of
+pebble-grained, natural-tan leather (Rule 2, Section 1). Look values (the posts' offset, the
+digits' width, the stadium) are in LOOK."""
+import math
+
+import bpy
+import numpy as np
+
+from lib import materials, mesh
+from lib.nodes import material
+
+FT, IN, YD = 0.3048, 0.0254, 0.9144
+
+DIMENSIONS = {
+    "halfLengthM": 60 * YD, "halfWidthM": 80 * FT, "endZoneM": 10 * YD, "yardM": YD,
+    "borderM": 6 * FT, "lineM": 4 * IN, "goalLineM": 8 * IN,
+    "hashFromSidelineM": 70 * FT + 9 * IN, "sidelineMarkInsetM": 8 * IN, "markM": 2 * FT,
+    "patMarkFromGoalM": 2 * YD, "patMarkM": 1 * YD,
+    "numberHeightM": 2 * YD, "numberFromSidelineM": 12 * YD,
+    "arrowSideM": 36 * IN, "arrowBaseM": 18 * IN, "arrowBelowTopM": 15 * IN, "arrowGapM": 6 * IN,
+    "crossbarM": 18 * FT + 6 * IN, "crossbarTopM": 10 * FT, "uprightAboveBarM": 35 * FT,
+    "postDiameterM": 4 * IN, "ribbonM": (4 * IN, 42 * IN),
+    "ballLengthM": 11.125 * IN, "ballLongCircM": 28.25 * IN, "ballShortCircM": 21.125 * IN,
+}
+
+LOOK = {
+    "groundM": 500.0,
+    "lift": {"paint": 0.004, "numbers": 0.005},
+    "turf": {"stripeM": 5 * YD},                       # mowing stripes 5 yards wide, between the yard lines
+    "paint": {"dirt": (0.02, 0.06, 0.012), "scuffScale": 25.0},
+    "digit": {"gapM": 0.45, "offset": 0.012, "resolution": 6},
+    "goalpost": {"color": (0.90, 0.55, 0.02), "rough": 0.32, "standBehindEndLineM": 6 * FT,
+                 "standDiameterM": 0.17, "neckBendM": 0.55, "neckBelowBarM": 0.6, "tubeResolution": 4,
+                 "pad": {"heightM": 1.6, "diameterM": 0.46, "color": (0.012, 0.014, 0.02), "rough": 0.75},
+                 "ribbon": {"color": (1.0, 0.18, 0.01), "rough": 0.7, "tiltDeg": 18.0}},
+    "stadium": {"sideClearM": 15.0, "endClearM": 11.0, "cornerM": 22.0, "cornerSegments": 16,
+                "wallM": 2.4, "gapM": 3.0,
+                "decks": [{"rows": 14, "depthM": 0.85, "riseM": 0.42}, {"rows": 12, "depthM": 0.85, "riseM": 0.58}],
+                "suiteM": 3.4, "suiteDepthM": 4.0,
+                "roofSetbackM": 2.0, "roofClearM": 3.5, "roofM": 1.6, "roofDepthM": 16.0},
+    "ball": {"rings": 96, "segments": 64, "panels": 4, "laceSeamDeg": 0.0,
+             "laces": 8, "laceSpanM": 0.10, "laceLengthM": 0.025, "laceWidthM": 0.0032, "laceLiftM": 0.0012,
+             "spineWidthM": 0.0045,
+             "leather": {"white": (0.20, 0.072, 0.030), "scuff": (0.12, 0.043, 0.018),
+                         "groove": (0.035, 0.014, 0.008), "grooveM": 0.0016, "grainScale": 900.0,
+                         "scuffScale": 60.0, "rough": 0.55},
+             "lace": {"color": (0.82, 0.80, 0.74), "rough": 0.7}},
+}
+
+
+def _solid(name, color, rough):
+    return material(name, lambda g: g.principled(Base_Color=tuple(color) + (1,), Roughness=rough))
+
+
+# ---- field ----
+
+def goal_line_x(end=1):
+    """x of the goal line at the +X end (end=1) or the -X end (end=-1)."""
+    D = DIMENSIONS
+    return end * (D["halfLengthM"] - D["endZoneM"])
+
+
+def end_line_x(end=1):
+    return end * DIMENSIONS["halfLengthM"]
+
+
+def yard_line_x(yards_from_goal, end=1):
+    """x of the yard line that many yards out from the goal line at that end (50 is midfield)."""
+    return goal_line_x(end) - end * yards_from_goal * DIMENSIONS["yardM"]
+
+
+def field():
+    """Turf, every painted mark, both goalposts and the stadium bowl."""
+    L = LOOK
+    turf = materials.grass(**L["turf"])
+    paint = materials.chalk(**L["paint"])
+    g = L["groundM"] / 2
+    mesh.mesh_object("turf", [(-g, -g, 0), (g, -g, 0), (g, g, 0), (-g, g, 0)], [(0, 1, 2, 3)], turf)
+    _quads("markings", _marking_rects(), L["lift"]["paint"], paint)
+    _numbers(paint)
+    for end in (-1, 1):
+        goalpost(end)
+    _stadium()
+
+
+def _marking_rects():
+    """Every painted rectangle as (x0, x1, y0, y1): border, yard lines, goal lines, hash and
+    sideline marks, and the 1-yard marks in front of each goal."""
+    D = DIMENSIONS
+    hx, hy, b, w, yd = D["halfLengthM"], D["halfWidthM"], D["borderM"], D["lineM"], D["yardM"]
+    rects = [(-hx - b, hx + b, -hy - b, -hy), (-hx - b, hx + b, hy, hy + b),        # sideline borders
+             (-hx - b, -hx, -hy, hy), (hx, hx + b, -hy, hy)]                           # end line borders
+    for end in (-1, 1):
+        gx = goal_line_x(end)                      # the goal line's width lies in its end zone
+        rects.append((min(gx, gx + end * D["goalLineM"]), max(gx, gx + end * D["goalLineM"]), -hy, hy))
+        px = gx - end * D["patMarkFromGoalM"]
+        rects.append((px - w / 2, px + w / 2, -D["patMarkM"] / 2, D["patMarkM"] / 2))
+    gx = goal_line_x(1)
+    for k in range(1, 100):
+        x = gx - k * yd
+        if k % 5 == 0:
+            rects.append((x - w / 2, x + w / 2, -hy, hy))
+            continue
+        for side in (-1, 1):
+            hash_in = hy - D["hashFromSidelineM"]
+            side_in = hy - D["sidelineMarkInsetM"]
+            for inner in (hash_in, side_in - D["markM"]):
+                y0, y1 = inner, inner + D["markM"]
+                rects.append((x - w / 2, x + w / 2, *sorted((side * y0, side * y1))))
+    return rects
+
+
+def _quads(name, rects, z, mat):
+    """One flat mesh of axis-aligned rectangles (x0, x1, y0, y1) at height z."""
+    verts, faces = [], []
+    for x0, x1, y0, y1 in rects:
+        i = len(verts)
+        verts += [(x0, y0, z), (x1, y0, z), (x1, y1, z), (x0, y1, z)]
+        faces.append((i, i + 1, i + 2, i + 3))
+    return mesh.mesh_object(name, verts, faces, mat, smooth=False)
+
+
+def _numbers(mat):
+    """The yard numbers 10 to 50 on both sides of the field, bottoms toward their sideline, with the
+    arrows that point to the nearer goal."""
+    D = DIMENSIONS
+    arrows = []
+    for yards in range(10, 100, 10):
+        label = str(min(yards, 100 - yards))
+        x = yard_line_x(yards)
+        for side in (-1, 1):
+            bottom = side * (D["halfWidthM"] - D["numberFromSidelineM"])
+            outer = _yard_number(label, x, bottom, side, mat)
+            if yards != 50:
+                arrows.append(_arrow(outer, bottom, side, 1 if yards > 50 else -1))
+    verts, faces = [], []
+    for tri in arrows:
+        faces.append(tuple(range(len(verts), len(verts) + 3)))
+        verts += tri
+    mesh.mesh_object("yard arrows", verts, faces, mat, smooth=False)
+
+
+def _yard_number(label, x, bottom, side, mat):
+    """Two digits either side of the yard line at x; returns the x span (left, right) they cover,
+    for the arrow beside them."""
+    L = LOOK["digit"]
+    edges = []
+    for k, ch in enumerate(label):
+        on_left = (k == 0) == (side < 0)           # read from its own sideline, the first digit is on the left
+        o = _digit(f"yard {label} {side} {k}", ch, mat)
+        width = o.dimensions.x
+        # seen from its sideline the digit's left is -X on the near side and +X on the far side
+        reading_left = x - L["gapM"] - width if on_left else x + L["gapM"]
+        if side < 0:
+            o.location = (reading_left, bottom, LOOK["lift"]["numbers"])
+        else:
+            o.rotation_euler = (0.0, 0.0, math.pi)
+            o.location = (reading_left + width, bottom, LOOK["lift"]["numbers"])
+        edges.append((reading_left, reading_left + width))
+    return min(e[0] for e in edges), max(e[1] for e in edges)
+
+
+def _digit(name, ch, mat):
+    """A flat digit of the built-in font, scaled so the glyph is exactly a number's height, with its
+    left edge and baseline at the object's origin."""
+    L = LOOK["digit"]
+    curve = bpy.data.curves.new(name, "FONT")
+    curve.body = ch
+    curve.offset = L["offset"]
+    curve.resolution_u = L["resolution"]
+    curve.materials.append(mat)
+    o = mesh.link(bpy.data.objects.new(name, curve))
+    bpy.context.view_layer.update()
+    lo = np.min([list(c) for c in o.bound_box], axis=0)
+    hi = np.max([list(c) for c in o.bound_box], axis=0)
+    s = DIMENSIONS["numberHeightM"] / (hi[1] - lo[1])
+    curve.size = s
+    curve.offset_x, curve.offset_y = -lo[0] * s, -lo[1] * s
+    bpy.context.view_layer.update()
+    return o
+
+
+def _arrow(number_span, bottom, side, goal):
+    """The triangle beside a number's top, pointing (goal = +1 or -1) along X to the nearer goal."""
+    D = DIMENSIONS
+    top = bottom + side * D["numberHeightM"]
+    base_x = (number_span[1] if goal > 0 else number_span[0]) + goal * D["arrowGapM"]
+    y_hi = top - side * D["arrowBelowTopM"]
+    y_lo = y_hi - side * D["arrowBaseM"]
+    tip_len = math.sqrt(D["arrowSideM"] ** 2 - (D["arrowBaseM"] / 2) ** 2)
+    z = LOOK["lift"]["numbers"]
+    return [(base_x, y_hi, z), (base_x, y_lo, z), (base_x + goal * tip_len, (y_hi + y_lo) / 2, z)]
+
+
+# ---- goalposts ----
+
+def crossbar_top(end=1):
+    """The middle of the top of the crossbar at that end: where a kick has to pass above."""
+    return (end_line_x(end), 0.0, DIMENSIONS["crossbarTopM"])
+
+
+def tube(name, points, radius, mat, resolution=None):
+    """A round tube through points (a curve with a bevel), ends capped."""
+    curve = bpy.data.curves.new(name, "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = radius
+    curve.bevel_resolution = resolution or LOOK["goalpost"]["tubeResolution"]
+    curve.use_fill_caps = True
+    spline = curve.splines.new("POLY")
+    spline.points.add(len(points) - 1)
+    for p, q in zip(spline.points, points):
+        p.co = (*q, 1.0)
+    curve.materials.append(mat)
+    return mesh.link(bpy.data.objects.new(name, curve))
+
+
+def _bend(a, corner, b, radius, steps=8):
+    """Points rounding the corner of the path a -> corner -> b with this radius."""
+    a, c, b = (np.array(v, float) for v in (a, corner, b))
+    u, v = (a - c) / np.linalg.norm(a - c), (b - c) / np.linalg.norm(b - c)
+    p0, p1 = c + u * radius, c + v * radius
+    return [tuple((1 - t) ** 2 * p0 + 2 * (1 - t) * t * c + t ** 2 * p1) for t in np.linspace(0, 1, steps)]
+
+
+def goalpost(end=1):
+    """A single-standard (gooseneck) goalpost over the end line at that end."""
+    D, L = DIMENSIONS, LOOK["goalpost"]
+    gold = _solid(f"goalpost {end}", L["color"], L["rough"])
+    x, top = end_line_x(end), D["crossbarTopM"]
+    r = D["postDiameterM"] / 2
+    bar_z = top - r
+    half = D["crossbarM"] / 2
+    tube(f"crossbar {end}", [(x, -half, bar_z), (x, half, bar_z)], r, gold)
+    for s in (-1, 1):
+        tube(f"upright {end} {s}", [(x, s * half, bar_z), (x, s * half, top + D["uprightAboveBarM"])], r, gold)
+        _ribbon(end, s, x, s * half, top + D["uprightAboveBarM"])
+    stand_x = x + end * L["standBehindEndLineM"]
+    neck_z = bar_z - L["neckBelowBarM"]
+    path = [(stand_x, 0, 0)] + _bend((stand_x, 0, 0), (stand_x, 0, neck_z), (x, 0, neck_z), L["neckBendM"]) \
+        + _bend((stand_x, 0, neck_z), (x, 0, neck_z), (x, 0, bar_z), L["neckBelowBarM"] * 0.9) + [(x, 0, bar_z)]
+    tube(f"gooseneck {end}", path, L["standDiameterM"] / 2, gold)
+    P = L["pad"]
+    tube(f"post pad {end}", [(stand_x, 0, 0), (stand_x, 0, P["heightM"])], P["diameterM"] / 2,
+         _solid(f"post pad {end}", P["color"], P["rough"]))
+
+
+def _ribbon(end, s, x, y, z):
+    D, R = DIMENSIONS, LOOK["goalpost"]["ribbon"]
+    w, length = D["ribbonM"]
+    o = mesh.box(f"ribbon {end} {s}", (0, 0, -length / 2), (0.004, w, length), _solid("ribbon", R["color"], R["rough"]))
+    o.location = (x, y, z)
+    o.rotation_euler = (0.0, math.radians(R["tiltDeg"]) * end, 0.0)
+    return o
+
+
+# ---- stadium ----
+
+def _stadium_profile(r0):
+    """(distance out from the wall's foot, height, material of the face that ends here) up through
+    the padded wall, two decks of seat rows with a band of suites between, and the roof's edge."""
+    S = LOOK["stadium"]
+    prof = [(r0, 0.0, None), (r0, S["wallM"], "padding"), (r0 + S["gapM"], S["wallM"], "stands")]
+    for i, deck in enumerate(S["decks"]):
+        if i:
+            d, h, _ = prof[-1]
+            prof += [(d, h + S["suiteM"], "suites"), (d + S["suiteDepthM"], h + S["suiteM"], "stands")]
+        for _ in range(deck["rows"]):
+            d, h, _ = prof[-1]
+            prof += [(d, h + deck["riseM"], "stands"), (d + deck["depthM"], h + deck["riseM"], "stands")]
+    d, h, _ = prof[-1]
+    return prof + [(d + S["roofSetbackM"], h + S["roofClearM"], "stands"),
+                   (d + S["roofSetbackM"], h + S["roofClearM"] + S["roofM"], "lamps"),
+                   (d + S["roofSetbackM"] + S["roofDepthM"], h + S["roofClearM"] + S["roofM"], "stands")]
+
+
+def _bowl_path():
+    """Points (core, outward normal) round a rounded rectangle: the wall's foot is core + normal * (corner
+    radius + distance out)."""
+    D, S = DIMENSIONS, LOOK["stadium"]
+    hx = D["halfLengthM"] + D["borderM"] + S["endClearM"] - S["cornerM"]
+    hy = D["halfWidthM"] + D["borderM"] + S["sideClearM"] - S["cornerM"]
+    pts = []
+    for cx, cy, a0 in ((hx, hy, 0), (-hx, hy, 90), (-hx, -hy, 180), (hx, -hy, 270)):
+        for j in range(S["cornerSegments"] + 1):
+            a = math.radians(a0 + 90 * j / S["cornerSegments"])
+            pts.append(((cx, cy), (math.cos(a), math.sin(a))))
+    return pts + [pts[0]]
+
+
+def _stadium():
+    """An empty bowl of seats round the whole field: padded wall, decks, lit suites and a roof edge
+    lined with floodlights."""
+    S = LOOK["stadium"]
+    mats = {"padding": materials.plain("padding", "padding"), "stands": materials.stands(),
+            "suites": materials.plain("glass", "glass"), "lamps": materials.lamps()}
+    prof = _stadium_profile(S["cornerM"])
+    keys = sorted({k for _, _, k in prof[1:]})
+    path = _bowl_path()
+    verts = [(cx + nx * d, cy + ny * d, h) for (cx, cy), (nx, ny) in path for d, h, _ in prof]
+    n = len(prof)
+    faces = [(j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i)
+             for j in range(len(path) - 1) for i in range(n - 1)]
+    o = mesh.mesh_object("stadium", verts, faces, mats[keys[0]], smooth=False)
+    for k in keys[1:]:
+        o.data.materials.append(mats[k])
+    seg_mat = [keys.index(prof[i + 1][2]) for i in range(n - 1)]
+    for f, p in enumerate(o.data.polygons):
+        p.material_index = seg_mat[f % (n - 1)]
+
+
+# ---- ball ----
+
+def profile_power(length, long_circ, short_circ, samples=4001):
+    """The exponent p of the ball's outline r(z) = R (1 - (2z/length)^2)^p that gives the rule's long
+    circumference, R coming from the short one."""
+    a, R = length / 2, short_circ / (2 * math.pi)
+    z = np.linspace(-a, a, samples)
+
+    def around(p):
+        r = R * np.clip(1 - (z / a) ** 2, 0, 1) ** p
+        return 2 * np.sum(np.hypot(np.diff(z), np.diff(r)))
+
+    lo, hi = 0.2, 2.0                              # a fuller outline (smaller p) is longer round
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if around(mid) > long_circ else (lo, mid)
+    return (lo + hi) / 2
+
+
+def _ball_mesh(mat):
+    """The leather: a lathe round the long axis (Z), with a 'seam' attribute: metres from the nearest
+    of the panel seams that run tip to tip."""
+    D, L = DIMENSIONS, LOOK["ball"]
+    a, R = D["ballLengthM"] / 2, D["ballShortCircM"] / (2 * math.pi)
+    p = profile_power(D["ballLengthM"], D["ballLongCircM"], D["ballShortCircM"])
+    rings, seg = L["rings"], L["segments"]
+    zs = -a * np.cos(np.linspace(0, math.pi, rings + 1))[1:-1]      # denser near the tips
+    verts, seam = [(0, 0, -a)], [0.0]
+    pitch = 2 * math.pi / L["panels"]
+    for z in zs:
+        r = R * max(0.0, 1 - (z / a) ** 2) ** p
+        for j in range(seg):
+            phi = 2 * math.pi * j / seg
+            verts.append((r * math.cos(phi), r * math.sin(phi), z))
+            off = (phi - math.radians(L["laceSeamDeg"])) % pitch
+            seam.append(r * min(off, pitch - off))
+    verts.append((0, 0, a))
+    seam.append(0.0)
+    top = len(verts) - 1
+    faces = [(0, 1 + (j + 1) % seg, 1 + j) for j in range(seg)]
+    for i in range(len(zs) - 1):
+        o, n = 1 + i * seg, 1 + (i + 1) * seg
+        faces += [(o + j, o + (j + 1) % seg, n + (j + 1) % seg, n + j) for j in range(seg)]
+    last = 1 + (len(zs) - 1) * seg
+    faces += [(last + j, last + (j + 1) % seg, top) for j in range(seg)]
+    m = bpy.data.meshes.new("football")
+    m.from_pydata(verts, [], faces)
+    m.attributes.new("seam", "FLOAT", "POINT").data.foreach_set("value", np.array(seam, np.float32))
+    for poly in m.polygons:
+        poly.use_smooth = True
+    m.materials.append(mat)
+    return m, p
+
+
+def _laces(p, mat):
+    """The lace row over one seam: a spine along the seam and short cross laces over it."""
+    D, L = DIMENSIONS, LOOK["ball"]
+    a, R = D["ballLengthM"] / 2, D["ballShortCircM"] / (2 * math.pi)
+    phi = math.radians(L["laceSeamDeg"])
+
+    def surface(z, across):
+        r = R * max(0.0, 1 - (z / a) ** 2) ** p + L["laceLiftM"]
+        ang = phi + across / r
+        return (r * math.cos(ang), r * math.sin(ang), z)
+
+    curve = bpy.data.curves.new("laces", "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = L["laceWidthM"] / 2
+    curve.bevel_resolution = 2
+    half = L["laceSpanM"] / 2
+    spine = curve.splines.new("POLY")
+    spine.points.add(15)
+    for k, pt in enumerate(spine.points):
+        pt.co = (*surface(-half * 1.15 + 2.3 * half * k / 15, 0.0), 1.0)
+    for i in range(L["laces"]):
+        z = -half + 2 * half * i / (L["laces"] - 1)
+        s = curve.splines.new("POLY")
+        s.points.add(4)
+        for k, pt in enumerate(s.points):
+            pt.co = (*surface(z, (k / 4 - 0.5) * L["laceLengthM"]), 1.0)
+    curve.materials.append(mat)
+    return curve
+
+
+def ball(name="football"):
+    """A regulation ball, origin at its centre, long axis along Z, laces on its +X side."""
+    L = LOOK["ball"]
+    data, p = _ball_mesh(materials.leather(**L["leather"]))
+    b = mesh.link(bpy.data.objects.new(name, data))
+    laces = mesh.link(bpy.data.objects.new(f"{name} laces", _laces(p, _solid("lace", L["lace"]["color"], L["lace"]["rough"]))))
+    laces.parent = b
+    return b
