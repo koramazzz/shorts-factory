@@ -133,7 +133,7 @@
     },
     {
       "id": "freethrows",
-      "text": "His weakest shot: free throws. Tonight, shot underhand, he makes 28 of 32.",
+      "text": "His weakest shot: free throws. Tonight, underhand, he makes 28 of 32.",
       "highlight": [
         "weakest",
         "underhand,",
@@ -185,7 +185,7 @@
     },
     {
       "id": "proof",
-      "text": "All that survives: a radio call of the last quarter, and a photo of paper reading 100.",
+      "text": "All that survives: radio of the last quarter, and a photo of paper reading 100.",
       "highlight": [
         "radio",
         "paper",
@@ -240,9 +240,9 @@
     },
     {
       "id": "loop",
-      "text": "64 years on, it is still the record, and still",
+      "text": "Decades later, it is still the record, and still",
       "highlight": [
-        "64",
+        "decades",
         "record,"
       ]
     }
@@ -259,7 +259,7 @@
       "url": "https://www.basketball-reference.com/boxscores/196203020NYK.html"
     },
     {
-      "claim": "Points by quarter 23, 18, 28, 31; 'The game was not televised, and no video footage of the game has been recovered'; only fourth-quarter radio audio survives (WCAU, Bill Campbell); Warriors PR man Harvey Pollack wrote '100' on a sheet of paper and AP photographer Paul Vathis photographed Chamberlain holding it; Chamberlain was 7 ft 1 in and began shooting free throws underhanded that season, free throws being his weakest skill: 'never on TV', 'a game you can never watch', 'a radio call of the last quarter', 'a photo of paper reading 100', 'His weakest shot: free throws', '7 ft 1 in'; checked 2026-12-16",
+      "claim": "Points by quarter 23, 18, 28, 31; 'The game was not televised, and no video footage of the game has been recovered'; only fourth-quarter radio audio survives (WCAU, Bill Campbell); Warriors PR man Harvey Pollack wrote '100' on a sheet of paper and AP photographer Paul Vathis photographed Chamberlain holding it; Chamberlain was 7 ft 1 in and began shooting free throws underhanded that season, free throws being his weakest skill: 'never on TV', 'a game you can never watch', 'radio of the last quarter', 'a photo of paper reading 100', 'His weakest shot: free throws', '7 ft 1 in'; checked 2026-12-16",
       "source": "Wikipedia, Wilt Chamberlain's 100-point game",
       "url": "https://en.wikipedia.org/wiki/Chamberlain%27s_100-point_game"
     },
@@ -269,12 +269,12 @@
       "url": "https://www.npr.org/2012/03/02/147830374/50-years-later-no-one-rivals-basketball-scoring-record"
     },
     {
-      "claim": "Chamberlain 'hit 21 of 22 of his underhanded free throws in the first three quarters'; 'there was no television coverage'; the famous photo shows him in the locker room with '100' scribbled by Harvey Pollack, taken after the game: 'shot underhand', 'Photo: taken after the game'; checked 2026-12-16",
+      "claim": "Chamberlain 'hit 21 of 22 of his underhanded free throws in the first three quarters'; 'there was no television coverage'; the famous photo shows him in the locker room with '100' scribbled by Harvey Pollack, taken after the game: 'underhand', 'Photo: taken after the game'; checked 2026-12-16",
       "source": "History.com, Christopher Klein, Wilt Chamberlain's epic evening",
       "url": "https://www.history.com/articles/wilt-chamberlains-epic-evening"
     },
     {
-      "claim": "NBA single-game points leaders: Wilt Chamberlain 100 (1962-03-02), Bam Adebayo 83 (2026-03-10), Kobe Bryant 81 (2006-01-22); no one else has reached 100: 'the NBA's only 100-point night', 'The closest anyone has come since is 83', 'it is still the record'; 1962 to 2026 is 64 years: '64 years on' (true until March 2, 2027); checked 2026-12-16",
+      "claim": "NBA single-game points leaders: Wilt Chamberlain 100 (1962-03-02), Bam Adebayo 83 (2026-03-10), Kobe Bryant 81 (2006-01-22); no one else has reached 100: 'the NBA's only 100-point night', 'The closest anyone has come since is 83', 'it is still the record'; the record has stood since 1962: 'Decades later, it is still the record'; checked 2026-12-16",
       "source": "Basketball-Reference.com, NBA Single Game Leaders and Records for Points",
       "url": "https://www.basketball-reference.com/leaders/pts_game.html"
     },
