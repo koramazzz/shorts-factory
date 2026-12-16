@@ -4,6 +4,7 @@ and how seconds map to frames. Pure Python (no bpy), so scene timing is testable
 The timeline is the one the pipeline exported with the job: scenes with a start, a duration and
 their words ({"w", "t0", "t1"}, seconds from the scene's start), plus the total length.
 """
+import math
 import re
 
 
@@ -28,6 +29,11 @@ class Timing:
 
     def frame(self, seconds: float) -> int:
         return round(seconds * self.fps)
+
+    def first_frame(self, seconds: float) -> int:
+        """The first frame showing a moment at or after seconds (a cut's first frame): rounded up,
+        so the frame never shows what came before it."""
+        return math.ceil(round(seconds * self.fps, 6))
 
     def scene(self, scene_id: str) -> tuple:
         """(start, end) of a scene in video seconds."""

@@ -23,13 +23,14 @@ def _paths(target):
 def bake(timing, update, targets, cuts=()):
     """update(t) poses the scene for video second t; every frame of the video gets keyed.
 
-    cuts: video seconds where the picture cuts to a new shot. Motion blur samples between frames,
-    so across a cut it would smear the two shots together: the last frame before a cut holds its
-    pose, and the new shot's pose is keyed half a frame later."""
+    cuts: video seconds where the picture cuts to a new shot; the new shot starts on the first
+    frame at or after the cut. Motion blur samples between frames, so across a cut it would smear
+    the two shots together: the last frame before a cut holds its pose, and the new shot's pose is
+    keyed half a frame later."""
     scene = bpy.context.scene
     scene.frame_start, scene.frame_end = 0, timing.frames - 1
     keyed = [_paths(t) for t in targets]
-    cut_frames = {timing.frame(c) for c in cuts if 0 < timing.frame(c) < timing.frames}
+    cut_frames = {timing.first_frame(c) for c in cuts if 0 < timing.first_frame(c) < timing.frames}
 
     def key(frame, t):
         update(t)

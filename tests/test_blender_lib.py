@@ -26,6 +26,13 @@ def test_frames_and_seconds(timing):
     assert timing.frames == 120 and timing.time(45) == 1.5 and timing.frame(1.51) == 45
 
 
+@pytest.mark.parametrize("seconds, frame", [(1.5, 45), (1.51, 46), (1.499, 45), (1.4667, 45), (0.0, 0),
+                                            (0.1, 3)])        # 0.1 s is 3.0000000000000004 frames
+def test_first_frame_rounds_a_cut_up_to_the_frame_that_shows_it(timing, seconds, frame):
+    assert timing.first_frame(seconds) == frame
+    assert timing.time(timing.first_frame(seconds)) >= seconds - 1e-9
+
+
 def test_at_finds_the_first_spoken_match_in_video_seconds(timing):
     assert timing.at("watch") == 0.25
     assert timing.at("Watch", "break") == 2.1                       # within one scene

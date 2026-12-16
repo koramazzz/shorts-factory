@@ -170,7 +170,7 @@ class Camera:
     def _time(timing, key):
         """A key's video second; a cut lands on the whole frame rig.bake treats as its first."""
         t = _when(timing, key["when"])
-        return timing.time(timing.frame(t)) if key.get("cut") else t
+        return timing.time(timing.first_frame(t)) if key.get("cut") else t
 
     def _look(self, key):
         if key["look"] == "ball":
