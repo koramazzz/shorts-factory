@@ -1,15 +1,19 @@
 {
  "id": "sport-wilt-100",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-wilt-100.py",
  "commit": "38cc41fdff60367219b889223ff89eb018a086b1",
  "created": "2026-12-16T14:50:56+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-16T19:33:02+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-16T20:19:32+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-wilt-100/blender.mp4",
+  "ref": "7ca3a9fdde0019b8037c4a9c3ec2886cb9eb4e6b",
+  "render_seconds": 2756.7
+ },
  "video": {
   "width": 1080,
   "height": 1920,
