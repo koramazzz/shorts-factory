@@ -1,15 +1,19 @@
 {
  "id": "sport-curveball",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-curveball.py",
  "commit": "4b22de76b61bc4ba8800b917782af6ad21964341",
  "created": "2026-12-16T13:17:17+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-16T13:18:29+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-16T14:08:40+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-curveball/blender.mp4",
+  "ref": "ea2878a8178a6783ea80eaed7881b6a21a53005d",
+  "render_seconds": 2991.2
+ },
  "video": {
   "width": 1080,
   "height": 1920,
