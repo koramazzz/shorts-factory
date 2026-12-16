@@ -1,6 +1,7 @@
 """Light rigs. Stadium evening: a physical dusk sky low behind the stands for the ambient and the
 glow on the horizon, and the floodlights as a few soft, high, warm-white sun lamps from round the
-field. Azimuth 0 puts a lamp on the -Y side of the scene (behind home plate in the baseball kit),
+field. Indoor arena: a dark hall lit by a grid of soft rectangular lamps hung over the floor.
+Azimuth 0 puts a lamp on the -Y side of the scene (behind home plate in the baseball kit),
 shining toward +Y; azimuths turn counter-clockwise seen from above."""
 import math
 
@@ -56,3 +57,36 @@ def stadium_evening(rig=STADIUM_EVENING):
     """The look-test light: pass a modified copy of STADIUM_EVENING to move or dim the floods."""
     world(rig["sunElevationDeg"])
     floodlights(rig["floods"], rig["floodColor"])
+
+
+INDOOR_ARENA = {
+    "world": (0.004, 0.004, 0.005), "worldStrength": 1.0,
+    "lamps": {"grid": (3, 4), "spacingM": (7.0, 8.0), "heightM": 13.0, "sizeM": (3.0, 1.6), "watts": 1100.0},
+    "color": (1.0, 0.93, 0.82),
+}
+
+
+def indoor_arena(rig=INDOOR_ARENA):
+    """Overhead lamps in a grid centred over the origin, shining straight down; pass a modified copy
+    of INDOOR_ARENA to change the grid, height or power."""
+    w = bpy.data.worlds.new("hall")
+    w.use_nodes = True
+    bg = w.node_tree.nodes["Background"]
+    bg.inputs["Color"].default_value = (*rig["world"], 1.0)
+    bg.inputs["Strength"].default_value = rig["worldStrength"]
+    bpy.context.scene.world = w
+    L = rig["lamps"]
+    (nx, ny), (sx, sy) = L["grid"], L["spacingM"]
+    lamps = []
+    for i in range(nx):
+        for j in range(ny):
+            lamp = bpy.data.lights.new(f"arena lamp {i} {j}", "AREA")
+            lamp.shape = "RECTANGLE"
+            lamp.size, lamp.size_y = L["sizeM"]
+            lamp.energy = L["watts"]
+            lamp.color = rig["color"]
+            obj = bpy.data.objects.new(lamp.name, lamp)
+            obj.location = ((i - (nx - 1) / 2) * sx, (j - (ny - 1) / 2) * sy, L["heightM"])
+            bpy.context.scene.collection.objects.link(obj)
+            lamps.append(obj)
+    return lamps
