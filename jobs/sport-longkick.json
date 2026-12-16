@@ -1,0 +1,417 @@
+{
+ "id": "sport-longkick",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-longkick.py",
+ "commit": "02c77f007b1663aaff52080bf6376ed010f89598",
+ "created": "2026-12-16T14:49:16+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-longkick",
+  "format": "blender",
+  "ending": "follow",
+  "title": "How Midfield Became a 68-Yard Field Goal",
+  "description": "The longest field goal in NFL history was 68 yards, and it was snapped from midfield. Here is how field goal distance is measured, shown at true scale.\nThe snap was at the 50. The holder set the ball 8 yards behind it, and the goalposts stand at the back of the end zone, 10 yards past the goal line: 50 + 8 + 10 = 68 yards, about 62 meters, longer than an Olympic swimming pool.\nCam Little kicked it on November 2, 2025, in Las Vegas, on the last play of the first half, breaking Justin Tucker's 66-yard record from 2021. The crossbar it cleared is 10 feet high, the height of a basketball rim, and the uprights are 18 feet 6 inches apart.\nA 3D recreation at true scale: the players are generic figures, not likenesses. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+   "#shorts",
+   "#nfl",
+   "#fieldgoal",
+   "#football",
+   "#sports"
+  ],
+  "tags": [
+   "longest field goal in nfl history",
+   "68 yard field goal",
+   "longest field goal ever",
+   "how is field goal distance measured",
+   "field goal distance explained",
+   "nfl field goal record",
+   "cam little 68 yard field goal",
+   "why field goals add 17 yards",
+   "football field at true scale",
+   "nfl goal post dimensions",
+   "sports science shorts"
+  ],
+  "overlay": "doc",
+  "pronounce": {
+   "2025": "twenty twenty-five"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "From midfield, you would never call it a 68-yard kick. But the longest field goal in NFL history was exactly that. Why?",
+    "highlight": [
+     "midfield,",
+     "68-yard",
+     "why?"
+    ],
+    "fx": [],
+    "shots": [
+     {
+      "graphics": [
+       {
+        "kind": "title",
+        "kicker": "NFL record",
+        "headline": "Longest field goal"
+       }
+      ]
+     },
+     {
+      "word": "But",
+      "graphics": [
+       {
+        "kind": "stat",
+        "value": 68,
+        "suffix": " yards",
+        "label": "snapped from midfield",
+        "count": 1.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moment",
+    "text": "Las Vegas, 2025, the last play of the half.",
+    "highlight": [
+     "2025,",
+     "last"
+    ],
+    "graphics": [
+     {
+      "kind": "tag",
+      "text": "Cam Little \u00b7 Nov 2, 2025 \u00b7 Las Vegas"
+     }
+    ]
+   },
+   {
+    "id": "snap",
+    "text": "The snap is at the 50. The hold, 8 yards behind it.",
+    "highlight": [
+     "50.",
+     "8"
+    ],
+    "shots": [
+     {
+      "graphics": [
+       {
+        "kind": "tag",
+        "text": "Snap: the 50-yard line"
+       }
+      ]
+     },
+     {
+      "word": "The hold,",
+      "graphics": [
+       {
+        "kind": "tag",
+        "text": "Hold: 8 yards back"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "endzone",
+    "text": "Then the end zone. The posts stand at its back line, 10 yards deeper.",
+    "highlight": [
+     "end",
+     "10"
+    ],
+    "shots": [
+     {
+      "graphics": []
+     },
+     {
+      "word": "The posts",
+      "graphics": [
+       {
+        "kind": "tag",
+        "text": "End zone: 10 yards"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "total",
+    "text": "68 yards in all. 62 meters, longer than an Olympic pool.",
+    "highlight": [
+     "68",
+     "62",
+     "olympic"
+    ],
+    "shots": [
+     {
+      "graphics": [
+       {
+        "kind": "stat",
+        "value": 68,
+        "suffix": " yards",
+        "label": "50 + 8 + 10",
+        "count": 0.9
+       }
+      ]
+     },
+     {
+      "word": "longer",
+      "graphics": [
+       {
+        "kind": "bars",
+        "scale": "linear",
+        "highlight": 1,
+        "items": [
+         {
+          "label": "Olympic pool",
+          "value": 50,
+          "text": "50 m"
+         },
+         {
+          "label": "This kick",
+          "value": 62.2,
+          "text": "62 m"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "target",
+    "text": "The target: a bar as high as a basketball rim, posts 18 feet 6 inches apart.",
+    "highlight": [
+     "basketball",
+     "18"
+    ],
+    "shots": [
+     {
+      "graphics": [
+       {
+        "kind": "tag",
+        "text": "Crossbar: 10 feet up, like a rim"
+       }
+      ]
+     },
+     {
+      "word": "posts",
+      "graphics": [
+       {
+        "kind": "tag",
+        "text": "Gap: 18 feet 6 inches"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kick",
+    "text": "Cam Little's kick climbs, falls, and clears it comfortably.",
+    "highlight": [
+     "climbs,",
+     "clears"
+    ],
+    "shots": [
+     {
+      "graphics": []
+     },
+     {
+      "word": "clears",
+      "graphics": [
+       {
+        "kind": "tag",
+        "text": "Old record: 66 yards (Justin Tucker, 2021)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "close",
+    "text": "On a field goal, the end zone counts too. That is how midfield becomes 68. Follow for more.",
+    "highlight": [
+     "end",
+     "68."
+    ],
+    "shots": [
+     {
+      "graphics": []
+     },
+     {
+      "word": "Follow",
+      "graphics": [
+       {
+        "kind": "follow",
+        "text": "Follow for more"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "Longest field goal in NFL history: 68 yards by Cam Little (Jacksonville) vs the Raiders on 2 November 2025, a league record, on the last play of the first half (end of the 2nd quarter); previous record Justin Tucker's 66 yards (2021): 'the longest field goal in NFL history', '68-yard', 'the last play of the half'; checked 2026-12-16",
+    "source": "Pro Football Hall of Fame, Jaguars kicker Cam Little sets NFL record with 68-yard field goal vs. Raiders (2 November 2025)",
+    "url": "https://www.profootballhof.com/news/jaguars-kicker-cam-little-sets-nfl-record-with-68-yard-field-goal-vs-raiders"
+   },
+   {
+    "claim": "Kick made at Allegiant Stadium in Las Vegas on 2 November 2025 with no time left in the first half: 'Las Vegas, 2025'; checked 2026-12-16",
+    "source": "NFL.com, Jaguars' Cam Little doesn't believe his 68-yard record will be broken",
+    "url": "https://www.nfl.com/news/jaguars-cam-little-doesn-t-believe-his-68-yard-record-will-be-broken"
+   },
+   {
+    "claim": "Still the regular-season record in December 2026 (68 yards, then Little's 67 outdoors in January 2026 and Tucker's 66); preseason kicks (Little's 70 in August 2025, Butker's 69 in August 2026) are not counted in the NFL's official record books: 'the longest field goal in NFL history'; checked 2026-12-16",
+    "source": "Wikipedia, List of longest NFL field goals (copy of 14 December 2026)",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_NFL_field_goals"
+   },
+   {
+    "claim": "'The Jaguars literally snapped the ball from midfield on Little's record-setting kick': 'From midfield', 'The snap is at the 50'; checked 2026-12-16",
+    "source": "CBS Sports, Cam Little drills record-setting 68-yard field goal: NFL kickers explain why we're seeing so many longer kicks",
+    "url": "https://cbssports.com/nfl/news/why-nfl-is-seeing-more-long-field-goals-kickers-admit-rule-change-adding-distance-to-kicks"
+   },
+   {
+    "claim": "The drive reached the Raiders' 50-yard line; Lawrence spiked the ball with 0:05 left and Little made the kick on the next play, 'crossing the cross bar relatively comfortably': 'clears it comfortably'; checked 2026-12-16",
+    "source": "Jaguars.com, Five key plays that defined Jaguars at Raiders in Week 9",
+    "url": "https://www.jaguars.com/news/k000504-five-key-plays-that-defined-jaguars-at-raiders-in-week-9"
+   },
+   {
+    "claim": "A field goal's length is measured from where the holder placed the ball to the goalposts, which stand over the end line at the back of the 10-yard end zone; the holder sets up about 7 to 8 yards behind the line of scrimmage. So 68 - 50 (snap to goal line) - 10 (end zone) = 8: 'The hold, 8 yards behind it', 'its back line, 10 yards deeper', '68 yards in all'; checked 2026-12-16",
+    "source": "Wikipedia, Field goal",
+    "url": "https://en.wikipedia.org/wiki/Field_goal"
+   },
+   {
+    "claim": "NFL Official Playing Rules: field 360 x 160 ft with 10-yard end zones; the crossbar is centred over the end line, 18 ft 6 in long, its top 10 ft above the ground; uprights 35 ft above the crossbar: 'a bar ... 10 feet', 'posts 18 feet 6 inches apart' (also every field and ball size in renderer/blender/sports/football.py); checked 2026-12-16",
+    "source": "NFL Official Playing Rules 2021, Rule 1 (The Field) and Rule 2 (The Ball)",
+    "url": "https://operations.nfl.com/media/5427/2021-nfl-rulebook.pdf"
+   },
+   {
+    "claim": "The basket ring's upper edge is 10 ft above the floor, the same height as the crossbar's top: 'a bar as high as a basketball rim'; checked 2026-12-16",
+    "source": "NBA Official Rules, Rule No. 1: Court Dimensions, Equipment",
+    "url": "https://official.nba.com/rule-no-1-court-dimensions-equipment/"
+   },
+   {
+    "claim": "68 yards x 0.9144 m = 62.18 m: '62 meters'; an Olympic-size pool (World Aquatics) is 50 m long: 'longer than an Olympic pool'; checked 2026-12-16",
+    "source": "Wikipedia, Olympic-size swimming pool",
+    "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool"
+   },
+   {
+    "claim": "For a right-footed kicker the holder holds the ball with his left hand, his right knee toward the snapper (the scene kneels him on the ball's right, facing the snapper); the ball's flight in the scene is an illustrative ballistic arc over the bar, no height is stated; checked 2026-12-16",
+    "source": "Kicking System, How to place hold for field goals",
+    "url": "https://kickingsystem.com/2010/10/13/how-to-place-hold-for-field-goals/"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 3,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
