@@ -170,7 +170,7 @@ def test_a_word_misheard_as_a_close_word_and_another_is_not_extra_speech(check):
 
 
 def test_sound_tags_are_not_words(check):
-    for tag in ("[BUZZER]",):
+    for tag in ("[BUZZER]", "(buzzer buzzes)"):
         result, reasons = run("Then it pulled the plug.", spread(f"Then it pulled the plug. {tag}"), check)
         assert result.extra == [] and reasons == [], tag
 

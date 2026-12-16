@@ -46,7 +46,7 @@ NUMBER_MARK = "#"
 DIGITS = re.compile(r"\d[\d,]*(\.\d+)?")
 ORDINAL_DIGITS = re.compile(r"(\d[\d,]*)(st|nd|rd|th)")
 SPLITS = re.compile("[-\u2010-\u2015/]+")              # hyphens, dashes and slashes join words
-SOUND_TAG = re.compile(r"\s*[\[(][^\])]*[\])]\s*")     # "[MUSIC]", "(buzzer)"
+TAG_OPEN, TAG_CLOSE = ("[", "("), ("]", ")")              # the recogniser's sound tags: "[MUSIC]", "(buzzer buzzes)"
 
 
 @dataclass
@@ -264,12 +264,23 @@ def _same_words(a: list, b: list, ratio: float) -> bool:
     return ja == jb or (sorted((len(a), len(b))) == [1, 2] and _similar(ja, jb, ratio))
 
 
+def _without_sound_tags(heard: list) -> list:
+    out, inside = [], False
+    for h in heard:
+        word = h[0].strip()
+        if inside or word.startswith(TAG_OPEN):
+            inside = not word.endswith(TAG_CLOSE)
+        else:
+            out.append(h)
+    return out
+
+
 def compare(text: str, heard: list, duration: float, voiced, cfg: dict) -> Comparison:
     """text: the script the voice read; heard: [(word, t0, t1)] from the recogniser (clip seconds);
     duration: the clip's seconds; voiced(t0, t1): seconds of voiced audio in that span;
     cfg: config voice.fidelity."""
     script = tokens(text.split(), cfg["symbols"])
-    heard = [h for h in heard if not SOUND_TAG.fullmatch(h[0])]
+    heard = _without_sound_tags(heard)
     heard_tokens = tokens([h[0] for h in heard], cfg["symbols"], [(h[1], h[2]) for h in heard])
     result = Comparison(len(script))
     least = cfg["min_word_seconds"]
