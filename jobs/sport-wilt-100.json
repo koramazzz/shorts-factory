@@ -1,6 +1,6 @@
 {
  "id": "sport-wilt-100",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-wilt-100.py",
  "commit": "38cc41fdff60367219b889223ff89eb018a086b1",
  "created": "2026-12-16T14:50:56+00:00",
@@ -418,5 +418,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-16T20:22:19+00:00"
 }
