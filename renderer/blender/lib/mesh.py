@@ -1,5 +1,5 @@
 """Mesh builders every kit uses: an object from vertices and faces, round patches of ground, boxes,
-flat strips (chalk lines) and tapered capsules (limbs). Blender coordinates: metres, Z up."""
+flat strips (chalk lines), tapered capsules (limbs) and turned shapes (bats, arrows). Blender coordinates: metres, Z up."""
 import math
 
 import bpy
@@ -87,4 +87,14 @@ def capsule(name, length, r_top, r_bottom, mat, segments=24, cap_rings=6):
         faces += [(o + j, o + (j + 1) % segments, n + (j + 1) % segments, n + j) for j in range(segments)]
     last = 1 + (len(rings) - 1) * segments
     faces += [(last + j, last + (j + 1) % segments, top) for j in range(segments)]
+    return mesh_object(name, verts, faces, mat)
+
+
+def lathe(name, profile, segments, mat):
+    """A shape turned round the Z axis: profile is [(z, radius)] from one end to the other (a radius
+    of 0 closes that end)."""
+    verts = [(r * math.cos(2 * math.pi * j / segments), r * math.sin(2 * math.pi * j / segments), z)
+             for z, r in profile for j in range(segments)]
+    faces = [(i * segments + j, i * segments + (j + 1) % segments, (i + 1) * segments + (j + 1) % segments,
+              (i + 1) * segments + j) for i in range(len(profile) - 1) for j in range(segments)]
     return mesh_object(name, verts, faces, mat)
