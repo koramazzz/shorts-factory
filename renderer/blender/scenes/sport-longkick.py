@@ -1,5 +1,5 @@
 """The longest field goal in NFL history at true scale: snapped at midfield, held 8 yards behind it,
-flown through the end zone to posts on the end line, 68 yards in all.
+flown through the end zone to posts on the end line, 68 yards in all, under the stadium's dome.
 
 The field goal unit lines up at midfield (faceless figures in a neutral kit), glowing strips measure
 the snap-to-hold 8 yards, the 50 to the goal line and the end zone's 10, the camera visits the posts,
@@ -184,8 +184,8 @@ class Camera:
 
 
 def build(timing):
-    football.field()
-    lighting.stadium_evening()
+    football.field(dome=True)
+    lighting.indoor_arena(football.DOME_LIGHTS)
     snap_x = football.yard_line_x(CFG["snapYards"])
     spot = (football.yard_line_x(CFG["snapYards"] + CFG["holdBackYards"]), 0.0)
     half = football.DIMENSIONS["ballLengthM"] / 2

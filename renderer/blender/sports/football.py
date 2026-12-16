@@ -56,6 +56,10 @@ LOOK = {
                 "decks": [{"rows": 14, "depthM": 0.85, "riseM": 0.42}, {"rows": 12, "depthM": 0.85, "riseM": 0.58}],
                 "suiteM": 3.4, "suiteDepthM": 4.0,
                 "roofSetbackM": 2.0, "roofClearM": 3.5, "roofM": 1.6, "roofDepthM": 16.0},
+    # a fixed roof (Allegiant Stadium, Las Vegas, is a domed stadium): its rise above the bowl's
+    # rim, panels glowing faintly with daylight between dark ribs
+    "dome": {"riseM": 22.0, "rings": 24, "ribM": 14.0, "ribShare": 0.96, "panel": (0.42, 0.43, 0.44),
+             "rib": (0.03, 0.03, 0.035), "rough": 0.8, "glow": 0.35},
     "ball": {"rings": 96, "segments": 64, "panels": 4, "laceSeamDeg": 0.0,
              "laces": 8, "laceSpanM": 0.10, "laceLengthM": 0.025, "laceWidthM": 0.0032, "laceLiftM": 0.0012,
              "spineWidthM": 0.0045,
@@ -74,6 +78,12 @@ OUTFIT = {
                "pads": {"from": 0.70, "to": 0.80, "extra": 0.022}},
     "pants": {"top": 0.573, "hem": 0.27, "offset": 0.0141, "smooth": 50, "gap": 0.0054,
               "folds": (0.0032, 14.8), "solid": 0.0016},
+}
+# the dome's light: big soft lamps hung in a grid under the roof (see lighting.indoor_arena)
+DOME_LIGHTS = {
+    "world": (0.01, 0.01, 0.012), "worldStrength": 1.0,
+    "lamps": {"grid": (5, 3), "spacingM": (24.0, 20.0), "heightM": 38.0, "sizeM": (8.0, 5.0), "watts": 9000.0},
+    "color": (1.0, 0.95, 0.88),
 }
 # poses for the figure (lib/skeleton.py: joint angles in degrees): the kicker's stance, run-up
 # strides, plant, contact and follow-through; the holder kneeling; a lineman blocking
@@ -134,8 +144,9 @@ def yard_line_x(yards_from_goal, end=1):
     return goal_line_x(end) - end * yards_from_goal * DIMENSIONS["yardM"]
 
 
-def field():
-    """Turf, every painted mark, both goalposts and the stadium bowl."""
+def field(dome=False):
+    """Turf, every painted mark, both goalposts and the stadium bowl; with dome, a fixed roof over
+    it (light it with lighting.indoor_arena(DOME_LIGHTS))."""
     L = LOOK
     turf = materials.grass(**L["turf"])
     paint = materials.chalk(**L["paint"])
@@ -146,6 +157,8 @@ def field():
     for end in (-1, 1):
         goalpost(end)
     _stadium()
+    if dome:
+        _dome()
 
 
 def _marking_rects():
@@ -371,6 +384,40 @@ def _stadium():
     seg_mat = [keys.index(prof[i + 1][2]) for i in range(n - 1)]
     for f, p in enumerate(o.data.polygons):
         p.material_index = seg_mat[f % (n - 1)]
+
+
+def _dome():
+    """A shallow roof from the bowl's rim to a crown over midfield: light translucent panels
+    between dark ribs that run out from the crown and round in rings."""
+    S, R = LOOK["stadium"], LOOK["dome"]
+    d, eave, _ = _stadium_profile(S["cornerM"])[-1]
+    path = _bowl_path()
+    verts = []
+    for i in range(R["rings"] + 1):
+        k = i / R["rings"]                                   # 0 at the rim, 1 at the crown
+        for (cx, cy), (nx, ny) in path:
+            out = (1 - k) * d
+            verts.append(((cx + nx * out) * (1 - k), (cy + ny * out) * (1 - k), eave + R["riseM"] * (1 - (1 - k) ** 2)))
+    n = len(path)
+    faces = [(i * n + j, i * n + j + 1, (i + 1) * n + j + 1, (i + 1) * n + j)
+             for i in range(R["rings"]) for j in range(n - 1)]
+    mesh.mesh_object("dome", verts, faces, _roof(), smooth=True)
+
+
+def _roof():
+    """Roof panels between ribs: bands of rib colour every ribM across both directions."""
+    R = LOOK["dome"]
+
+    def build(g):
+        ribs = [g.node("ShaderNodeTexWave", {"Vector": g.coords(), "Scale": 1.0 / R["ribM"]},
+                       wave_type="BANDS", bands_direction=axis) for axis in ("X", "Y")]
+        lines = g.math("MAXIMUM", (g.math("GREATER_THAN", (ribs[0], "Factor"), R["ribShare"]), 0),
+                       (g.math("GREATER_THAN", (ribs[1], "Factor"), R["ribShare"]), 0))
+        col = g.mix((lines, 0), R["panel"] + (1,), R["rib"] + (1,))
+        return g.principled(Base_Color=col, Roughness=R["rough"], Emission_Color=col,
+                            Emission_Strength=R["glow"])
+
+    return material("roof", build)
 
 
 # ---- ball ----
