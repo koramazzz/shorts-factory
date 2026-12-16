@@ -110,13 +110,15 @@ def test_whisper_aligner_rejects_a_missed_sentence(cfg):
     heard = [("All", 0.0, 0.3), ("of", 0.3, 0.4), ("it", 0.4, 0.5), ("is", 0.5, 0.6), ("filled", 0.6, 1.2),
              ("with", 1.2, 1.4), ("ice.", 1.4, 3.0)]
     with pytest.raises(ValueError, match="And it is not empty."):
-        whisper_aligner(cfg, heard)(np.zeros(3000, dtype=np.float32), 1000, script)
+        aligner = whisper_aligner(cfg, heard)
+        aligner.times(aligner.hear(np.zeros(3000, dtype=np.float32), 1000, script), script, 3.0)
 
 
 def test_whisper_aligner_returns_heard_times(cfg):
     script = "Mount Everest is tall.".split()
     heard = [("Mount", 0.1, 0.4), (" Everest", 0.4, 0.9), ("is", 0.95, 1.1), ("tall.", 1.1, 1.5)]
-    times = whisper_aligner(cfg, heard)(np.zeros(2000, dtype=np.float32), 1000, script)
+    aligner = whisper_aligner(cfg, heard)
+    times = aligner.times(aligner.hear(np.zeros(2000, dtype=np.float32), 1000, script), script, 2.0)
     assert times == [(0.1, 0.4), (0.4, 0.9), (0.95, 1.1), (1.1, 1.5)]
 
 
@@ -132,26 +134,30 @@ def test_make_aligner_disabled(tmp_path):
 
 
 class Engine:
-    def speak(self, text):
+    def speak(self, text, take=0):
         return np.ones(1000, dtype=np.float32), 1000
 
 
-def test_narrate_uses_aligner_with_lead_offset(cfg):
-    calls = []
-
-    def aligner(audio, rate, words):
-        calls.append(words)
-        return [(0.1 * i, 0.1 * i + 0.05) for i in range(len(words))]
-
-    n = narrate(cfg, [{"text": "one two"}], engine=Engine(), aligner=aligner)
+def test_narrate_uses_aligner_with_lead_offset(cfg, recogniser):
+    heard = [("one", 0.1, 0.4), ("two", 0.5, 0.9)]
+    n = narrate(cfg, [{"text": "one two"}], engine=Engine(), aligner=recogniser([heard]))
     lead = cfg["voice"]["lead_in"]
-    assert calls == [["one", "two"]]
-    assert n.scenes[0]["words"][1] == {"w": "two", "t0": round(lead + 0.1, 3), "t1": round(lead + 0.15, 3)}
+    assert n.scenes[0]["words"][1] == {"w": "two", "t0": round(lead + 0.5, 3), "t1": round(lead + 0.9, 3)}
 
 
-def test_narrate_falls_back_when_alignment_fails(cfg):
-    def broken(audio, rate, words):
-        raise RuntimeError("model crashed")
+def test_narrate_falls_back_when_alignment_fails(cfg, recogniser):
+    class Implausible(recogniser):
+        def times(self, heard, script_words, duration):
+            raise ValueError("heard timings exceed 6 words a second")
 
-    n = narrate(cfg, [{"text": "one two"}], engine=Engine(), aligner=broken)
+    n = narrate(cfg, [{"text": "one two"}], engine=Engine(), aligner=Implausible())
+    assert [w["w"] for w in n.scenes[0]["words"]] == ["one", "two"]
+
+
+def test_narrate_estimates_when_listening_fails(cfg, recogniser):
+    class Broken(recogniser):
+        def hear(self, audio, rate, script_words):
+            raise RuntimeError("model crashed")
+
+    n = narrate(cfg, [{"text": "one two"}], engine=Engine(), aligner=Broken())
     assert [w["w"] for w in n.scenes[0]["words"]] == ["one", "two"]

@@ -67,7 +67,9 @@ def plausible(times: list, max_words_per_second: float, stretches: list = ()) ->
 
 
 class WhisperAligner:
-    """Callable: (audio, rate, script_words) -> [(t0, t1)] relative to the clip start."""
+    """hear() lists the words the recogniser hears in a clip; times() places the script's words on
+    them. The narration hears each clip once and uses what it heard for both the timings and the
+    fidelity check (fidelity.py)."""
 
     def __init__(self, cfg: dict, models_dir):
         from faster_whisper import WhisperModel
@@ -75,16 +77,20 @@ class WhisperAligner:
         self.model = WhisperModel(cfg["model"], device="cpu", compute_type=cfg["compute_type"],
                                   download_root=str(models_dir / "whisper"))
 
-    def __call__(self, audio: np.ndarray, rate: int, script_words: list) -> list:
+    def hear(self, audio: np.ndarray, rate: int, script_words: list) -> list:
+        """[(word, t0, t1)] in seconds from the clip start."""
         target = self.cfg["rate"]
         n = int(len(audio) * target / rate)
         mono16k = np.interp(np.arange(n) / target, np.arange(len(audio)) / rate, audio).astype(np.float32)
         segments, _ = self.model.transcribe(mono16k, language=self.cfg["language"], word_timestamps=True,
                                             beam_size=self.cfg["beam_size"], vad_filter=False,
                                             initial_prompt=" ".join(script_words))
-        heard = [(w.word, w.start, w.end) for s in segments for w in (s.words or [])]
+        return [(w.word, w.start, w.end) for s in segments for w in (s.words or [])]
+
+    def times(self, heard: list, script_words: list, duration: float) -> list:
+        """[(t0, t1)] per script word; raises ValueError when the heard timings are implausible."""
         known = match_heard(script_words, heard)
-        times = fill_unheard(known, script_words, len(audio) / rate)
+        times = fill_unheard(known, script_words, duration)
         unheard = unheard_runs(known)
         limit = self.cfg["max_words_per_second"]
         if not plausible(times, limit, unheard):

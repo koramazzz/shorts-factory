@@ -58,7 +58,7 @@ def timed_words(text: str, audio: np.ndarray, rate: int, lead: float, aligner) -
     words, speech = text.split(), len(audio) / rate
     if aligner:
         try:
-            times = aligner(audio, rate, words)
+            times = aligner.times(aligner.hear(audio, rate, words), words, speech)
             return [{"w": w, "t0": round(lead + t0, 3), "t1": round(lead + t1, 3)} for w, (t0, t1) in zip(words, times)]
         except Exception as exc:
             log.warning("alignment failed for %r, estimating: %s", text[:40], exc)
@@ -67,7 +67,8 @@ def timed_words(text: str, audio: np.ndarray, rate: int, lead: float, aligner) -
 
 def narrate(cfg, scenes: list, engine=None, aligner=False, pronounce=None) -> Narration:
     """engine: a speech engine (voices.py), default the configured one.
-    aligner: a callable, None for estimated timings, or False (default) to use the configured one.
+    aligner: a recogniser (align.WhisperAligner: hear, times), None for estimated timings, or False
+    (default) to use the configured one.
     pronounce: script words the voice should read differently (see respell)."""
     v = cfg["voice"]
     engine = engine or make_engine(cfg)
