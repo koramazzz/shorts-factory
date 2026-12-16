@@ -288,6 +288,14 @@ class Figure:
         if facing_deg is not None:
             self.root.rotation_euler = (0.0, 0.0, math.radians(facing_deg))
 
+    def fingertip(self, side, finger=2):
+        """World position of a fingertip as posed now (finger 1 is the thumb, 2 the index)."""
+        d, S = body(), RIG["sides"][side]
+        bone = f"finger{finger}-3{S}"
+        m, t = self.skeleton.transform(bone)
+        tail = d["bone_tail"][d["bone_names"].index(bone)] * self.h
+        return list(self.root.matrix_basis @ Vector(m @ tail + t))
+
     def plant(self, ground=0.0):
         """Raise or lower the figure so its lower ankle is as high above ground as when standing
         (bent knees sink the body instead of lifting the feet). Pose it first."""

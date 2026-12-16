@@ -8,6 +8,7 @@ Every move is timed to the narration's words."""
 import math
 
 import bpy
+from mathutils import Vector
 
 from lib import camera, lighting, mesh, rig
 from lib.figure import Figure
@@ -30,10 +31,9 @@ CFG = {
     "heightM": 1.85,
     "kicker": {"stanceBackM": 2.3, "stanceSideM": 1.5, "plantBackM": 0.32, "plantSideM": 0.3,
                "backswingS": 0.16, "followS": 0.35},
-    "holder": {"sideM": 0.55, "wristAboveTipM": 0.05,
-               "search": {"waist": (15, 55, 9), "shoulderX": (-70, 10, 9), "shoulderY": (-50, 0, 6)}},
+    # the holder kneels at sideM to the right of the ball, his left index fingertip on its top tip
+    "holder": {"sideM": 0.5, "backM": 0.12, "elbowPole": (0.3, 0.6, -0.2), "tries": 4},
     "line": {"count": 7, "spacingM": 0.95, "backM": 0.55, "wingBackM": 1.3, "wingOutM": 1.0},
-    "kneelRootDropM": 0.475,          # the kneeling holder's root sits this far below the ground
     "fStop": 4.0,
     # Camera keys: when (see _when), eye, look (a point, or "ball"), vertical fov; "cut" jumps to the
     # key instead of gliding into it.
@@ -96,35 +96,24 @@ class Glow:
         self.obj.scale = (ease(progress(t, start, start + CFG["glow"]["growS"])), 1.0, 1.0)
 
 
-def _holder(spot, ball_top):
-    """The kneeling holder beside the ball, facing the snapper, his left hand on the ball's top tip:
-    the arm and lean are searched so the wrist reaches the tip, then he is placed there."""
-    H, P = CFG["holder"], football.POSES
+def _holder(spot, tip):
+    """The kneeling holder beside the ball, facing the snapper, his left index fingertip on the
+    ball's top tip: he kneels sideM to the ball's right, then his arm reaches until the fingertip
+    (not the wrist) lands on the tip."""
+    H = CFG["holder"]
     fig = Figure("holder", CFG["heightM"], CFG["kit"], facing_deg=90, outfit=football.OUTFIT)
     football.dress(fig)
-    drop = CFG["kneelRootDropM"]
-    target_z = ball_top + H["wristAboveTipM"]
-    best = None
-    s = H["search"]
-    for w in _steps(*s["waist"]):
-        for sx in _steps(*s["shoulderX"]):
-            for sy in _steps(*s["shoulderY"]):
-                pose = {**P["kneel"], "waist": (w, 0, 0), "shoulder_l": (sx, sy, 0)}
-                fig.place((0, 0, -drop))
-                fig.pose(pose)
-                wx, wy, wz = fig.position("wrist_l")
-                side = wy                                     # how far left of his root the hand is
-                err = abs(wz - target_z) + abs(side - H["sideM"]) * 0.5
-                if best is None or err < best[0]:
-                    best = (err, pose, wx, wy)
-    _, pose, wx, wy = best
-    fig.pose(pose)
-    fig.place((spot[0] - wx, spot[1] - wy, -drop))
+    left = fig.root.matrix_basis.to_3x3() @ Vector((1.0, 0.0, 0.0))
+    forward = fig.root.matrix_basis.to_3x3() @ Vector((0.0, -1.0, 0.0))
+    fig.place(Vector((spot[0], spot[1], 0.0)) - left * H["sideM"] - forward * H["backM"])
+    fig.pose(football.POSES["kneel"])
+    fig.plant()
+    wrist = Vector(tip)
+    pole = fig.root.matrix_basis.to_3x3() @ Vector(H["elbowPole"])
+    for _ in range(H["tries"]):
+        fig.reach("_l", wrist, pole)
+        wrist += Vector(tip) - Vector(fig.fingertip("_l"))
     return fig
-
-
-def _steps(lo, hi, n):
-    return [lo + (hi - lo) * i / (n - 1) for i in range(n)]
 
 
 def _line(snap_x):
@@ -195,7 +184,7 @@ def build(timing):
     ball.rotation_euler = (0.0, -tilt, 0.0)
     ball.location = rest
 
-    _holder(spot, 2 * half * math.cos(tilt))
+    _holder(spot, (spot[0] - 2 * half * math.sin(tilt), spot[1], 2 * half * math.cos(tilt)))
     _line(snap_x)
     K = CFG["kicker"]
     kicker = Figure("kicker", CFG["heightM"], CFG["kit"], outfit=football.OUTFIT)
