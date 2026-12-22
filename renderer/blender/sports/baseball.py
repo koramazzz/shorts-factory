@@ -14,7 +14,7 @@ import bpy
 import numpy as np
 from mathutils import Vector
 
-from lib import gear, materials, mesh, poses
+from lib import crowd, gear, materials, mesh, poses
 from lib.figure import Figure, body
 from lib.motion import lerp, lerp3
 from lib.nodes import material
@@ -27,6 +27,7 @@ DIMENSIONS = {
     "batLengthM": 0.864, "batBarrelM": 0.0635,
 }
 
+SEATS = "seats"                       # the profile steps people sit on
 LOOK = {
     "groundM": 400.0,
     "lift": {"clay": 0.004, "chalk": 0.007, "foul": 0.006},
@@ -175,7 +176,7 @@ def field():
     D, L = DIMENSIONS, LOOK
     mats = {"grass": materials.grass(), "clay": materials.clay(), "chalk": materials.chalk(),
             "rubber": materials.plain("rubber", "rubber"), "padding": materials.plain("padding", "padding"),
-            "stands": materials.stands(), "crowd": materials.crowd(), "suites": materials.plain("glass", "glass"), "lamps": materials.lamps()}
+            "stands": materials.stands(), "suites": materials.plain("glass", "glass"), "lamps": materials.lamps()}
     g = L["groundM"] / 2
     mesh.mesh_object("grass", [(-g, -g, 0), (g, -g, 0), (g, g, 0), (-g, g, 0)], [(0, 1, 2, 3)], mats["grass"])
 
@@ -226,7 +227,7 @@ def _stadium_profile(r0):
             prof += [(d, h + S["suiteM"], "suites"), (d + S["suiteDepthM"], h + S["suiteM"], "stands")]
         for _ in range(deck["rows"]):
             d, h, _ = prof[-1]
-            prof += [(d, h + deck["riseM"], "crowd"), (d + deck["depthM"], h + deck["riseM"], "crowd")]
+            prof += [(d, h + deck["riseM"], SEATS), (d + deck["depthM"], h + deck["riseM"], SEATS)]
     d, h, _ = prof[-1]
     return prof + [(d + S["roofSetbackM"], h + S["roofClearM"], "stands"),
                    (d + S["roofSetbackM"], h + S["roofClearM"] + S["roofM"], "lamps"),
@@ -238,10 +239,12 @@ def _stadium(mats):
     and a roof edge lined with floodlights."""
     S = LOOK["stadium"]
     prof = _stadium_profile(DIMENSIONS["backstopBehindPlateM"])
+    mats = {**mats, SEATS: mats["stands"]}
     keys = sorted({k for _, _, k in prof[1:]})
     half = math.radians(S["arcDeg"]) / 2
     angles = [-half + 2 * half * j / S["segments"] for j in range(S["segments"] + 1)]
     verts = [(r * math.sin(a), -r * math.cos(a), y) for a in angles for r, y, _ in prof]
+    crowd.fill([([(r * math.sin(a), -r * math.cos(a)) for a in angles], h) for r, h in crowd.treads(prof, SEATS)])
     n = len(prof)
     faces = [(j * n + i, (j + 1) * n + i, (j + 1) * n + i + 1, j * n + i + 1)
              for j in range(len(angles) - 1) for i in range(n - 1)]

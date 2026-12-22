@@ -25,7 +25,7 @@ import bpy
 import numpy as np
 from mathutils import Quaternion, Vector
 
-from lib import gear, lighting, materials, mesh, poses
+from lib import crowd, gear, lighting, materials, mesh, poses
 from lib.figure import Figure
 from lib.motion import ease, facing_deg, lerp3
 from lib.nodes import material
@@ -45,6 +45,7 @@ DIMENSIONS = {
     "ballLengthM": 11.125 * IN, "ballLongCircM": 28.25 * IN, "ballShortCircM": 21.125 * IN,
 }
 
+SEATS = "seats"                       # the profile steps people sit on
 LOOK = {
     "groundM": 500.0,
     "lift": {"paint": 0.004, "numbers": 0.005},
@@ -386,7 +387,7 @@ def _stadium_profile(r0):
             prof += [(d, h + S["suiteM"], "suites"), (d + S["suiteDepthM"], h + S["suiteM"], "stands")]
         for _ in range(deck["rows"]):
             d, h, _ = prof[-1]
-            prof += [(d, h + deck["riseM"], "crowd"), (d + deck["depthM"], h + deck["riseM"], "crowd")]
+            prof += [(d, h + deck["riseM"], SEATS), (d + deck["depthM"], h + deck["riseM"], SEATS)]
     d, h, _ = prof[-1]
     return prof + [(d + S["roofSetbackM"], h + S["roofClearM"], "stands"),
                    (d + S["roofSetbackM"], h + S["roofClearM"] + S["roofM"], "lamps"),
@@ -411,12 +412,13 @@ def _stadium():
     """A full bowl of seats round the whole field: padded wall, decks, lit suites and a roof edge
     lined with floodlights."""
     S = LOOK["stadium"]
-    mats = {"padding": materials.plain("padding", "padding"), "stands": materials.stands(), "crowd": materials.crowd(),
+    mats = {"padding": materials.plain("padding", "padding"), "stands": materials.stands(), SEATS: materials.stands(),
             "suites": materials.plain("glass", "glass"), "lamps": materials.lamps()}
     prof = _stadium_profile(S["cornerM"])
     keys = sorted({k for _, _, k in prof[1:]})
     path = _bowl_path()
     verts = [(cx + nx * d, cy + ny * d, h) for (cx, cy), (nx, ny) in path for d, h, _ in prof]
+    crowd.fill([([(cx + nx * d, cy + ny * d) for (cx, cy), (nx, ny) in path], h) for d, h in crowd.treads(prof, SEATS)])
     n = len(prof)
     faces = [(j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i)
              for j in range(len(path) - 1) for i in range(n - 1)]

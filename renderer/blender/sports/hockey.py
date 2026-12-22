@@ -24,7 +24,7 @@ import bpy
 import numpy as np
 from mathutils import Vector
 
-from lib import lighting, materials, mesh
+from lib import crowd, lighting, materials, mesh
 from lib import gear, poses
 from lib.figure import Figure, body
 from lib.motion import ease, facing_deg, lerp
@@ -45,6 +45,7 @@ DIMENSIONS = {
     "stickM": 63 * IN, "bladeM": (12.5 * IN, 2.5 * IN), "puckM": (3 * IN, 1 * IN),
 }
 
+SEATS = "seats"                       # the profile steps people sit on
 LOOK = {
     "cornerSegments": 18, "panelM": 1.5, "lineSegments": 160,
     "lift": {"paint": 0.0008, "line": 0.0012},
@@ -441,16 +442,18 @@ def _stands_profile():
                      (d + across + sd, z + up + sh, "wall")]
         for _ in range(deck["rows"]):
             d, z, _ = prof[-1]
-            prof += [(d, z + deck["riseM"], "seats"), (d + deck["depthM"], z + deck["riseM"], "seats")]
+            prof += [(d, z + deck["riseM"], SEATS), (d + deck["depthM"], z + deck["riseM"], SEATS)]
     d, z, _ = prof[-1]
     return prof + [(d, z + S["fasciaM"], "wall")]
 
 
 def _arena():
     S, Lb = LOOK["stands"], LOOK["lightBanks"]
-    mats = {"seats": materials.crowd(), "wall": plain("arena walls", S["wall"], S["rough"]),
+    mats = {SEATS: materials.stands(), "wall": plain("arena walls", S["wall"], S["rough"]),
             "suites": suites()}
-    _loft("arena", _stands_profile(), mats)
+    prof = _stands_profile()
+    _loft("arena", prof, mats)
+    crowd.fill([(outline(d), z) for d, z in crowd.treads(prof, SEATS)], closed=True)
     lamp = emitter("light banks", Lb["color"], Lb["strength"])
     cols, rows = Lb["grid"]
     sx, sy = Lb["sizeM"]

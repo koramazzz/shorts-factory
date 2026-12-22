@@ -148,7 +148,7 @@ and mix stay in CI. Every other format keeps Kokoro in CI.
    `timing.at("word")` and `timing.scene(id)` (video seconds), never with fixed seconds.
    Direct with keys in `CFG`: `lib/keys.py` (moments, `Track`) and `lib/director.py` (`Camera`);
    `renderer/blender/scenes/sport-99-yards.py` is the template.
-   - `lib/`: materials, lighting (`stadium_day`, `stadium_evening`: prefer bright
+   - `lib/`: materials, crowd (people on every seat row), lighting (`stadium_day`, `stadium_evening`: prefer bright
      pictures), draw (glowing lines, trails, arrows), camera (depth of field, `aim`), rig (`bake`),
      mesh, motion (easing, ball `Flight`), timing, and the figure: `figure` (the owner's look B,
      "Stilize": a satin-vinyl body with an egg head, no face, on a real armature; kit tint and

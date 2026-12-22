@@ -24,7 +24,7 @@ import bmesh
 import bpy
 import numpy as np
 
-from lib import materials, mesh
+from lib import crowd, materials, mesh
 from lib.nodes import material
 
 FT, IN = 0.3048, 0.0254
@@ -132,7 +132,7 @@ def court(rules="nba"):
     R = RULES[rules]
     mats = {"floor": hardwood(), "paint": _gloss("paint", LOOK["paint"]),
             "surround": _plain("surround", LOOK["surround"]),
-            "stands": materials.crowd(), "padding": _vinyl()}
+            "stands": materials.stands(), "padding": _vinyl()}
     _floor(mats)
     _markings(R, mats["paint"])
     _stands(mats)
@@ -313,6 +313,7 @@ def _stands(mats):
     for _ in range(S["rows"]):
         d, h = prof[-1]
         prof += [(d, h + S["riseM"]), (d + S["depthM"], h + S["riseM"])]
+    rows = []
     for name, (ox, oy), (ax, ay), (nx, ny), half in [
             ("east", (hx, 0), (0, 1), (1, 0), hy), ("west", (-hx, 0), (0, -1), (-1, 0), hy),
             ("north", (0, hy), (-1, 0), (0, 1), hx + prof[-1][0]), ("south", (0, -hy), (1, 0), (0, -1), hx + prof[-1][0])]:
@@ -322,6 +323,9 @@ def _stands(mats):
         o = mesh.mesh_object(f"stands {name}", verts, faces, mats["stands"], smooth=False)
         o.data.materials.append(mats["padding"])
         o.data.polygons[0].material_index = 1
+        rows += [([(ox + ax * s * half + nx * (d - S["depthM"] / 2), oy + ay * s * half + ny * (d - S["depthM"] / 2)) for s in (-1, 1)], h)
+                 for d, h in prof[3::2]]
+    crowd.fill(rows)
 
 
 # ---- materials ----
