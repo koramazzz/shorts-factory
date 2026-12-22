@@ -25,8 +25,8 @@ import numpy as np
 from mathutils import Vector
 
 from lib import lighting, mesh
-from lib import gear
-from lib.figure import body
+from lib import gear, poses
+from lib.figure import Figure, body
 from lib.nodes import material
 
 FT, IN = 0.3048, 0.0254
@@ -101,6 +101,12 @@ POSES = {
               "shoulder_r": (-60, 0, -20), "elbow_r": (-40, 0, 0), "shoulder_l": (-70, 0, 15), "elbow_l": (-15, 0, 0),
               "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)},
 }
+
+
+# how a skater holds his stick and the puck: the left hand's place down the shaft (0 top, 1 heel) and
+# where its elbow points (out to his left, and down); the blade's forehand side, from its toe, and
+# the puck centre's gap to it
+HOLD = {"lowerGrip": 0.36, "elbowPole": (0.8, -0.6), "forehandDeg": -90.0, "puckGapM": 0.045}
 
 
 # ---- the rink's shape ----
@@ -598,3 +604,59 @@ def dress(fig):
             z -= size[2]
             box = mesh.box(f"{fig.name} skate {part}{side}", (mid[0], mid[1], z + size[2] / 2), size, mat)
             fig.hang(box, f"foot{S}")
+
+
+# ---- skating ----
+
+def _turn(v, deg):
+    a = math.radians(deg)
+    return (v[0] * math.cos(a) - v[1] * math.sin(a), v[0] * math.sin(a) + v[1] * math.cos(a))
+
+
+def _facing_deg(direction):
+    """The figure's facing_deg for a heading (unit x, y): rest faces -Y."""
+    return math.degrees(math.atan2(direction[0], -direction[1]))
+
+
+class Skater:
+    """A dressed figure with a stick, skating a route; its root height follows its bent legs."""
+
+    def __init__(self, name, height, kit):
+        self.fig = Figure(name, height=height, kit=kit, outfit=LOOK["outfit"])
+        dress(self.fig)
+        self.stick = Stick(name, self.fig.mats["accent"])
+
+    def set(self, xy, heading, pose, stick_deg):
+        """Stand at xy facing heading (unit x, y) in pose; the stick, held at its top by the right
+        hand, leans stick_deg left of heading and the left hand grips it lower down. Returns the
+        blade's (heel, toe direction)."""
+        f = self.fig
+        f.place((xy[0], xy[1], 0.0), _facing_deg(heading))
+        f.pose(pose)
+        f.plant(skate_height())
+        top = f.position("wrist_r")
+        lean = _turn(heading, stick_deg)
+        heel = self.stick.heel_toward(top, lean)
+        self.stick.hold(top, heel, lean)
+        grip = Vector(top).lerp(Vector(heel), HOLD["lowerGrip"])
+        out, down = HOLD["elbowPole"]
+        left = _turn(heading, 90.0)
+        f.reach("_l", grip, (left[0] * out, left[1] * out, down))
+        return heel, lean
+
+    def targets(self):
+        return self.fig.targets() + self.stick.targets()
+
+    def puck_spot(self, heel, toe_direction):
+        """Where the puck's centre lies on the ice against the blade's forehand face."""
+        mid = self.stick.blade_middle(heel, toe_direction)
+        fore = _turn(toe_direction, HOLD["forehandDeg"])
+        return (mid[0] + fore[0] * HOLD["puckGapM"], mid[1] + fore[1] * HOLD["puckGapM"], DIMENSIONS["puckM"][1] / 2)
+
+
+def stride(base, t, hz, amount=1.0):
+    """The skating stride over a base pose: each leg in turn pushes out and back."""
+    s = math.sin(2 * math.pi * hz * t) * amount
+    push_l = POSES["push_l"]
+    pose = poses.mix(base, {**base, **push_l}, max(0.0, s))
+    return poses.mix(pose, {**pose, **poses.mirror(push_l)}, max(0.0, -s))

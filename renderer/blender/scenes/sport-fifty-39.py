@@ -11,7 +11,6 @@ import bpy
 from mathutils import Vector
 
 from lib import camera, poses, rig
-from lib.figure import Figure
 from lib.motion import Flight, ease, lerp, lerp3
 from lib.path import Path
 from lib.timing import progress
@@ -31,10 +30,6 @@ CFG = {
     "chase": {"lagS": 1.1, "stopShortM": 6.0, "coastStride": 0.3},  # a stride behind, pulling up before the shot spot
     "strideHz": 1.25, "handleHz": 1.6, "handleDeg": 12.0,
     "stickDeg": {"carry": 28.0, "windup": 105.0, "release": 15.0},   # blade's lean left of facing
-    "forehandDeg": -90.0,                       # the blade's forehand side, from its toe
-    "lowerGrip": 0.36,                          # the left hand's place down the shaft (0 top, 1 heel)
-    "elbowPole": (0.8, -0.6),                   # the left elbow points out (to his left) and down
-    "puckGapM": 0.045,                          # puck centre in front of the blade face
     "turnToNetDeg": 55.0,                       # how far he turns toward the net as he shoots
     "words": {"windup": "the last", "release": "empty", "scene": "clue2"},
     "puckSpeedMs": 28.0, "gravity": (0.0, 0.0, -9.81), "netHitZ": 0.35, "settleS": 0.35,
@@ -60,58 +55,6 @@ CFG = {
     "blendS": 0.7,                              # the camera glides from one shot to the next this long
     "fStop": 2.8,
 }
-
-
-def _turn(v, deg):
-    a = math.radians(deg)
-    return (v[0] * math.cos(a) - v[1] * math.sin(a), v[0] * math.sin(a) + v[1] * math.cos(a))
-
-
-def _facing_deg(direction):
-    """The figure's facing_deg for a heading (unit x, y): rest faces -Y."""
-    return math.degrees(math.atan2(direction[0], -direction[1]))
-
-
-class Skater:
-    """A dressed figure with a stick, skating a route; its root height follows its bent legs."""
-
-    def __init__(self, name, spec):
-        self.fig = Figure(name, height=spec["height"], kit=spec["kit"], outfit=hockey.LOOK["outfit"])
-        hockey.dress(self.fig)
-        self.stick = hockey.Stick(name, self.fig.mats["accent"])
-
-    def set(self, xy, heading, pose, stick_deg):
-        """Stand at xy facing heading (unit x, y) in pose; the stick, held at its top by the right
-        hand, leans stick_deg left of heading and the left hand grips it lower down. Returns the
-        blade's (heel, toe direction)."""
-        f = self.fig
-        f.place((xy[0], xy[1], 0.0), _facing_deg(heading))
-        f.pose(pose)
-        f.plant(hockey.skate_height())
-        top = f.position("wrist_r")
-        lean = _turn(heading, stick_deg)
-        heel = self.stick.heel_toward(top, lean)
-        self.stick.hold(top, heel, lean)
-        grip = Vector(top).lerp(Vector(heel), CFG["lowerGrip"])
-        out, down = CFG["elbowPole"]
-        left = _turn(heading, 90.0)
-        f.reach("_l", grip, (left[0] * out, left[1] * out, down))
-        return heel, lean
-
-    def targets(self):
-        return self.fig.targets() + self.stick.targets()
-
-
-def _stride(base, t, hz, amount=1.0):
-    """The skating stride over a base pose: each leg in turn pushes out and back."""
-    s = math.sin(2 * math.pi * hz * t) * amount
-    push_l = hockey.POSES["push_l"]
-    pose = poses.mix(base, {**base, **push_l}, max(0.0, s))
-    return poses.mix(pose, {**pose, **poses.mirror(push_l)}, max(0.0, -s))
-
-
-def _blend(a, b, k):
-    return poses.mix(a, {**a, **b}, k)
 
 
 class Shot:
@@ -149,8 +92,8 @@ def build(timing):
     hockey.goal(-end)
     lit, unlit, lamp = hockey.goal_lamp(end)
     puck = hockey.puck()
-    attacker = Skater("attacker", CFG["skaters"]["attacker"])
-    chaser = Skater("chaser", CFG["skaters"]["chaser"])
+    attacker = hockey.Skater("attacker", **CFG["skaters"]["attacker"])
+    chaser = hockey.Skater("chaser", **CFG["skaters"]["chaser"])
     focus = bpy.data.objects.new("focus", None)
     bpy.context.scene.collection.objects.link(focus)
     cam = camera.create(focus=focus, fstop=CFG["fStop"])
@@ -199,7 +142,7 @@ def build(timing):
     def attacker_pose(t, heading):
         S = CFG["stickDeg"]
         if t < windup:
-            pose = _stride(P["carry"], t, CFG["strideHz"])
+            pose = hockey.stride(P["carry"], t, CFG["strideHz"])
             deg = S["carry"] + CFG["handleDeg"] * math.sin(2 * math.pi * CFG["handleHz"] * t)
             return pose, deg, heading
         to_net = Vector((target[0], target[1])) - Vector(shot_from)
@@ -210,20 +153,18 @@ def build(timing):
             k = progress(t, windup, release)
             wind = ease(min(1.0, k / 0.6))
             sweep = ease(max(0.0, (k - 0.6) / 0.4))
-            pose = _blend(_blend(P["carry"], P["windup"], wind), P["follow"], sweep)
+            pose = poses.onto(poses.onto(P["carry"], P["windup"], wind), P["follow"], sweep)
             deg = lerp(lerp(S["carry"], S["windup"], wind), S["release"], sweep)
             return pose, deg, tuple(face)
         k = progress(t, release, release + CFG["settleToGlideS"])
-        pose = _blend(_blend(P["carry"], P["follow"], 1.0), P["glide"], ease(k))
+        pose = poses.onto(poses.onto(P["carry"], P["follow"], 1.0), P["glide"], ease(k))
         return pose, S["release"], tuple(face.lerp(Vector(heading), ease(k)).normalized())
 
     def update(t):
         xy, heading = attacker_at(t)
         pose, deg, face = attacker_pose(t, heading)
         heel, lean = attacker.set(xy, face, pose, deg)
-        mid = attacker.stick.blade_middle(heel, lean)
-        fore = _turn(lean, CFG["forehandDeg"])
-        on_blade = (mid[0] + fore[0] * CFG["puckGapM"], mid[1] + fore[1] * CFG["puckGapM"], puck_r)
+        on_blade = attacker.puck_spot(heel, lean)
         if t < release:
             puck.location = on_blade
         else:
@@ -239,7 +180,7 @@ def build(timing):
                 puck.location = (target[0], target[1], lerp(target[2], puck_r, k))
         cxy, cheading = chaser_at(t)
         stride = 1.0 if t < release else CFG["chase"]["coastStride"]
-        chaser.set(cxy, cheading, _stride(P["carry"], t, CFG["strideHz"], stride), CFG["stickDeg"]["carry"])
+        chaser.set(cxy, cheading, hockey.stride(P["carry"], t, CFG["strideHz"], stride), CFG["stickDeg"]["carry"])
 
         landed = release + state["flight"].seconds + CFG["lampLagS"] if state["flight"] else math.inf
         on = t >= landed

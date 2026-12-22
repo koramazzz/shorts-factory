@@ -17,6 +17,11 @@ def mix(a: dict, b: dict, k: float) -> dict:
     return {j: tuple(x + (y - x) * k for x, y in zip(a.get(j, zero), b.get(j, zero))) for j in {*a, *b}}
 
 
+def onto(base: dict, change: dict, k: float) -> dict:
+    """The pose k of the way from base to base with the change's joints laid over it."""
+    return mix(base, {**base, **change}, k)
+
+
 def mirror(pose: dict) -> dict:
     """The same pose done with the other side of the body (left and right swapped)."""
     def other(j):
