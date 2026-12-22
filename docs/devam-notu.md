@@ -35,6 +35,13 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 - Ses: satır sonunda tek başına kısa cümle ya da rakam ("Gone.", "0.4.", "hits 0?") bırakma; Chatterbox uzatıyor. Yanlış duyulan sayı artık geçmez.
 - Analiz panosu: https://claude.ai/artifact/HkZ8Z7M43ryaNwjNPtG6CD (65 video; spor videoları izlenmenin %37'si; ilk 2 saniyede büyük yazı ve aydınlık sahne tutuyor).
 
+## Güncelleme: 22 Aralık gece
+- 38 Seconds Of: yalnızca 3D spor videosu, günde 5. Ömer PC'nin başında değilken yüklemeler Mac'teki Chrome'dan yapılır; PC açık kaldıkça render sürer.
+- Yeni kanal (hesapları Ömer açacak): piksel futbol golleri, günde 5; dün akşamın golleri ve efsane goller. Örnek: Instagram `macakactr`. NBA/NFL sonra, gerekirse ayrı kanal.
+- Piksel gol tarifi: 16-19 sn, gerçek tempoda; oyuncu ve top yolları golün gerçek görüntüsünden kare kare saha koordinatına çevrilir; ekranda yalnızca skor tabelası; ses yalnızca topla aynı anda giden canlı anlatım ve tribün (anlatım tribünden ~12-14 dB yüksek, 8 kHz üstü yok), müzik ve yazı yok. Oyuncular ve saha bizim çizimimiz; orijinal yayın sesi ve arma kullanılmaz.
+- PC'den yalnızca ses almak için: `renderer/blender/voice_only.py` sahneli, 64x112 ve 1 fps'lik iş; sonuç `clips` dalında `<id>/narration.flac`.
+- Meta Business Suite'te Reels açıklaması zamanlarken kaydolmuyor: her gönderiye "Gönderiyi yönet > düzenle" ile sonradan eklenir, listeden kontrol edilir.
+
 ## Açık işler / sonraki adımlar
 - Ömer 19 Ara gece 8–10 spor videosu istedi, sonra "şimdilik dur, limit harcamayalım" dedi; işler durduruldu. Repo'da kalan: boş taslak `topics/drafts/sport-tennis-net` (gece partisi için açılmıştı) ve eski `topics/drafts/earth-v7`.
 - Gece partisi planı (yeniden başlarsa): üç paralel kulvar: beyzbol+hokey, NFL+NBA, yeni kitler (tenis, golf, futbol; her biri `renderer/blender/sports/` altında gerçek ölçekli yeni modül). Türler dönüşümlü: bilim/kural, rekor/ölçek, efsane an, quiz "Who did this?" (sport-fifty-39 gibi sesli 3-2-1 geri sayımla). Her video `blender` formatında, yt-script hook skoru eşiği, kaynaklı rakamlar, 28–40 sn anlatım, kuyruğa almadan önce bpy ile düşük çözünürlüklü kare kontrolü; hazır olan hemen kuyruğa.
