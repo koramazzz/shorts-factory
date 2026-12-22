@@ -1,0 +1,374 @@
+{
+ "id": "sport-two-teams",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-two-teams.py",
+ "commit": "b06a808ae7c813464dc6c8c1238e42de9e94612f",
+ "created": "2026-12-22T09:25:45+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-two-teams",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "2 Hits, 2 Teams, 2 Cities, 1 Day: Who?",
+  "description": "Only one player has ever had a hit for two different major league teams in two different cities on the same day.\nAugust 4, 1982: a hit in Chicago in the afternoon, a trade in the middle of the game, a flight, and a hit in Philadelphia that night. Both came off pitchers who are now in the Hall of Fame.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by MLB.",
+  "hashtags": [
+   "#shorts",
+   "#baseball",
+   "#mlb",
+   "#baseballquiz",
+   "#mlbhistory"
+  ],
+  "tags": [
+   "joel youngblood",
+   "hits for two teams in one day",
+   "two teams two cities same day",
+   "mlb trivia",
+   "baseball quiz",
+   "traded in the middle of a game",
+   "august 4 1982",
+   "ferguson jenkins steve carlton",
+   "weird baseball records",
+   "mlb history",
+   "baseball shorts"
+  ],
+  "pronounce": {
+   "4": "fourth",
+   "1982": "nineteen eighty-two"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Can you name the man who got a hit for 2 teams, in 2 cities, on the same day, before the clock runs out?",
+    "highlight": [
+     "2",
+     "cities,",
+     "same"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Who did this?",
+      "lines": [
+       "2 TEAMS",
+       "1 DAY"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "day",
+    "text": "August 4, 1982. In the afternoon, he gets a hit in Chicago.",
+    "highlight": [
+     "1982.",
+     "chicago."
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 2,
+      "given": 1,
+      "word": "hit"
+     },
+     {
+      "kind": "card",
+      "word": "August",
+      "label": "Afternoon",
+      "lines": [
+       {
+        "text": "August 4, 1982",
+        "word": "1982"
+       },
+       {
+        "text": "Hit 1: Chicago",
+        "word": "hit"
+       }
+      ],
+      "y": 290
+     }
+    ]
+   },
+   {
+    "id": "trade",
+    "text": "In the middle of the game, he is traded. He packs his bats, and flies.",
+    "highlight": [
+     "traded.",
+     "flies."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "middle",
+      "label": "Mid-game",
+      "lines": [
+       {
+        "text": "Traded!",
+        "word": "traded"
+       },
+       {
+        "text": "Next stop: the airport",
+        "word": "flies"
+       }
+      ],
+      "y": 290
+     }
+    ]
+   },
+   {
+    "id": "night",
+    "text": "That night, he gets a hit in Philadelphia, for the other team.",
+    "highlight": [
+     "night,",
+     "philadelphia,",
+     "other"
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 2,
+      "given": 2,
+      "word": "hit"
+     },
+     {
+      "kind": "card",
+      "word": "night",
+      "label": "Night",
+      "lines": [
+       {
+        "text": "Hit 2: Philadelphia",
+        "word": "hit"
+       },
+       {
+        "text": "Different team",
+        "word": "other"
+       }
+      ],
+      "y": 290
+     }
+    ]
+   },
+   {
+    "id": "clue",
+    "text": "1 more clue: both pitchers are now in the Hall of Fame.",
+    "highlight": [
+     "both",
+     "hall"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "clue",
+      "label": "Last clue",
+      "lines": [
+       {
+        "text": "2 pitchers",
+        "word": "both"
+       },
+       {
+        "text": "2 Hall of Famers",
+        "word": "Hall"
+       }
+      ],
+      "y": 290
+     }
+    ]
+   },
+   {
+    "id": "ask",
+    "text": "Who was it? 3... 2... 1...",
+    "highlight": [
+     "3...",
+     "2...",
+     "1..."
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 2,
+      "given": 2
+     },
+     {
+      "kind": "title",
+      "headline": "Who was it?",
+      "y": 330
+     },
+     {
+      "kind": "countdown",
+      "beats": [
+       "3...",
+       "2...",
+       "1..."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "answer",
+    "text": "Joel Youngblood. 2 hits, 2 teams, 1 day.",
+    "highlight": [
+     "joel",
+     "2"
+    ],
+    "graphics": [
+     {
+      "kind": "reveal",
+      "word": "Joel",
+      "name": "Joel Youngblood",
+      "lines": [
+       {
+        "text": "2 hits, 2 teams, 1 day",
+        "word": "2"
+       },
+       {
+        "text": "The only player ever",
+        "word": "1 day"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "Nobody else has ever done it. So ask a friend:",
+    "highlight": [
+     "nobody"
+    ],
+    "graphics": [
+     {
+      "kind": "tag",
+      "word": "Nobody",
+      "text": "Still the only one"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "On August 4, 1982 Joel Youngblood got a hit for New York in an afternoon game in Chicago, was traded to Montreal during the game, flew to Philadelphia and singled there in the seventh inning that night; the only player with hits for two teams in two cities on one day, off two future Hall of Famers (Ferguson Jenkins, Steve Carlton): every line of the script; checked 2026-12-22",
+    "source": "SABR Games Project, August 4, 1982: Joel Youngblood's busy day: two hits for two teams in two cities",
+    "url": "https://sabr.org/gamesproj/game/august-4-1982-joel-youngbloods-busy-day-two-hits-for-two-teams-in-two-cities/"
+   },
+   {
+    "claim": "One man, two hits, two teams, two cities, one day; it has never happened again: 'Nobody else has ever done it'; he grabbed his bats and caught a flight: 'He packs his bats, and flies'; checked 2026-12-22",
+    "source": "MLB.com, The man who got 2 hits for 2 teams in 1 day; Mets Rewind",
+    "url": "https://www.mlb.com/news/joel-youngblood-two-hits-for-two-teams"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
