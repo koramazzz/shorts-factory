@@ -1,68 +1,58 @@
 {
   "lines": [
     {
-      "at": 0.2,
-      "text": "Rice.",
-      "style": "live television football commentator, composed, low and unhurried, only naming the player on the ball"
+      "at": 6.75,
+      "text": "Zohliss.",
+      "style": "veteran English live television football commentator, rich baritone, one quick word, half raised voice, curious, pitch rising"
     },
     {
-      "at": 1.3,
-      "text": "Picks out Zohliss.",
-      "style": "live television football commentator, composed, low and unhurried, only naming the player on the ball"
+      "at": 7.2,
+      "text": "In the AREA...",
+      "style": "veteran English live television football commentator, rich baritone, fast and urgent, louder, pitch rising to the last word"
     },
     {
-      "at": 4.05,
-      "text": "Oh, lovely touch.",
-      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+      "at": 7.7,
+      "text": "ZOHLISS!",
+      "style": "veteran English live television football commentator, rich baritone, sharp urgent shout, high, pitch leaping up as he shoots"
     },
     {
-      "at": 4.75,
-      "text": "Gabriel.",
-      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+      "at": 8.45,
+      "text": "OHHH, what a HIT!",
+      "style": "veteran English live television football commentator, rich baritone, amazed full roar, voice cracking with a rasp, first word stretched, pitch at its peak then falling"
     },
     {
-      "at": 5.4,
-      "text": "Zohliss again...",
-      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+      "at": 11.0,
+      "text": "Christos ZOHLISS!",
+      "style": "veteran English live television football commentator, rich baritone, delighted, shouting over a roaring crowd, high, the surname rising then falling"
     },
     {
-      "at": 6.5,
-      "text": "Comes inside...",
-      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+      "at": 12.5,
+      "text": "The man from GREECE!",
+      "style": "veteran English live television football commentator, rich baritone, delighted, still shouting, pitch falling from high to middle, last word stretched"
     },
     {
-      "at": 7.35,
-      "text": "Zohliss...",
-      "style": "live television football commentator, urgent, voice rising sharply as he shapes to shoot"
+      "at": 14.2,
+      "text": "And he is off the mark for Arsenal in the LEEEAGUE!",
+      "style": "veteran English live television football commentator, rich baritone, delighted, loud and slow, held high, last word stretched long before it dips"
     },
     {
-      "at": 8.12,
-      "text": "<shout> OHHHHH! SENSATIONAL!",
-      "style": "live television football commentator exploding as the ball flies in, roaring at full voice, stretching the vowels"
-    },
-    {
-      "at": 9.6,
-      "text": "Christos Zohliss! His first Premier League goal for Arsenal!",
-      "style": "live television football commentator, still shouting over a roaring crowd, joyful, big rolling rhythm"
-    },
-    {
-      "at": 12.6,
-      "text": "And he may never hit one sweeter!",
-      "style": "live television football commentator, still shouting over a roaring crowd, joyful, big rolling rhythm"
+      "at": 16.9,
+      "text": "What a way to DO it.",
+      "style": "veteran English live television football commentator, rich baritone, in awe, coming down, middle pitch, falling, warm"
     }
   ],
   "takes": [
     {
-      "name": "algenib",
-      "voice": "Algenib"
+      "name": "winchester55",
+      "voice": "en-gb-training-1"
     },
     {
-      "name": "orus",
-      "voice": "Orus"
+      "name": "winchester46",
+      "voice": "en-gb-tutor-9"
     },
     {
-      "name": "charon",
-      "voice": "Charon"
+      "name": "liverpool57",
+      "voice": "en-gb-podcaster-11"
     }
   ]
 }
