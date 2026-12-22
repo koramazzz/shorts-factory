@@ -13,7 +13,8 @@ from .gemini import ask, output
 def request_body(watch: dict, model: str) -> dict:
     return {"model": model, "input": [
         {"type": "video", "uri": watch["video"],
-         "processing": {"type": "static", "start_offset": watch["start"], "end_offset": watch["end"], "fps": watch["fps"]}},
+         "processing": {"type": "static", "start_offset": f"{watch['start']}s",
+                        "end_offset": f"{watch['end']}s", "fps": watch["fps"]}},
         {"type": "text", "text": "\n".join(watch["ask"])}]}
 
 
