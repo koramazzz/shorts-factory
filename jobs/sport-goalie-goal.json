@@ -1,15 +1,19 @@
 {
  "id": "sport-goalie-goal",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-goalie-goal.py",
  "commit": "a3a70790d9b400da41a662caffc2bc6f15de43b2",
  "created": "2026-12-22T19:34:20+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T20:28:44+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-22T22:12:44+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-goalie-goal/blender.mp4",
+  "ref": "c39915dd761af1a94973f3f152a39490e9877db4",
+  "render_seconds": 6207.2
+ },
  "video": {
   "width": 1080,
   "height": 1920,
