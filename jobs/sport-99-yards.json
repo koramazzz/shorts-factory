@@ -1,15 +1,19 @@
 {
  "id": "sport-99-yards",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-99-yards.py",
  "commit": "88681753dc8216a4dc1f5d56f37f669575cd90f8",
  "created": "2026-12-22T09:11:12+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T10:02:07+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-22T10:37:33+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-99-yards/blender.mp4",
+  "ref": "ed7b030a8ece26fa68a555eb1584bf4ba9b23339",
+  "render_seconds": 2100.3
+ },
  "video": {
   "width": 1080,
   "height": 1920,
