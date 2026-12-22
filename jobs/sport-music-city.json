@@ -1,6 +1,6 @@
 {
  "id": "sport-music-city",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-music-city.py",
  "commit": "479f35fea90cac03729c786a7d5af0687b9374ff",
  "created": "2026-12-22T09:17:10+00:00",
@@ -403,5 +403,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-22T11:53:31+00:00"
 }
