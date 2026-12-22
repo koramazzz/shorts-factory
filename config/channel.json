@@ -144,7 +144,10 @@
       "small": "600 30px Inter",
       "title": "800 64px Inter",
       "stat": "800 150px Inter",
-      "kicker": "600 34px Inter"
+      "kicker": "600 34px Inter",
+      "headline": "900 132px Inter",
+      "name": "900 104px Inter",
+      "count": "900 190px Inter"
     },
     "caption": {
       "y": 1500,
@@ -214,7 +217,44 @@
       },
       "tagY": 230,
       "fade": 0.35,
-      "statLabelGap": 125
+      "statLabelGap": 125,
+      "lineWidth": 0.84,
+      "pop": {
+        "from": 0.6,
+        "seconds": 0.35
+      },
+      "headline": {
+        "y": 390,
+        "kickerGap": 130,
+        "lineGap": 140
+      },
+      "card": {
+        "y": 300,
+        "pad": 58,
+        "labelGap": 100,
+        "lineGap": 72,
+        "count": 0.9
+      },
+      "tracker": {
+        "y": 230,
+        "gap": 64,
+        "radius": 13,
+        "ring": 4
+      },
+      "countdown": {
+        "y": 620,
+        "radius": 150,
+        "width": 16,
+        "digitDrop": 8,
+        "track": "rgba(255,255,255,0.22)"
+      },
+      "reveal": {
+        "y": 370,
+        "above": 90,
+        "firstGap": 112,
+        "lineGap": 78,
+        "below": 58
+      }
     }
   },
   "broll": {

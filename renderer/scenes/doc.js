@@ -7,8 +7,16 @@
 //   bars   { items: [{ label, value, text }], scale: "log"|"linear", highlight }
 //   gauge  { max, from, to, unit, marks: [{ value, label }], move }  vertical depth/height scale
 //   follow { text }                                    end card
+//   headline { kicker, lines, highlight }              the first frame's big lines; highlight: index in gold
+//   card   { label, lines: [{ text, word, count }] }   a panel whose lines land on their words
+//   tracker { of, given }                              one dot per clue, "given" of them filled
+//   countdown { beats }                                a draining ring and the beat being spoken (words)
+//   reveal { name, lines: [{ text, word }] }           the answer: a big name, then its lines
 //
-// Every graphic takes optional "at" and "until" (seconds within the scene).
+// Every graphic takes optional "at" and "until" (seconds within the scene). With "word" it appears as
+// that spoken word starts (plus "at"), with "untilWord" it leaves as that word starts, so it lands on
+// its words whatever voice reads the script. "instant": true skips its fade in, for the video's very
+// first frame (the one the feeds show).
 "use strict";
 (() => {
   let K, D;
@@ -18,7 +26,7 @@
   function visibility(g, t, scene) {
     const until = g.until ?? scene.duration, f = D.fade;
     if (t < (g.at || 0) || t > until) return 0;
-    const fadeIn = K.easeOut((t - (g.at || 0)) / f);
+    const fadeIn = g.instant ? 1 : K.easeOut((t - (g.at || 0)) / f);
     const fadeOut = until < scene.duration ? 1 - K.seg(t, until - f, until) : 1;
     return Math.min(fadeIn, fadeOut);
   }
@@ -29,7 +37,79 @@
     c.beginPath(); c.roundRect(x, y, w, h, 18); c.fill(); c.restore();
   }
 
+  // the graphic with its words turned into seconds of the scene
+  function anchored(scene, g) {
+    if (!g.word && !g.untilWord) return g;
+    const second = phrase => {
+      const t = K.wordAt(scene, phrase);
+      if (t === null || t === undefined) throw new Error(`${scene.id}: no word "${phrase}" for its ${g.kind}`);
+      return t;
+    };
+    return { ...g, at: g.word ? second(g.word) + (g.at || 0) : g.at, until: g.untilWord ? second(g.untilWord) : g.until };
+  }
+
+  const pop = (t, t0) => D.pop.from + (1 - D.pop.from) * K.easeBack((t - t0) / D.pop.seconds);
+  const shown = (t, t0) => K.easeOut((t - t0) / D.fade);
+
+  // a line that never runs off the frame: shrunk to fit, growing in as it lands
+  function line(text, y, { font, color = "text", alpha = 1, scale = 1 }) {
+    K.text(text, K.W / 2, y, { font, color, alpha, scale: scale * Math.min(1, (K.W * D.lineWidth) / K.measure(text, font)) });
+  }
+
   const KINDS = {
+    headline(g, t, a) {
+      const H = D.headline, y = g.y ?? H.y;
+      if (g.kicker) K.pill(g.kicker, K.W / 2, y - H.kickerGap, { alpha: a, color: "highlight", font: "label" });
+      g.lines.forEach((text, i) => line(text, y + i * H.lineGap, { font: "headline", color: i === g.highlight ? "highlight" : "text", alpha: a }));
+    },
+
+    card(g, t, a, scene) {
+      const C = D.card, top = g.y ?? C.y, w = K.W * D.lineWidth;
+      panel((K.W - w) / 2, top, w, C.pad * 2 + C.labelGap + (g.lines.length - 1) * C.lineGap, a);
+      K.pill(g.label, K.W / 2, top + C.pad, { alpha: a, color: "highlight", font: "label" });
+      g.lines.forEach((l, i) => {
+        const t0 = K.wordAt(scene, l.word) ?? 0, y = top + C.pad + C.labelGap + i * C.lineGap;
+        const n = l.count && Math.round(l.count * K.easeOut((t - t0) / C.count));
+        line(l.count ? l.text.replace(String(l.count), String(n)) : l.text, y,
+          { font: i ? "label" : "title", color: i ? "label" : "text", alpha: a * shown(t, t0), scale: i ? 1 : pop(t, t0) });
+      });
+    },
+
+    tracker(g, t, a) {
+      const T = D.tracker, c = ctx();
+      for (let i = 0; i < g.of; i++) {
+        const x = K.W / 2 + (i - (g.of - 1) / 2) * T.gap, y = g.y ?? T.y;
+        c.save(); c.globalAlpha = a; c.lineWidth = T.ring; c.strokeStyle = K.color("text"); c.fillStyle = K.color("highlight");
+        c.beginPath(); c.arc(x, y, T.radius, 0, Math.PI * 2); c.stroke();
+        c.beginPath(); c.arc(x, y, T.radius - T.ring / 2, 0, Math.PI * 2);
+        if (i < g.given) c.fill();
+        c.restore();
+      }
+    },
+
+    countdown(g, t, a, scene) {
+      const C = D.countdown, c = ctx(), cx = K.W / 2, cy = g.y ?? C.y;
+      const beats = g.beats.map(b => K.wordAt(scene, b)), left = 1 - K.seg(t, beats[0], scene.duration);
+      const ring = (color, share) => {
+        c.strokeStyle = color;
+        c.beginPath(); c.arc(cx, cy, C.radius, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * share); c.stroke();
+      };
+      const alpha = a * shown(t, beats[0] - D.fade / 2);
+      c.save(); c.globalAlpha = alpha; c.lineWidth = C.width; c.lineCap = "round";
+      ring(C.track, 1); ring(K.color("highlight"), left);
+      c.restore();
+      const i = beats.reduce((last, b, k) => (t >= b ? k : last), 0);
+      K.text(g.beats[i].replace(/[^0-9]/g, ""), cx, cy + C.digitDrop, { font: "count", alpha, scale: pop(t, beats[i]) });
+    },
+
+    reveal(g, t, a, scene) {
+      const R = D.reveal, y = g.y ?? R.y, w = K.W * D.lineWidth;
+      panel((K.W - w) / 2, y - R.above, w, R.above + R.firstGap + (g.lines.length - 1) * R.lineGap + R.below, a);
+      line(g.name.toUpperCase(), y, { font: "name", color: "highlight", alpha: a, scale: pop(t, g.at || 0) });
+      g.lines.forEach((l, i) => line(l.text, y + R.firstGap + i * R.lineGap,
+        { font: i ? "label" : "title", color: i ? "label" : "text", alpha: a * shown(t, K.wordAt(scene, l.word) ?? 0) }));
+    },
+
     tag(g, t, a) { K.pill(g.text, K.W / 2, g.y ?? D.tagY, { alpha: a }); },
 
     title(g, t, a) {
@@ -88,9 +168,9 @@
     setup(k, style) { K = k; D = style.doc; },
     scene(t, scene, T) {
       K.backdrop(T, 1 - K.brollVisible(scene, t));
-      for (const g of scene.graphics || []) {
+      for (const g of (scene.graphics || []).map(g => anchored(scene, g))) {
         const a = visibility(g, t, scene);
-        if (a > 0) KINDS[g.kind](g, t, a);
+        if (a > 0) KINDS[g.kind](g, t, a, scene);
       }
     },
   };
