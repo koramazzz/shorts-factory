@@ -1,0 +1,427 @@
+{
+ "id": "sport-five-ways",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-five-ways.py",
+ "commit": "1594f85f74428f9ac8c470cc7f6d09a1aa13f64a",
+ "created": "2026-12-22T09:02:56+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-five-ways",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "5 Goals, 5 Different Ways: Who Did It?",
+  "description": "Only one NHL player has ever scored five goals in five different ways in one game: at even strength, shorthanded, on the power play, on a penalty shot and into an empty net. Three clues, a 3-second countdown, then the answer.\nDecember 31, 1988: 5 goals and 3 assists in an 8-6 win, the last goal with 1 second left.\nRecreated in 3D on a rink drawn to the NHL rulebook's true dimensions, with generic faceless figures: no real players' likeness, no team names or logos. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+   "#shorts",
+   "#hockey",
+   "#nhl",
+   "#hockeyquiz",
+   "#nhlhistory"
+  ],
+  "tags": [
+   "5 goals 5 different ways",
+   "mario lemieux 5 goals 5 ways",
+   "five goals five ways nhl",
+   "mario lemieux new years eve 1988",
+   "nhl trivia",
+   "hockey quiz",
+   "guess the hockey player",
+   "greatest nhl games",
+   "nhl records",
+   "penalty shot empty net shorthanded goal",
+   "sports quiz shorts"
+  ],
+  "pronounce": {
+   "1988": "nineteen eighty-eight"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Can you name the only NHL player to score 5 goals 5 different ways in 1 game, before the clock runs out?",
+    "highlight": [
+     "5",
+     "ways",
+     "1"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Who did this?",
+      "lines": [
+       "5 GOALS",
+       "5 WAYS"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "ways",
+    "text": "At full strength. A man down. A man up. A penalty shot. And into an empty net.",
+    "highlight": [
+     "full",
+     "down.",
+     "up.",
+     "penalty",
+     "empty"
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 5,
+      "given": 1,
+      "word": "full",
+      "untilWord": "man down"
+     },
+     {
+      "kind": "tracker",
+      "of": 5,
+      "given": 2,
+      "word": "man down",
+      "untilWord": "man up"
+     },
+     {
+      "kind": "tracker",
+      "of": 5,
+      "given": 3,
+      "word": "man up",
+      "untilWord": "penalty"
+     },
+     {
+      "kind": "tracker",
+      "of": 5,
+      "given": 4,
+      "word": "penalty",
+      "untilWord": "empty"
+     },
+     {
+      "kind": "tracker",
+      "of": 5,
+      "given": 5,
+      "word": "empty"
+     },
+     {
+      "kind": "title",
+      "headline": "Even strength",
+      "word": "full",
+      "y": 320,
+      "untilWord": "man down"
+     },
+     {
+      "kind": "title",
+      "headline": "Shorthanded",
+      "word": "man down",
+      "y": 320,
+      "untilWord": "man up"
+     },
+     {
+      "kind": "title",
+      "headline": "Power play",
+      "word": "man up",
+      "y": 320,
+      "untilWord": "penalty"
+     },
+     {
+      "kind": "title",
+      "headline": "Penalty shot",
+      "word": "penalty",
+      "y": 320,
+      "untilWord": "empty"
+     },
+     {
+      "kind": "title",
+      "headline": "Empty net",
+      "word": "empty",
+      "y": 320
+     }
+    ]
+   },
+   {
+    "id": "clue1",
+    "text": "Clue 1: New Year's Eve, 1988.",
+    "highlight": [
+     "eve,",
+     "1988."
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 3,
+      "given": 1
+     },
+     {
+      "kind": "card",
+      "word": "Clue",
+      "label": "Clue 1",
+      "lines": [
+       {
+        "text": "New Year's Eve",
+        "word": "New"
+       },
+       {
+        "text": "1988",
+        "word": "1988"
+       }
+      ],
+      "y": 290
+     }
+    ]
+   },
+   {
+    "id": "clue2",
+    "text": "Clue 2: his 5th goal came with 1 second left.",
+    "highlight": [
+     "5th",
+     "1"
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 3,
+      "given": 2
+     },
+     {
+      "kind": "card",
+      "word": "Clue",
+      "label": "Clue 2",
+      "lines": [
+       {
+        "text": "Goal 5",
+        "word": "5th"
+       },
+       {
+        "text": "0:01 left",
+        "word": "1 second"
+       }
+      ],
+      "y": 290
+     }
+    ]
+   },
+   {
+    "id": "clue3",
+    "text": "Clue 3: he also set up 3 more. His team won 8 to 6 that night.",
+    "highlight": [
+     "3",
+     "8"
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 3,
+      "given": 3
+     },
+     {
+      "kind": "card",
+      "word": "Clue",
+      "label": "Clue 3",
+      "lines": [
+       {
+        "text": "5 goals, 3 assists",
+        "word": "set"
+       },
+       {
+        "text": "Final: 8 to 6",
+        "word": "won"
+       }
+      ],
+      "y": 290
+     }
+    ]
+   },
+   {
+    "id": "ask",
+    "text": "Who was it? 3... 2... 1...",
+    "highlight": [
+     "3...",
+     "2...",
+     "1..."
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 3,
+      "given": 3
+     },
+     {
+      "kind": "title",
+      "headline": "Who was it?",
+      "y": 330
+     },
+     {
+      "kind": "countdown",
+      "beats": [
+       "3...",
+       "2...",
+       "1..."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "answer",
+    "text": "Mario Lemieux. 5 goals, 5 ways, 1 night.",
+    "highlight": [
+     "mario",
+     "5",
+     "1"
+    ],
+    "graphics": [
+     {
+      "kind": "reveal",
+      "word": "Mario",
+      "name": "Mario Lemieux",
+      "lines": [
+       {
+        "text": "5 goals, 5 ways",
+        "word": "5"
+       },
+       {
+        "text": "December 31, 1988",
+        "word": "1 night"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "Nobody has done it since. Now ask a friend:",
+    "highlight": [
+     "nobody",
+     "friend:"
+    ],
+    "graphics": [
+     {
+      "kind": "tag",
+      "word": "Nobody",
+      "text": "Still the only one"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "Mario Lemieux scored five goals in five different ways against New Jersey on December 31, 1988, the only player ever to do it: even strength, shorthanded, power play, penalty shot, and into an empty net with 1 second left; 8 points in an 8-6 win: 'the only NHL player to score 5 goals 5 different ways in 1 game', 'New Year's Eve, 1988', 'his 5th goal came with 1 second left', 'he also set up 3 more' (8 points - 5 goals), 'His team won 8 to 6', 'Nobody has done it since'; checked 2026-12-22",
+    "source": "NHL.com, Mario Lemieux five-goal game is greatest NHL moment",
+    "url": "https://www.nhl.com/news/mario-lemieux-five-goal-game-is-greatest-nhl-moment-294046120"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
