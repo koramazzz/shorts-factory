@@ -111,15 +111,16 @@ def test_a_take_with_extra_words_is_read_again(cfg, recogniser, caplog):
     with caplog.at_level("INFO"):
         narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=engine, aligner=listener)
     assert engine.takes == [0, 1]
-    assert "scene 1 take 1/3: heard 6/6 words; extra: and -> extra words: and" in caplog.text
-    assert "scene 1 take 2/3: heard 6/6 words -> says the script" in caplog.text
+    takes = cfg["voice"]["engines"]["chatterbox"]["takes"]
+    assert f"scene 1 take 1/{takes}: heard 6/6 words; extra: and -> extra words: and" in caplog.text
+    assert f"scene 1 take 2/{takes}: heard 6/6 words -> says the script" in caplog.text
 
 
 def test_no_faithful_take_fails_the_narration(cfg, recogniser):
-    engine = TakesEngine()
-    with pytest.raises(NarrationError, match=r"scene 1 .*no take of 3 says the script.*extra: and"):
-        narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=engine, aligner=recogniser([WITH_AND] * 3))
-    assert engine.takes == [0, 1, 2]
+    engine, takes = TakesEngine(), cfg["voice"]["engines"]["chatterbox"]["takes"]
+    with pytest.raises(NarrationError, match=rf"scene 1 .*no take of {takes} says the script.*extra: and"):
+        narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=engine, aligner=recogniser([WITH_AND] * takes))
+    assert engine.takes == list(range(takes))
 
 
 def test_a_one_take_engine_is_checked_once(cfg, recogniser):

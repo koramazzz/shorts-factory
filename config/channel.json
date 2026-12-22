@@ -26,7 +26,7 @@
         "exaggeration": 0.7,
         "cfg_weight": 0.4,
         "seed": 38,
-        "takes": 3,
+        "takes": 6,
         "require_check": true
       }
     },
