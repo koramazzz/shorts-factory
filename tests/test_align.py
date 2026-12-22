@@ -4,7 +4,7 @@ import pytest
 from types import SimpleNamespace
 
 from pipeline.align import (WhisperAligner, fill_unheard, make_aligner, match_heard, normalize, plausible,
-                            unheard_runs)
+                            unheard_runs, whole_numbers)
 from pipeline.tts import narrate
 
 
@@ -161,3 +161,10 @@ def test_narrate_estimates_when_listening_fails(cfg, recogniser):
 
     n = narrate(cfg, [{"text": "one two"}], engine=Engine(), aligner=Broken())
     assert [w["w"] for w in n.scenes[0]["words"]] == ["one", "two"]
+
+
+def test_a_number_cut_at_its_point_is_put_back_together():
+    heard = [(" a", 0.0, 0.1), (" 122", 0.2, 0.9), (".9", 0.9, 1.6), (" mph", 1.6, 2.0), (" 1", 2.1, 2.2), (",000.", 2.2, 2.9),
+             (" .5", 3.0, 3.2)]
+    assert whole_numbers(heard) == [(" a", 0.0, 0.1), (" 122.9", 0.2, 1.6), (" mph", 1.6, 2.0), (" 1,000.", 2.1, 2.9),
+                                    (" .5", 3.0, 3.2)]

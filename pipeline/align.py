@@ -16,9 +16,24 @@ import numpy as np
 
 log = logging.getLogger(__name__)
 
+SPLIT_NUMBER = re.compile(r"[.,]\d")
+
 
 def normalize(word: str) -> str:
     return re.sub(r"[^a-z0-9]", "", word.lower())
+
+
+def whole_numbers(heard: list) -> list:
+    """The heard words with numbers the recogniser cut at their point or comma ("122", ".9") put back
+    together, so they match the script's and take their whole time."""
+    out = []
+    for word, t0, t1 in heard:
+        if out and SPLIT_NUMBER.match(word.strip()) and out[-1][0].rstrip()[-1:].isdigit():
+            head, start, _ = out[-1]
+            out[-1] = (head.rstrip() + word.strip(), start, t1)
+        else:
+            out.append((word, t0, t1))
+    return out
 
 
 def match_heard(script_words: list, heard: list) -> list:
@@ -85,7 +100,7 @@ class WhisperAligner:
         segments, _ = self.model.transcribe(mono16k, language=self.cfg["language"], word_timestamps=True,
                                             beam_size=self.cfg["beam_size"], vad_filter=False,
                                             initial_prompt=" ".join(script_words))
-        return [(w.word, w.start, w.end) for s in segments for w in (s.words or [])]
+        return whole_numbers([(w.word, w.start, w.end) for s in segments for w in (s.words or [])])
 
     def times(self, heard: list, script_words: list, duration: float) -> list:
         """[(t0, t1)] per script word; raises ValueError when the heard timings are implausible."""
