@@ -116,6 +116,12 @@ def test_a_take_with_extra_words_is_read_again(cfg, recogniser, caplog):
     assert f"scene 1 take 2/{takes}: heard 6/6 words -> says the script" in caplog.text
 
 
+def test_an_echo_of_the_hint_is_not_extra_speech(cfg, recogniser):
+    engine, listener = TakesEngine(), recogniser([WITH_AND], unhinted=[heard(SCRIPT)])
+    narrate(with_engine(cfg, "chatterbox"), [{"text": SCRIPT}], engine=engine, aligner=listener)
+    assert engine.takes == [0]
+
+
 def test_no_faithful_take_fails_the_narration(cfg, recogniser):
     engine, takes = TakesEngine(), cfg["voice"]["engines"]["chatterbox"]["takes"]
     with pytest.raises(NarrationError, match=rf"scene 1 .*no take of {takes} says the script.*extra: and"):

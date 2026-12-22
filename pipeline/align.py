@@ -93,13 +93,14 @@ class WhisperAligner:
                                   download_root=str(models_dir / "whisper"))
 
     def hear(self, audio: np.ndarray, rate: int, script_words: list) -> list:
-        """[(word, t0, t1)] in seconds from the clip start."""
+        """[(word, t0, t1)] in seconds from the clip start; script_words are a hint for the spelling
+        of what is said (none: it writes what it hears)."""
         target = self.cfg["rate"]
         n = int(len(audio) * target / rate)
         mono16k = np.interp(np.arange(n) / target, np.arange(len(audio)) / rate, audio).astype(np.float32)
         segments, _ = self.model.transcribe(mono16k, language=self.cfg["language"], word_timestamps=True,
                                             beam_size=self.cfg["beam_size"], vad_filter=False,
-                                            initial_prompt=" ".join(script_words))
+                                            initial_prompt=" ".join(script_words) or None)
         return whole_numbers([(w.word, w.start, w.end) for s in segments for w in (s.words or [])])
 
     def times(self, heard: list, script_words: list, duration: float) -> list:

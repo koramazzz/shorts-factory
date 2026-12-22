@@ -101,6 +101,13 @@ def speak_scene(cfg, engine, aligner, text: str, spoken: str, number: int, first
         if not checking or heard is None:
             return Take(audio, rate, heard)
         result = judge([text, spoken], heard, audio, rate, check)
+        if verdict(result, check):
+            # the script given as a hint can make the recogniser write a line's end twice: listen
+            # again without it, and go by the closer of the two
+            unhinted = listen(aligner, audio, rate, [], required)
+            second = judge([text, spoken], unhinted, audio, rate, check) if unhinted else result
+            if score(second, check) > score(result, check):
+                heard, result = unhinted, second
         reasons = verdict(result, check)
         log.info("scene %d take %d/%d: %s -> %s", number, take + 1, takes, result.summary(),
                  "; ".join(reasons) or "says the script")
