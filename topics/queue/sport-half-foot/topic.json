@@ -1,0 +1,236 @@
+{
+  "id": "sport-half-foot",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "No Toes, 63 Yards: The Kick That Stood for 43 Years",
+  "description": "November 8, 1970: New Orleans trails Detroit 17-16 with 2 seconds left. Tom Dempsey, born without toes on his right foot and without fingers on his right hand, kicks a 63-yard field goal. The record had been 56 yards.\nThree others matched it, but nobody kicked a longer one until December 8, 2013, when Matt Prater made one from 64. In 1970 the goalposts still stood on the goal line, so the ball was held at New Orleans' own 37.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#fieldgoal",
+    "#nflhistory"
+  ],
+  "tags": [
+    "tom dempsey 63 yard field goal",
+    "kicker with half a foot",
+    "kicker born without toes",
+    "longest field goal 1970",
+    "tom dempsey shoe",
+    "saints lions 1970",
+    "nfl field goal record history",
+    "matt prater 64 yard field goal",
+    "greatest nfl kicks",
+    "nfl history",
+    "football shorts"
+  ],
+  "pronounce": {
+    "8": "eighth",
+    "1970": "nineteen seventy",
+    "2013": "twenty thirteen"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "He was born without toes on his kicking foot. So how did his kick stand as the NFL record for 43 years?",
+      "highlight": [
+        "toes",
+        "43"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "Half a foot",
+          "lines": [
+            "63 YARDS"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "moment",
+      "text": "November 8, 1970. New Orleans is down by 1, with 2 seconds left.",
+      "highlight": [
+        "1970.",
+        "1,",
+        "2"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "November",
+          "label": "November 8, 1970",
+          "lines": [
+            {
+              "text": "Detroit 17, New Orleans 16",
+              "word": "down"
+            },
+            {
+              "text": "0:02 left",
+              "word": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "far",
+      "text": "The posts are 63 yards away. The longest field goal ever is 56.",
+      "highlight": [
+        "63",
+        "56."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "63",
+          "value": 63,
+          "label": "yards to the posts",
+          "y": 360,
+          "from": 0,
+          "count": 0.7,
+          "untilWord": "The longest"
+        },
+        {
+          "kind": "stat",
+          "word": "56",
+          "value": 56,
+          "label": "yards: the record",
+          "y": 360,
+          "from": 0,
+          "count": 0.5
+        }
+      ]
+    },
+    {
+      "id": "shoe",
+      "text": "But Tom Dempsey has a special shoe, cut flat at the front. He runs straight at the ball, and hits it like a hammer.",
+      "highlight": [
+        "dempsey",
+        "flat",
+        "hammer."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Tom",
+          "label": "Tom Dempsey",
+          "lines": [
+            {
+              "text": "A flat front",
+              "word": "flat"
+            },
+            {
+              "text": "A straight run",
+              "word": "straight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kick",
+      "text": "The snap. The hold. The kick. 63 yards, and it is good!",
+      "highlight": [
+        "snap.",
+        "kick.",
+        "63",
+        "good!"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "good",
+          "headline": "It's good!",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "text": "New Orleans wins, 19 to 17.",
+      "highlight": [
+        "wins,",
+        "19"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "wins",
+          "label": "Final",
+          "lines": [
+            {
+              "text": "New Orleans 19",
+              "word": "19"
+            },
+            {
+              "text": "Detroit 17",
+              "word": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "text": "3 men matched it. Nobody beat it until 2013, by a single yard.",
+      "highlight": [
+        "3",
+        "nobody",
+        "2013,"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "3",
+          "label": "63 yards",
+          "lines": [
+            {
+              "text": "Matched: 3 times",
+              "word": "matched"
+            },
+            {
+              "text": "Beaten: 2013, from 64",
+              "word": "2013"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So if anyone says you are not built for it, remember Tom Dempsey:",
+      "highlight": [
+        "not",
+        "dempsey:"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Dempsey was born without toes on his right foot; on November 8, 1970 the Saints trailed the Lions 17-16 and he made a 63-yard field goal for a 19-17 win; Jason Elam (1998), Sebastian Janikowski (2011) and David Akers (2012) equalled it before Matt Prater broke it by a yard in 2013: 'born without toes on his kicking foot', 'New Orleans is down by 1', 'New Orleans wins, 19 to 17', '3 men matched it. Nobody beat it until 2013, by a single yard'; checked 2026-12-23",
+      "source": "New Orleans Saints, Tom Dempsey dies at 73",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-legend-tom-dempsey-dies-at-73"
+    },
+    {
+      "claim": "Two seconds left, a special modified shoe with a flattened toe surface, a record that stood for 43 years: 'with 2 seconds left', 'a special shoe, cut flat at the front', 'the NFL record for 43 years'; checked 2026-12-23",
+      "source": "Sports Illustrated, The day the Saints shocked the Lions and the world",
+      "url": "https://www.si.com/nfl/saints/news/blast-from-the-past-the-day-the-saints-shocked-the-lions-and-the-world"
+    },
+    {
+      "claim": "The old record was 56 yards (Bert Rechichar, 1953): 'The longest field goal ever is 56'; checked 2026-12-23",
+      "source": "Irish Examiner, Dempsey's kick into history",
+      "url": "https://www.irishexaminer.com/sport/arid-20047387.html"
+    },
+    {
+      "claim": "He kicked in the straight-toe style, not soccer style, and until 1974 the goalposts stood on the goal line: 'He runs straight at the ball', 'The posts are 63 yards away' (held at his own 37, posts on the goal line); checked 2026-12-23",
+      "source": "Wikipedia, Tom Dempsey",
+      "url": "https://en.wikipedia.org/wiki/Tom_Dempsey"
+    }
+  ]
+}
