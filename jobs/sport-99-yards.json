@@ -1,6 +1,6 @@
 {
  "id": "sport-99-yards",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-99-yards.py",
  "commit": "88681753dc8216a4dc1f5d56f37f669575cd90f8",
  "created": "2026-12-22T09:11:12+00:00",
@@ -367,5 +367,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-22T10:39:35+00:00"
 }
