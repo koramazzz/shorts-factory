@@ -89,7 +89,7 @@
     },
     {
       "id": "missing",
-      "text": "The runner this play was drawn for misreads the call, and walks off. 10 men against 11.",
+      "text": "The runner this play was drawn for misreads the call, and walks off. 10 men against a full defense.",
       "highlight": [
         "misreads",
         "off.",
@@ -223,7 +223,7 @@
   ],
   "sources": [
     {
-      "claim": "Tony Dorsett ran 99 yards on January 3, 1983 at Minnesota from the Dallas 1; Ron Springs, for whom the play was called, misread it and left the field, so Dallas had 10 men; it broke a 97-yard record: 'January 3, 1983. Dallas starts at its own 1-yard line', 'The runner this play was drawn for misreads the call, and walks off', '10 men against 11', '2 more than any run before it' (99 - 97); checked 2026-12-22",
+      "claim": "Tony Dorsett ran 99 yards on January 3, 1983 at Minnesota from the Dallas 1; Ron Springs, for whom the play was called, misread it and left the field, so Dallas had 10 men; it broke a 97-yard record: 'January 3, 1983. Dallas starts at its own 1-yard line', 'The runner this play was drawn for misreads the call, and walks off', '10 men against a full defense', '2 more than any run before it' (99 - 97); checked 2026-12-22",
       "source": "Pro Football Hall of Fame, Fact or Fiction: the longest run in NFL history came on a broken play",
       "url": "https://profootballhof.com/news/fact-or-fiction-the-longest-run-in-nfl-history-came-on-a-broken-play"
     },
