@@ -12,10 +12,13 @@ import math
 import bmesh
 import bpy
 import numpy as np
+from mathutils import Vector
 
-from lib import gear, materials, mesh
-from lib.figure import body
+from lib import gear, materials, mesh, poses
+from lib.figure import Figure, body
+from lib.motion import ease, lerp, lerp3
 from lib.nodes import material
+from lib.timing import progress
 
 DIMENSIONS = {
     "rubberToPlateM": 18.44, "moundDiameterM": 5.49, "moundHeightM": 0.254, "rubberBehindMoundCenterM": 0.457,
@@ -107,6 +110,19 @@ POSES = {
     "catcher": {"hip_l": (-100, -25, 0), "knee_l": (125, 0, 0), "hip_r": (-100, 25, 0), "knee_r": (125, 0, 0),
                 "ankle_l": (-25, 0, 0), "ankle_r": (-25, 0, 0), "waist": (25, 0, 0), "head": (-15, 0, 0),
                 "fingers_r": (80, 50, 0)},
+}
+
+
+# where the players stand and how they meet the ball (metres on the field; seconds are real ones)
+PLAYERS = {
+    "pitcher": {"height": 1.88, "finishS": 0.25},     # from release to the finish of his delivery
+    "batter": {"height": 1.85, "at": (-0.98, 0.216, 0.004), "facingDeg": 90.0,   # right-handed, in the third-base box
+               "sweetSpotM": 0.70,                     # from the knob to where the bat should meet the ball
+               "contactDir": (0.10, -0.90, -0.42),     # the bat's direction as it crosses the plate
+               "afterS": 0.06},                        # the follow-through after contact
+    "catcher": {"height": 1.83, "at": (0.0, -1.05, 0.004),        # on the clay, behind the plate
+                "mitt": (0.05, -0.45, 0.60), "free": (-0.30, -0.80, 0.55),      # world wrist targets
+                "poles": {"_l": (1.0, 0.0, -0.5), "_r": (-1.0, 0.0, -0.5)}},
 }
 
 
@@ -332,3 +348,107 @@ def ball():
     stitches = mesh.link(bpy.data.objects.new("stitches", _stitch_curve(radius, materials.plain("thread", "thread"))))
     stitches.parent = b
     return b
+
+
+# ---- the players ----
+
+def _blend(keys, x, field):
+    """The keys either side of x (keys sorted by their field) and the eased share between them."""
+    if x <= keys[0][field]:
+        return keys[0], keys[0], 0.0
+    for a, b in zip(keys, keys[1:]):
+        if x <= b[field]:
+            return a, b, ease((x - a[field]) / (b[field] - a[field]))
+    return keys[-1], keys[-1], 0.0
+
+
+class Pitcher:
+    """The faceless pitcher on the rubber; pose(k) sets his delivery, k 0 set, 1 release, FINISH."""
+
+    def __init__(self, release_y):
+        """release_y: where along the field (m from the plate) his hand lets the ball go."""
+        self.fig = Figure("pitcher", height=PLAYERS["pitcher"]["height"])
+        dress(self.fig, "pitcher")
+        self.home = Vector(rubber_front())
+        self.stride = 0.0
+        self.pose(1.0)
+        self.stride = self.hand()[1] - release_y
+
+    def pose(self, k):
+        P = POSES["pitch"]
+        a, b, w = _blend(P["keys"], k, "k")
+        fwd, drop = self.stride * lerp(a["stride"], b["stride"], w), lerp(a["drop"], b["drop"], w)
+        self.fig.place(self.home + Vector((0.0, -fwd, -drop)))
+        self.fig.pose({**poses.mix(a["body"], b["body"], w), "fingers_r": P["grip"]})
+        root = self.fig.root.matrix_basis
+        for side in ("_r", "_l"):
+            target = root @ Vector(lerp3(a["hands"][side], b["hands"][side], w))
+            self.fig.reach(side, target, P["poles"][side])
+
+    def hand(self):
+        return self.fig.position("wrist_r")
+
+
+class Batter:
+    """A right-handed batter with his bat; pose(s) sets his swing, s 0 stance .. 1 finish."""
+
+    def __init__(self, aim):
+        """aim: where (world) the bat's sweet spot crosses the plate: where he thinks the ball goes."""
+        B = PLAYERS["batter"]
+        self.fig = Figure("batter", height=B["height"], location=B["at"], facing_deg=B["facingDeg"])
+        dress(self.fig, "batter")
+        self.bat = bat(self.fig.mats["accent"])
+        self.box = self.fig.root.matrix_basis.copy()        # his frame in the box (he sinks; it does not)
+        d = Vector(B["contactDir"]).normalized()
+        hands = self.box.inverted() @ Vector(aim) - d * (B["sweetSpotM"] - POSES["swing"]["wristFromGripM"])
+        self.contact = {"hands": tuple(hands), "dir": tuple(d)}
+
+    def _key(self, k):
+        return {**k, **({"hands": self.contact["hands"], "dir": self.contact["dir"]} if k["hands"] is None else {})}
+
+    def pose(self, s):
+        B = POSES["swing"]
+        keys = [self._key(k) for k in B["keys"]]
+        a, b, w = _blend(keys, s, "s")
+        waist, sink = lerp(a["waist"], b["waist"], w), lerp(a["sink"], b["sink"], w)
+        legs = {j: (x - sink if j.startswith("hip") else x + 2 * sink, y, z) for j, (x, y, z) in B["legs"].items()}
+        body = {**legs, "waist": (lerp(a["lean"], b["lean"], w), 0.0, waist),
+                "hips": (0.0, 0.0, lerp(a["hips"], b["hips"], w)), "head": (0.0, 0.0, B["headTurn"] - waist),
+                "fingers_l": B["grip"], "fingers_r": B["grip"]}
+        self.fig.place(PLAYERS["batter"]["at"])
+        self.fig.pose(body)
+        self.fig.plant(PLAYERS["batter"]["at"][2])
+        hands = Vector(lerp3(a["hands"], b["hands"], w))
+        d = Vector(a["dir"]).normalized().slerp(Vector(b["dir"]).normalized(), w)
+        turn = self.box.to_3x3()
+        knob, along = self.box @ (hands - d * B["wristFromGripM"]), turn @ d
+        self.bat.location = knob
+        self.bat.rotation_euler = Vector((0, 0, 1)).rotation_difference(along).to_euler()
+        for side, at in B["grips"].items():
+            grip = knob + along * at
+            shoulder = Vector(self.fig.position(f"shoulder{side}"))
+            self.fig.reach(side, grip + (shoulder - grip).normalized() * B["wristFromGripM"], turn @ Vector(B["poles"][side]))
+
+    def targets(self):
+        return self.fig.targets() + [(self.bat, ("location", "rotation_euler"))]
+
+
+def catcher():
+    C = PLAYERS["catcher"]
+    fig = Figure("catcher", height=C["height"], location=C["at"], facing_deg=180.0)
+    dress(fig, "catcher")
+    fig.pose(POSES["catcher"])
+    fig.plant(C["at"][2])
+    fig.reach("_l", C["mitt"], C["poles"]["_l"])
+    fig.reach("_r", C["free"], C["poles"]["_r"])
+    return fig
+
+
+def swing_progress(t, contact_t, swing_s, real_to_video):
+    """The batter's swing s at video second t, the bat crossing the plate at contact_t; the swing's
+    real seconds (swing_s) are stretched by real_to_video like the pitch."""
+    contact = POSES["swing"]["contact"]
+    start = contact_t - swing_s * real_to_video
+    if t < contact_t:
+        return contact * progress(t, start, contact_t) ** 1.6
+    return lerp(contact, 1.0, progress(t, contact_t, contact_t + PLAYERS["batter"]["afterS"] * real_to_video))

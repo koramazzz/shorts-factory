@@ -20,10 +20,8 @@ import math
 import bpy
 from mathutils import Vector
 
-from lib import camera, lighting, mesh, rig
-from lib.figure import Figure
+from lib import camera, draw, lighting, mesh, rig
 from lib.motion import Flight, ease, lerp, lerp3
-from lib.nodes import material
 from lib.timing import progress
 from sports import baseball
 
@@ -31,24 +29,6 @@ CFG = {
     "gravityMs2": 9.81,
     "mphToMs": 0.44704,
     "strike": (0.0, 0.43, 0.50),            # where the curveball crosses the front of the plate (knee high)
-    "batterAt": (-0.98, 0.216, 0.004),      # a right-handed batter in the third-base box
-    "catcherAt": (0.0, -1.05, 0.004),       # where he squats (on the clay), behind the plate
-    "pitcher": {
-        "height": 1.88,
-        "afterS": 0.25,                     # real seconds from release to the finish key (k 1.4)
-    },
-    "batter": {
-        "height": 1.85,
-        "facingDeg": 90.0,
-        "sweetSpotM": 0.70,                   # from the knob to where the bat should meet the ball
-        "contactDir": (0.10, -0.90, -0.42),   # the bat's direction as it crosses the plate
-        "afterS": 0.06,                       # real seconds the follow-through takes after contact
-    },
-    "catcher": {
-        "height": 1.83,
-        "mitt": (0.05, -0.45, 0.60), "free": (-0.30, -0.80, 0.55),      # world wrist targets
-        "poles": {"_l": (1.0, 0.0, -0.5), "_r": (-1.0, 0.0, -0.5)},
-    },
     "look": {
         "real": {"color": (1.0, 0.80, 0.25), "strength": 6.0, "alpha": 0.9, "radiusM": 0.006},
         "ghost": {"color": (0.35, 0.75, 1.0), "strength": 5.0, "alpha": 0.75, "radiusM": 0.006},
@@ -136,49 +116,9 @@ class Pitch:
 
 # ---- looks ----
 
-def glow(name, look):
-    """A see-through glowing material: drawn lines, arrows and the ghost ball."""
-    def build(g):
-        emit = g.node("ShaderNodeEmission", {"Color": tuple(look["color"]) + (1,), "Strength": look["strength"]})
-        clear = g.node("ShaderNodeBsdfTransparent")
-        mix = g.node("ShaderNodeMixShader", {"Factor": look["alpha"]})
-        g.tree.links.new(clear.outputs[0], mix.inputs[1])
-        g.tree.links.new(emit.outputs[0], mix.inputs[2])
-        return mix
-
-    return material(name, build)
-
-
-def path_curve(name, points, radius, mat):
-    """A tube along points, revealed by animating its bevel factors."""
-    data = bpy.data.curves.new(name, "CURVE")
-    data.dimensions = "3D"
-    data.bevel_depth = radius
-    data.bevel_resolution = 3
-    spline = data.splines.new("POLY")
-    spline.points.add(len(points) - 1)
-    for p, q in zip(spline.points, points):
-        p.co = (*q, 1.0)
-    data.materials.append(mat)
-    return mesh.link(bpy.data.objects.new(name, data))
-
-
 def trail(name, flight, look_key, samples):
     L = CFG["look"][look_key]
-    pts = [flight.at(flight.seconds * i / (samples - 1)) for i in range(samples)]
-    return path_curve(name, pts, L["radiusM"], glow(name, L))
-
-
-def sphere(name, radius, mat, rings=24, segments=32):
-    profile = [(-radius * math.cos(math.pi * i / rings), radius * math.sin(math.pi * i / rings)) for i in range(rings + 1)]
-    return mesh.lathe(name, profile, segments, mat)
-
-
-def arrow(name, length, shaft, head, mat, segments=24):
-    """An arrow along +Z from its tail (the origin): a shaft and a cone head (length, radius)."""
-    h_len, h_r = head
-    body = length - h_len
-    return mesh.lathe(name, [(0, 0), (0, shaft), (body, shaft), (body, h_r), (length, 0)], segments, mat)
+    return draw.trail(name, flight.at, flight.seconds, samples, L["radiusM"], draw.glow(name, L))
 
 
 def spin_ring(radius_ball, mat):
@@ -188,9 +128,9 @@ def spin_ring(radius_ball, mat):
     r = C["radius"] * radius_ball
     a0, a1 = math.radians(C["fromDeg"]), math.radians(C["toDeg"])
     pts = [(0.0, r * math.cos(a), r * math.sin(a)) for a in (a0 + (a1 - a0) * i / 63 for i in range(64))]
-    ring = path_curve("spin ring", pts, C["tube"] * radius_ball, mat)
+    ring = draw.tube("spin ring", pts, C["tube"] * radius_ball, mat)
     h_len, h_r = (x * radius_ball for x in C["head"])
-    head = arrow("spin head", h_len, 0.0, (h_len, h_r), mat)
+    head = draw.arrow("spin head", h_len, 0.0, (h_len, h_r), mat)
     tangent = Vector((0.0, -math.sin(a1), math.cos(a1)))
     head.location = pts[-1]
     head.rotation_euler = Vector((0, 0, 1)).rotation_difference(tangent).to_euler()
@@ -222,12 +162,12 @@ class Air:
     def __init__(self, frame, R):
         A = CFG["airFlow"]
         self.R, self.frame = R, frame
-        mat_line, mat_puff = glow("air", CFG["look"]["air"]), glow("air puff", CFG["look"]["puff"])
+        mat_line, mat_puff = draw.glow("air", CFG["look"]["air"]), draw.glow("air puff", CFG["look"]["puff"])
         s0, s1 = (x * R for x in A["spanR"])
         self.lines = []
         for i, h in enumerate(A["offsets"]):
             pts = [airflow(s0 + (s1 - s0) * j / 79, h * R, R) for j in range(80)]
-            line = path_curve(f"air {i}", pts, CFG["look"]["air"]["radiusM"], mat_line)
+            line = draw.tube(f"air {i}", pts, CFG["look"]["air"]["radiusM"], mat_line)
             line.parent = frame
             self.lines.append(line)
         self.puffs = []
@@ -260,120 +200,7 @@ class Air:
                [(p, ("location", "rotation_quaternion", "scale")) for p in self.puffs]
 
 
-# ---- the people ----
-
-def _blend(keys, x, field):
-    """The keys either side of x (keys sorted by their field) and the eased share between them."""
-    if x <= keys[0][field]:
-        return keys[0], keys[0], 0.0
-    for a, b in zip(keys, keys[1:]):
-        if x <= b[field]:
-            return a, b, ease((x - a[field]) / (b[field] - a[field]))
-    return keys[-1], keys[-1], 0.0
-
-
-def _angles(a, b, k):
-    joints = {*a, *b}
-    zero = (0.0, 0.0, 0.0)
-    return {j: tuple(lerp(x, y, k) for x, y in zip(a.get(j, zero), b.get(j, zero))) for j in joints}
-
-
-PITCH, SWING = baseball.POSES["pitch"], baseball.POSES["swing"]
-
-
-class Pitcher:
-    """The faceless pitcher on the rubber; pose(k) sets his delivery, k 0 set, 1 release, FINISH."""
-
-    def __init__(self, release_y):
-        """release_y: where along the field (m from the plate) his hand lets the ball go."""
-        self.fig = Figure("pitcher", height=CFG["pitcher"]["height"])
-        baseball.dress(self.fig, "pitcher")
-        self.home = Vector(baseball.rubber_front())
-        self.stride = 0.0
-        self.pose(1.0)
-        self.stride = self.hand()[1] - release_y
-
-    def pose(self, k):
-        P = PITCH
-        a, b, w = _blend(P["keys"], k, "k")
-        fwd, drop = self.stride * lerp(a["stride"], b["stride"], w), lerp(a["drop"], b["drop"], w)
-        self.fig.place(self.home + Vector((0.0, -fwd, -drop)))
-        self.fig.pose({**_angles(a["body"], b["body"], w), "fingers_r": P["grip"]})
-        root = self.fig.root.matrix_basis
-        for side in ("_r", "_l"):
-            target = root @ Vector(lerp3(a["hands"][side], b["hands"][side], w))
-            self.fig.reach(side, target, P["poles"][side])
-
-    def hand(self):
-        return self.fig.position("wrist_r")
-
-
-class Batter:
-    """A right-handed batter with his bat; pose(s) sets his swing, s 0 stance .. 1 finish."""
-
-    def __init__(self, aim):
-        """aim: where (world) the bat's sweet spot crosses the plate: where he thinks the ball goes."""
-        B = CFG["batter"]
-        self.fig = Figure("batter", height=B["height"], location=CFG["batterAt"], facing_deg=B["facingDeg"])
-        baseball.dress(self.fig, "batter")
-        self.bat = baseball.bat(self.fig.mats["accent"])
-        self.box = self.fig.root.matrix_basis.copy()        # his frame in the box (he sinks; it does not)
-        d = Vector(B["contactDir"]).normalized()
-        hands = self.box.inverted() @ Vector(aim) - d * (B["sweetSpotM"] - SWING["wristFromGripM"])
-        self.contact = {"hands": tuple(hands), "dir": tuple(d)}
-
-    def _key(self, k):
-        return {**k, **({"hands": self.contact["hands"], "dir": self.contact["dir"]} if k["hands"] is None else {})}
-
-    def pose(self, s):
-        B = SWING
-        keys = [self._key(k) for k in B["keys"]]
-        a, b, w = _blend(keys, s, "s")
-        waist, sink = lerp(a["waist"], b["waist"], w), lerp(a["sink"], b["sink"], w)
-        legs = {j: (x - sink if j.startswith("hip") else x + 2 * sink, y, z) for j, (x, y, z) in B["legs"].items()}
-        body = {**legs, "waist": (lerp(a["lean"], b["lean"], w), 0.0, waist),
-                "hips": (0.0, 0.0, lerp(a["hips"], b["hips"], w)), "head": (0.0, 0.0, B["headTurn"] - waist),
-                "fingers_l": B["grip"], "fingers_r": B["grip"]}
-        self.fig.place(CFG["batterAt"])
-        self.fig.pose(body)
-        self.fig.plant(CFG["batterAt"][2])
-        hands = Vector(lerp3(a["hands"], b["hands"], w))
-        d = Vector(a["dir"]).normalized().slerp(Vector(b["dir"]).normalized(), w)
-        turn = self.box.to_3x3()
-        knob, along = self.box @ (hands - d * B["wristFromGripM"]), turn @ d
-        self.bat.location = knob
-        self.bat.rotation_euler = Vector((0, 0, 1)).rotation_difference(along).to_euler()
-        for side, at in B["grips"].items():
-            grip = knob + along * at
-            shoulder = Vector(self.fig.position(f"shoulder{side}"))
-            self.fig.reach(side, grip + (shoulder - grip).normalized() * B["wristFromGripM"], turn @ Vector(B["poles"][side]))
-
-    def targets(self):
-        return self.fig.targets() + [(self.bat, ("location", "rotation_euler"))]
-
-
-def catcher():
-    C = CFG["catcher"]
-    fig = Figure("catcher", height=C["height"], location=CFG["catcherAt"], facing_deg=180.0)
-    baseball.dress(fig, "catcher")
-    fig.pose(baseball.POSES["catcher"])
-    fig.plant(CFG["catcherAt"][2])
-    fig.reach("_l", C["mitt"], C["poles"]["_l"])
-    fig.reach("_r", C["free"], C["poles"]["_r"])
-    return fig
-
-
 # ---- the scene ----
-
-def swing_progress(t, contact_t, swing_s, real_to_video):
-    """The batter's swing s at video second t, the bat crossing the plate at contact_t; the swing's
-    real seconds (swing_s) are stretched by real_to_video like the pitch."""
-    contact = SWING["contact"]
-    start = contact_t - swing_s * real_to_video
-    if t < contact_t:
-        return contact * progress(t, start, contact_t) ** 1.6
-    return lerp(contact, 1.0, progress(t, contact_t, contact_t + CFG["batter"]["afterS"] * real_to_video))
-
 
 def build(timing):
     data = timing.timeline["data"]
@@ -384,34 +211,34 @@ def build(timing):
     lighting.stadium_evening()
     R = baseball.DIMENSIONS["ballDiameterM"] / 2
 
-    pitcher = Pitcher(data["rubberToPlateM"] - data["extensionM"])
+    pitcher = baseball.Pitcher(data["rubberToPlateM"] - data["extensionM"])
     pitcher.pose(1.0)
     pitch = Pitch(data, pitcher.hand())
     T = pitch.seconds
     print(f"release {[round(c, 2) for c in pitcher.hand()]}, flight {T:.3f} s, "
           f"{pitch.turns_per_second * T:.1f} turns", flush=True)
 
-    batter = Batter(pitch.ghost.at(T))
-    catch = catcher()
+    batter = baseball.Batter(pitch.ghost.at(T))
+    catch = baseball.catcher()
 
     ball = baseball.ball()
     ball.rotation_mode = "XYZ"
-    ghost = sphere("ghost ball", R, glow("ghost ball", L["ghostBall"]))
+    ghost = draw.sphere("ghost ball", R, draw.glow("ghost ball", L["ghostBall"]))
     n = L["trailSamples"]
     real_trail, ghost_trail = trail("real path", pitch.real, "real", n), trail("ghost path", pitch.ghost, "ghost", n)
     line_trail, late_trail = trail("line of release", pitch.line, "line", n), trail("late half", pitch.real, "late", n)
     rubber, plate = Vector(baseball.rubber_front()), Vector((0.0, 0.0, 0.0))
     lift = L["measureLiftM"]
-    measure = path_curve("measure", [(0.0, rubber.y, lift[0]), (0.0, plate.y, lift[1])], L["measure"]["radiusM"],
-                         glow("measure", L["measure"]))
+    measure = draw.tube("measure", [(0.0, rubber.y, lift[0]), (0.0, plate.y, lift[1])], L["measure"]["radiusM"],
+                         draw.glow("measure", L["measure"]))
     curves = [real_trail, ghost_trail, line_trail, late_trail, measure]
 
     frame = mesh.link(bpy.data.objects.new("ball frame", None))
-    arrow_mat = glow("arrows", L["arrow"])
+    arrow_mat = draw.glow("arrows", L["arrow"])
     ring = spin_ring(R, arrow_mat)
     ring.parent = frame
     A = CFG["arrow"]
-    push = arrow("push", A["length"] * R, A["shaft"] * R, [x * R for x in A["head"]], arrow_mat)
+    push = draw.arrow("push", A["length"] * R, A["shaft"] * R, [x * R for x in A["head"]], arrow_mat)
     push.parent = frame
     push.rotation_euler = (math.pi, 0.0, 0.0)
     air = Air(frame, R)
@@ -442,11 +269,11 @@ def build(timing):
     loop0, loop1 = timing.scene("loop")
     cuts = [h_macro, trip0, spin0, air0, drop0, bat0, loop0]
 
-    finish = PITCH["keys"][-1]["k"]
+    finish = baseball.POSES["pitch"]["keys"][-1]["k"]
 
     def after_release(tau):
         """The pitcher's k tau real seconds after he let the ball go."""
-        return lerp(1.0, finish, min(1.0, tau / CFG["pitcher"]["afterS"]))
+        return lerp(1.0, finish, min(1.0, tau / baseball.PLAYERS["pitcher"]["finishS"]))
 
     def delivery(t, release_t, windup_s, real_to_video):
         """The pitcher's k at video second t for a release at release_t."""
@@ -470,17 +297,13 @@ def build(timing):
         cam.data.dof.aperture_fstop = s["fstop"]
         focus.location = at
 
-    def reveal(obj, start, end):
-        obj.data.bevel_factor_start, obj.data.bevel_factor_end = start, max(end, start)
-        obj.scale = (1, 1, 1) if end > start else (0, 0, 0)
-
     def ball_at(flight, tau):
         ball.location = flight.at(tau)
         ball.rotation_euler = (pitch.spin(tau), 0.0, 0.0)
 
     def reset():
         for c in curves:
-            reveal(c, 0.0, 0.0)
+            draw.reveal(c, 0.0, 0.0)
         ghost.location, ghost.scale = CFG["hide"], (0, 0, 0)
         ring.scale = push.scale = (0, 0, 0)
         frame.location = CFG["hide"]
@@ -506,9 +329,9 @@ def build(timing):
         if t < h_macro:                                       # hook: the miss, from centre field
             fixed_shot("centre", t, hook0, h_macro)
             tau = pitch_shot(t, h_release, Tm["windupS"], h_slow, True)
-            reveal(real_trail, 0.0, tau / T)
-            reveal(ghost_trail, 0.0, tau / T)
-            batter.pose(swing_progress(t, h_arrive, swing_s, h_slow))
+            draw.reveal(real_trail, 0.0, tau / T)
+            draw.reveal(ghost_trail, 0.0, tau / T)
+            batter.pose(baseball.swing_progress(t, h_arrive, swing_s, h_slow))
         elif t < trip0:                                       # hook: the spinning ball, tracked
             tau = lerp(*Tm["hookMacroTau"], progress(t, h_macro, hook1))
             pitcher.pose(after_release(tau))
@@ -516,9 +339,9 @@ def build(timing):
             tracking_shot("macro", t, h_macro, hook1, ball.location)
         elif t < spin0:                                       # trip: 60 ft 6 in, at real speed
             fixed_shot("high", t, trip0, trip1)
-            reveal(measure, 0.0, ease(progress(t, *t_measure)))
+            draw.reveal(measure, 0.0, ease(progress(t, *t_measure)))
             tau = pitch_shot(t, t_release, Tm["tripWindupS"], 1.0, False)
-            reveal(real_trail, 0.0, tau / T)
+            draw.reveal(real_trail, 0.0, tau / T)
         elif t < air0:                                        # spin: topspin and its ring
             tau = lerp(*Tm["spinTau"], progress(t, spin0, spin1))
             pitcher.pose(after_release(tau))
@@ -539,15 +362,15 @@ def build(timing):
             fixed_shot("behind", t, drop0, late1)
             catch.root.scale = (0, 0, 0)                      # he would hide where the paths arrive
             pitcher.pose(finish)
-            reveal(line_trail, 0.0, 1.0)
-            reveal(ghost_trail, 0.0, ease(progress(t, *d_grav)))
-            reveal(real_trail, 0.0, ease(progress(t, *d_mag)))
+            draw.reveal(line_trail, 0.0, 1.0)
+            draw.reveal(ghost_trail, 0.0, ease(progress(t, *d_grav)))
+            draw.reveal(real_trail, 0.0, ease(progress(t, *d_mag)))
             ghost.location, ghost.scale = pitch.ghost.at(T), [ease(progress(t, *d_grav))] * 3
             ball_at(pitch.real, T * ease(progress(t, *d_mag)))
             if t < d_mag[0]:
                 ball.location = CFG["hide"]
             if t >= late0:
-                reveal(late_trail, 0.5, lerp(0.5, 1.0, ease(progress(t, t_late, t_late + 0.8))))
+                draw.reveal(late_trail, 0.5, lerp(0.5, 1.0, ease(progress(t, t_late, t_late + 0.8))))
         elif t < loop0:                                       # bat: the swing starts, half the foot ahead
             fixed_shot("shoulder", t, bat0, bat1)
             pitcher.pose(finish)
@@ -561,10 +384,10 @@ def build(timing):
                 tau = lerp(hold, T, progress(t, b_ahead, bat1 - Tm["contactHoldS"]))
             ball_at(pitch.real, tau)
             ghost.location, ghost.scale = pitch.ghost.at(tau), (1, 1, 1)
-            reveal(real_trail, tau / T, 1.0)
-            reveal(ghost_trail, tau / T, 1.0)
+            draw.reveal(real_trail, tau / T, 1.0)
+            draw.reveal(ghost_trail, tau / T, 1.0)
             contact = bat1 - Tm["contactHoldS"]
-            batter.pose(swing_progress(t, contact, swing_s, (contact - b_ahead) / swing_s) if t >= b_ahead else 0.0)
+            batter.pose(baseball.swing_progress(t, contact, swing_s, (contact - b_ahead) / swing_s) if t >= b_ahead else 0.0)
         else:                                                 # loop: back to the opening frame
             fixed_shot("centre", t, loop1, loop1 + 1.0)
             ball.location = pitcher.hand()
@@ -572,6 +395,6 @@ def build(timing):
     targets = [(ball, ("location", "rotation_euler")), (ghost, ("location", "scale")), (frame, ("location",)),
                (ring, ("scale",)), (push, ("location", "scale")), (focus, ("location",)), cam,
                (cam.data, ("lens", "dof.aperture_fstop"))]
-    targets += [(c.data, ("bevel_factor_start", "bevel_factor_end")) for c in curves] + [(c, ("scale",)) for c in curves]
+    targets += [t for c in curves for t in draw.reveal_targets(c)]
     targets += air.targets() + pitcher.fig.targets() + batter.targets() + [(catch.root, ("scale",))]
     rig.bake(timing, update, targets, cuts)
