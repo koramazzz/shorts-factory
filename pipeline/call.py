@@ -8,13 +8,13 @@ to line, and is written as <take>.wav with the words a recogniser heard in it an
 import base64
 import json
 import logging
-import os
 from pathlib import Path
 
 import requests
 
 from .align import make_aligner
 from .config import Config
+from .gemini import ask, output
 
 log = logging.getLogger(__name__)
 
@@ -27,33 +27,17 @@ def request_body(lines: list, voice: str, model: str) -> dict:
             "generation_config": {"speech_config": [{"voice": voice}]}}
 
 
-def spoken(reply: dict) -> bytes:
-    """The WAV in a reply; raises ValueError when it holds none."""
-    for step in reply.get("steps", []):
-        for part in step.get("content", []) if step.get("type") == "model_output" else []:
-            if part.get("type") == "audio":
-                return base64.b64decode(part["data"])
-    raise ValueError(f"no audio in the reply ({reply.get('status', 'no status')})")
-
-
-def _speak(body: dict, settings: dict) -> bytes:
-    r = requests.post(settings["url"], json=body, timeout=settings["timeout"],
-                      headers={"x-goog-api-key": os.environ[settings["key_env"]]})
-    if not r.ok:
-        raise ValueError(f"HTTP {r.status_code}: {r.text[:settings['error_chars']]}")
-    return spoken(r.json())
-
-
 def make_call(path: Path, cfg: Config, out: Path) -> list:
     """Write every take of the call to out; returns the names of those made. A take that fails is
     logged and skipped; raises when all of them do."""
     import soundfile as sf
-    call, settings = json.loads(Path(path).read_text()), cfg["call"]
+    call, settings = json.loads(Path(path).read_text()), cfg["gemini"]
     out.mkdir(parents=True, exist_ok=True)
     aligner, made = make_aligner(cfg["align"], cfg.path("models")), []
     for take in call["takes"]:
         try:
-            wav = _speak(request_body(call["lines"], take["voice"], settings["model"]), settings)
+            reply = ask(request_body(call["lines"], take["voice"], settings["speech_model"]), settings)
+            wav = base64.b64decode(output(reply, "audio")["data"])
         except (requests.RequestException, ValueError) as exc:
             log.error("%s: %s", take["name"], exc)
             continue

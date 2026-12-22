@@ -1,0 +1,57 @@
+name: Goal
+
+# Gemini's part of a pixel goal, one per file in goals/<id>/: call.json is the commentary it speaks,
+# watch.json the footage it watches to say who does what. Each result goes on a branch of its own,
+# <kind>-<id> (overwritten each run). Runs when such a file is pushed, or by hand.
+on:
+  push:
+    branches: [main]
+    paths: ["goals/*/call.json", "goals/*/watch.json"]
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "goals/<id>/call.json or goals/<id>/watch.json"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: goal
+  cancel-in-progress: false
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ask Gemini and publish
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FILE: ${{ github.event.inputs.file }}
+          REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          files="$FILE"
+          if [ -z "$files" ]; then
+            files="$(git diff --name-only --diff-filter=d HEAD~1 -- 'goals/*/call.json' 'goals/*/watch.json')"
+          fi
+          for file in $files; do
+            kind="$(basename "$file" .json)"
+            branch="$kind-$(basename "$(dirname "$file")")"
+            out="$RUNNER_TEMP/$branch"
+            python -m pipeline "$kind" "$file" "$out"
+            git init -q -b "$branch" "$out"
+            git -C "$out" config user.name "shorts-factory bot"
+            git -C "$out" config user.email "actions@users.noreply.github.com"
+            git -C "$out" add .
+            git -C "$out" commit -q -m "Gemini's $kind"
+            git -C "$out" push -q -f "$REMOTE" "$branch"
+          done

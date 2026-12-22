@@ -365,11 +365,12 @@
     "blender_scenes": "renderer/blender/scenes",
     "worker": "cache/worker"
   },
-  "call": {
-    "model": "gemini-3.8-flash-tts",
+  "gemini": {
+    "speech_model": "gemini-3.8-flash-tts",
+    "video_model": "gemini-3.8-flash",
     "url": "https://generativelanguage.googleapis.com/v1beta/interactions",
     "key_env": "GEMINI_API_KEY",
-    "timeout": 180,
+    "timeout": 300,
     "error_chars": 600
   },
   "align": {
