@@ -1,14 +1,14 @@
 {
  "id": "sport-hardest-hit",
- "status": "claimed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-hardest-hit.py",
  "commit": "46975259465c9eab50e0bf6c7d73195c0ba4f542",
  "created": "2026-12-22T08:15:38+00:00",
  "attempts": 2,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T08:26:24+00:00",
- "finished_at": "2026-12-22T08:26:16+00:00",
- "error": null,
+ "finished_at": "2026-12-22T08:28:48+00:00",
+ "error": "narration: python.exe exited 1:\nSampling:   8%|\u258a         | 85/1000 [00:02<00:22, 40.59it/s]\nProcessing audio with duration 00:03.276\nscene 5 take 3/3: heard 9/10 words; extra: Gone. Gone.; misheard: 0.3->0 .3 -> extra words: Gone. Gone.\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 58, in narrate_job\n    narration = tts.narrate(cfg, topic[\"scenes\"], engine=engine, aligner=aligner, pronounce=topic.get(\"pronounce\", {}),\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 138, in narrate\n    take = speak_scene(cfg, engine, aligner, scene[\"text\"], respell(scene[\"text\"], pronounce), i + 1, first_take)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 110, in speak_scene\n    raise NarrationError(f\"scene {number} {text!r}: no take of {takes} says the script; the best: \"\npipeline.tts.NarrationError: scene 5 'At that speed, the ball needs 0.3 seconds. Watch. Gone.': no take of 3 says the script; the best: heard 9/10 words; extra: Gone.; noise: Gone.; misheard: 0.3->0 .3 (extra words: Gone.)",
  "clip": null,
  "video": {
   "width": 1080,
