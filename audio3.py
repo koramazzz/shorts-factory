@@ -11,7 +11,7 @@ low=murmur(1,90,300,1.2,.35)*.55+murmur(2,300,800,2.2,.35)+murmur(3,800,1800,3.1
 high=murmur(5,350,1100,6,.3)+murmur(6,1100,3000,7,.35)*.6+murmur(7,150,400,3,.2)*.5
 gasps=[(V(a),.03) for a in g['gasps']]; h=np.zeros(N)
 for a,v in gasps: h+=v*np.clip(1-np.abs(t-a-.25)/.55,0,1)
-crowd=low*env([(0,.034),(G*.4,.045),(G*.8,.065),(G-.2,.08),(G+.3,.11),(T,.08)])+high*(h+env([(0,0),(G-1,.012),(G,.05),(G+.3,.19),(G+2.2,.16),(T,.09)]))
+crowd=low*env([(0,.13),(G*.4,.15),(G*.7,.17),(G-.2,.13),(G+.3,.12),(T,.10)])+high*(h+env([(0,0),(G-1,.012),(G,.05),(G+.3,.19),(G+2.2,.16),(T,.09)]))
 kick=np.zeros(N)
 for a,v in g['kicks']:
     n=int(.08*R); s=int(V(a)*R); x=np.arange(n)/R; k=v*(np.sin(2*np.pi*150*x*np.exp(-x*12))*np.exp(-x*55)+rng.normal(size=n)*.3*np.exp(-x*170)); kick[s:s+n]+=k[:max(0,N-s)]
