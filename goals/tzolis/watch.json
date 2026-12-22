@@ -1,0 +1,15 @@
+{
+  "video": "https://www.youtube.com/watch?v=RLaeXE1EaGE",
+  "start": 86,
+  "end": 165,
+  "fps": 5,
+  "ask": [
+    "This is Arsenal v Manchester United: the build-up and Tzolis's goal (live from about 1:30 to 1:39 of the video), then its replays. Watch it frame by frame and listen to the commentators. Arsenal are in red with white sleeves, United in blue.",
+    "Give times as seconds of the full video (m:ss.s). Say so when you are not sure; never guess a name: use the shirt number, the commentators or the replays, and say which.",
+    "1. Transcribe everything the commentators say, with times.",
+    "2. List every touch of the ball from the long pass to the net: time, who, which body part (left foot, right foot, head, chest), how the ball leaves him and where to. Was there a one-two, and with whom?",
+    "3. For the scorer, describe his body at each of those moments: which way he faces, upright, crouched or leaning, arms, standing leg, kicking leg, how he strikes and what he does in the 5 seconds after the goal.",
+    "4. For each defender near him and the goalkeeper: who, and what exactly he does and when (jockeys, lunges, slides, turns, is beaten, dives to which side, hand high or low, gets a touch or not).",
+    "5. Where does the ball cross the line (left or right as the shooter sees it, height), and does it touch the post or the bar?"
+  ]
+}
