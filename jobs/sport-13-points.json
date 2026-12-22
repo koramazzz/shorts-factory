@@ -1,6 +1,6 @@
 {
  "id": "sport-13-points",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-13-points.py",
  "commit": "ecc4d73889d6231819b117d0e1c3218513a22c80",
  "created": "2026-12-22T13:15:00+00:00",
@@ -371,5 +371,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-22T17:12:53+00:00"
 }
