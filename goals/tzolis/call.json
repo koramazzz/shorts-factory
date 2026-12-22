@@ -1,15 +1,68 @@
 {
   "lines": [
-    {"text": "Rice... on halfway. Looks up... goes long! Over the top!", "style": "live football commentator on air, quick and alert, energy building"},
-    {"text": "Tzolis! Kills it dead! Off Gabriel's head... back to Tzolis!", "style": "live football commentator, speaking rapidly, voice rising with the attack"},
-    {"text": "Drives inside! He's in the box! Still going!", "style": "live football commentator, speaking rapidly, loud and breathless, on the edge of his seat"},
-    {"text": "<shout> TZOLIS! OHHH! WHAT A GOAL! WHAT A STRIKE!", "style": "football commentator screaming a goal at the top of his voice, hoarse, words stretched, overwhelmed"},
-    {"text": "Top corner! Arsenal one, Manchester United nil!", "style": "football commentator still shouting over a roaring crowd, thrilled"}
+    {
+      "at": 0.2,
+      "text": "Rice.",
+      "style": "live television football commentator, composed, low and unhurried, only naming the player on the ball"
+    },
+    {
+      "at": 1.3,
+      "text": "Picks out Zohliss.",
+      "style": "live television football commentator, composed, low and unhurried, only naming the player on the ball"
+    },
+    {
+      "at": 4.05,
+      "text": "Oh, lovely touch.",
+      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+    },
+    {
+      "at": 4.75,
+      "text": "Gabriel.",
+      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+    },
+    {
+      "at": 5.4,
+      "text": "Zohliss again...",
+      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+    },
+    {
+      "at": 6.5,
+      "text": "Comes inside...",
+      "style": "live television football commentator, quicker now, voice lifting, sensing a chance"
+    },
+    {
+      "at": 7.35,
+      "text": "Zohliss...",
+      "style": "live television football commentator, urgent, voice rising sharply as he shapes to shoot"
+    },
+    {
+      "at": 8.12,
+      "text": "<shout> OHHHHH! SENSATIONAL!",
+      "style": "live television football commentator exploding as the ball flies in, roaring at full voice, stretching the vowels"
+    },
+    {
+      "at": 9.6,
+      "text": "Christos Zohliss! His first Premier League goal for Arsenal!",
+      "style": "live television football commentator, still shouting over a roaring crowd, joyful, big rolling rhythm"
+    },
+    {
+      "at": 12.6,
+      "text": "And he may never hit one sweeter!",
+      "style": "live television football commentator, still shouting over a roaring crowd, joyful, big rolling rhythm"
+    }
   ],
   "takes": [
-    {"name": "fenrir", "voice": "Fenrir"},
-    {"name": "algenib", "voice": "Algenib"},
-    {"name": "sadachbia", "voice": "Sadachbia"},
-    {"name": "orus", "voice": "Orus"}
+    {
+      "name": "algenib",
+      "voice": "Algenib"
+    },
+    {
+      "name": "orus",
+      "voice": "Orus"
+    },
+    {
+      "name": "charon",
+      "voice": "Charon"
+    }
   ]
 }
