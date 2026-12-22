@@ -1,0 +1,873 @@
+{
+ "id": "sport-music-city",
+ "overlay": "doc",
+ "data": {},
+ "total": 31.574,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "duration": 4.3,
+   "words": [
+    {
+     "w": "You",
+     "t0": 0.25,
+     "t1": 0.39
+    },
+    {
+     "w": "have",
+     "t0": 0.39,
+     "t1": 0.57
+    },
+    {
+     "w": "16",
+     "t0": 0.57,
+     "t1": 0.87
+    },
+    {
+     "w": "seconds",
+     "t0": 0.87,
+     "t1": 1.19
+    },
+    {
+     "w": "left,",
+     "t0": 1.19,
+     "t1": 1.53
+    },
+    {
+     "w": "and",
+     "t0": 1.75,
+     "t1": 1.77
+    },
+    {
+     "w": "your",
+     "t0": 1.77,
+     "t1": 1.89
+    },
+    {
+     "w": "season",
+     "t0": 1.89,
+     "t1": 2.07
+    },
+    {
+     "w": "is",
+     "t0": 2.07,
+     "t1": 2.25
+    },
+    {
+     "w": "lost.",
+     "t0": 2.25,
+     "t1": 2.53
+    },
+    {
+     "w": "But",
+     "t0": 2.91,
+     "t1": 2.97
+    },
+    {
+     "w": "was",
+     "t0": 2.97,
+     "t1": 3.11
+    },
+    {
+     "w": "this",
+     "t0": 3.11,
+     "t1": 3.25
+    },
+    {
+     "w": "throw",
+     "t0": 3.25,
+     "t1": 3.45
+    },
+    {
+     "w": "legal?",
+     "t0": 3.45,
+     "t1": 3.65
+    }
+   ],
+   "highlight": [
+    "16",
+    "lost.",
+    "legal?"
+   ],
+   "shots": [],
+   "fx": [],
+   "graphics": [
+    {
+     "kind": "headline",
+     "kicker": "Season on the line",
+     "lines": [
+      "16 SECONDS"
+     ],
+     "highlight": 0,
+     "instant": true,
+     "untilWord": "But"
+    },
+    {
+     "kind": "headline",
+     "kicker": "You decide",
+     "lines": [
+      "LEGAL?"
+     ],
+     "highlight": 0,
+     "word": "But"
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "start": 4.3,
+   "duration": 4.203,
+   "words": [
+    {
+     "w": "January",
+     "t0": 0.0,
+     "t1": 0.26
+    },
+    {
+     "w": "8,",
+     "t0": 0.26,
+     "t1": 0.54
+    },
+    {
+     "w": "2000.",
+     "t0": 0.78,
+     "t1": 1.16
+    },
+    {
+     "w": "Tennessee",
+     "t0": 1.48,
+     "t1": 1.64
+    },
+    {
+     "w": "is",
+     "t0": 1.64,
+     "t1": 1.94
+    },
+    {
+     "w": "down",
+     "t0": 1.94,
+     "t1": 2.1
+    },
+    {
+     "w": "by",
+     "t0": 2.1,
+     "t1": 2.28
+    },
+    {
+     "w": "1,",
+     "t0": 2.28,
+     "t1": 2.5
+    },
+    {
+     "w": "and",
+     "t0": 2.76,
+     "t1": 2.88
+    },
+    {
+     "w": "Buffalo",
+     "t0": 2.88,
+     "t1": 3.08
+    },
+    {
+     "w": "kicks",
+     "t0": 3.08,
+     "t1": 3.42
+    },
+    {
+     "w": "off.",
+     "t0": 3.42,
+     "t1": 3.64
+    }
+   ],
+   "highlight": [
+    "tennessee",
+    "1,",
+    "kicks"
+   ],
+   "shots": [],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ],
+   "graphics": [
+    {
+     "kind": "card",
+     "word": "January",
+     "label": "January 8, 2000",
+     "lines": [
+      {
+       "text": "Buffalo 16, Tennessee 15",
+       "word": "down"
+      },
+      {
+       "text": "0:16 left",
+       "word": "kicks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "play",
+   "start": 8.503,
+   "duration": 3.844,
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.0,
+     "t1": 0.08
+    },
+    {
+     "w": "ball",
+     "t0": 0.08,
+     "t1": 0.18
+    },
+    {
+     "w": "is",
+     "t0": 0.18,
+     "t1": 0.34
+    },
+    {
+     "w": "handed",
+     "t0": 0.34,
+     "t1": 0.52
+    },
+    {
+     "w": "to",
+     "t0": 0.52,
+     "t1": 0.66
+    },
+    {
+     "w": "Frank",
+     "t0": 0.66,
+     "t1": 0.8
+    },
+    {
+     "w": "Wycheck.",
+     "t0": 0.8,
+     "t1": 1.48
+    },
+    {
+     "w": "He",
+     "t0": 1.48,
+     "t1": 1.54
+    },
+    {
+     "w": "stops,",
+     "t0": 1.54,
+     "t1": 1.74
+    },
+    {
+     "w": "and",
+     "t0": 1.74,
+     "t1": 2.02
+    },
+    {
+     "w": "throws",
+     "t0": 2.02,
+     "t1": 2.14
+    },
+    {
+     "w": "it",
+     "t0": 2.14,
+     "t1": 2.3
+    },
+    {
+     "w": "all",
+     "t0": 2.3,
+     "t1": 2.48
+    },
+    {
+     "w": "the",
+     "t0": 2.48,
+     "t1": 2.62
+    },
+    {
+     "w": "way",
+     "t0": 2.62,
+     "t1": 2.72
+    },
+    {
+     "w": "across",
+     "t0": 2.72,
+     "t1": 2.88
+    },
+    {
+     "w": "the",
+     "t0": 2.88,
+     "t1": 3.08
+    },
+    {
+     "w": "field.",
+     "t0": 3.08,
+     "t1": 3.24
+    }
+   ],
+   "highlight": [
+    "wycheck.",
+    "across"
+   ],
+   "shots": [],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ],
+   "graphics": [
+    {
+     "kind": "title",
+     "word": "Frank",
+     "kicker": "The thrower",
+     "headline": "Frank Wycheck",
+     "y": 330
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "start": 12.347,
+   "duration": 3.97,
+   "words": [
+    {
+     "w": "Here",
+     "t0": 0.0,
+     "t1": 0.213
+    },
+    {
+     "w": "is",
+     "t0": 0.213,
+     "t1": 0.355
+    },
+    {
+     "w": "the",
+     "t0": 0.355,
+     "t1": 0.532
+    },
+    {
+     "w": "rule.",
+     "t0": 0.532,
+     "t1": 0.781
+    },
+    {
+     "w": "On",
+     "t0": 0.781,
+     "t1": 0.923
+    },
+    {
+     "w": "a",
+     "t0": 0.923,
+     "t1": 1.029
+    },
+    {
+     "w": "return,",
+     "t0": 1.029,
+     "t1": 1.349
+    },
+    {
+     "w": "you",
+     "t0": 1.349,
+     "t1": 1.526
+    },
+    {
+     "w": "can",
+     "t0": 1.526,
+     "t1": 1.704
+    },
+    {
+     "w": "throw",
+     "t0": 1.704,
+     "t1": 1.952
+    },
+    {
+     "w": "sideways",
+     "t0": 1.952,
+     "t1": 2.307
+    },
+    {
+     "w": "or",
+     "t0": 2.307,
+     "t1": 2.449
+    },
+    {
+     "w": "backward,",
+     "t0": 2.449,
+     "t1": 2.839
+    },
+    {
+     "w": "but",
+     "t0": 2.839,
+     "t1": 3.017
+    },
+    {
+     "w": "never",
+     "t0": 3.017,
+     "t1": 3.265
+    },
+    {
+     "w": "forward.",
+     "t0": 3.265,
+     "t1": 3.62
+    }
+   ],
+   "highlight": [
+    "sideways",
+    "backward,",
+    "never"
+   ],
+   "shots": [],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ],
+   "graphics": [
+    {
+     "kind": "card",
+     "word": "rule",
+     "label": "The rule",
+     "lines": [
+      {
+       "text": "Sideways: yes",
+       "word": "sideways"
+      },
+      {
+       "text": "Backward: yes",
+       "word": "backward"
+      },
+      {
+       "text": "Forward: no",
+       "word": "forward"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "start": 16.317,
+   "duration": 5.451,
+   "words": [
+    {
+     "w": "He",
+     "t0": 0.0,
+     "t1": 0.1
+    },
+    {
+     "w": "lets",
+     "t0": 0.1,
+     "t1": 0.24
+    },
+    {
+     "w": "go",
+     "t0": 0.24,
+     "t1": 0.48
+    },
+    {
+     "w": "right",
+     "t0": 0.48,
+     "t1": 0.74
+    },
+    {
+     "w": "at",
+     "t0": 0.74,
+     "t1": 0.96
+    },
+    {
+     "w": "the",
+     "t0": 0.96,
+     "t1": 1.02
+    },
+    {
+     "w": "25-yard",
+     "t0": 1.02,
+     "t1": 1.68
+    },
+    {
+     "w": "line.",
+     "t0": 1.68,
+     "t1": 1.92
+    },
+    {
+     "w": "If",
+     "t0": 2.44,
+     "t1": 2.44
+    },
+    {
+     "w": "it",
+     "t0": 2.44,
+     "t1": 2.54
+    },
+    {
+     "w": "is",
+     "t0": 2.54,
+     "t1": 2.62
+    },
+    {
+     "w": "caught",
+     "t0": 2.62,
+     "t1": 2.8
+    },
+    {
+     "w": "1",
+     "t0": 2.8,
+     "t1": 3.04
+    },
+    {
+     "w": "step",
+     "t0": 3.04,
+     "t1": 3.28
+    },
+    {
+     "w": "ahead",
+     "t0": 3.28,
+     "t1": 3.5
+    },
+    {
+     "w": "of",
+     "t0": 3.5,
+     "t1": 3.58
+    },
+    {
+     "w": "that,",
+     "t0": 3.58,
+     "t1": 3.76
+    },
+    {
+     "w": "there",
+     "t0": 3.96,
+     "t1": 4.04
+    },
+    {
+     "w": "is",
+     "t0": 4.04,
+     "t1": 4.22
+    },
+    {
+     "w": "no",
+     "t0": 4.22,
+     "t1": 4.44
+    },
+    {
+     "w": "touchdown.",
+     "t0": 4.44,
+     "t1": 4.66
+    }
+   ],
+   "highlight": [
+    "25-yard",
+    "ahead",
+    "no"
+   ],
+   "shots": [],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ],
+   "graphics": [
+    {
+     "kind": "title",
+     "word": "25-yard",
+     "headline": "Thrown from the 25",
+     "y": 330,
+     "untilWord": "If"
+    },
+    {
+     "kind": "card",
+     "word": "If",
+     "label": "Caught ahead of the line?",
+     "lines": [
+      {
+       "text": "No touchdown",
+       "word": "ahead"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ruling",
+   "start": 21.768,
+   "duration": 3.047,
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.0,
+     "t1": 0.06
+    },
+    {
+     "w": "referee",
+     "t0": 0.06,
+     "t1": 0.16
+    },
+    {
+     "w": "checks",
+     "t0": 0.16,
+     "t1": 0.54
+    },
+    {
+     "w": "the",
+     "t0": 0.54,
+     "t1": 0.68
+    },
+    {
+     "w": "replay.",
+     "t0": 0.68,
+     "t1": 0.86
+    },
+    {
+     "w": "Not",
+     "t0": 1.26,
+     "t1": 1.34
+    },
+    {
+     "w": "forward.",
+     "t0": 1.34,
+     "t1": 1.62
+    },
+    {
+     "w": "It",
+     "t0": 2.08,
+     "t1": 2.14
+    },
+    {
+     "w": "counts.",
+     "t0": 2.14,
+     "t1": 2.36
+    }
+   ],
+   "highlight": [
+    "replay.",
+    "counts."
+   ],
+   "shots": [],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ],
+   "graphics": [
+    {
+     "kind": "card",
+     "word": "referee",
+     "label": "The replay",
+     "lines": [
+      {
+       "text": "Not forward",
+       "word": "Not"
+      },
+      {
+       "text": "Touchdown stands",
+       "word": "counts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "start": 24.816,
+   "duration": 3.342,
+   "words": [
+    {
+     "w": "Kevin",
+     "t0": 0.0,
+     "t1": 0.18
+    },
+    {
+     "w": "Dyson",
+     "t0": 0.18,
+     "t1": 0.42
+    },
+    {
+     "w": "runs",
+     "t0": 0.42,
+     "t1": 0.58
+    },
+    {
+     "w": "75",
+     "t0": 0.58,
+     "t1": 0.88
+    },
+    {
+     "w": "yards,",
+     "t0": 0.88,
+     "t1": 1.26
+    },
+    {
+     "w": "and",
+     "t0": 1.6,
+     "t1": 1.72
+    },
+    {
+     "w": "wins",
+     "t0": 1.72,
+     "t1": 1.86
+    },
+    {
+     "w": "it",
+     "t0": 1.86,
+     "t1": 2.02
+    },
+    {
+     "w": "with",
+     "t0": 2.02,
+     "t1": 2.1
+    },
+    {
+     "w": "3",
+     "t0": 2.1,
+     "t1": 2.28
+    },
+    {
+     "w": "seconds",
+     "t0": 2.28,
+     "t1": 2.5
+    },
+    {
+     "w": "left.",
+     "t0": 2.5,
+     "t1": 2.76
+    }
+   ],
+   "highlight": [
+    "dyson",
+    "75",
+    "3"
+   ],
+   "shots": [],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ],
+   "graphics": [
+    {
+     "kind": "stat",
+     "word": "75",
+     "value": 75,
+     "label": "yards",
+     "y": 360,
+     "from": 0,
+     "count": 0.8,
+     "untilWord": "wins"
+    },
+    {
+     "kind": "card",
+     "word": "wins",
+     "label": "Final",
+     "lines": [
+      {
+       "text": "Tennessee 22, Buffalo 16",
+       "word": "wins"
+      },
+      {
+       "text": "0:03 left",
+       "word": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "start": 28.158,
+   "duration": 3.416,
+   "words": [
+    {
+     "w": "1",
+     "t0": 0.0,
+     "t1": 0.14
+    },
+    {
+     "w": "sideways",
+     "t0": 0.14,
+     "t1": 0.36
+    },
+    {
+     "w": "throw",
+     "t0": 0.36,
+     "t1": 0.8
+    },
+    {
+     "w": "saved",
+     "t0": 0.8,
+     "t1": 1.1
+    },
+    {
+     "w": "a",
+     "t0": 1.1,
+     "t1": 1.32
+    },
+    {
+     "w": "whole",
+     "t0": 1.32,
+     "t1": 1.5
+    },
+    {
+     "w": "season.",
+     "t0": 1.5,
+     "t1": 1.96
+    },
+    {
+     "w": "Follow",
+     "t0": 2.26,
+     "t1": 2.44
+    },
+    {
+     "w": "for",
+     "t0": 2.44,
+     "t1": 2.62
+    },
+    {
+     "w": "more.",
+     "t0": 2.62,
+     "t1": 2.82
+    }
+   ],
+   "highlight": [
+    "sideways",
+    "season."
+   ],
+   "shots": [],
+   "fx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ],
+   "graphics": [
+    {
+     "kind": "card",
+     "word": "1",
+     "label": "The Music City Miracle",
+     "lines": [
+      {
+       "text": "1 throw",
+       "word": "1"
+      },
+      {
+       "text": "1 season saved",
+       "word": "saved"
+      }
+     ],
+     "untilWord": "Follow"
+    },
+    {
+     "kind": "follow",
+     "word": "Follow",
+     "text": "Follow for more",
+     "y": 1250
+    }
+   ]
+  }
+ ]
+}
