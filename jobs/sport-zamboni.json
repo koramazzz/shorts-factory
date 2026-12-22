@@ -1,15 +1,19 @@
 {
  "id": "sport-zamboni",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-zamboni.py",
  "commit": "bd8f41b1e6d4bab4b2f6863d407ad7b2c1a173b7",
  "created": "2026-12-22T09:48:18+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T15:09:29+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-22T16:03:58+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-zamboni/blender.mp4",
+  "ref": "c48f3a7365db9f6d19c81891eb93f980f0da6371",
+  "render_seconds": 3243.8
+ },
  "video": {
   "width": 1080,
   "height": 1920,
