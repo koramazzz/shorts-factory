@@ -8,8 +8,19 @@ camera's data keys its lens. A pose bone's keys live in its armature object's ac
 """
 import bpy
 
-OBJECT_PATHS = ("location", "rotation_euler", "scale")
+ROTATION = "rotation_euler"
+OBJECT_PATHS = ("location", ROTATION, "scale")
 CAMERA_PATHS = ("lens",)
+
+
+def _shortest_turn(block, last):
+    """Write the block's rotation as the angles nearest its last ones (179 then 181 degrees, not -179):
+    otherwise it would spin all the way round between two frames, and motion blur shows it."""
+    now = block.rotation_euler.copy()
+    if last is not None:
+        now.make_compatible(last)
+        block.rotation_euler = now
+    return now
 
 
 def _paths(target):
@@ -32,10 +43,14 @@ def bake(timing, update, targets, cuts=()):
     keyed = [_paths(t) for t in targets]
     cut_frames = {timing.first_frame(c) for c in cuts if 0 < timing.first_frame(c) < timing.frames}
 
+    turned = {}                                          # each block's last keyed rotation
+
     def key(frame, t):
         update(t)
-        for block, paths in keyed:
+        for i, (block, paths) in enumerate(keyed):
             for path in paths:
+                if path == ROTATION:
+                    turned[i] = _shortest_turn(block, turned.get(i))
                 block.keyframe_insert(path, frame=frame)
 
     for f in range(timing.frames):
