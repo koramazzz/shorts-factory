@@ -27,7 +27,7 @@ CFG = {
     "passer": {"from": (-1.2, -5.6), "meets": (-2.2, -2.3), "throwsAt": (-0.15, -13.5), "stopS": -0.9, "windupS": 0.75},
     "throw": {"to": (-0.75, 13.0, 1.25), "seconds": 1.55, "handZ": 2.0},
     "runner": {"waitsAt": (-0.75, 13.6), "speedMs": 8.8, "laneM": 17.0, "gainS": 1.0},
-    "blockers": {"at": [(5.5, 12.5), (7.5, 16.0)], "pace": 0.9},       # they lead him out; he passes them
+    "blockers": {"at": [(5.5, 20.0), (8.0, 22.5)], "pace": 0.9},       # they lead him out on the far side; he passes them
     "chasers": [{"from": (17.0, -9.0), "to": (2.6, -12.2)}, {"from": (18.0, -4.0), "to": (2.2, -8.4)},
                 {"from": (19.0, -15.5), "to": (4.0, -15.2)}],     # the coverage closes on the passer
     "chaseMs": 7.6, "pursuers": [(-4.8, -1.8), (-6.4, 1.2)],      # behind the runner on his way
