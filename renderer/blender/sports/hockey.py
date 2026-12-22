@@ -27,6 +27,7 @@ from mathutils import Vector
 from lib import lighting, mesh
 from lib import gear, poses
 from lib.figure import Figure, body
+from lib.motion import facing_deg
 from lib.nodes import material
 
 FT, IN = 0.3048, 0.0254
@@ -613,11 +614,6 @@ def _turn(v, deg):
     return (v[0] * math.cos(a) - v[1] * math.sin(a), v[0] * math.sin(a) + v[1] * math.cos(a))
 
 
-def _facing_deg(direction):
-    """The figure's facing_deg for a heading (unit x, y): rest faces -Y."""
-    return math.degrees(math.atan2(direction[0], -direction[1]))
-
-
 class Skater:
     """A dressed figure with a stick, skating a route; its root height follows its bent legs."""
 
@@ -631,7 +627,7 @@ class Skater:
         hand, leans stick_deg left of heading and the left hand grips it lower down. Returns the
         blade's (heel, toe direction)."""
         f = self.fig
-        f.place((xy[0], xy[1], 0.0), _facing_deg(heading))
+        f.place((xy[0], xy[1], 0.0), facing_deg(heading))
         f.pose(pose)
         f.plant(skate_height())
         top = f.position("wrist_r")

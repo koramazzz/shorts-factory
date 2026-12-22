@@ -16,7 +16,7 @@ from mathutils import Vector
 
 from lib import gear, materials, mesh, poses
 from lib.figure import Figure, body
-from lib.motion import ease, lerp, lerp3
+from lib.motion import lerp, lerp3
 from lib.nodes import material
 from lib.timing import progress
 
@@ -175,7 +175,7 @@ def field():
     D, L = DIMENSIONS, LOOK
     mats = {"grass": materials.grass(), "clay": materials.clay(), "chalk": materials.chalk(),
             "rubber": materials.plain("rubber", "rubber"), "padding": materials.plain("padding", "padding"),
-            "stands": materials.stands(), "suites": materials.plain("glass", "glass"), "lamps": materials.lamps()}
+            "stands": materials.stands(), "crowd": materials.crowd(), "suites": materials.plain("glass", "glass"), "lamps": materials.lamps()}
     g = L["groundM"] / 2
     mesh.mesh_object("grass", [(-g, -g, 0), (g, -g, 0), (g, g, 0), (-g, g, 0)], [(0, 1, 2, 3)], mats["grass"])
 
@@ -226,7 +226,7 @@ def _stadium_profile(r0):
             prof += [(d, h + S["suiteM"], "suites"), (d + S["suiteDepthM"], h + S["suiteM"], "stands")]
         for _ in range(deck["rows"]):
             d, h, _ = prof[-1]
-            prof += [(d, h + deck["riseM"], "stands"), (d + deck["depthM"], h + deck["riseM"], "stands")]
+            prof += [(d, h + deck["riseM"], "crowd"), (d + deck["depthM"], h + deck["riseM"], "crowd")]
     d, h, _ = prof[-1]
     return prof + [(d + S["roofSetbackM"], h + S["roofClearM"], "stands"),
                    (d + S["roofSetbackM"], h + S["roofClearM"] + S["roofM"], "lamps"),
@@ -234,7 +234,7 @@ def _stadium_profile(r0):
 
 
 def _stadium(mats):
-    """An empty stadium on an arc behind the plate: padded backstop wall, seat decks, lit suites
+    """A full stadium on an arc behind the plate: padded backstop wall, seat decks, lit suites
     and a roof edge lined with floodlights."""
     S = LOOK["stadium"]
     prof = _stadium_profile(DIMENSIONS["backstopBehindPlateM"])
@@ -352,16 +352,6 @@ def ball():
 
 # ---- the players ----
 
-def _blend(keys, x, field):
-    """The keys either side of x (keys sorted by their field) and the eased share between them."""
-    if x <= keys[0][field]:
-        return keys[0], keys[0], 0.0
-    for a, b in zip(keys, keys[1:]):
-        if x <= b[field]:
-            return a, b, ease((x - a[field]) / (b[field] - a[field]))
-    return keys[-1], keys[-1], 0.0
-
-
 class Pitcher:
     """The faceless pitcher on the rubber; pose(k) sets his delivery, k 0 set, 1 release, FINISH."""
 
@@ -376,7 +366,7 @@ class Pitcher:
 
     def pose(self, k):
         P = POSES["pitch"]
-        a, b, w = _blend(P["keys"], k, "k")
+        a, b, w = poses.between(P["keys"], k, "k")
         fwd, drop = self.stride * lerp(a["stride"], b["stride"], w), lerp(a["drop"], b["drop"], w)
         self.fig.place(self.home + Vector((0.0, -fwd, -drop)))
         self.fig.pose({**poses.mix(a["body"], b["body"], w), "fingers_r": P["grip"]})
@@ -385,16 +375,26 @@ class Pitcher:
             target = root @ Vector(lerp3(a["hands"][side], b["hands"][side], w))
             self.fig.reach(side, target, P["poles"][side])
 
+    def pose_at(self, tau, windup_s):
+        """Pose him tau real seconds after he let the ball go (before it: his wind-up)."""
+        finish = POSES["pitch"]["keys"][-1]["k"]
+        if tau < 0:
+            self.pose(max(0.0, 1.0 + tau / windup_s))
+        else:
+            self.pose(lerp(1.0, finish, min(1.0, tau / PLAYERS["pitcher"]["finishS"])))
+
     def hand(self):
         return self.fig.position("wrist_r")
 
 
 class Batter:
-    """A right-handed batter with his bat; pose(s) sets his swing, s 0 stance .. 1 finish."""
+    """A batter with his bat; pose(s) sets his swing, s 0 stance .. 1 finish. He is posed as a
+    right-hander; a left-hander is his mirror image across the plate."""
 
-    def __init__(self, aim):
+    def __init__(self, aim, left_handed=False):
         """aim: where (world) the bat's sweet spot crosses the plate: where he thinks the ball goes."""
         B = PLAYERS["batter"]
+        aim = (-aim[0], *aim[1:]) if left_handed else aim
         self.fig = Figure("batter", height=B["height"], location=B["at"], facing_deg=B["facingDeg"])
         dress(self.fig, "batter")
         self.bat = bat(self.fig.mats["accent"])
@@ -402,6 +402,10 @@ class Batter:
         d = Vector(B["contactDir"]).normalized()
         hands = self.box.inverted() @ Vector(aim) - d * (B["sweetSpotM"] - POSES["swing"]["wristFromGripM"])
         self.contact = {"hands": tuple(hands), "dir": tuple(d)}
+        if left_handed:
+            mirror = mesh.link(bpy.data.objects.new("mirror", None))
+            mirror.scale = (-1.0, 1.0, 1.0)
+            self.fig.root.parent = self.bat.parent = mirror
 
     def _key(self, k):
         return {**k, **({"hands": self.contact["hands"], "dir": self.contact["dir"]} if k["hands"] is None else {})}
@@ -409,7 +413,7 @@ class Batter:
     def pose(self, s):
         B = POSES["swing"]
         keys = [self._key(k) for k in B["keys"]]
-        a, b, w = _blend(keys, s, "s")
+        a, b, w = poses.between(keys, s, "s")
         waist, sink = lerp(a["waist"], b["waist"], w), lerp(a["sink"], b["sink"], w)
         legs = {j: (x - sink if j.startswith("hip") else x + 2 * sink, y, z) for j, (x, y, z) in B["legs"].items()}
         body = {**legs, "waist": (lerp(a["lean"], b["lean"], w), 0.0, waist),

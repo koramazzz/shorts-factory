@@ -23,8 +23,11 @@ import math
 
 import bpy
 import numpy as np
+from mathutils import Quaternion, Vector
 
-from lib import gear, materials, mesh
+from lib import gear, materials, mesh, poses
+from lib.figure import Figure
+from lib.motion import facing_deg, lerp3
 from lib.nodes import material
 
 FT, IN, YD = 0.3048, 0.0254, 0.9144
@@ -86,7 +89,9 @@ DOME_LIGHTS = {
     "color": (1.0, 0.95, 0.88),
 }
 # poses for the figure (lib/skeleton.py: joint angles in degrees): the kicker's stance, run-up
-# strides, plant, contact and follow-through; the holder kneeling; a lineman blocking
+# strides, plant, contact and follow-through; the holder kneeling; a lineman blocking and set in his
+# stance; a sprint (the left foot landing, then the right knee driving past it; the other half is its
+# mirror image), an arm tucking the ball away, and hands up for a catch
 POSES = {
     "stance": {"waist": (8, 0, 0), "shoulder_l": (0, -12, 0), "shoulder_r": (0, 12, 0), "elbow_l": (-15, 0, 0),
                "elbow_r": (-15, 0, 0), "knee_l": (8, 0, 0), "knee_r": (8, 0, 0), "hip_l": (-6, 0, 0), "hip_r": (-6, 0, 0)},
@@ -103,9 +108,39 @@ POSES = {
     "kneel": {"hip_r": (-90, 0, 0), "knee_r": (88, 0, 0), "hip_l": (8, 0, 0), "knee_l": (95, 0, 0), "ankle_l": (-60, 0, 0),
               "waist": (28, 0, 12), "neck": (15, 0, 10), "shoulder_r": (-45, 15, 0), "elbow_r": (-35, 0, 0),
               "fingers_l": (6, 25, 0), "fingers_r": (25, 15, 0)},
+    "set": {"hip_l": (-95, -12, 0), "knee_l": (100, 0, 0), "hip_r": (-80, 12, 0), "knee_r": (105, 0, 0), "waist": (45, 0, 0),
+            "neck": (-30, 0, 0), "shoulder_l": (-15, -10, 0), "elbow_l": (-70, 0, 0), "shoulder_r": (-55, 8, 0), "elbow_r": (-8, 0, 0)},
+    "land": {"hip_l": (-52, 0, 0), "knee_l": (28, 0, 0), "hip_r": (28, 0, 0), "knee_r": (48, 0, 0), "ankle_r": (25, 0, 0),
+             "waist": (16, 0, -10), "neck": (-10, 0, 0), "shoulder_l": (45, -10, 0), "elbow_l": (-85, 0, 0),
+             "shoulder_r": (-48, 10, 0), "elbow_r": (-95, 0, 0)},
+    "drive": {"hip_l": (4, 0, 0), "knee_l": (18, 0, 0), "hip_r": (-48, 0, 0), "knee_r": (108, 0, 0), "ankle_r": (15, 0, 0),
+              "waist": (18, 0, 0), "neck": (-10, 0, 0), "shoulder_l": (0, -10, 0), "elbow_l": (-90, 0, 0),
+              "shoulder_r": (0, 10, 0), "elbow_r": (-90, 0, 0)},
+    "tuck": {"shoulder_l": (12, -8, 0), "elbow_l": (-108, 0, 0), "wrist_l": (-15, 0, 0), "fingers_l": (45, 25, 0)},
+    "catch": {"shoulder_l": (-95, -4, 0), "elbow_l": (-38, 0, 0), "shoulder_r": (-95, 4, 0), "elbow_r": (-38, 0, 0),
+              "fingers_l": (15, 25, 0), "fingers_r": (15, 25, 0), "neck": (-12, 0, 0)},
     "block": {"hip_l": (-45, 0, 0), "knee_l": (60, 0, 0), "hip_r": (-45, 0, 0), "knee_r": (60, 0, 0), "waist": (35, 0, 0),
               "shoulder_l": (-70, -10, 0), "shoulder_r": (-70, 10, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0)},
 }
+# a right-hander's throw, k 0 ready .. 1 the ball leaves his hand .. 1.5 the follow-through: the body
+# and where his wrists are in his own frame (metres for a 1.88 m man, facing -Y)
+THROW = {
+    "keys": [
+        {"k": 0.0, "body": {"knee_l": (12, 0, 0), "knee_r": (14, 0, 0), "hip_l": (-10, 0, 0), "hip_r": (-10, 0, 0), "waist": (4, 0, -20)},
+         "hands": {"_r": (-0.10, -0.26, 1.38), "_l": (0.06, -0.28, 1.36)}},
+        {"k": 0.6, "body": {"hip_l": (-28, 0, 0), "knee_l": (16, 0, 0), "hip_r": (12, 0, 0), "knee_r": (24, 0, 0), "waist": (-4, 0, -55)},
+         "hands": {"_r": (-0.36, 0.16, 1.68), "_l": (0.34, -0.42, 1.52)}},
+        {"k": 1.0, "body": {"hip_l": (-32, 0, 0), "knee_l": (28, 0, 0), "hip_r": (26, 0, 0), "knee_r": (28, 0, 0), "waist": (10, 0, 15)},
+         "hands": {"_r": (-0.24, -0.42, 1.92), "_l": (0.36, 0.02, 1.25)}},
+        {"k": 1.5, "body": {"hip_l": (-34, 0, 0), "knee_l": (30, 0, 0), "hip_r": (34, 0, 0), "knee_r": (40, 0, 0), "waist": (24, 0, 40)},
+         "hands": {"_r": (0.12, -0.48, 1.12), "_l": (0.38, 0.12, 1.22)}},
+    ],
+    "poles": {"_r": (-1.0, 0.5, -0.2), "_l": (1.0, 0.2, -0.8)},
+    "grip": (40, 30, 0), "heightM": 1.88,
+}
+RUN = {"cycleM": 4.4,               # metres covered in one full stride cycle (both feet) at a sprint
+       "tuckAt": 0.72, "tuckOut": 0.05,      # the tucked ball: along the forearm (0 elbow, 1 wrist), and above it
+       "palmAt": 0.75}              # a ball in the hand: from the wrist (0) to the fingertip (1)
 GEAR = {
     "helmet": {"pad": (0.026, 0.03, 0.024), "cut": [(0, 0.03), (45, 0.02), (70, -0.07), (100, -0.125), (150, -0.10),
                                                      (180, -0.095)],
@@ -344,7 +379,7 @@ def _stadium_profile(r0):
             prof += [(d, h + S["suiteM"], "suites"), (d + S["suiteDepthM"], h + S["suiteM"], "stands")]
         for _ in range(deck["rows"]):
             d, h, _ = prof[-1]
-            prof += [(d, h + deck["riseM"], "stands"), (d + deck["depthM"], h + deck["riseM"], "stands")]
+            prof += [(d, h + deck["riseM"], "crowd"), (d + deck["depthM"], h + deck["riseM"], "crowd")]
     d, h, _ = prof[-1]
     return prof + [(d + S["roofSetbackM"], h + S["roofClearM"], "stands"),
                    (d + S["roofSetbackM"], h + S["roofClearM"] + S["roofM"], "lamps"),
@@ -366,10 +401,10 @@ def _bowl_path():
 
 
 def _stadium():
-    """An empty bowl of seats round the whole field: padded wall, decks, lit suites and a roof edge
+    """A full bowl of seats round the whole field: padded wall, decks, lit suites and a roof edge
     lined with floodlights."""
     S = LOOK["stadium"]
-    mats = {"padding": materials.plain("padding", "padding"), "stands": materials.stands(),
+    mats = {"padding": materials.plain("padding", "padding"), "stands": materials.stands(), "crowd": materials.crowd(),
             "suites": materials.plain("glass", "glass"), "lamps": materials.lamps()}
     prof = _stadium_profile(S["cornerM"])
     keys = sorted({k for _, _, k in prof[1:]})
@@ -512,3 +547,60 @@ def ball(name="football"):
     laces = mesh.link(bpy.data.objects.new(f"{name} laces", _laces(p, _solid("lace", L["lace"]["color"], L["lace"]["rough"]))))
     laces.parent = b
     return b
+
+
+# ---- the players ----
+
+def sprint(phase):
+    """The sprinting body at phase, one round per stride cycle, starting as the left foot lands."""
+    land, drive = POSES["land"], POSES["drive"]
+    return poses.cycle([(0.0, land), (0.25, drive), (0.5, poses.mirror(land)), (0.75, poses.mirror(drive))], phase)
+
+
+class Player:
+    """A faceless football player who stands, runs and handles the ball; directions are (x, y)."""
+
+    def __init__(self, name, height, kit=None, accent=None):
+        self.fig = Figure(name, height, kit, outfit=OUTFIT, accent=accent)
+        dress(self.fig)
+
+    def stand(self, xy, direction, pose):
+        self.fig.place((*xy[:2], 0.0), facing_deg(direction))
+        self.fig.pose(pose)
+        self.fig.plant()
+
+    def run(self, xy, direction, metres, tucked=0.0, amount=1.0, still=POSES["stance"]):
+        """Running, metres into his run (so his feet match the ground he covers); tucked: how far the
+        ball is put away in his left arm; amount: 0 standing still .. 1 at a sprint."""
+        body = poses.mix(still, sprint(metres / RUN["cycleM"]), amount)
+        self.stand(xy, direction, poses.onto(body, POSES["tuck"], tucked))
+
+    def throw(self, xy, direction, k):
+        """His throw at k (THROW), both hands where its keys put them."""
+        a, b, w = poses.between(THROW["keys"], k, "k")
+        self.stand(xy, direction, {**poses.mix(a["body"], b["body"], w), "fingers_r": THROW["grip"]})
+        frame, scale = self.fig.root.matrix_basis, self.fig.h / THROW["heightM"]
+        for side, pole in THROW["poles"].items():
+            hand = lerp3(a["hands"][side], b["hands"][side], w)
+            self.fig.reach(side, frame @ (Vector(hand) * scale), frame.to_3x3() @ Vector(pole))
+
+    def tucked_ball(self):
+        """Where a ball tucked in his left arm is, and the direction of its long axis."""
+        elbow, wrist = (Vector(self.fig.position(j)) for j in ("elbow_l", "wrist_l"))
+        return elbow.lerp(wrist, RUN["tuckAt"]) + Vector((0.0, 0.0, RUN["tuckOut"])), wrist - elbow
+
+    def held_ball(self):
+        """Where a ball in his right hand is, and the direction of its long axis (across his fingers)."""
+        elbow, wrist, tip = (Vector(p) for p in (self.fig.position("elbow_r"), self.fig.position("wrist_r"),
+                                                 self.fig.fingertip("_r")))
+        return wrist.lerp(tip, RUN["palmAt"]), (tip - wrist).cross(wrist - elbow)
+
+    def targets(self):
+        return self.fig.targets()
+
+
+def point_ball(ball, at, axis, spin=0.0):
+    """Put the ball at a point with its long axis along a direction, turned about it by spin (radians)."""
+    ball.location = at
+    turn = Vector((0.0, 0.0, 1.0)).rotation_difference(Vector(axis)) @ Quaternion((0.0, 0.0, 1.0), spin)
+    ball.rotation_euler = turn.to_euler("XYZ")

@@ -3,6 +3,7 @@
 testable. Joints: hips, waist, neck, head, and shoulder/elbow/wrist/hip/knee/ankle with _l or _r;
 fingers_l / fingers_r are (curl, thumb, 0). The sports kits hold their own sports' poses; these
 are the ones every sport shares."""
+from .motion import ease
 
 REST = {}
 STAND = {"shoulder_l": (5, -8, 0), "shoulder_r": (5, 8, 0), "elbow_l": (-15, 0, 0), "elbow_r": (-15, 0, 0)}
@@ -20,6 +21,25 @@ def mix(a: dict, b: dict, k: float) -> dict:
 def onto(base: dict, change: dict, k: float) -> dict:
     """The pose k of the way from base to base with the change's joints laid over it."""
     return mix(base, {**base, **change}, k)
+
+
+def between(keys: list, x: float, field: str) -> tuple:
+    """The keys either side of x (dicts in the order of their field) and the eased share between them."""
+    if x <= keys[0][field]:
+        return keys[0], keys[0], 0.0
+    for a, b in zip(keys, keys[1:]):
+        if x <= b[field]:
+            return a, b, ease((x - a[field]) / (b[field] - a[field]))
+    return keys[-1], keys[-1], 0.0
+
+
+def cycle(keys: list, phase: float) -> dict:
+    """The pose of a repeating motion at phase (one round per unit): keys are (phase in 0..1, pose),
+    in order; the last runs back into the first."""
+    x = phase % 1.0
+    ring = [(keys[-1][0] - 1.0, keys[-1][1]), *keys, (keys[0][0] + 1.0, keys[0][1])]
+    a, b = next(pair for pair in zip(ring, ring[1:]) if x <= pair[1][0])
+    return mix(a[1], b[1], (x - a[0]) / (b[0] - a[0]))
 
 
 def mirror(pose: dict) -> dict:

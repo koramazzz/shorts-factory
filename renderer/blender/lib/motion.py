@@ -16,6 +16,11 @@ def ease(k):
     return 0.5 - 0.5 * math.cos(math.pi * k)
 
 
+def facing_deg(direction):
+    """How far a figure (built facing -Y) turns about Z to face a direction (x, y)."""
+    return math.degrees(math.atan2(direction[0], -direction[1]))
+
+
 class Flight:
     """A ball flying from start to end in `seconds` under a constant acceleration (gravity plus any
     steady sideways force, such as a curveball's spin): v0 = (end - start - a T^2 / 2) / T."""

@@ -7,6 +7,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "renderer" / "blender"))
 
 from lib import poses  # noqa: E402
+from lib.motion import facing_deg  # noqa: E402
 from lib.keys import Track, around, resolve, when  # noqa: E402
 from lib.timing import Timing  # noqa: E402
 
@@ -53,3 +54,21 @@ def test_a_track_glides_holds_and_jumps(timing):
 def test_onto_changes_only_the_named_joints():
     assert poses.onto({"head": (10, 0, 0), "waist": (4, 0, 0)}, {"waist": (8, 0, 0)}, 0.5) == \
         {"head": (10, 0, 0), "waist": (6, 0, 0)}
+
+
+def test_a_cycle_runs_its_keys_and_back_into_the_first():
+    keys = [(0.0, {"knee": (0, 0, 0)}), (0.5, {"knee": (10, 0, 0)})]
+    assert [poses.cycle(keys, x)["knee"][0] for x in (0.0, 0.25, 0.5, 0.75, 1.0, 1.25)] == [0, 5, 10, 5, 0, 5]
+
+
+def test_between_eases_from_key_to_key():
+    keys = [{"k": 0.0}, {"k": 1.0}, {"k": 3.0}]
+    assert poses.between(keys, -1, "k") == (keys[0], keys[0], 0.0)
+    a, b, share = poses.between(keys, 2.0, "k")
+    assert (a, b) == (keys[1], keys[2]) and share == pytest.approx(0.5)
+    assert poses.between(keys, 9, "k") == (keys[2], keys[2], 0.0)
+
+
+@pytest.mark.parametrize("direction, turn", [((0, -1), 0), ((1, 0), 90), ((-1, 0), -90), ((1, -1), 45)])
+def test_a_figure_turns_to_face_a_direction(direction, turn):
+    assert facing_deg(direction) == pytest.approx(turn)
