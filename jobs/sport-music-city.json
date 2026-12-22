@@ -1,14 +1,14 @@
 {
  "id": "sport-music-city",
- "status": "failed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-music-city.py",
- "commit": "57e8c808d7b40222a4973f402b875fa1b94357b6",
- "created": "2026-12-22T08:25:21+00:00",
- "attempts": 3,
- "worker": "\u00f6mer",
- "claimed_at": "2026-12-22T08:34:44+00:00",
- "finished_at": "2026-12-22T08:36:22+00:00",
- "error": "narration: python.exe exited 1:\nSampling:  10%|\u2589         | 97/1000 [00:04<00:43, 20.56it/s]\nProcessing audio with duration 00:03.721\nscene 1 take 3/3: heard 15/15 words; extra: seconds; noise: You have 16 left, and your season is lost. But was this throw legal? -> extra words: seconds\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 58, in narrate_job\n    narration = tts.narrate(cfg, topic[\"scenes\"], engine=engine, aligner=aligner, pronounce=topic.get(\"pronounce\", {}),\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 138, in narrate\n    take = speak_scene(cfg, engine, aligner, scene[\"text\"], respell(scene[\"text\"], pronounce), i + 1, first_take)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 110, in speak_scene\n    raise NarrationError(f\"scene {number} {text!r}: no take of {takes} says the script; the best: \"\npipeline.tts.NarrationError: scene 1 'You have 16 seconds left, and your season is lost. But was this throw legal?': no take of 3 says the script; the best: heard 15/15 words; extra: Legal?; noise: Oh. (extra words: Legal?)",
+ "commit": "8e555c360bec42a96f51b70be0f2e43eedf1f6f6",
+ "created": "2026-12-22T08:38:47+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
  "clip": null,
  "video": {
   "width": 1080,
@@ -138,10 +138,10 @@
    },
    {
     "id": "rule",
-    "text": "Here is the rule. On a return, you can throw sideways, or backward. Never forward.",
+    "text": "Here is the rule. On a return, you can throw sideways or backward, but never forward.",
     "highlight": [
-     "sideways,",
-     "backward.",
+     "sideways",
+     "backward,",
      "never"
     ],
     "graphics": [
@@ -306,7 +306,7 @@
     "url": "https://nfl.com/100/originals/100-greatest/plays-4"
    },
    {
-    "claim": "'A runner may throw a backward pass at any time' (Rule 8, Section 7); only 'the offensive team may make one forward pass from behind the line during each down' (Rule 8, Section 1), so none is allowed on a kick return; a pass parallel to the line counts as backward: 'you can throw sideways, or backward. Never forward'; checked 2026-12-22",
+    "claim": "'A runner may throw a backward pass at any time' (Rule 8, Section 7); only 'the offensive team may make one forward pass from behind the line during each down' (Rule 8, Section 1), so none is allowed on a kick return; a pass parallel to the line counts as backward: 'you can throw sideways or backward, but never forward'; checked 2026-12-22",
     "source": "NFL Football Operations, NFL Video Rulebook, Backward Pass and Forward Pass",
     "url": "https://edge-operations.nfl.com/the-rules/nfl-video-rulebook/backward-pass"
    }
@@ -330,7 +330,7 @@
      "exaggeration": 0.7,
      "cfg_weight": 0.4,
      "seed": 38,
-     "takes": 3,
+     "takes": 6,
      "require_check": true
     }
    },
