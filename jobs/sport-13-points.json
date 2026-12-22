@@ -1,15 +1,19 @@
 {
  "id": "sport-13-points",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-13-points.py",
  "commit": "ecc4d73889d6231819b117d0e1c3218513a22c80",
  "created": "2026-12-22T13:15:00+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T16:36:41+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-22T17:07:14+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-13-points/blender.mp4",
+  "ref": "499f0c4df6506d95e8e3e0273a9a1a12a91227f0",
+  "render_seconds": 1808.1
+ },
  "video": {
   "width": 1080,
   "height": 1920,
