@@ -24,8 +24,10 @@ import bmesh
 import bpy
 import numpy as np
 
-from lib import crowd, materials, mesh
+from lib import crowd, materials, mesh, poses
+from lib.motion import ease, facing_deg
 from lib.nodes import material
+from lib.timing import progress
 
 FT, IN = 0.3048, 0.0254
 
@@ -77,7 +79,7 @@ OUTFIT = {
 }
 # poses for the figure (lib/skeleton.py: joint angles in degrees): holding the ball, a jump shot
 # (load, release), an underhand free throw (low, release), a dribble, and defence (guard,
-# contesting a shot, waiting on the lane during a free throw)
+# contesting a shot, blocking one and swatting it away, waiting on the lane during a free throw)
 POSES = {
     "hold": {"shoulder_l": (-35, 0, 0), "shoulder_r": (-35, 0, 0), "elbow_l": (-85, 0, 0), "elbow_r": (-85, 0, 0),
              "fingers_l": (30, 20, 0), "fingers_r": (30, 20, 0),
@@ -100,6 +102,10 @@ POSES = {
     "lane": {"shoulder_l": (-20, -12, 0), "shoulder_r": (-20, 12, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0),
              "hip_l": (-22, 0, 0), "hip_r": (-22, 0, 0), "knee_l": (38, 0, 0), "knee_r": (38, 0, 0),
              "ankle_l": (-14, 0, 0), "ankle_r": (-14, 0, 0), "waist": (12, 0, 0)},
+    "block": {"shoulder_l": (-55, -30, 0), "elbow_l": (-60, 0, 0), "shoulder_r": (-172, 0, 0), "elbow_r": (-6, 0, 0),
+              "fingers_r": (6, 0, 0), "ankle_l": (30, 0, 0), "ankle_r": (30, 0, 0), "knee_l": (22, 0, 0)},
+    "swat": {"shoulder_l": (-40, -30, 0), "elbow_l": (-60, 0, 0), "shoulder_r": (-95, -10, 0), "elbow_r": (-15, 0, 0),
+             "waist": (18, 0, -14), "ankle_l": (20, 0, 0), "ankle_r": (20, 0, 0)},
     "dribble": {"hips": (10, 0, 0), "waist": (18, 0, 0), "neck": (-15, 0, 0), "hip_l": (-30, 0, 0), "knee_l": (45, 0, 0),
                 "hip_r": (-20, 0, 0), "knee_r": (35, 0, 0), "ankle_l": (-10, 0, 0), "shoulder_r": (-20, 12, 0),
                 "elbow_r": (-55, 0, 0), "wrist_r": (30, 0, 0), "shoulder_l": (-25, -15, 0), "elbow_l": (-60, 0, 0),
@@ -443,3 +449,63 @@ def ball():
         p.use_smooth = True
     m.materials.append(leather())
     return mesh.link(bpy.data.objects.new("basketball", m))
+
+
+# ---- the jump shot ----
+
+# When each part of a jump shot starts and ends (s; 0 = the ball leaves his hands), how high the man
+# guarding it jumps (a share of the shooter's jump) and how far past his wrists the ball sits; then
+# how fast the ball drops out of the net, and how the net swings.
+SHOT = {"load": (-0.8, -0.35), "rise": (-0.35, -0.02), "air": (-0.25, 0.42), "down": (0.35, 0.8),
+        "guardRise": (-0.3, 0.05), "guardAir": (-0.12, 0.52), "guardShare": 0.85, "holdReachM": 0.17}
+SWISH = {"dropMs": 1.6, "gravityMs2": 9.81, "squeeze": 0.22, "stretch": 0.18, "decayS": 0.35, "hz": 2.6}
+
+
+def stand(fig, xy, way, pose, lift=0.0):
+    """A player in pose at xy, turned to way (x, y), his feet lift metres off the floor."""
+    fig.place((*xy[:2], 0.0), facing_deg(way))
+    fig.pose(pose)
+    fig.plant(lift)
+
+
+def in_hands(fig, reach=SHOT["holdReachM"]):
+    """The ball's place between a player's hands: reach metres past his wrists, along his forearms."""
+    hands, elbows = ([(a + b) / 2 for a, b in zip(fig.position(f"{j}_l"), fig.position(f"{j}_r"))] for j in ("wrist", "elbow"))
+    way = [h - e for h, e in zip(hands, elbows)]
+    n = math.hypot(*way) or 1.0
+    return [h + w / n * reach for h, w in zip(hands, way)]
+
+
+def _beat(name, tau):
+    return ease(progress(tau, *SHOT[name]))
+
+
+def _airborne(name, tau):
+    return math.sin(math.pi * progress(tau, *SHOT[name]))
+
+
+def jump_shot(fig, xy, way, tau, jump_m):
+    """A player at tau of his jump shot from xy; returns where his hands hold the ball."""
+    P = POSES
+    pose = poses.mix(poses.mix(P["hold"], P["load"], _beat("load", tau)), P["release"], _beat("rise", tau))
+    stand(fig, xy, way, poses.mix(pose, poses.STAND, _beat("down", tau)), jump_m * _airborne("air", tau))
+    return in_hands(fig)
+
+
+def guard_shot(fig, xy, way, tau, jump_m):
+    """The man guarding that shot, going up with it a moment late."""
+    stand(fig, xy, way, poses.mix(POSES["guard"], POSES["contest"], _beat("guardRise", tau)),
+          SHOT["guardShare"] * jump_m * _airborne("guardAir", tau))
+
+
+def through_net(end, since):
+    """The ball's place since seconds after it passed the ring, falling to the floor."""
+    x, y, z = basket_center(end)
+    return (x, y, max(DIMENSIONS["ballDiameterM"] / 2, z - SWISH["dropMs"] * since - 0.5 * SWISH["gravityMs2"] * since ** 2))
+
+
+def swing(net, since):
+    """The net since seconds after a ball went through it (None: hanging still)."""
+    W = SWISH
+    k = math.exp(-since / W["decayS"]) * math.cos(2 * math.pi * W["hz"] * since) if since is not None else 0.0
+    net.scale = (1 - W["squeeze"] * k, 1 - W["squeeze"] * k, 1 + W["stretch"] * k)
