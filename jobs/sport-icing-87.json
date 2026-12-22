@@ -1,0 +1,334 @@
+{
+ "id": "sport-icing-87",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-icing-87.py",
+ "commit": "380016d56bbf099f1b83219a0ea4c1eed3a9194f",
+ "created": "2026-12-22T22:23:41+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-icing-87",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "They Shot the Puck Away 87 Times. It Was Legal.",
+  "description": "In 1931 the NHL had no icing rule, so a team that led could shoot the puck the length of the ice again and again. New York did it to Boston on December 8, 1931 and won 3-2, while the fans threw bottles and paper. On January 3, 1932, Boston did it right back: 87 times by the usual count (the New York Daily News counted 89). The game ended 0-0.\nThe NHL adopted the icing rule in September 1937. A team that is short-handed may still shoot the puck away.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+   "#shorts",
+   "#hockey",
+   "#nhl",
+   "#nhlhistory",
+   "#hockeyrules"
+  ],
+  "tags": [
+   "what is icing in hockey",
+   "icing rule explained",
+   "why is icing a rule",
+   "bruins iced the puck 87 times",
+   "nhl history 1932",
+   "new york americans",
+   "hockey rules explained",
+   "icing short handed",
+   "strangest nhl games",
+   "hockey history",
+   "hockey shorts"
+  ],
+  "pronounce": {
+   "1931": "nineteen thirty-one",
+   "1937": "nineteen thirty-seven"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "A hockey team shoots the puck away 87 times in 1 game, on purpose. Why would anyone do that?",
+    "highlight": [
+     "87",
+     "purpose.",
+     "why"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "In 1 game",
+      "lines": [
+       "87 TIMES"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "before",
+    "text": "It is 1931, and there is no icing rule. If you lead, just fire the puck down the ice, again and again.",
+    "highlight": [
+     "1931,",
+     "no",
+     "again."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "no",
+      "headline": "1931: no icing rule",
+      "y": 330,
+      "untilWord": "If"
+     },
+     {
+      "kind": "title",
+      "word": "fire",
+      "headline": "Allowed: again and again",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "angry",
+    "text": "In December, New York does it to Boston, and wins by 1 goal. The fans throw bottles and paper onto the ice.",
+    "highlight": [
+     "new",
+     "1",
+     "bottles"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "December",
+      "label": "December 1931",
+      "lines": [
+       {
+        "text": "New York 3, Boston 2",
+        "word": "wins"
+       },
+       {
+        "text": "Bottles on the ice",
+        "word": "bottles"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "revenge",
+    "text": "4 weeks later, Boston does it right back. The whole night.",
+    "highlight": [
+     "boston",
+     "whole"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Boston",
+      "headline": "Boston's revenge",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "text": "87 times. And the final score? 0 to 0.",
+    "highlight": [
+     "87",
+     "0"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "87",
+      "value": 87,
+      "label": "times down the ice",
+      "y": 360,
+      "from": 0,
+      "count": 1.0,
+      "untilWord": "And"
+     },
+     {
+      "kind": "card",
+      "word": "final",
+      "label": "Final",
+      "lines": [
+       {
+        "text": "Boston 0",
+        "word": "0"
+       },
+       {
+        "text": "New York 0",
+        "word": "to"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rule",
+    "text": "In 1937, the NHL bans it. Shoot it from your half past the far goal line, and the whistle blows.",
+    "highlight": [
+     "1937,",
+     "bans",
+     "whistle"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "1937",
+      "headline": "1937: icing",
+      "y": 330,
+      "untilWord": "Shoot"
+     },
+     {
+      "kind": "title",
+      "word": "whistle",
+      "headline": "Icing: play stops",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "Only a team with a man in the penalty box may still do it. Nobody wants another night when",
+    "highlight": [
+     "penalty",
+     "nobody"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "penalty",
+      "headline": "Short-handed: allowed",
+      "y": 330
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "On December 8, 1931 the Bruins lost 3-2 at home to the New York Americans, who kept icing the puck, and fans threw paper and bottles; on January 3, 1932 in New York the Bruins retaliated, and the game ended 0-0 (the New York Daily News counted 89); Art Ross proposed the icing rule on September 24, 1937; it does not apply to a short-handed team: 'In December, New York does it to Boston, and wins by 1 goal', 'The fans throw bottles and paper', '4 weeks later' (26 days), '0 to 0', 'In 1937, the NHL bans it', 'the one with a man in the penalty box'; checked 2026-12-23",
+    "source": "The Pink Puck, This Day in Hockey History: September 24, 1937",
+    "url": "https://thepinkpuck.com/2019/09/24/this-day-in-hockey-history-september-24-1937-ice-icing-baby"
+   },
+   {
+    "claim": "In the 0-0 tie against the New York Americans on January 3, 1932, the Bruins shot the puck the length of the ice 87 times: 'shoots the puck away 87 times in 1 game'; checked 2026-12-23",
+    "source": "Wikipedia, 1931-32 Boston Bruins season",
+    "url": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Boston_Bruins_season"
+   },
+   {
+    "claim": "There was no icing in 1931; the league made the rule six years later: 'It is 1931, and there is no icing rule'; checked 2026-12-23",
+    "source": "FOX Sports, The Bruins once iced the puck all game in a protest",
+    "url": "https://www.foxsports.com/stories/nhl/throwbackthursday-the-bruins-once-iced-the-puck-all-game-in-a-protest"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
