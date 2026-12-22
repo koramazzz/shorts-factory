@@ -1,0 +1,403 @@
+{
+ "id": "sport-music-city",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-music-city.py",
+ "commit": "57e8c808d7b40222a4973f402b875fa1b94357b6",
+ "created": "2026-12-22T08:25:21+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-music-city",
+  "format": "blender",
+  "ending": "follow",
+  "title": "Was This Throw Legal? The Music City Miracle",
+  "description": "January 8, 2000: Tennessee trails Buffalo 16-15 with 16 seconds left and has to receive a kick. Frank Wycheck throws the ball across the whole field to Kevin Dyson, who runs 75 yards for the touchdown.\nIt only counts if the throw did not go forward. Referee Phil Luckett checked the replay and let it stand: 22-16. It is still argued about today.\nFields drawn to the NFL's true dimensions, with generic faceless figures in neutral kits: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+   "#shorts",
+   "#nfl",
+   "#football",
+   "#musiccitymiracle",
+   "#nflhistory"
+  ],
+  "tags": [
+   "music city miracle",
+   "was the music city miracle a forward pass",
+   "frank wycheck lateral",
+   "kevin dyson touchdown",
+   "titans bills 2000",
+   "nfl lateral rule",
+   "greatest nfl plays",
+   "kick return touchdown",
+   "nfl playoffs history",
+   "football rules explained",
+   "football shorts"
+  ],
+  "overlay": "doc",
+  "pronounce": {
+   "8": "eighth",
+   "2000": "two thousand"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You have 16 seconds left, and your season is lost. But was this throw legal?",
+    "highlight": [
+     "16",
+     "lost.",
+     "legal?"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Season on the line",
+      "lines": [
+       "16 SECONDS"
+      ],
+      "highlight": 0,
+      "instant": true,
+      "untilWord": "But"
+     },
+     {
+      "kind": "headline",
+      "kicker": "You decide",
+      "lines": [
+       "LEGAL?"
+      ],
+      "highlight": 0,
+      "word": "But"
+     }
+    ]
+   },
+   {
+    "id": "setup",
+    "text": "January 8, 2000. Tennessee is down by 1, and Buffalo kicks off.",
+    "highlight": [
+     "tennessee",
+     "1,",
+     "kicks"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "January",
+      "label": "January 8, 2000",
+      "lines": [
+       {
+        "text": "Buffalo 16, Tennessee 15",
+        "word": "down"
+       },
+       {
+        "text": "0:16 left",
+        "word": "kicks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "play",
+    "text": "The ball is handed to Frank Wycheck. He stops, and throws it all the way across the field.",
+    "highlight": [
+     "wycheck.",
+     "across"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Frank",
+      "kicker": "The thrower",
+      "headline": "Frank Wycheck",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "rule",
+    "text": "Here is the rule. On a return, you can throw sideways, or backward. Never forward.",
+    "highlight": [
+     "sideways,",
+     "backward.",
+     "never"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "rule",
+      "label": "The rule",
+      "lines": [
+       {
+        "text": "Sideways: yes",
+        "word": "sideways"
+       },
+       {
+        "text": "Backward: yes",
+        "word": "backward"
+       },
+       {
+        "text": "Forward: no",
+        "word": "forward"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "line",
+    "text": "He lets go right at the 25-yard line. If it is caught 1 step ahead of that, there is no touchdown.",
+    "highlight": [
+     "25-yard",
+     "ahead",
+     "no"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "25-yard",
+      "headline": "Thrown from the 25",
+      "y": 330,
+      "untilWord": "If"
+     },
+     {
+      "kind": "card",
+      "word": "If",
+      "label": "Caught ahead of the line?",
+      "lines": [
+       {
+        "text": "No touchdown",
+        "word": "ahead"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ruling",
+    "text": "The referee checks the replay. Not forward. It counts.",
+    "highlight": [
+     "replay.",
+     "counts."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "referee",
+      "label": "The replay",
+      "lines": [
+       {
+        "text": "Not forward",
+        "word": "Not"
+       },
+       {
+        "text": "Touchdown stands",
+        "word": "counts"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "run",
+    "text": "Kevin Dyson runs 75 yards, and wins it with 3 seconds left.",
+    "highlight": [
+     "dyson",
+     "75",
+     "3"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "75",
+      "value": 75,
+      "label": "yards",
+      "y": 360,
+      "from": 0,
+      "count": 0.8,
+      "untilWord": "wins"
+     },
+     {
+      "kind": "card",
+      "word": "wins",
+      "label": "Final",
+      "lines": [
+       {
+        "text": "Tennessee 22, Buffalo 16",
+        "word": "wins"
+       },
+       {
+        "text": "0:03 left",
+        "word": "3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "close",
+    "text": "1 sideways throw saved a whole season. Follow for more.",
+    "highlight": [
+     "sideways",
+     "season."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "1",
+      "label": "The Music City Miracle",
+      "lines": [
+       {
+        "text": "1 throw",
+        "word": "1"
+       },
+       {
+        "text": "1 season saved",
+        "word": "saved"
+       }
+      ],
+      "untilWord": "Follow"
+     },
+     {
+      "kind": "follow",
+      "word": "Follow",
+      "text": "Follow for more",
+      "y": 1250
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "Buffalo led 16-15 with 16 seconds left; Lorenzo Neal fielded the kick and handed it to Frank Wycheck, who threw across the field to Kevin Dyson, 75 yards for the touchdown with 3 seconds left; replay upheld the lateral; Tennessee won 22-16 and went on to Super Bowl XXXIV; a forward throw would have been a penalty and no touchdown: '16 seconds left', 'down by 1', 'handed to Frank Wycheck', 'throws it all the way across the field', 'The referee checks the replay. Not forward. It counts', 'runs 75 yards, and wins it with 3 seconds left', 'saved a whole season'; checked 2026-12-22",
+    "source": "Wikipedia, Music City Miracle",
+    "url": "https://en.wikipedia.org/wiki/Music_City_Miracle"
+   },
+   {
+    "claim": "The kick was fielded near the 25 and Wycheck ran along the 25 before throwing; referee Phil Luckett is quoted that the ball left the passer's hand right on the 25-yard line: 'He lets go right at the 25-yard line'; checked 2026-12-22",
+    "source": "Nashville Scene, Mapping the Music City Miracle",
+    "url": "https://www.nashvillescene.com/news/coverstory/mapping-the-music-city-miracle/article_55a4fd6c-aa4b-5ae9-bfec-a96bca530adb.html"
+   },
+   {
+    "claim": "The play is number 4 on NFL 100 Greatest Plays: January 8, 2000, Wycheck's lateral to Dyson for the 75-yard touchdown: 'January 8, 2000'; checked 2026-12-22",
+    "source": "NFL.com, NFL 100 Greatest Plays, No. 4",
+    "url": "https://nfl.com/100/originals/100-greatest/plays-4"
+   },
+   {
+    "claim": "'A runner may throw a backward pass at any time' (Rule 8, Section 7); only 'the offensive team may make one forward pass from behind the line during each down' (Rule 8, Section 1), so none is allowed on a kick return; a pass parallel to the line counts as backward: 'you can throw sideways, or backward. Never forward'; checked 2026-12-22",
+    "source": "NFL Football Operations, NFL Video Rulebook, Backward Pass and Forward Pass",
+    "url": "https://edge-operations.nfl.com/the-rules/nfl-video-rulebook/backward-pass"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 3,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
