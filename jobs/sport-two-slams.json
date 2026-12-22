@@ -1,6 +1,6 @@
 {
  "id": "sport-two-slams",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-two-slams.py",
  "commit": "335b5fb563ba431bfa25c788c1f93fc5729c8bb9",
  "created": "2026-12-22T09:23:45+00:00",
@@ -376,5 +376,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-22T12:32:24+00:00"
 }
