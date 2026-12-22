@@ -1,14 +1,14 @@
 {
  "id": "sport-336-yards",
- "status": "queued",
+ "status": "claimed",
  "scene": "renderer/blender/scenes/sport-336-yards.py",
  "commit": "024267b3439a4d04f2daad6f759f9035aaf6a059",
  "created": "2026-12-22T08:34:21+00:00",
- "attempts": 1,
+ "attempts": 2,
  "worker": "\u00f6mer",
- "claimed_at": "2026-12-22T08:41:15+00:00",
+ "claimed_at": "2026-12-22T08:44:10+00:00",
  "finished_at": "2026-12-22T08:44:01+00:00",
- "error": "narration: python.exe exited 1:\nSampling:   7%|\u258b         | 67/1000 [00:01<00:20, 45.41it/s]\nProcessing audio with duration 00:02.482\nscene 8 take 6/6: heard 9/9 words; extra: 4 yards; noise: more. -> extra words: 4 yards\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 58, in narrate_job\n    narration = tts.narrate(cfg, topic[\"scenes\"], engine=engine, aligner=aligner, pronounce=topic.get(\"pronounce\", {}),\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 138, in narrate\n    take = speak_scene(cfg, engine, aligner, scene[\"text\"], respell(scene[\"text\"], pronounce), i + 1, first_take)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 110, in speak_scene\n    raise NarrationError(f\"scene {number} {text!r}: no take of {takes} says the script; the best: \"\npipeline.tts.NarrationError: scene 8 '7 yards more than anyone since. Follow for more.': no take of 6 says the script; the best: heard 9/9 words; extra: yards; noise: 4 more. (extra words: yards)",
+ "error": null,
  "clip": null,
  "video": {
   "width": 1080,
