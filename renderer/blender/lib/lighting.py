@@ -1,4 +1,4 @@
-"""Light rigs. Stadium evening: a physical dusk sky low behind the stands for the ambient and the
+"""Light rigs. Stadium day: a clear physical sky with the sun as one warm lamp. Stadium evening: a physical dusk sky low behind the stands for the ambient and the
 glow on the horizon, and the floodlights as a few soft, high, warm-white sun lamps from round the
 field. Indoor arena: a dark hall lit by a grid of soft rectangular lamps hung over the floor.
 Azimuth 0 puts a lamp on the -Y side of the scene (behind home plate in the baseball kit),
@@ -9,7 +9,7 @@ import bpy
 from mathutils import Vector
 
 LOOK = {
-    "sky": {"type": "MULTIPLE_SCATTERING", "sunRotationDeg": 200.0, "strength": 0.22},
+    "sky": {"type": "MULTIPLE_SCATTERING", "sunRotationDeg": 200.0},
     "floodAngleDeg": 6.0,
 }
 
@@ -21,21 +21,27 @@ STADIUM_EVENING = {
         {"azimuthDeg": 40, "elevationDeg": 35, "strength": 0.6},
     ],
     "floodColor": (1.0, 0.94, 0.86),
-    "sunElevationDeg": 1.5,
+    "sunElevationDeg": 1.5, "skyStrength": 0.22, "sunDisc": True,
+}
+STADIUM_DAY = {
+    "floods": [{"azimuthDeg": 105, "elevationDeg": 46, "strength": 4.4}],       # the sun
+    "floodColor": (1.0, 0.95, 0.87),
+    "sunElevationDeg": 48.0, "skyStrength": 0.09, "sunDisc": False,
 }
 
 
-def world(sun_elevation_deg):
+def world(sun_elevation_deg, strength, sun_disc):
     S = LOOK["sky"]
-    w = bpy.data.worlds.new("dusk")
+    w = bpy.data.worlds.new("sky")
     w.use_nodes = True
     nt = w.node_tree
     sky = nt.nodes.new("ShaderNodeTexSky")
     sky.sky_type = S["type"]
     sky.sun_elevation = math.radians(sun_elevation_deg)
+    sky.sun_disc = sun_disc
     sky.sun_rotation = math.radians(S["sunRotationDeg"])
     bg = nt.nodes["Background"]
-    bg.inputs["Strength"].default_value = S["strength"]
+    bg.inputs["Strength"].default_value = strength
     nt.links.new(sky.outputs[0], bg.inputs["Color"])
     bpy.context.scene.world = w
 
@@ -55,8 +61,13 @@ def floodlights(floods, color):
 
 def stadium_evening(rig=STADIUM_EVENING):
     """The look-test light: pass a modified copy of STADIUM_EVENING to move or dim the floods."""
-    world(rig["sunElevationDeg"])
+    world(rig["sunElevationDeg"], rig["skyStrength"], rig["sunDisc"])
     floodlights(rig["floods"], rig["floodColor"])
+
+
+def stadium_day(rig=STADIUM_DAY):
+    """A clear afternoon over an open stadium."""
+    stadium_evening(rig)
 
 
 INDOOR_ARENA = {

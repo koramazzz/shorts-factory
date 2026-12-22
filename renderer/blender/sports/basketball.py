@@ -132,7 +132,7 @@ def court(rules="nba"):
     R = RULES[rules]
     mats = {"floor": hardwood(), "paint": _gloss("paint", LOOK["paint"]),
             "surround": _plain("surround", LOOK["surround"]),
-            "stands": materials.stands(), "padding": _vinyl()}
+            "stands": materials.crowd(), "padding": _vinyl()}
     _floor(mats)
     _markings(R, mats["paint"])
     _stands(mats)

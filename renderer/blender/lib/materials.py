@@ -19,6 +19,10 @@ LOOK = {
     "thread": {"color": (0.55, 0.020, 0.018), "rough": 0.62},
     "padding": {"color": (0.020, 0.024, 0.028), "rough": 0.7},
     "stands": {"color": (0.09, 0.095, 0.10), "rowM": 0.85, "rough": 0.85},
+    # a full house seen from the field: one blob of clothing per seat, in ordinary mixed colours
+    "crowd": {"seatM": 0.5, "scatter": 0.7, "rough": 0.9, "gap": (0.03, 0.03, 0.035), "blob": (0.30, 0.52),
+              "clothes": [(0.50, 0.49, 0.46), (0.06, 0.07, 0.10), (0.24, 0.21, 0.17), (0.10, 0.17, 0.27), (0.36, 0.11, 0.08),
+                          (0.02, 0.022, 0.028), (0.62, 0.60, 0.56), (0.16, 0.16, 0.17)]},
     "glass": {"color": (0.01, 0.012, 0.015), "rough": 0.08},
     "lamps": {"color": (1.0, 0.95, 0.86), "strength": 60.0, "paneM": (0.7, 0.6)},
     "arcRadiusM": 45.0,
@@ -121,6 +125,21 @@ def stands():
         return g.principled(Base_Color=col, Roughness=L["rough"])
 
     return material("stands", build)
+
+
+def crowd():
+    """The people in the seats: a cell of its own clothes per person, dark between them."""
+    L = LOOK["crowd"]
+
+    def build(g):
+        seat = g.node("ShaderNodeTexVoronoi", {"Vector": g.coords(), "Scale": 1.0 / L["seatM"], "Randomness": L["scatter"]})
+        who = g.node("ShaderNodeSeparateColor", {"Color": (seat, "Color")})
+        clothes = g.ramp((who, "Red"), [(i / len(L["clothes"]), c) for i, c in enumerate(L["clothes"])])
+        clothes.color_ramp.interpolation = "CONSTANT"
+        person = g.ramp((seat, "Distance"), [(L["blob"][0], (1.0, 1.0, 1.0)), (L["blob"][1], (0.0, 0.0, 0.0))])
+        return g.principled(Base_Color=g.mix((person, 0), L["gap"] + (1,), (clothes, 0)), Roughness=L["rough"])
+
+    return material("crowd", build)
 
 
 def _windows(name, lit, dim, strength, pane, mortar):
