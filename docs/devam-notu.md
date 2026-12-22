@@ -40,6 +40,8 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 - Yeni kanal (hesapları Ömer açacak): piksel futbol golleri, günde 5; dün akşamın golleri ve efsane goller. Örnek: Instagram `macakactr`. NBA/NFL sonra, gerekirse ayrı kanal.
 - Piksel gol tarifi: 16-19 sn, gerçek tempoda; oyuncu ve top yolları golün gerçek görüntüsünden kare kare saha koordinatına çevrilir; ekranda yalnızca skor tabelası; ses yalnızca topla aynı anda giden canlı anlatım ve tribün (anlatım tribünden ~12-14 dB yüksek, 8 kHz üstü yok), müzik ve yazı yok. Oyuncular ve saha bizim çizimimiz; orijinal yayın sesi ve arma kullanılmaz.
 - PC'den yalnızca ses almak için: `renderer/blender/voice_only.py` sahneli, 64x112 ve 1 fps'lik iş; sonuç `clips` dalında `<id>/narration.flac`.
+- Piksel gol prototipi `pixel-prototype` dalında (figür, motor, ses, Tzolis golü). Figür: kısa ve tıknaz, köşeli saç bloğu, geniş gövde, kısa bacak, 135x240 ızgara. Son video tzolis-v3; Ömer'in figür ve spiker (A Fenrir / B Orus) kararı bekleniyor, onaylanınca repoya testleriyle taşınacak.
+- Spiker ve gol inceleme Gemini ile (`GEMINI_API_KEY` GitHub secret'ı): `goals/<id>/call.json` seslendirilir (dal `call-<id>`), `goals/<id>/watch.json` maç görüntüsünü izletip kim ne yaptı diye sorar (dal `watch-<id>`). Gemini ince ayrıntıda yanılıyor (kaleci adı, şutun yüksekliği), maç haberleriyle karşılaştır.
 - Meta Business Suite'te Reels açıklaması zamanlarken kaydolmuyor: her gönderiye "Gönderiyi yönet > düzenle" ile sonradan eklenir, listeden kontrol edilir.
 
 ## Açık işler / sonraki adımlar
