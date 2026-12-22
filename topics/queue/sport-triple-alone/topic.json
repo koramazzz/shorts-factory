@@ -1,0 +1,226 @@
+{
+  "id": "sport-triple-alone",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "3 Outs. 1 Swing. 1 Man.",
+  "description": "August 23, 2009: Philadelphia leads 9-7 in the bottom of the ninth in New York, with 2 runners on and nobody out. The runners go with the pitch, Jeff Francoeur lines it up the middle, and second baseman Eric Bruntlett catches it, steps on second and tags the man coming from first. Game over.\nIt was the 15th unassisted triple play in major league history, and only the second to end a game. The first was Johnny Neun's, on May 31, 1927.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by MLB.",
+  "hashtags": [
+    "#shorts",
+    "#baseball",
+    "#mlb",
+    "#tripleplay",
+    "#ericbruntlett"
+  ],
+  "tags": [
+    "unassisted triple play",
+    "eric bruntlett unassisted triple play",
+    "game ending triple play",
+    "rarest play in baseball",
+    "triple play explained",
+    "phillies mets 2009",
+    "how does a triple play work",
+    "mlb history",
+    "baseball rules explained",
+    "baseball shorts",
+    "jeff francoeur triple play"
+  ],
+  "pronounce": {
+    "23": "twenty-third",
+    "2009": "two thousand nine",
+    "Bruntlett": "Brunt-let"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "2 runners on, nobody out, and 1 man ends the game alone, on 1 swing. How?",
+      "highlight": [
+        "2",
+        "1",
+        "alone,"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "By himself",
+          "lines": [
+            "3 OUTS",
+            "1 SWING"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "text": "August 23, 2009, in New York. Philadelphia leads by 2, but the 2 men on base can tie it.",
+      "highlight": [
+        "2009,",
+        "2,",
+        "tie"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "August",
+          "label": "August 23, 2009",
+          "lines": [
+            {
+              "text": "Ninth inning, nobody out",
+              "word": "leads"
+            },
+            {
+              "text": "Tying runs on base",
+              "word": "men"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": "The pitch comes in, and both runners take off. The batter hits it hard, right up the middle.",
+      "highlight": [
+        "both",
+        "hard,"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "both",
+          "headline": "The runners go early",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": "Second baseman Eric Bruntlett catches it. Out 1.",
+      "highlight": [
+        "bruntlett",
+        "1."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Eric",
+          "headline": "Eric Bruntlett",
+          "y": 330,
+          "untilWord": "Out"
+        },
+        {
+          "kind": "stat",
+          "word": "1",
+          "value": 1,
+          "label": "out: caught",
+          "y": 360,
+          "from": 0,
+          "count": 0.2
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": "The runner from second has to go back. Too late: Bruntlett steps on the base. Out 2.",
+      "highlight": [
+        "back.",
+        "steps",
+        "2."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "back",
+          "headline": "He left too early",
+          "y": 330,
+          "untilWord": "Out"
+        },
+        {
+          "kind": "stat",
+          "word": "2",
+          "value": 2,
+          "label": "outs: he touched the base",
+          "y": 360,
+          "from": 1,
+          "count": 0.2
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": "The runner from first is coming right at him. Tag. Out 3. Game over.",
+      "highlight": [
+        "right",
+        "tag.",
+        "3.",
+        "over."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "3",
+          "value": 3,
+          "label": "outs: tagged",
+          "y": 360,
+          "from": 2,
+          "count": 0.2
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "text": "In major league history, that has happened 15 times. Only twice did it end a game.",
+      "highlight": [
+        "15",
+        "twice"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "history",
+          "label": "Triple plays by 1 man",
+          "lines": [
+            {
+              "text": "15 in history",
+              "word": "15"
+            },
+            {
+              "text": "2 ended the game",
+              "word": "twice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "1 swing, 3 outs, 1 man. Follow for more.",
+      "highlight": [
+        "3",
+        "1"
+      ],
+      "graphics": [
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "August 23, 2009: with Castillo on second, Murphy on first and nobody out, the Mets started the runners, Francoeur lined the ball up the middle, Bruntlett caught it, stepped on second and tagged Murphy, ending Philadelphia's 9-7 win; the 15th unassisted triple play in the majors and the second to end a game: 'both runners take off', 'right up the middle', 'Philadelphia leads by 2, but the 2 men on base can tie it', '15 times. Only twice did it end a game'; checked 2026-12-23",
+      "source": "SABR, August 23, 2009: Eric Bruntlett's unassisted triple play ends 'strange' Phillies-Mets game",
+      "url": "https://sabr.org/gamesproj/game/august-23-2009-eric-bruntletts-unassisted-triple-play-ends-strange-phillies-mets-game/"
+    },
+    {
+      "claim": "It has happened only 15 times; he caught the liner (first out), stepped on second base (second out) and tagged Daniel Murphy (final out): 'Out 1', 'Out 2', 'Out 3. Game over'; checked 2026-12-23",
+      "source": "MLB.com, Two Phils share triple play royalty",
+      "url": "https://www.mlb.com/news/phillies-alumni-triple-plays"
+    }
+  ]
+}
