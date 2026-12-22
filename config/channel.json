@@ -371,6 +371,9 @@
     "url": "https://generativelanguage.googleapis.com/v1beta/interactions",
     "key_env": "GEMINI_API_KEY",
     "timeout": 300,
+    "busy_codes": [503],
+    "attempts": 8,
+    "wait": 20,
     "error_chars": 600
   },
   "align": {
