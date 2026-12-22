@@ -24,10 +24,10 @@ import bpy
 import numpy as np
 from mathutils import Vector
 
-from lib import lighting, mesh
+from lib import lighting, materials, mesh
 from lib import gear, poses
 from lib.figure import Figure, body
-from lib.motion import facing_deg
+from lib.motion import ease, facing_deg, lerp
 from lib.nodes import material
 
 FT, IN = 0.3048, 0.0254
@@ -58,7 +58,7 @@ LOOK = {
     "stands": {"frontM": 2.2, "wallM": 2.4, "decks": [{"rows": 16, "depthM": 0.85, "riseM": 0.42},
                                                        {"rows": 12, "depthM": 0.85, "riseM": 0.58}],
                "concourseM": (0.6, 3.5), "suiteM": (3.0, 2.0), "fasciaM": 5.0,
-               "seat": (0.030, 0.034, 0.042), "riser": (0.07, 0.07, 0.072), "seatM": (0.52, 0.42), "wall": (0.02, 0.02, 0.022),
+               "wall": (0.02, 0.02, 0.022),
                "suites": (1.0, 0.86, 0.66), "suitesStrength": 0.9, "suiteWindowM": (2.6, 1.1), "rough": 0.7},
     "lightBanks": {"heightM": 24.0, "grid": (5, 12), "spacingM": (5.0, 5.5), "sizeM": (1.0, 0.6),
                    "color": (1.0, 0.97, 0.92), "strength": 30.0, "watts": 200.0, "belowM": 0.05},
@@ -81,6 +81,13 @@ LOOK = {
                                                              (180, -0.075)],
                        "brim": [(0, 0.012), (40, 0.008), (60, 0.0)], "rows": 24, "segments": 64, "thickM": 0.009},
             "glove": {"lengthM": 0.25, "radii": (0.068, 0.07), "backM": 0.08},
+            # the goalkeeper's: leg pads (11 in wide, up to 38 in tall, NHL Rule 11), a cage, a catching
+            # glove and a blocker on the back of the stick hand
+            "pads": {"sizeM": (11 * IN, 0.13, 0.84), "aheadM": 0.11, "fromM": 0.03, "bevelM": 0.045},
+            "cage": {"gap": 0.04, "side": 0.01, "barsZ": (-0.115, -0.08, -0.045, -0.01, 0.025),
+                     "barsDeg": (-50, -28, -9, 9, 28, 50), "spanDeg": 64, "spanZ": (-0.125, 0.04), "wire": 0.0048},
+            "catcher": {"size": (0.30, 0.33, 0.13), "along": 0.08, "out": 0.04, "rim": 0.011},
+            "blocker": {"sizeM": (8 * IN, 0.06, 15 * IN), "outM": 0.07, "bevelM": 0.02},
             "steel": (0.7, 0.72, 0.74), "bladeM": (0.004, 0.29, 0.045), "holderM": (0.018, 0.26, 0.035)},
 }
 
@@ -97,6 +104,10 @@ POSES = {
                "shoulder_l": (-10, 0, 45), "elbow_l": (-20, 0, 0)},
     "follow": {"waist": (20, 0, -35), "shoulder_r": (-70, 0, -30), "elbow_r": (-20, 0, 0),
                "shoulder_l": (-85, 0, -10), "elbow_l": (-5, 0, 0)},
+    # the goalkeeper square to the puck, knees bent and wide
+    "ready": {"hips": (18, 0, 0), "waist": (30, 0, 0), "neck": (-32, 0, 0), "hip_l": (-68, -16, 0), "knee_l": (70, 0, 0),
+              "ankle_l": (-20, 0, 0), "hip_r": (-68, 16, 0), "knee_r": (70, 0, 0), "ankle_r": (-20, 0, 0),
+              "fingers_l": (20, 20, 0), "fingers_r": (70, 40, 0)},
     "glide": {"hips": (18, 0, 0), "waist": (22, 0, 0), "neck": (-28, 0, 0), "hip_l": (-55, 0, 0), "knee_l": (55, 0, 0),
               "ankle_l": (-18, 0, 0), "hip_r": (-55, 0, 0), "knee_r": (55, 0, 0), "ankle_r": (-18, 0, 0),
               "shoulder_r": (-60, 0, -20), "elbow_r": (-40, 0, 0), "shoulder_l": (-70, 0, 15), "elbow_l": (-15, 0, 0),
@@ -107,6 +118,11 @@ POSES = {
 # how a skater holds his stick and the puck: the left hand's place down the shaft (0 top, 1 heel) and
 # where its elbow points (out to his left, and down); the blade's forehand side, from its toe, and
 # the puck centre's gap to it
+# GUARD: the goalkeeper's hands and his stick's heel in his own frame, facing -Y.
+# SHOT: the wrist shot's blade angles (left of facing) and the share of it that is the wind-up
+GUARD = {"_l": (0.46, -0.34, 0.78), "_r": (-0.44, -0.40, 0.70), "poles": {"_l": (1.0, 0.4, -0.6), "_r": (-1.0, 0.4, -0.6)},
+         "heel": (-0.14, -0.72)}
+SHOT = {"carryDeg": 28.0, "windupDeg": 105.0, "releaseDeg": 15.0, "windupShare": 0.6}
 HOLD = {"lowerGrip": 0.36, "elbowPole": (0.8, -0.6), "forehandDeg": -90.0, "puckGapM": 0.045}
 
 
@@ -220,22 +236,6 @@ def glass():
         return mix
 
     return material("glass", build)
-
-
-def seats():
-    """Rows of empty seats: a grid of seat backs on the risers."""
-    L = LOOK["stands"]
-
-    def build(g):
-        xyz = g.node("ShaderNodeSeparateXYZ", {"Vector": g.coords()})
-        along = g.math("ADD", (xyz, "X"), (xyz, "Y"))
-        uv = g.node("ShaderNodeCombineXYZ", {"X": (along, 0), "Y": (xyz, "Z")})
-        grid = g.node("ShaderNodeTexBrick", {"Vector": (uv, "Vector"), "Scale": 1.0, "Color1": L["seat"] + (1,),
-                                             "Color2": L["seat"] + (1,), "Mortar": L["riser"] + (1,), "Mortar Size": 0.06,
-                                             "Brick Width": L["seatM"][0], "Row Height": L["seatM"][1]})
-        return g.principled(Base_Color=(grid, "Color"), Roughness=L["rough"])
-
-    return material("seats", build)
 
 
 def suites():
@@ -448,7 +448,7 @@ def _stands_profile():
 
 def _arena():
     S, Lb = LOOK["stands"], LOOK["lightBanks"]
-    mats = {"seats": seats(), "wall": plain("arena walls", S["wall"], S["rough"]),
+    mats = {"seats": materials.crowd(), "wall": plain("arena walls", S["wall"], S["rough"]),
             "suites": suites()}
     _loft("arena", _stands_profile(), mats)
     lamp = emitter("light banks", Lb["color"], Lb["strength"])
@@ -656,3 +656,58 @@ def stride(base, t, hz, amount=1.0):
     push_l = POSES["push_l"]
     pose = poses.mix(base, {**base, **push_l}, max(0.0, s))
     return poses.mix(pose, {**pose, **poses.mirror(push_l)}, max(0.0, -s))
+
+
+def wrist_shot(k):
+    """The wrist shot at k (0 the puck on his blade .. 1 it leaves): the pose and the blade's angle."""
+    P, S = POSES, SHOT
+    wind = ease(min(1.0, k / S["windupShare"]))
+    sweep = ease(max(0.0, (k - S["windupShare"]) / (1 - S["windupShare"])))
+    pose = poses.onto(poses.onto(P["carry"], P["windup"], wind), P["follow"], sweep)
+    return pose, lerp(lerp(S["carryDeg"], S["windupDeg"], wind), S["releaseDeg"], sweep)
+
+
+class Goalie:
+    """A goalkeeper: pads on his shins, a cage, a catching glove, and a blocker over his stick."""
+
+    def __init__(self, name, height, kit):
+        self.fig = Figure(name, height=height, kit=kit, outfit=LOOK["outfit"])
+        f, K = self.fig, LOOK["kit"]
+        dress(f)
+        _, centre, radii = gear.helmet(f, "mask", K["helmet"], f.mats["accent"])
+        gear.cage(f, "cage", centre, radii, K["cage"], f.mats["accent"])
+        gear.mitt(f, "_l", K["catcher"], f.mats["accent"])
+        P, B = K["pads"], K["blocker"]
+        for side, S in (("_l", ".L"), ("_r", ".R")):
+            shin = f.rest(f"knee{side}")
+            z = skate_height() * -1 + P["fromM"] + P["sizeM"][2] / 2
+            self._pad(f"pad{side}", (shin[0], shin[1] - P["aheadM"], z), P, f"lowerleg01{S}", f.mats["kit"])
+        wrist, along, palm = f.hand("_r")
+        back = Vector(wrist) - Vector(palm) * B["outM"]
+        self._pad("blocker", back, B, "wrist.R", f.mats["accent"])
+        self.stick = Stick(name, f.mats["accent"])
+
+    def _pad(self, name, centre, spec, bone, mat):
+        pad = mesh.box(f"{self.fig.name} {name}", centre, spec["sizeM"], mat)
+        soft = pad.modifiers.new("soft", "BEVEL")
+        soft.width, soft.segments = spec["bevelM"], 4
+        self.fig.hang(pad, bone)
+
+    def set(self, xy, heading, reach=(0.0, 0.0, 0.0), side="_l"):
+        """In the crease at xy facing heading, one hand stretched toward a save by reach (his frame)."""
+        f, G = self.fig, GUARD
+        f.place((xy[0], xy[1], 0.0), facing_deg(heading))
+        f.pose(POSES["ready"])
+        f.plant(skate_height())
+        frame = f.root.matrix_basis.copy()
+        frame.translation.z = 0.0
+        turn = frame.to_3x3()
+        for hand in ("_l", "_r"):
+            at = Vector(G[hand]) + (Vector(reach) if hand == side else Vector())
+            f.reach(hand, frame @ at, turn @ Vector(G["poles"][hand]))
+        heel = frame @ Vector((*G["heel"], 0.0))
+        toe = turn @ Vector((1.0, 0.0, 0.0))
+        self.stick.hold(f.position("wrist_r"), heel, (toe.x, toe.y))
+
+    def targets(self):
+        return self.fig.targets() + self.stick.targets()

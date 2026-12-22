@@ -29,7 +29,6 @@ CFG = {
     "glideEase": 2.2,                           # how sharply he slows after the shot
     "chase": {"lagS": 1.1, "stopShortM": 6.0, "coastStride": 0.3},  # a stride behind, pulling up before the shot spot
     "strideHz": 1.25, "handleHz": 1.6, "handleDeg": 12.0,
-    "stickDeg": {"carry": 28.0, "windup": 105.0, "release": 15.0},   # blade's lean left of facing
     "turnToNetDeg": 55.0,                       # how far he turns toward the net as he shoots
     "words": {"windup": "the last", "release": "empty", "scene": "clue2"},
     "puckSpeedMs": 28.0, "gravity": (0.0, 0.0, -9.81), "netHitZ": 0.35, "settleS": 0.35,
@@ -140,25 +139,20 @@ def build(timing):
         return eye, aim, fov
 
     def attacker_pose(t, heading):
-        S = CFG["stickDeg"]
+        S = hockey.SHOT
         if t < windup:
             pose = hockey.stride(P["carry"], t, CFG["strideHz"])
-            deg = S["carry"] + CFG["handleDeg"] * math.sin(2 * math.pi * CFG["handleHz"] * t)
+            deg = S["carryDeg"] + CFG["handleDeg"] * math.sin(2 * math.pi * CFG["handleHz"] * t)
             return pose, deg, heading
         to_net = Vector((target[0], target[1])) - Vector(shot_from)
         to_net.normalize()
         turn = ease(progress(t, windup, release))
         face = Vector(heading).lerp(to_net, turn * CFG["turnToNetDeg"] / 90.0).normalized()
         if t < release:
-            k = progress(t, windup, release)
-            wind = ease(min(1.0, k / 0.6))
-            sweep = ease(max(0.0, (k - 0.6) / 0.4))
-            pose = poses.onto(poses.onto(P["carry"], P["windup"], wind), P["follow"], sweep)
-            deg = lerp(lerp(S["carry"], S["windup"], wind), S["release"], sweep)
-            return pose, deg, tuple(face)
+            return (*hockey.wrist_shot(progress(t, windup, release)), tuple(face))
         k = progress(t, release, release + CFG["settleToGlideS"])
         pose = poses.onto(poses.onto(P["carry"], P["follow"], 1.0), P["glide"], ease(k))
-        return pose, S["release"], tuple(face.lerp(Vector(heading), ease(k)).normalized())
+        return pose, S["releaseDeg"], tuple(face.lerp(Vector(heading), ease(k)).normalized())
 
     def update(t):
         xy, heading = attacker_at(t)
@@ -180,7 +174,7 @@ def build(timing):
                 puck.location = (target[0], target[1], lerp(target[2], puck_r, k))
         cxy, cheading = chaser_at(t)
         stride = 1.0 if t < release else CFG["chase"]["coastStride"]
-        chaser.set(cxy, cheading, hockey.stride(P["carry"], t, CFG["strideHz"], stride), CFG["stickDeg"]["carry"])
+        chaser.set(cxy, cheading, hockey.stride(P["carry"], t, CFG["strideHz"], stride), hockey.SHOT["carryDeg"])
 
         landed = release + state["flight"].seconds + CFG["lampLagS"] if state["flight"] else math.inf
         on = t >= landed
