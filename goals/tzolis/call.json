@@ -1,58 +1,77 @@
 {
   "lines": [
     {
-      "at": 6.75,
-      "text": "Zohliss.",
-      "style": "veteran English live television football commentator, rich baritone, one quick word, half raised voice, curious, pitch rising"
+      "at": 0.15,
+      "text": "RICE! Goes LONG!",
+      "style": "English live television football commentator in a packed roaring stadium, loud and alert at once, fast, the last word stretched, something is on"
     },
     {
-      "at": 7.2,
-      "text": "In the AREA...",
-      "style": "veteran English live television football commentator, rich baritone, fast and urgent, louder, pitch rising to the last word"
+      "at": 2.1,
+      "text": "Zohliss is AWAY!",
+      "style": "English live television football commentator in a packed roaring stadium, excited, fast, voice lifting, the last word punched"
     },
     {
-      "at": 7.7,
-      "text": "ZOHLISS!",
-      "style": "veteran English live television football commentator, rich baritone, sharp urgent shout, high, pitch leaping up as he shoots"
+      "at": 3.95,
+      "text": "Brings it DOWN!",
+      "style": "English live television football commentator in a packed roaring stadium, excited, admiring, quick, louder"
     },
     {
-      "at": 8.45,
-      "text": "OHHH, what a HIT!",
-      "style": "veteran English live television football commentator, rich baritone, amazed full roar, voice cracking with a rasp, first word stretched, pitch at its peak then falling"
+      "at": 4.75,
+      "text": "Gabriel... back to ZOHLISS!",
+      "style": "English live television football commentator in a packed roaring stadium, very fast, urgent, rising through the line to a shout"
     },
     {
-      "at": 11.0,
-      "text": "Christos ZOHLISS!",
-      "style": "veteran English live television football commentator, rich baritone, delighted, shouting over a roaring crowd, high, the surname rising then falling"
+      "at": 6.1,
+      "text": "Here he COMES!",
+      "style": "English live television football commentator in a packed roaring stadium, shouting, breathless, on his feet, higher"
     },
     {
-      "at": 12.5,
-      "text": "The man from GREECE!",
-      "style": "veteran English live television football commentator, rich baritone, delighted, still shouting, pitch falling from high to middle, last word stretched"
+      "at": 6.95,
+      "text": "In the AREA!",
+      "style": "English live television football commentator in a packed roaring stadium, shouting louder and higher, frantic"
+    },
+    {
+      "at": 7.62,
+      "text": "<shout> ZOHLIIISS!",
+      "style": "English live television football commentator in a packed roaring stadium, screaming the name at the very top of his voice"
+    },
+    {
+      "at": 8.15,
+      "text": "<scream> OHHHHHHH! WHAT A HIIIIT!",
+      "style": "English live television football commentator in a packed roaring stadium, completely losing his mind, screaming, hoarse, voice cracking, vowels stretched as long as his breath lasts"
+    },
+    {
+      "at": 10.7,
+      "text": "<shout> CHRISTOS ZOHLISS!",
+      "style": "English live television football commentator in a packed roaring stadium, ecstatic, screaming over the crowd, surname stretched"
+    },
+    {
+      "at": 12.4,
+      "text": "The man from GREEEECE!",
+      "style": "English live television football commentator in a packed roaring stadium, ecstatic, still screaming, last word stretched long"
     },
     {
       "at": 14.2,
       "text": "And he is off the mark for Arsenal in the LEEEAGUE!",
-      "style": "veteran English live television football commentator, rich baritone, delighted, loud and slow, held high, last word stretched long before it dips"
-    },
-    {
-      "at": 16.9,
-      "text": "What a way to DO it.",
-      "style": "veteran English live television football commentator, rich baritone, in awe, coming down, middle pitch, falling, warm"
+      "style": "English live television football commentator in a packed roaring stadium, ecstatic, roaring, held high, last word stretched long"
     }
   ],
   "takes": [
-    {
-      "name": "winchester55",
-      "voice": "en-gb-training-1"
-    },
     {
       "name": "winchester46",
       "voice": "en-gb-tutor-9"
     },
     {
+      "name": "winchester55",
+      "voice": "en-gb-training-1"
+    },
+    {
       "name": "liverpool57",
       "voice": "en-gb-podcaster-11"
+    },
+    {
+      "name": "fenrir",
+      "voice": "Fenrir"
     }
   ]
 }
