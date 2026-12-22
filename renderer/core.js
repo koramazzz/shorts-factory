@@ -198,14 +198,30 @@
   };
 
   // ---------- captions ----------
-  function chunks(words, max) {
-    const out = []; let cur = [];
+  function splitAfter(words, ends) {
+    const out = [[]];
     for (const w of words) {
-      cur.push(w);
-      if (cur.length >= max || /[.,?!]$/.test(w.w)) { out.push(cur); cur = []; }
+      if (out[out.length - 1].length && ends.test(out[out.length - 1].at(-1).w)) out.push([]);
+      out[out.length - 1].push(w);
     }
-    if (cur.length) out.push(cur);
     return out;
+  }
+  // A caption is a phrase: short neighbours of one sentence share one ("May 25, 2025:"), and a long
+  // phrase is cut into even parts, so no word is left alone on the screen.
+  function chunks(words, max) {
+    return splitAfter(words, /[.!?]$/).flatMap(sentence => {
+      const groups = [];
+      for (const phrase of splitAfter(sentence, /[,:;]$/)) {
+        const last = groups.at(-1);
+        if (last && last.length + phrase.length <= max) last.push(...phrase);
+        else groups.push([...phrase]);
+      }
+      return groups.flatMap(g => {
+        const parts = Math.ceil(g.length / max);
+        return Array.from({ length: parts }, (_, i) =>
+          g.slice(Math.round(i * g.length / parts), Math.round((i + 1) * g.length / parts)));
+      });
+    });
   }
   function captions(scene, t) {
     const C = STYLE.caption, groups = chunks(scene.words, C.maxWords);
