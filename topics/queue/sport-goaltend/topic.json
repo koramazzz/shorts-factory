@@ -1,0 +1,187 @@
+{
+  "id": "sport-goaltend",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "The Perfect Block That Gives Away 2 Points",
+  "description": "Goaltending: once a shot is on its way down, or has touched the backboard, an NBA defender may not touch it. If he does, the basket counts: 2 points, or 3 if the shot came from behind the arc.\nCollege basketball wrote the rule in 1944, because George Mikan, 6 feet 10 inches tall, kept knocking shots away above the rim.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+    "#shorts",
+    "#nba",
+    "#basketball",
+    "#goaltending",
+    "#nbarules"
+  ],
+  "tags": [
+    "goaltending explained",
+    "what is goaltending in basketball",
+    "goaltending vs block",
+    "nba rules explained",
+    "why is that goaltending",
+    "george mikan goaltending",
+    "can you block a shot on the way down",
+    "backboard goaltending",
+    "basketball rules",
+    "nba shorts",
+    "blocked shot"
+  ],
+  "pronounce": {
+    "1944": "nineteen forty-four"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You just made a perfect block, but it cost your team 2 points. Why?",
+      "highlight": [
+        "perfect",
+        "2",
+        "why?"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "A perfect block?",
+          "lines": [
+            "IT COUNTS:",
+            "2 POINTS"
+          ],
+          "highlight": 1,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "text": "While a shot is still going up, you may block it. Send it anywhere you like.",
+      "highlight": [
+        "up,",
+        "block"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "still",
+          "headline": "Going up: block it",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "text": "But once it starts to drop, it is protected. Touch it now, and the NBA counts it as a basket.",
+      "highlight": [
+        "drop,",
+        "touch",
+        "basket."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "drop",
+          "headline": "Coming down: hands off",
+          "y": 330,
+          "untilWord": "Touch"
+        },
+        {
+          "kind": "stat",
+          "word": "counts",
+          "value": 2,
+          "label": "for the shooter",
+          "y": 360,
+          "from": 0,
+          "count": 0.4,
+          "prefix": "+"
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "text": "It is the same when the ball has hit the backboard. Hands off.",
+      "highlight": [
+        "backboard.",
+        "off."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "backboard",
+          "headline": "Off the glass: hands off",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "mikan",
+      "text": "College basketball made the rule in 1944, because of 1 man: George Mikan. At 6 feet 10, he kept knocking shots away above the rim.",
+      "highlight": [
+        "1944,",
+        "mikan.",
+        "above"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "College",
+          "label": "1944: the reason",
+          "lines": [
+            {
+              "text": "George Mikan",
+              "word": "George"
+            },
+            {
+              "text": "6 feet 10 inches tall",
+              "word": "10,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": "And if you do it to a three-point shot, your block costs you 3.",
+      "highlight": [
+        "three-point",
+        "3."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "costs",
+          "value": 3,
+          "label": "for the shooter",
+          "y": 360,
+          "from": 0,
+          "count": 0.4,
+          "prefix": "+"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So look up before you jump, because one day",
+      "highlight": [
+        "up",
+        "jump,"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "A player may not touch a ball on its downward flight with an opportunity to score, nor a ball that has touched the backboard above ring level, whether going up or down; the penalty is two points to the offended team, three if the attempt came from the three-point zone: 'it cost your team 2 points', 'once it starts to drop, it is protected', 'the same when the ball has hit the backboard', 'your block costs you 3'; checked 2026-12-22",
+      "source": "NBA Official, Rule No. 11: Basket Interference, Goaltending",
+      "url": "https://official.nba.com/rule-no-11-basket-interference-goaltending/"
+    },
+    {
+      "claim": "Goaltending was banned by the NCAA in 1944, because of George Mikan: 'College basketball made the rule in 1944, because of 1 man: George Mikan'; checked 2026-12-22",
+      "source": "Wikipedia, Goaltending (basketball)",
+      "url": "https://en.wikipedia.org/wiki/Goaltending_(basketball)"
+    },
+    {
+      "claim": "Mikan was a 6-foot-10-inch center who took shots out of the air on their way to the basket: 'At 6 feet 10, he kept knocking shots away above the rim'; checked 2026-12-22",
+      "source": "Hoops Beast, What Is Goaltending In Basketball?",
+      "url": "https://www.hoopsbeast.com/goaltending-basketball/"
+    }
+  ]
+}
