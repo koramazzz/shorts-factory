@@ -1,14 +1,14 @@
 {
  "id": "sport-336-yards",
- "status": "failed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-336-yards.py",
- "commit": "024267b3439a4d04f2daad6f759f9035aaf6a059",
- "created": "2026-12-22T08:34:21+00:00",
- "attempts": 3,
- "worker": "\u00f6mer",
- "claimed_at": "2026-12-22T08:45:53+00:00",
- "finished_at": "2026-12-22T08:49:21+00:00",
- "error": "narration: python.exe exited 1:\nProcessing audio with duration 00:04.633\nscene 1 take 6/6: heard 18/18 words; extra: No. -> extra words: No.\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 58, in narrate_job\n    narration = tts.narrate(cfg, topic[\"scenes\"], engine=engine, aligner=aligner, pronounce=topic.get(\"pronounce\", {}),\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 138, in narrate\n    Raises NarrationError when a scene's narration does not say its script.\"\"\"\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 110, in speak_scene\n    heard, result = unhinted, second\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npipeline.tts.NarrationError: scene 1 'Can you name the man who caught 336 yards in 1 NFL game, before the clock hits 0?': no take of 6 says the script; the best: heard 18/18 words; extra: No. (extra words: No.)",
+ "commit": "1a759049079ebb2d15211e87fa3d1b5855218e1f",
+ "created": "2026-12-22T08:57:54+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
  "clip": null,
  "video": {
   "width": 1080,
@@ -64,7 +64,7 @@
   "scenes": [
    {
     "id": "hook",
-    "text": "Can you name the man who caught 336 yards in 1 NFL game, before the clock hits 0?",
+    "text": "Can you name the man who caught 336 yards in 1 NFL game, before the clock runs out?",
     "highlight": [
      "336",
      "1"
