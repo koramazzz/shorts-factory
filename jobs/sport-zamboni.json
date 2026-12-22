@@ -1,0 +1,357 @@
+{
+ "id": "sport-zamboni",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-zamboni.py",
+ "commit": "bd8f41b1e6d4bab4b2f6863d407ad7b2c1a173b7",
+ "created": "2026-12-22T09:48:18+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-zamboni",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "The 42-Year-Old Fan Who Won an NHL Game",
+  "description": "February 22, 2020: Carolina loses both goalies in Toronto, and David Ayres, a 42-year-old Zamboni driver watching from the stands, has to go in goal.\nThe first two shots he faces go in. He stops the next eight, Carolina wins 6-3, and he becomes the oldest goalie to win his NHL regular-season debut. His stick went to the Hockey Hall of Fame.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+   "#shorts",
+   "#hockey",
+   "#nhl",
+   "#davidayres",
+   "#zamboni"
+  ],
+  "tags": [
+   "david ayres",
+   "zamboni driver goalie",
+   "emergency backup goalie",
+   "ebug nhl",
+   "42 year old goalie wins nhl game",
+   "hurricanes maple leafs february 22 2020",
+   "oldest goalie debut win",
+   "nhl emergency goalie rule",
+   "hockey stories",
+   "nhl history",
+   "hockey shorts"
+  ],
+  "pronounce": {
+   "22": "twenty-second",
+   "2020": "twenty twenty"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Would you stop an NHL shot? He was 42, he drove a Zamboni, and his first 2 shots went in. Then what?",
+    "highlight": [
+     "42,",
+     "zamboni,",
+     "2"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Fan becomes NHL goalie",
+      "lines": [
+       "AGE 42"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "setup",
+    "text": "February 22, 2020, in Toronto. Carolina loses its goalie. Then it loses the backup.",
+    "highlight": [
+     "2020,",
+     "goalie.",
+     "backup."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "February",
+      "label": "February 22, 2020",
+      "lines": [
+       {
+        "text": "Goalie 1: hurt",
+        "word": "goalie"
+       },
+       {
+        "text": "Goalie 2: hurt",
+        "word": "backup"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "stands",
+    "text": "David Ayres is watching from the stands. Now he is the last goalie in the building.",
+    "highlight": [
+     "ayres",
+     "stands.",
+     "last"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "David",
+      "label": "The emergency goalie",
+      "lines": [
+       {
+        "text": "David Ayres, 42",
+        "word": "David"
+       },
+       {
+        "text": "Zamboni driver",
+        "word": "watching"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "goals",
+    "text": "Shot 1: goal. Shot 2: goal.",
+    "highlight": [
+     "1:",
+     "2:"
+    ],
+    "graphics": [
+     {
+      "kind": "tracker",
+      "of": 2,
+      "given": 1,
+      "word": "1",
+      "untilWord": "Shot 2"
+     },
+     {
+      "kind": "tracker",
+      "of": 2,
+      "given": 2,
+      "word": "Shot 2"
+     },
+     {
+      "kind": "title",
+      "word": "1",
+      "headline": "Shot 1: goal",
+      "y": 330,
+      "untilWord": "Shot 2"
+     },
+     {
+      "kind": "title",
+      "word": "Shot 2",
+      "headline": "Shot 2: goal",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "saves",
+    "text": "Then he stops the next 8. Every single one.",
+    "highlight": [
+     "stops",
+     "8."
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "8",
+      "value": 8,
+      "label": "saves in a row",
+      "y": 360,
+      "from": 0,
+      "count": 1.4
+     }
+    ]
+   },
+   {
+    "id": "win",
+    "text": "Carolina wins, 6 to 3, and he is the oldest goalie ever to win his first NHL game.",
+    "highlight": [
+     "6",
+     "oldest"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "Carolina",
+      "label": "Final",
+      "lines": [
+       {
+        "text": "Carolina 6, Toronto 3",
+        "word": "6"
+       },
+       {
+        "text": "Oldest first win ever",
+        "word": "oldest"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "close",
+    "text": "1 night, 1 win, and his stick is in the Hall of Fame. Follow for more.",
+    "highlight": [
+     "1",
+     "hall"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "1",
+      "label": "NHL record",
+      "lines": [
+       {
+        "text": "1 game, 1 win",
+        "word": "win"
+       },
+       {
+        "text": "Stick: Hall of Fame",
+        "word": "Hall"
+       }
+      ],
+      "untilWord": "Follow"
+     },
+     {
+      "kind": "follow",
+      "word": "Follow",
+      "text": "Follow for more",
+      "y": 1250
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "David Ayres, 42, made eight saves for Carolina in a 6-3 win at Toronto on February 22, 2020, after James Reimer and Petr Mrazek were hurt, and became the oldest goalie to win his regular-season debut: 'He was 42', 'February 22, 2020, in Toronto. Carolina loses its goalie. Then it loses the backup', 'Carolina wins, 6 to 3', 'the oldest goalie ever to win his first NHL game'; checked 2026-12-22",
+    "source": "NHL.com, Hurricanes defeat Maple Leafs with emergency goalie",
+    "url": "https://www.nhl.com/news/carolina-hurricanes-toronto-maple-leafs-game-recap/c-315386778"
+   },
+   {
+    "claim": "The Zamboni driver was sitting in the stands with his wife; he allowed goals on the first two shots he faced and stopped the next eight: 'he drove a Zamboni', 'his first 2 shots went in', 'watching from the stands', 'Then he stops the next 8'; checked 2026-12-22",
+    "source": "CBS News / AP, Zamboni driver David Ayres earns win as emergency goalie",
+    "url": "https://www.cbsnews.com/amp/boston/news/carolina-hurricanes-zamboni-driver-goalie-david-ayres"
+   },
+   {
+    "claim": "The Hockey Hall of Fame was given his game-used goal stick: 'his stick is in the Hall of Fame'; checked 2026-12-22",
+    "source": "NHL.com, David Ayres' win as Hurricanes EBUG favorite memory of NHL season",
+    "url": "https://nhl.com/news/david-ayres-win-as-hurricanes-ebug-favorite-memory-of-nhl-season-316900968"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
