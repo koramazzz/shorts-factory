@@ -1,0 +1,239 @@
+{
+  "id": "sport-free-kick",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "The Free Field Goal NFL Teams Almost Never Kick",
+  "description": "The fair catch kick: after a fair catch, an NFL team may try a field goal from that very spot, with no snap and the defense 10 yards back.\nOn December 19, 2024, with no time left in the half, Cameron Dicker made one from 57 yards. It was the first one made since 1976, and the longest ever.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#nflrules",
+    "#fieldgoal"
+  ],
+  "tags": [
+    "fair catch kick",
+    "fair catch free kick",
+    "cameron dicker 57 yard free kick",
+    "nfl rules explained",
+    "rarest play in football",
+    "free kick nfl",
+    "what is a fair catch kick",
+    "ray wersching 1976",
+    "jim harbaugh free kick",
+    "nfl weird rules",
+    "football shorts"
+  ],
+  "pronounce": {
+    "19": "nineteenth",
+    "2024": "twenty twenty-four",
+    "1976": "nineteen seventy-six"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Your team can kick a free field goal for 3 points, and nobody may block it. So why do teams almost never use it?",
+      "highlight": [
+        "free",
+        "3",
+        "nobody",
+        "never"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "The rarest kick in the NFL",
+          "lines": [
+            "3 FREE",
+            "POINTS"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": "Signal a fair catch on a punt, and you may kick from that very spot. The defense must stand 10 yards back.",
+      "highlight": [
+        "fair",
+        "spot.",
+        "10"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "fair",
+          "headline": "Step 1: a fair catch",
+          "y": 330,
+          "untilWord": "you"
+        },
+        {
+          "kind": "title",
+          "word": "you",
+          "headline": "Step 2: kick from there",
+          "y": 330,
+          "untilWord": "The defense"
+        },
+        {
+          "kind": "stat",
+          "word": "10",
+          "value": 10,
+          "label": "away from you",
+          "y": 360,
+          "from": 0,
+          "count": 0.5,
+          "suffix": " yd"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "text": "December 19, 2024. The half is over, but Los Angeles still gets a kick, from 57 yards.",
+      "highlight": [
+        "2024.",
+        "over,",
+        "57"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "December",
+          "label": "December 19, 2024",
+          "lines": [
+            {
+              "text": "0:00 on the clock",
+              "word": "over"
+            },
+            {
+              "text": "1 kick left: 57 yards",
+              "word": "57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kick",
+      "text": "No snap. No rush. Cameron Dicker runs up, and it is good.",
+      "highlight": [
+        "snap.",
+        "rush.",
+        "good."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Cameron",
+          "headline": "Cameron Dicker",
+          "y": 330,
+          "untilWord": "good"
+        },
+        {
+          "kind": "title",
+          "word": "good",
+          "headline": "It's good!",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "since",
+      "text": "The last time anyone made one was 1976.",
+      "highlight": [
+        "last",
+        "1976."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "last",
+          "label": "The last one before that",
+          "lines": [
+            {
+              "text": "1976",
+              "word": "1976"
+            },
+            {
+              "text": "48 years earlier",
+              "word": "1976"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "You have to catch a punt close enough to score, with the half almost gone. That is very rare.",
+      "highlight": [
+        "close",
+        "gone.",
+        "rare."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "catch",
+          "label": "It only works when",
+          "lines": [
+            {
+              "text": "You are close enough",
+              "word": "close"
+            },
+            {
+              "text": "Time is almost gone",
+              "word": "gone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "3 free points, once in 48 years. Follow for more.",
+      "highlight": [
+        "3",
+        "48"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "3",
+          "label": "The fair catch kick",
+          "lines": [
+            {
+              "text": "Once in 48 years",
+              "word": "once"
+            }
+          ],
+          "untilWord": "Follow"
+        },
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Cameron Dicker made a 57-yard fair catch kick with no time left in the first half on December 19, 2024, the longest ever and the first made since Ray Wersching's on November 21, 1976: 'December 19, 2024. The half is over, but Los Angeles still gets a kick, from 57 yards', 'The last time anyone made one was 1976', 'once in 48 years' (2024 - 1976); checked 2026-12-22",
+      "source": "NFL.com, Kicker Cameron Dicker ends first half of Chargers' win with history-making fair catch field goal",
+      "url": "https://www.nfl.com/news/chargers-kicker-cameron-dicker-ends-first-half-with-history-making-fair-catch-field-goal"
+    },
+    {
+      "claim": "After a fair catch the receiving team may put the ball in play by a snap or a fair catch kick (a field goal attempt), with the kick lines ten yards apart: 'you may kick from that very spot. The defense must stand 10 yards back', 'No snap. No rush'; checked 2026-12-22",
+      "source": "CBS Sports, Chargers utilize obscure NFL rule to hit league's first fair-catch kick field goal since 1976",
+      "url": "https://www.cbssports.com/nfl/news/watch-chargers-utilize-obscure-nfl-rule-to-hit-leagues-first-fair-catch-kick-field-goal-since-1976"
+    },
+    {
+      "claim": "It is rare that a fair catch on a punt puts the receiving team in range to try the kick; only five teams had tried one in the 21st century before: 'why do teams almost never use it', 'close enough to score, with the half almost gone. That is very rare'; checked 2026-12-22",
+      "source": "FOX Sports, What is a fair catch kick?",
+      "url": "https://foxsports.com/stories/nfl/what-fair-catch-kick-jim-harbaughs-chargers-execute-first-successful-attempt-48-years"
+    }
+  ]
+}
