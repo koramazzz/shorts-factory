@@ -13,7 +13,7 @@ Yayın defteri: `reports` dalı, `uploads/schedule.json`.
 | 22 Ara | | | | sport-13-points | sport-21-seconds |
 | 23 Ara | sport-hardest-hit | sport-336-yards | sport-zamboni | sport-free-kick | sport-no-catch |
 | 24 Ara | sport-two-slams | sport-goaltend | sport-goalie-goal | sport-yellow-line | sport-two-teams |
-| 25 Ara | (NFL) | sport-christmas-60 | (MLB) | (NHL) | (MLB ya da NBA) |
+| 25 Ara | sport-half-foot | sport-christmas-60 | sport-triple-alone | sport-icing-87 | sport-26-innings |
 
 Günü belli olanlar: `sport-five-ways` 31 Ara, `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
 
