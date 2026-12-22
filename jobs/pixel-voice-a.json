@@ -1,15 +1,19 @@
 {
  "id": "pixel-voice-a",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/voice_only.py",
  "commit": "982e24b289ab9a9b6734856604e8d15466faffff",
  "created": "2026-12-01T13:27:25+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T20:25:09+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-22T20:28:26+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "pixel-voice-a/blender.mp4",
+  "ref": "741e1f74d2f56067c5546f458d17358dbecfa743",
+  "render_seconds": 183.5
+ },
  "video": {
   "width": 64,
   "height": 112,
