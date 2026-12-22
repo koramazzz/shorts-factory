@@ -82,6 +82,12 @@
       }
     }
   },
+  "master": {
+    "gain_db": 5.5,
+    "peak_db": -1.5,
+    "attack_ms": 3,
+    "release_ms": 60
+  },
   "music": {
     "gain": 0.16,
     "ducked": 0.07,

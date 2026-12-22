@@ -78,11 +78,17 @@ def compose_scene(scene: dict, overlay: Path, out: Path, cfg, runner=run) -> Pat
     return out
 
 
+def master(m: dict) -> str:
+    """The audio filter that lifts the mix to the platforms' loudness; a limiter holds its peaks."""
+    return (f"volume={m['gain_db']}dB,alimiter=limit={10 ** (m['peak_db'] / 20):.4f}"
+            f":attack={m['attack_ms']}:release={m['release_ms']}:level=false")
+
+
 def finish(scene_files: list, audio: Path, out: Path, cfg, runner=run) -> Path:
     concat = out.with_suffix(".concat.txt")
     concat.write_text("".join(f"file '{Path(f).resolve()}'\n" for f in scene_files))
     runner(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
-            "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
+            "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", master(cfg["master"]), "-c:a", "aac",
             "-b:a", cfg["video"]["audio_bitrate"], "-shortest", "-movflags", "+faststart", str(out)],
            timeout=cfg["video"]["ffmpeg_timeout"])
     concat.unlink()

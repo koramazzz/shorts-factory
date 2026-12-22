@@ -73,6 +73,7 @@ def test_finish_copies_video_and_cleans_up(cfg, tmp_path):
                  runner=lambda cmd, timeout: cmds.append(cmd))
     cmd = cmds[0]
     assert "-c:v" in cmd and cmd[cmd.index("-c:v") + 1] == "copy"
+    assert f"volume={cfg['master']['gain_db']}dB,alimiter=" in cmd[cmd.index("-af") + 1]
     assert out == tmp_path / "v.mp4"
     assert not (tmp_path / "v.concat.txt").exists()
 
