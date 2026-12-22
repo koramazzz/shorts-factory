@@ -42,6 +42,7 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 - PC'den yalnızca ses almak için: `renderer/blender/voice_only.py` sahneli, 64x112 ve 1 fps'lik iş; sonuç `clips` dalında `<id>/narration.flac`.
 - Piksel gol prototipi `pixel-prototype` dalında (figür, motor, ses, Tzolis golü). Figür: kısa ve tıknaz, köşeli saç bloğu, geniş gövde, kısa bacak, 135x240 ızgara. Son video tzolis-v3; Ömer'in figür ve spiker (A Fenrir / B Orus) kararı bekleniyor, onaylanınca repoya testleriyle taşınacak.
 - Spiker ve gol inceleme Gemini ile (`GEMINI_API_KEY` GitHub secret'ı): `goals/<id>/call.json` seslendirilir (dal `call-<id>`), `goals/<id>/watch.json` maç görüntüsünü izletip kim ne yaptı diye sorar (dal `watch-<id>`). Gemini ince ayrıntıda yanılıyor (kaleci adı, şutun yüksekliği), maç haberleriyle karşılaştır.
+- Gemini ücretsiz seslendirme sınırı günde 10 istek (Türkiye saatiyle 11:00 gibi yenilenir): gol başına tek ses, en fazla bir tekrar. Spiker metni bizim, orijinal metin kopyalanmaz; ilk saniyeden konuşur, golde bağırır (son sürüm tzolis-v6: A `en-gb-tutor-9`, B `en-gb-training-1`; Ömer'in seçimi bekleniyor).
 - Meta Business Suite'te Reels açıklaması zamanlarken kaydolmuyor: her gönderiye "Gönderiyi yönet > düzenle" ile sonradan eklenir, listeden kontrol edilir.
 
 ## Açık işler / sonraki adımlar
