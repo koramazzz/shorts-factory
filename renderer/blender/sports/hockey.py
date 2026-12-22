@@ -466,6 +466,13 @@ def _arena():
                              [(0, 1, 2, 3)], lamp, smooth=False)
 
 
+def seat_at(row, x):
+    """A place in the stands behind the -Y end's boards: a seat row (0 the front one) and how far along
+    it (x); returns the point on the floor there. The rink is toward +Y."""
+    d, z = crowd.treads(_stands_profile(), SEATS)[row]
+    return (x, -(half_length() + d), z)
+
+
 def lights():
     """The arena's light: the shared indoor rig with a lamp just under every light bank."""
     B = LOOK["lightBanks"]
@@ -696,8 +703,9 @@ class Goalie:
         soft.width, soft.segments = spec["bevelM"], 4
         self.fig.hang(pad, bone)
 
-    def set(self, xy, heading, reach=(0.0, 0.0, 0.0), side="_l"):
-        """In the crease at xy facing heading, one hand stretched toward a save by reach (his frame)."""
+    def set(self, xy, heading, reach=None):
+        """In the crease at xy facing heading; reach: how far each hand ("_l", "_r") is stretched
+        toward a save (his frame)."""
         f, G = self.fig, GUARD
         f.place((xy[0], xy[1], 0.0), facing_deg(heading))
         f.pose(POSES["ready"])
@@ -706,7 +714,7 @@ class Goalie:
         frame.translation.z = 0.0
         turn = frame.to_3x3()
         for hand in ("_l", "_r"):
-            at = Vector(G[hand]) + (Vector(reach) if hand == side else Vector())
+            at = Vector(G[hand]) + Vector((reach or {}).get(hand, (0.0, 0.0, 0.0)))
             f.reach(hand, frame @ at, turn @ Vector(G["poles"][hand]))
         heel = frame @ Vector((*G["heel"], 0.0))
         toe = turn @ Vector((1.0, 0.0, 0.0))

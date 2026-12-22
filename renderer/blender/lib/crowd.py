@@ -16,7 +16,7 @@ LOOK = {
     # the body, a six-sided trunk from the lap to the shoulders: heights, half width along the row
     # and half depth across it at each; the head on top
     "trunk": [(0.42, 0.21, 0.17), (0.78, 0.23, 0.14), (0.98, 0.19, 0.10), (1.03, 0.07, 0.06)],
-    "headM": (0.105, 1.17), "rough": 0.85,
+    "headM": (0.105, 1.17), "headDetail": 2, "rough": 0.85,
     "clothes": [(0.52, 0.51, 0.48), (0.06, 0.07, 0.10), (0.26, 0.23, 0.18), (0.10, 0.17, 0.28), (0.38, 0.10, 0.07),
                 (0.025, 0.027, 0.033), (0.64, 0.62, 0.58), (0.17, 0.17, 0.18), (0.10, 0.20, 0.13), (0.48, 0.34, 0.12)],
     "heads": [(0.46, 0.33, 0.25), (0.30, 0.19, 0.13), (0.16, 0.10, 0.07), (0.05, 0.045, 0.04), (0.40, 0.37, 0.33)],
@@ -38,7 +38,7 @@ def _person():
     faces = [(6 * k + i, 6 * k + (i + 1) % 6, 6 * k + 6 + (i + 1) % 6, 6 * k + 6 + i)
              for k in range(len(L["trunk"]) - 1) for i in range(6)]
     ball = bmesh.new()
-    bmesh.ops.create_icosphere(ball, subdivisions=1, radius=L["headM"][0])
+    bmesh.ops.create_icosphere(ball, subdivisions=L["headDetail"], radius=L["headM"][0])
     n = len(verts)
     verts += [(v.co.x, v.co.y, v.co.z * 1.2 + L["headM"][1]) for v in ball.verts]
     faces += [tuple(n + v.index for v in f.verts) for f in ball.faces]

@@ -176,11 +176,11 @@ def build(timing):
         if not present:
             goalie.set(CFG["far"], (0.0, -1.0))
             return
-        side = "_r" if target and target[0] > 0 else "_l"
+        side = "_l" if target and target[0] > 0 else "_r"
         way = 0.0 if target is None else (-1.0 if side == "_r" else 1.0)
         lift = 0.0 if target is None else target[2] - hockey.GUARD[side][2]
         goalie.set((0.1 * (target[0] if target else 0.0) * k, gl - CFG["goalieAheadM"]), (0.0, -1.0),
-                   reach=(way * CFG["saveReach"] * k, 0.0, lift * k * 0.6), side=side)
+                   reach={side: (way * CFG["saveReach"] * k, 0.0, lift * k * 0.6)})
 
     def one_way(i, t):
         """The i-th goal: he drifts in, shoots at shotShare of its time, and it goes in."""
