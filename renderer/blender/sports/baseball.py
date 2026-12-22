@@ -42,6 +42,8 @@ LOOK = {
                 "decks": [{"rows": 10, "depthM": 0.85, "riseM": 0.40}, {"rows": 8, "depthM": 0.85, "riseM": 0.55}],
                 "suiteM": 3.2, "suiteDepthM": 4.0,
                 "roofSetbackM": 2.0, "roofClearM": 3.5, "roofM": 1.4, "roofDepthM": 14.0},
+    "outfield": {"wallM": 108.0, "heightM": 2.6, "gapM": 1.5, "rows": 22, "depthM": 0.85, "riseM": 0.42, "arcDeg": 92,
+                 "segments": 72},
     "ball": {"subdiv": 6, "waist": 0.36, "seamSamples": 4000, "stitches": 108, "stitchHalfWidthM": 0.0034,
              "stitchRunM": 0.0016, "threadM": 0.00055, "liftM": 0.00025},
     # the bat's turned profile: (fraction of its length from the knob, fraction of the barrel's
@@ -111,6 +113,10 @@ POSES = {
         "poles": {"_l": (0.3, 0.0, -1.0), "_r": (-0.5, -0.5, -1.0)},
         "headTurn": 75,                       # degrees the head turns to watch the pitcher
     },
+    # a runner's lead: low, his weight even, facing the next base
+    "lead": {"hip_l": (-55, -14, 0), "knee_l": (68, 0, 0), "ankle_l": (-16, 0, 0), "hip_r": (-55, 14, 0), "knee_r": (68, 0, 0),
+             "ankle_r": (-16, 0, 0), "waist": (32, 0, 0), "neck": (-22, 0, 0), "shoulder_l": (-25, -18, 0), "elbow_l": (-35, 0, 0),
+             "shoulder_r": (-25, 18, 0), "elbow_r": (-35, 0, 0)},
     # the catcher's crouch, on his heels with his knees wide, a fist for the free hand
     "catcher": {"hip_l": (-100, -25, 0), "knee_l": (125, 0, 0), "hip_r": (-100, 25, 0), "knee_r": (125, 0, 0),
                 "ankle_l": (-25, 0, 0), "ankle_r": (-25, 0, 0), "waist": (25, 0, 0), "head": (-15, 0, 0),
@@ -269,26 +275,43 @@ def _stadium_profile(r0):
                    (d + S["roofSetbackM"] + S["roofDepthM"], h + S["roofClearM"] + S["roofM"], "stands")]
 
 
-def _stadium(mats):
-    """A full stadium on an arc behind the plate: padded backstop wall, seat decks, lit suites
-    and a roof edge lined with floodlights."""
-    S = LOOK["stadium"]
-    prof = _stadium_profile(DIMENSIONS["backstopBehindPlateM"])
+def _tiers(name, prof, angles, mats):
+    """A stands profile swept round the plate through angles (0: straight behind it), its seats full."""
     mats = {**mats, SEATS: mats["stands"]}
     keys = sorted({k for _, _, k in prof[1:]})
-    half = math.radians(S["arcDeg"]) / 2
-    angles = [-half + 2 * half * j / S["segments"] for j in range(S["segments"] + 1)]
     verts = [(r * math.sin(a), -r * math.cos(a), y) for a in angles for r, y, _ in prof]
     crowd.fill([([(r * math.sin(a), -r * math.cos(a)) for a in angles], h) for r, h in crowd.treads(prof, SEATS)])
     n = len(prof)
     faces = [(j * n + i, (j + 1) * n + i, (j + 1) * n + i + 1, j * n + i + 1)
              for j in range(len(angles) - 1) for i in range(n - 1)]
-    o = mesh.mesh_object("stadium", verts, faces, mats[keys[0]], smooth=False)
+    o = mesh.mesh_object(name, verts, faces, mats[keys[0]], smooth=False)
     for k in keys[1:]:
         o.data.materials.append(mats[k])
     seg_mat = [keys.index(prof[i + 1][2]) for i in range(n - 1)]
     for f, p in enumerate(o.data.polygons):
         p.material_index = seg_mat[f % (n - 1)]
+
+
+def _angles(middle_deg, arc_deg, segments):
+    return [math.radians(middle_deg - arc_deg / 2 + arc_deg * j / segments) for j in range(segments + 1)]
+
+
+def _stadium(mats):
+    """A full stadium on an arc behind the plate: padded backstop wall, seat decks, lit suites
+    and a roof edge lined with floodlights."""
+    S = LOOK["stadium"]
+    _tiers("stadium", _stadium_profile(DIMENSIONS["backstopBehindPlateM"]), _angles(0.0, S["arcDeg"], S["segments"]), mats)
+
+
+def outfield_stands():
+    """The outfield wall from foul pole to foul pole and one bank of seats behind it."""
+    S = LOOK["outfield"]
+    prof = [(S["wallM"], 0.0, None), (S["wallM"], S["heightM"], "padding"), (S["wallM"] + S["gapM"], S["heightM"], "stands")]
+    for _ in range(S["rows"]):
+        d, h, _ = prof[-1]
+        prof += [(d, h + S["riseM"], SEATS), (d + S["depthM"], h + S["riseM"], SEATS)]
+    mats = {"padding": materials.plain("outfield wall", "padding"), "stands": materials.stands()}
+    _tiers("outfield stands", prof, _angles(180.0, S["arcDeg"], S["segments"]), mats)
 
 
 # ---- bat ----
@@ -393,9 +416,9 @@ def ball():
 class Pitcher:
     """The faceless pitcher on the rubber; pose(k) sets his delivery, k 0 set, 1 release, FINISH."""
 
-    def __init__(self, release_y):
+    def __init__(self, release_y, kit=None):
         """release_y: where along the field (m from the plate) his hand lets the ball go."""
-        self.fig = Figure("pitcher", height=PLAYERS["pitcher"]["height"])
+        self.fig = Figure("pitcher", height=PLAYERS["pitcher"]["height"], kit=kit)
         dress(self.fig, "pitcher")
         self.home = Vector(rubber_front())
         self.stride = 0.0
@@ -429,11 +452,11 @@ class Batter:
     """A batter with his bat; pose(s) sets his swing, s 0 stance .. 1 finish. He is posed as a
     right-hander; a left-hander is his mirror image across the plate."""
 
-    def __init__(self, aim, left_handed=False):
+    def __init__(self, aim, left_handed=False, kit=None):
         """aim: where (world) the bat's sweet spot crosses the plate: where he thinks the ball goes."""
         B = PLAYERS["batter"]
         aim = (-aim[0], *aim[1:]) if left_handed else aim
-        self.fig = Figure("batter", height=B["height"], location=B["at"], facing_deg=B["facingDeg"])
+        self.fig = Figure("batter", height=B["height"], kit=kit, location=B["at"], facing_deg=B["facingDeg"])
         dress(self.fig, "batter")
         self.bat = bat(self.fig.mats["accent"])
         self.box = self.fig.root.matrix_basis.copy()        # his frame in the box (he sinks; it does not)

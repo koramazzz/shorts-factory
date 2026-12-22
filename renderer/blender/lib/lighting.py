@@ -47,6 +47,8 @@ def world(sun_elevation_deg, strength, sun_disc):
 
 
 def floodlights(floods, color):
+    """Sun lamps from round the field; returns them."""
+    lamps = []
     for i, f in enumerate(floods):
         lamp = bpy.data.lights.new(f"flood {i}", "SUN")
         lamp.energy = f["strength"]
@@ -57,17 +59,20 @@ def floodlights(floods, color):
         towards_light = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
         obj.rotation_euler = (-towards_light).to_track_quat("-Z", "Y").to_euler()
         bpy.context.scene.collection.objects.link(obj)
+        lamps.append(obj)
+    return lamps
 
 
 def stadium_evening(rig=STADIUM_EVENING):
-    """The look-test light: pass a modified copy of STADIUM_EVENING to move or dim the floods."""
+    """The look-test light: pass a modified copy of STADIUM_EVENING to move or dim the floods.
+    Returns the lamps."""
     world(rig["sunElevationDeg"], rig["skyStrength"], rig["sunDisc"])
-    floodlights(rig["floods"], rig["floodColor"])
+    return floodlights(rig["floods"], rig["floodColor"])
 
 
 def stadium_day(rig=STADIUM_DAY):
     """A clear afternoon over an open stadium."""
-    stadium_evening(rig)
+    return stadium_evening(rig)
 
 
 INDOOR_ARENA = {

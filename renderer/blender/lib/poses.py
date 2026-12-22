@@ -10,6 +10,16 @@ STAND = {"shoulder_l": (5, -8, 0), "shoulder_r": (5, 8, 0), "elbow_l": (-15, 0, 
 CELEBRATE = {"shoulder_l": (-165, -20, 0), "shoulder_r": (-165, 20, 0), "elbow_l": (-25, 0, 0), "elbow_r": (-25, 0, 0),
              "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)}
 
+# a sprint: the left foot landing, then the right knee driving past it; the other half of the stride is
+# its mirror image, and one full stride (both feet) covers this many metres
+LAND = {"hip_l": (-52, 0, 0), "knee_l": (28, 0, 0), "hip_r": (28, 0, 0), "knee_r": (48, 0, 0), "ankle_r": (25, 0, 0),
+        "waist": (16, 0, -10), "neck": (-10, 0, 0), "shoulder_l": (45, -10, 0), "elbow_l": (-85, 0, 0),
+        "shoulder_r": (-48, 10, 0), "elbow_r": (-95, 0, 0)}
+DRIVE = {"hip_l": (4, 0, 0), "knee_l": (18, 0, 0), "hip_r": (-48, 0, 0), "knee_r": (108, 0, 0), "ankle_r": (15, 0, 0),
+        "waist": (18, 0, 0), "neck": (-10, 0, 0), "shoulder_l": (0, -10, 0), "elbow_l": (-90, 0, 0),
+        "shoulder_r": (0, 10, 0), "elbow_r": (-90, 0, 0)}
+STRIDE_M = 4.4
+
 
 def mix(a: dict, b: dict, k: float) -> dict:
     """The pose k of the way from a to b (k in 0..1); a joint missing from a pose is at rest."""
@@ -47,3 +57,8 @@ def mirror(pose: dict) -> dict:
     def other(j):
         return j[:-2] + {"_l": "_r", "_r": "_l"}[j[-2:]] if j[-2:] in ("_l", "_r") else j
     return {other(j): (x, -y, -z) for j, (x, y, z) in pose.items()}
+
+
+def sprint(phase: float) -> dict:
+    """The sprinting body at phase, one round per full stride, starting as the left foot lands."""
+    return cycle([(0.0, LAND), (0.25, DRIVE), (0.5, mirror(LAND)), (0.75, mirror(DRIVE))], phase)

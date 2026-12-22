@@ -198,7 +198,7 @@ def build(timing):
         if xy[0] > yard_x(CFG["celebrate"]["yard"]):
             up = {j: a for j, a in poses.CELEBRATE.items() if j.endswith("_r")}
             k = ease((xy[0] - yard_x(CFG["celebrate"]["yard"])) / CFG["celebrate"]["overM"])
-            runner.stand(xy, UP, poses.onto(poses.onto(football.sprint(gone / football.RUN["cycleM"]), football.POSES["tuck"], 1.0), up, k))
+            runner.stand(xy, UP, poses.onto(poses.onto(poses.sprint(gone / poses.STRIDE_M), football.POSES["tuck"], 1.0), up, k))
         elif gone > G["stillM"]:
             runner.run(xy, UP, gone, tucked=1.0, amount=min(1.0, gone / G["gatherM"]))
         else:

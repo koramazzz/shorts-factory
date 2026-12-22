@@ -159,7 +159,7 @@ def build(timing):
         if at["celebrate"] - 0.3 <= t < at["secondFrom"]:
             k = ease(progress(t, at["celebrate"] - 0.3, at["celebrate"] + 0.2))
             up = {j: a for j, a in poses.CELEBRATE.items() if j.endswith("_r")}
-            star.stand((x, lane), AHEAD, poses.onto(poses.onto(football.sprint(x / football.RUN["cycleM"]), football.POSES["tuck"], 1.0), up, k))
+            star.stand((x, lane), AHEAD, poses.onto(poses.onto(poses.sprint(x / poses.STRIDE_M), football.POSES["tuck"], 1.0), up, k))
         other.stand((ball_x, 60.0), AHEAD, football.POSES["stance"])          # off the field, out of every shot
 
         P = CFG["passer"]

@@ -95,8 +95,7 @@ DAY = {**lighting.STADIUM_DAY, "skyStrength": 0.12,
        "floods": [{"azimuthDeg": 62, "elevationDeg": 58, "strength": 4.6}]}
 # poses for the figure (lib/skeleton.py: joint angles in degrees): the kicker's stance, run-up
 # strides, plant, contact and follow-through; the holder kneeling; a lineman blocking and set in his
-# stance; a sprint (the left foot landing, then the right knee driving past it; the other half is its
-# mirror image), an arm tucking the ball away, and hands up for a catch
+# stance; an arm tucking the ball away, and hands up for a catch
 POSES = {
     "stance": {"waist": (8, 0, 0), "shoulder_l": (0, -12, 0), "shoulder_r": (0, 12, 0), "elbow_l": (-15, 0, 0),
                "elbow_r": (-15, 0, 0), "knee_l": (8, 0, 0), "knee_r": (8, 0, 0), "hip_l": (-6, 0, 0), "hip_r": (-6, 0, 0)},
@@ -115,12 +114,6 @@ POSES = {
               "fingers_l": (6, 25, 0), "fingers_r": (25, 15, 0)},
     "set": {"hip_l": (-95, -12, 0), "knee_l": (100, 0, 0), "hip_r": (-80, 12, 0), "knee_r": (105, 0, 0), "waist": (45, 0, 0),
             "neck": (-30, 0, 0), "shoulder_l": (-15, -10, 0), "elbow_l": (-70, 0, 0), "shoulder_r": (-55, 8, 0), "elbow_r": (-8, 0, 0)},
-    "land": {"hip_l": (-52, 0, 0), "knee_l": (28, 0, 0), "hip_r": (28, 0, 0), "knee_r": (48, 0, 0), "ankle_r": (25, 0, 0),
-             "waist": (16, 0, -10), "neck": (-10, 0, 0), "shoulder_l": (45, -10, 0), "elbow_l": (-85, 0, 0),
-             "shoulder_r": (-48, 10, 0), "elbow_r": (-95, 0, 0)},
-    "drive": {"hip_l": (4, 0, 0), "knee_l": (18, 0, 0), "hip_r": (-48, 0, 0), "knee_r": (108, 0, 0), "ankle_r": (15, 0, 0),
-              "waist": (18, 0, 0), "neck": (-10, 0, 0), "shoulder_l": (0, -10, 0), "elbow_l": (-90, 0, 0),
-              "shoulder_r": (0, 10, 0), "elbow_r": (-90, 0, 0)},
     "tuck": {"shoulder_l": (12, -8, 0), "elbow_l": (-108, 0, 0), "wrist_l": (-15, 0, 0), "fingers_l": (45, 25, 0)},
     "catch": {"shoulder_l": (-95, -4, 0), "elbow_l": (-38, 0, 0), "shoulder_r": (-95, 4, 0), "elbow_r": (-38, 0, 0),
               "fingers_l": (15, 25, 0), "fingers_r": (15, 25, 0), "neck": (-12, 0, 0)},
@@ -143,9 +136,8 @@ THROW = {
     "poles": {"_r": (-1.0, 0.5, -0.2), "_l": (1.0, 0.2, -0.8)},
     "grip": (40, 30, 0), "heightM": 1.88,
 }
-RUN = {"cycleM": 4.4,               # metres covered in one full stride cycle (both feet) at a sprint
-       "tuckAt": 0.72, "tuckOut": 0.05,      # the tucked ball: along the forearm (0 elbow, 1 wrist), and above it
-       "palmAt": 0.75}              # a ball in the hand: from the wrist (0) to the fingertip (1)
+BALL = {"tuckAt": 0.72, "tuckOut": 0.05,     # the tucked ball: along the forearm (0 elbow, 1 wrist), and above it
+        "palmAt": 0.75}                      # a ball in the hand: from the wrist (0) to the fingertip (1)
 # a place kick (metres and seconds): the run-up, the swing into the ball, the follow-through, and
 # where the kicking man's other foot lands beside it
 KICK = {"runUpM": 5.0, "runUpS": 0.9, "swingS": 0.22, "followS": 0.4, "sideM": 0.16, "behindM": 0.25, "gatherM": 1.5}
@@ -560,12 +552,6 @@ def ball(name="football"):
 
 # ---- the players ----
 
-def sprint(phase):
-    """The sprinting body at phase, one round per stride cycle, starting as the left foot lands."""
-    land, drive = POSES["land"], POSES["drive"]
-    return poses.cycle([(0.0, land), (0.25, drive), (0.5, poses.mirror(land)), (0.75, poses.mirror(drive))], phase)
-
-
 class Player:
     """A faceless football player who stands, runs and handles the ball; directions are (x, y)."""
 
@@ -581,7 +567,7 @@ class Player:
     def run(self, xy, direction, metres, tucked=0.0, amount=1.0, still=POSES["stance"]):
         """Running, metres into his run (so his feet match the ground he covers); tucked: how far the
         ball is put away in his left arm; amount: 0 standing still .. 1 at a sprint."""
-        body = poses.mix(still, sprint(metres / RUN["cycleM"]), amount)
+        body = poses.mix(still, poses.sprint(metres / poses.STRIDE_M), amount)
         self.stand(xy, direction, poses.onto(body, POSES["tuck"], tucked))
 
     def throw(self, xy, direction, k):
@@ -596,13 +582,13 @@ class Player:
     def tucked_ball(self):
         """Where a ball tucked in his left arm is, and the direction of its long axis."""
         elbow, wrist = (Vector(self.fig.position(j)) for j in ("elbow_l", "wrist_l"))
-        return elbow.lerp(wrist, RUN["tuckAt"]) + Vector((0.0, 0.0, RUN["tuckOut"])), wrist - elbow
+        return elbow.lerp(wrist, BALL["tuckAt"]) + Vector((0.0, 0.0, BALL["tuckOut"])), wrist - elbow
 
     def held_ball(self):
         """Where a ball in his right hand is, and the direction of its long axis (across his fingers)."""
         elbow, wrist, tip = (Vector(p) for p in (self.fig.position("elbow_r"), self.fig.position("wrist_r"),
                                                  self.fig.fingertip("_r")))
-        return wrist.lerp(tip, RUN["palmAt"]), (tip - wrist).cross(wrist - elbow)
+        return wrist.lerp(tip, BALL["palmAt"]), (tip - wrist).cross(wrist - elbow)
 
     def targets(self):
         return self.fig.targets()

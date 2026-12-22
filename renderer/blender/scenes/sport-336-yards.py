@@ -161,7 +161,7 @@ def build(timing):
         star.run((x, y), AHEAD, x, tucked=tuck)
         up = ease(progress(tau, -R["reachS"], -R["reachS"] / 4)) * (1 - tuck)
         if up > 0:
-            body = poses.onto(football.sprint(x / football.RUN["cycleM"]), football.POSES["tuck"], tuck)
+            body = poses.onto(poses.sprint(x / poses.STRIDE_M), football.POSES["tuck"], tuck)
             star.stand((x, y), AHEAD, poses.onto(body, football.POSES["catch"], up))
         defender.run((x - D["behindM"], y + D["sideM"]), AHEAD, x + D["behindM"])
         since = tau + PS["seconds"]                          # seconds since the ball left his hand
