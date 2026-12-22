@@ -1,14 +1,14 @@
 {
  "id": "sport-336-yards",
- "status": "claimed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-336-yards.py",
  "commit": "024267b3439a4d04f2daad6f759f9035aaf6a059",
  "created": "2026-12-22T08:34:21+00:00",
  "attempts": 2,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T08:44:10+00:00",
- "finished_at": "2026-12-22T08:44:01+00:00",
- "error": null,
+ "finished_at": "2026-12-22T08:45:44+00:00",
+ "error": "narration: python.exe exited 1:\nSampling:  10%|\u2588         | 104/1000 [00:02<00:20, 44.50it/s]\nProcessing audio with duration 00:03.968\nscene 1 take 6/6: heard 17/18 words; extra: Yeah,; noise: bro! No.; misheard: 336->30 -36 -> extra words: Yeah,; wrong numbers: 30 -36 for 336\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 58, in narrate_job\n    narration = tts.narrate(cfg, topic[\"scenes\"], engine=engine, aligner=aligner, pronounce=topic.get(\"pronounce\", {}),\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 138, in narrate\n    take = speak_scene(cfg, engine, aligner, scene[\"text\"], respell(scene[\"text\"], pronounce), i + 1, first_take)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 110, in speak_scene\n    raise NarrationError(f\"scene {number} {text!r}: no take of {takes} says the script; the best: \"\npipeline.tts.NarrationError: scene 1 'Can you name the man who caught 336 yards in 1 NFL game, before the clock hits 0?': no take of 6 says the script; the best: heard 18/18 words; extra: Bro?; noise: No. (extra words: Bro?)",
  "clip": null,
  "video": {
   "width": 1080,
