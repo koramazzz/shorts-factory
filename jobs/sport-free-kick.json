@@ -1,6 +1,6 @@
 {
  "id": "sport-free-kick",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-free-kick.py",
  "commit": "ca47a54776ec57fdebdd6a2e85b3d10bb89b1a15",
  "created": "2026-12-22T09:28:27+00:00",
@@ -360,5 +360,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-22T13:54:29+00:00"
 }
