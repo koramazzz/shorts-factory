@@ -34,10 +34,10 @@ def test_no_blender_anywhere():
 def test_local_overrides_merge_over_the_channel_config(cfg):
     local = cfg.root / cfg["blender"]["worker"]["local_config"]
     local.parent.mkdir(parents=True)
-    local.write_text(json.dumps({"device": "CPU", "encode": {"crf": 10}}))
+    local.write_text(json.dumps({"device": "CPU", "log": {"backups": 9}}))
     s = settings.load(cfg)
-    assert s.worker["device"] == "CPU" and s.worker["encode"]["crf"] == 10
-    assert s.worker["encode"]["preset"] == cfg["blender"]["worker"]["encode"]["preset"]
+    assert s.worker["device"] == "CPU" and s.worker["log"]["backups"] == 9
+    assert s.worker["log"]["file"] == cfg["blender"]["worker"]["log"]["file"]
     assert s.data == cfg.root / cfg["paths"]["worker"] and s.name
 
 
@@ -60,12 +60,33 @@ def test_blender_command_runs_the_entry_headless_and_fails_on_script_errors():
 
 
 def test_encode_command_reads_the_frames_blender_wrote(cfg):
-    enc = cfg["blender"]["worker"]["encode"]
+    enc = {"codec": "some_codec", "options": {"cq": 18, "maxrate": "10M"}}
     cmd = render.encode_command("ffmpeg", Path("frames"), 30, enc, Path("out.mp4"))
     assert cmd[cmd.index("-i") + 1] == str(Path("frames") / "f_%05d.png")
     assert cmd[cmd.index("-start_number") + 1] == "0" and cmd[cmd.index("-framerate") + 1] == "30"
-    assert cmd[cmd.index("-crf") + 1] == str(enc["crf"]) and cmd[cmd.index("-maxrate") + 1] == enc["maxrate"]
+    assert cmd[cmd.index("-c:v") + 1] == "some_codec"
+    assert cmd[cmd.index("-cq") + 1] == "18" and cmd[cmd.index("-maxrate") + 1] == "10M"
     assert "-an" in cmd and cmd[-1] == "out.mp4"
+
+
+def test_the_gpu_encodes_first_and_the_cpu_steps_in(cfg, tmp_path, monkeypatch):
+    w, tried = cfg["blender"]["worker"], []
+
+    def run(cmd, *_, works):
+        tried.append(cmd[cmd.index("-c:v") + 1])
+        if tried[-1] not in works:
+            raise render.RenderError("no such encoder")
+
+    def encode(*works):
+        tried.clear()
+        monkeypatch.setattr(render, "run_logged", lambda *a, **k: run(*a, works=works))
+        render.encode(tmp_path, 30, w, tmp_path / "out.mp4", tmp_path / "x.log")
+        return list(tried)
+
+    assert encode("h264_nvenc", "libx264") == ["h264_nvenc"]
+    assert encode("libx264") == ["h264_nvenc", "libx264"]
+    with pytest.raises(render.RenderError, match="no such encoder"):
+        encode()
 
 
 def test_a_failing_tool_reports_its_last_log_lines(tmp_path):

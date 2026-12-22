@@ -435,15 +435,32 @@
       "device": "OPTIX",
       "denoise_on_gpu": true,
       "resolution_percentage": 100,
-      "threads": 0,
-      "encode": {
-        "codec": "libx264",
-        "preset": "slow",
-        "crf": 16,
-        "maxrate": "10M",
-        "bufsize": "20M",
-        "pix_fmt": "yuv420p"
-      },
+      "threads": 4,
+      "encoders": [
+        {
+          "codec": "h264_nvenc",
+          "options": {
+            "preset": "p7",
+            "tune": "hq",
+            "rc": "vbr",
+            "cq": 18,
+            "b:v": 0,
+            "maxrate": "10M",
+            "bufsize": "20M",
+            "pix_fmt": "yuv420p"
+          }
+        },
+        {
+          "codec": "libx264",
+          "options": {
+            "preset": "slow",
+            "crf": 16,
+            "maxrate": "10M",
+            "bufsize": "20M",
+            "pix_fmt": "yuv420p"
+          }
+        }
+      ],
       "log": {
         "file": "worker.log",
         "max_bytes": 1000000,
