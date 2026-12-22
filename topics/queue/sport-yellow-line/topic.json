@@ -1,0 +1,234 @@
+{
+  "id": "sport-yellow-line",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "Why the Yellow NFL Line Never Covers the Players",
+  "description": "The yellow first down line is not on the grass. A computer draws it on the video: sensors on the camera say where it points, a 3D map of the field says where the yard line lies, and two lists of colors say what may turn yellow (grass) and what may not (shoes and uniforms).\nIt was first shown on September 27, 1998, in a game in Baltimore, and took 8 computers in a truck.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#howitworks",
+    "#firstdown"
+  ],
+  "tags": [
+    "how does the yellow line work nfl",
+    "yellow first down line",
+    "first down line explained",
+    "1st and ten line",
+    "why doesn't the yellow line cover players",
+    "nfl tv technology",
+    "sportvision",
+    "chroma key football",
+    "football explained",
+    "how nfl broadcasts work",
+    "football shorts"
+  ],
+  "pronounce": {
+    "27": "twenty-seventh",
+    "1998": "nineteen ninety-eight"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You can see this yellow line, but none of the 22 NFL players can. So why does it never cover them?",
+      "highlight": [
+        "yellow",
+        "22",
+        "never"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "It isn't really there",
+          "lines": [
+            "THE YELLOW",
+            "LINE"
+          ],
+          "highlight": 1,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "draw",
+      "text": "It is not on the grass. A computer draws it onto the video, 60 times every second.",
+      "highlight": [
+        "not",
+        "computer",
+        "60"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "not",
+          "headline": "On the field: nothing",
+          "y": 330,
+          "untilWord": "A computer"
+        },
+        {
+          "kind": "stat",
+          "word": "60",
+          "value": 60,
+          "label": "times every second",
+          "y": 360,
+          "from": 0,
+          "count": 0.6
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "text": "Sensors tell it where the camera points, so when the camera turns, the line stays put.",
+      "highlight": [
+        "sensors",
+        "points,",
+        "stays"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Sensors",
+          "headline": "1. Camera sensors",
+          "y": 330,
+          "untilWord": "stays"
+        },
+        {
+          "kind": "title",
+          "word": "stays",
+          "headline": "The line stays put",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "text": "And a 3D map of the field tells it where every yard line lies.",
+      "highlight": [
+        "3d",
+        "every"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "3D",
+          "headline": "2. A 3D map",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "text": "Now the trick. It only paints over the colors of the grass. Shoes and shirts are on a second list: never touch.",
+      "highlight": [
+        "trick.",
+        "grass.",
+        "never"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "trick",
+          "headline": "Without the trick",
+          "y": 330,
+          "untilWord": "grass"
+        },
+        {
+          "kind": "card",
+          "word": "grass",
+          "label": "3. Two color lists",
+          "lines": [
+            {
+              "text": "Grass: paint it",
+              "word": "grass"
+            },
+            {
+              "text": "Shoes, shirts: never",
+              "word": "Shoes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow",
+      "text": "And when it snows? Someone has to add white to the grass list.",
+      "highlight": [
+        "snows?",
+        "white"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "snows",
+          "headline": "Snow: no line",
+          "y": 330,
+          "untilWord": "add"
+        },
+        {
+          "kind": "title",
+          "word": "add",
+          "headline": "White added: line back",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "text": "The first one was on TV on September 27, 1998. It took 8 computers in a truck.",
+      "highlight": [
+        "1998.",
+        "8"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "September",
+          "label": "The first time",
+          "lines": [
+            {
+              "text": "September 27, 1998",
+              "word": "September"
+            },
+            {
+              "text": "8 computers in a truck",
+              "word": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So now you know why",
+      "highlight": [
+        "now"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The 1st and Ten system: a 3D model of the field, camera mounts that encode pan, tilt, zoom and focus, two color palettes (field colors that may turn yellow, and colors such as uniforms that must not), the line drawn 60 times a second, colors added when conditions change, such as snow or mud, eight computers in a tractor-trailer: 'A computer draws it onto the video, 60 times every second', 'Sensors tell it where the camera points', 'a 3D map of the field', 'It only paints over the colors of the grass. Shoes and shirts are on a second list', 'add white to the grass list', '8 computers in a truck'; checked 2026-12-22",
+      "source": "HowStuffWorks, How the First-Down Line Works",
+      "url": "https://entertainment.howstuffworks.com/first-down-line.htm"
+    },
+    {
+      "claim": "Only pixels where a painted line would be visible are changed, such as grass not covered by a player; technicians adjust the field colors for the weather, white for snow: 'why does it never cover them', 'when it snows? Someone has to add white'; checked 2026-12-22",
+      "source": "Fox News, How the '1st & Ten' Technology Works",
+      "url": "https://www.foxnews.com/story/how-the-1st-ten-technology-works"
+    },
+    {
+      "claim": "Spectators in the stadium see no yellow line: 'none of the 22 NFL players can' see it, 'It is not on the grass'; checked 2026-12-22",
+      "source": "IEEE-USA InSight, The Making of Football's Yellow First-and-Ten Line",
+      "url": "https://insight.ieeeusa.org/?p=583"
+    },
+    {
+      "claim": "It debuted on ESPN on September 27, 1998, Bengals at Ravens: 'first on TV on September 27, 1998'; checked 2026-12-22",
+      "source": "Sports Illustrated, The story behind football's innovative yellow first down line",
+      "url": "https://www.si.com/nfl/2013/07/18/nfl-birth-yellow-line"
+    }
+  ]
+}
