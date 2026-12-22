@@ -136,15 +136,20 @@ background (Blender, Cycles) are made on his Windows PC's GPU (RTX 5070, OptiX);
 and mix stay in CI. Every other format keeps Kokoro in CI.
 
 1. Write the topic as usual (script, sources, `format: "blender"`, `ending`) with no footage (no
-   broll, no shot footage): the render is every scene's background. `overlay` is the topic's own
-   `renderer/scenes/<id>.js` for labels and graphics, or "doc" for captions and doc graphics only.
+   broll, no shot footage): the render is every scene's background. `overlay` is "doc": its graphics
+   (`renderer/scenes/doc.js`: headline, card, stat, tracker, countdown, reveal ...) are data in
+   `topic.json`, timed with `word` and `untilWord`. The first scene opens on a `headline` with
+   `"instant": true`: big, readable text in the very first frame. Write a scene file of its own only
+   for a graphic doc.js cannot draw.
 2. Write its scene module `renderer/blender/scenes/<id>.py` (a blender topic is invalid without
    it): `CFG` at the top with every layout and look constant, and `build(timing)` that builds the
    set, the cast and the camera from the library, then bakes the motion with
    `rig.bake(timing, update, targets)`. Time every action to the narration with
    `timing.at("word")` and `timing.scene(id)` (video seconds), never with fixed seconds.
-   `renderer/blender/demo.py` is the template.
-   - `lib/`: materials, lighting (`stadium_evening`), camera (depth of field, `aim`), rig (`bake`),
+   Direct with keys in `CFG`: `lib/keys.py` (moments, `Track`) and `lib/director.py` (`Camera`);
+   `renderer/blender/scenes/sport-99-yards.py` is the template.
+   - `lib/`: materials, lighting (`stadium_day`, `stadium_evening`: prefer bright
+     pictures), draw (glowing lines, trails, arrows), camera (depth of field, `aim`), rig (`bake`),
      mesh, motion (easing, ball `Flight`), timing, and the figure: `figure` (the owner's look B,
      "Stilize": a satin-vinyl body with an egg head, no face, on a real armature; kit tint and
      accent per figure, never team colours), `skeleton` + `poses` (joint angles, `reach`,
