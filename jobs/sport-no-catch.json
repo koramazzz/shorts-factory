@@ -1,0 +1,327 @@
+{
+ "id": "sport-no-catch",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-no-catch.py",
+ "commit": "b39f1020aad0d657cd214f2ae45514486a8cbb69",
+ "created": "2026-12-22T09:31:05+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-no-catch",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "Why You Can't Catch the Ball With 0.2 Seconds Left",
+  "description": "The Trent Tucker Rule: with 0.2 or 0.1 seconds left, an NBA player may not catch and shoot. Only a tip counts.\nIt comes from January 15, 1990, when Trent Tucker caught an inbounds pass with 0.1 on the clock, turned, shot a three and won the game. Chicago protested and lost, and the rule was written. In 2006, David Lee won a game with 0.1 left the legal way: a tip.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+   "#shorts",
+   "#nba",
+   "#basketball",
+   "#nbarules",
+   "#buzzerbeater"
+  ],
+  "tags": [
+   "trent tucker rule",
+   "0.3 seconds rule nba",
+   "can you catch and shoot with 0.2 seconds",
+   "nba rules explained",
+   "david lee tip in 0.1 seconds",
+   "trent tucker 1990",
+   "buzzer beater",
+   "nba weird rules",
+   "knicks bulls 1990",
+   "basketball rules",
+   "nba shorts"
+  ],
+  "pronounce": {
+   "15": "fifteenth",
+   "1990": "nineteen ninety",
+   "2006": "two thousand six"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You have 0.2 seconds left. Catch the ball, and you lose the game. So how do you score?",
+    "highlight": [
+     "0.2",
+     "catch",
+     "lose"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Don't catch it",
+      "lines": [
+       "0.2 SECONDS"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "rule",
+    "text": "The NBA says nobody can catch and shoot in less than 0.3 seconds.",
+    "highlight": [
+     "nobody",
+     "0.3"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "0.3",
+      "value": 0.3,
+      "label": "to catch and shoot",
+      "y": 360,
+      "from": 0,
+      "decimals": 1,
+      "suffix": " s",
+      "count": 0.4
+     }
+    ]
+   },
+   {
+    "id": "tucker",
+    "text": "It started on January 15, 1990. With 0.1 on the clock, Trent Tucker caught a pass, turned, and won the game.",
+    "highlight": [
+     "1990.",
+     "0.1",
+     "tucker",
+     "won"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "January",
+      "label": "January 15, 1990",
+      "lines": [
+       {
+        "text": "0.1 on the clock",
+        "word": "clock"
+       },
+       {
+        "text": "Trent Tucker: catch, turn, shoot",
+        "word": "Trent"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "protest",
+    "text": "Chicago protested: no human is that fast. They lost, but the rule changed.",
+    "highlight": [
+     "protested:",
+     "human",
+     "changed."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "Chicago",
+      "label": "The protest",
+      "lines": [
+       {
+        "text": "Too fast to be real",
+        "word": "human"
+       },
+       {
+        "text": "Result: a new rule",
+        "word": "changed"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "tip",
+    "text": "So now only 1 thing counts. Never hold it. Just tip it in.",
+    "highlight": [
+     "1",
+     "never",
+     "tip"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Never",
+      "headline": "Hold it: no basket",
+      "y": 330,
+      "untilWord": "Just"
+     },
+     {
+      "kind": "title",
+      "word": "Just",
+      "headline": "Tip it: it counts",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "proof",
+    "text": "In 2006, David Lee won a game that way, with 0.1 seconds left.",
+    "highlight": [
+     "2006,",
+     "lee",
+     "0.1"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "David",
+      "label": "December 2006",
+      "lines": [
+       {
+        "text": "David Lee",
+        "word": "David"
+       },
+       {
+        "text": "Tip-in with 0.1 left",
+        "word": "0.1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "The ball never stopped in his hands. So remember:",
+    "highlight": [
+     "never",
+     "remember:"
+    ],
+    "graphics": []
+   }
+  ],
+  "sources": [
+   {
+    "claim": "The game clock must show 0.3 or more for a player to secure a throw-in and attempt a field goal; at 0.2 or 0.1 only a tip-in counts; the rule was born from Trent Tucker's shot on January 15, 1990; in 2006 the clock showed 0.1 in double overtime of Knicks-Bobcats: 'nobody can catch and shoot in less than 0.3 seconds', '0.2 seconds left. Catch the ball, and you lose', 'January 15, 1990', 'only 1 thing counts', 'In 2006'; checked 2026-12-22",
+    "source": "NBA.com, New York Knicks, A Rule Book Legacy",
+    "url": "https://www.nba.com/knicks/rule-book-legacy"
+   },
+   {
+    "claim": "With 0.1 left and the score tied at 106 Tucker caught the inbounds pass, turned and made a three; Chicago's protest was denied; the rule was adopted for 1990-91: 'With 0.1 on the clock, Trent Tucker caught a pass, turned, and won the game', 'Chicago protested', 'They lost, but the rule changed'; checked 2026-12-22",
+    "source": "Wikipedia, Trent Tucker Rule",
+    "url": "https://en.wikipedia.org/wiki/Trent_Tucker_Rule"
+   },
+   {
+    "claim": "The Bulls protested that a catch and shot within 0.1 s was impossible, and lost; David Lee's 2006 game-winner with 0.1 seconds left was a tip-in: 'no human is that fast', 'David Lee won a game that way, with 0.1 seconds left'; checked 2026-12-22",
+    "source": "Deadspin, Trevor Booker scores volleyball pass shot with 0.2 seconds remaining",
+    "url": "https://deadspin.com/trevor-booker-scores-volleyball-pass-shot-with-0-2-seco-1678693999/"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
