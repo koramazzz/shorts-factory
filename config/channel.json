@@ -438,7 +438,7 @@
     },
     "compose": {
       "broll": {
-        "dim": 0.1,
+        "dim": 0.0,
         "punch_in": 0.0,
         "motion_margin": 1.0
       }
