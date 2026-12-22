@@ -17,10 +17,11 @@ change to the speech:
   "their") counts as that word, and so does a contraction heard in full ("it is" for "it's").
 - Script words heard as other words ("stirrup" as "steer up", "folded" as "fold it") are misheard:
   the recogniser's error while they are few (min_match_ratio). Extra speech is only what is heard
-  between script words heard as written. Sound tags the recogniser writes ("[MUSIC]") are not words.
+  between script words heard as written. A number heard as another number is never let through: the
+  channel lives on its numbers. Sound tags the recogniser writes ("[MUSIC]") are not words.
 
-verdict() says what fails a take: extra or missing words beyond the few function words allowed,
-or too few script words heard (min_match_ratio).
+verdict() says what fails a take: extra or missing words beyond the few function words allowed, a
+wrong number, or too few script words heard (min_match_ratio).
 """
 import re
 from dataclasses import dataclass, field
@@ -68,6 +69,7 @@ class Comparison:
     missing: list = field(default_factory=list)    # script words with no room in the audio
     unheard: list = field(default_factory=list)    # script words the recogniser missed
     misheard: list = field(default_factory=list)   # (script word, heard word)
+    numbers: list = field(default_factory=list)    # (script number, the other number heard for it)
 
     @property
     def ratio(self) -> float:
@@ -311,6 +313,9 @@ def compare(text: str, heard: list, duration: float, voiced, cfg: dict) -> Compa
         result.matched += close
         if left_b:
             result.misheard.append((" ".join(t.text for t in a), " ".join(t.text for t in b)))
+            said = [[t.text for t in side if t.key.startswith(NUMBER_MARK)] for side in (a, b)]
+            if all(said):
+                result.numbers.append(tuple(" ".join(side) for side in said))
         elif left_a:
             dropped(left_a, j2)
     return result
@@ -325,6 +330,8 @@ def verdict(c: Comparison, cfg: dict) -> list:
         tolerated = all(normalize(w) in function_words for w in words) and len(words) <= allowed
         if words and not tolerated:
             reasons.append(f"{name} words: {' '.join(words)}")
+    if c.numbers:
+        reasons.append("wrong numbers: " + ", ".join(f"{b} for {a}" for a, b in c.numbers))
     if c.ratio < cfg["min_match_ratio"]:
         reasons.append(f"only {c.matched}/{c.words} script words heard (needs {cfg['min_match_ratio']:.0%})")
     return reasons
@@ -332,7 +339,7 @@ def verdict(c: Comparison, cfg: dict) -> list:
 
 def score(c: Comparison, cfg: dict) -> tuple:
     """Orders takes: passing first, then fewer extra or missing words, then more words heard."""
-    return not verdict(c, cfg), -(len(c.extra) + len(c.missing)), c.ratio
+    return not verdict(c, cfg), -(len(c.extra) + len(c.missing) + len(c.numbers)), c.ratio
 
 
 def judge(forms: list, heard: list, audio: np.ndarray, rate: int, cfg: dict) -> Comparison:

@@ -155,8 +155,9 @@ def test_numbers_heard_in_words_match_digits(check):
 
 
 def test_a_wrong_number_is_not_the_script(check):
-    result, _ = run("It rose 30 meters.", spread("It rose 13 meters."), check)
-    assert result.misheard == [("30", "13")] and result.matched == 3
+    result, reasons = run("The wave rose 30 meters that night.", spread("The wave rose 13 meters that night."), check)
+    assert result.misheard == [("30", "13")] and result.matched == 6
+    assert reasons == ["wrong numbers: 13 for 30"]
 
 
 def test_a_word_misheard_as_two_is_not_extra_speech(check):
