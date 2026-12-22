@@ -1,15 +1,14 @@
 {
   "video": "https://www.youtube.com/watch?v=RLaeXE1EaGE",
-  "start": 86,
-  "end": 165,
-  "fps": 5,
+  "start": 88,
+  "end": 108,
+  "fps": 12,
   "ask": [
-    "This is Arsenal v Manchester United: the build-up and Tzolis's goal (live from about 1:30 to 1:39 of the video), then its replays. Watch it frame by frame and listen to the commentators. Arsenal are in red with white sleeves, United in blue.",
-    "Give times as seconds of the full video (m:ss.s). Say so when you are not sure; never guess a name: use the shirt number, the commentators or the replays, and say which.",
-    "1. Transcribe everything the commentators say, with times.",
-    "2. List every touch of the ball from the long pass to the net: time, who, which body part (left foot, right foot, head, chest), how the ball leaves him and where to. Was there a one-two, and with whom?",
-    "3. For the scorer, describe his body at each of those moments: which way he faces, upright, crouched or leaning, arms, standing leg, kicking leg, how he strikes and what he does in the 5 seconds after the goal.",
-    "4. For each defender near him and the goalkeeper: who, and what exactly he does and when (jockeys, lunges, slides, turns, is beaten, dives to which side, hand high or low, gets a touch or not).",
-    "5. Where does the ball cross the line (left or right as the shooter sees it, height), and does it touch the post or the bar?"
+    "Arsenal (red, white sleeves) v Manchester United (blue): a long ball and a goal by Tzolis, live from about 1:30 to 1:38, then the celebration. Watch every frame. Times as m:ss.s of the full video. Say what you see, and say plainly when a detail is too small to see; do not guess names or numbers.",
+    "1. From the moment the long ball drops near the left touchline (about 1:33) until the shot, follow the BALL frame by frame, every 0.25 s: which player (red or blue; the scorer or another man) it is nearest to, on the ground or in the air, moving which way. Two accounts disagree: one says the scorer controls it and goes alone; the other says a team-mate heads it back to him. Which one do the pictures support, and in which frames?",
+    "2. The scorer every 0.25 s from 1:33 to 1:38.5: running, braking, crouched or upright; which way he faces; arms; which foot plays the ball.",
+    "3. The nearest two blue players and the one who slides: every 0.5 s, what each does and how far from the scorer (in metres, roughly).",
+    "4. The goalkeeper from 1:37 to 1:39: his steps, which side he dives to on the screen, arm high or low, how he lands.",
+    "5. From the goal to 1:48: which way on the screen the scorer runs, what he does with his arms, whether he slides on his knees and when, who reaches him first and how they celebrate."
   ]
 }
