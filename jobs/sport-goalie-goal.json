@@ -1,6 +1,6 @@
 {
  "id": "sport-goalie-goal",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-goalie-goal.py",
  "commit": "a3a70790d9b400da41a662caffc2bc6f15de43b2",
  "created": "2026-12-22T19:34:20+00:00",
@@ -339,5 +339,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-22T22:14:47+00:00"
 }
