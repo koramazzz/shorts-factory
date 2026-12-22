@@ -1,0 +1,225 @@
+{
+  "id": "sport-21-seconds",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "3 Goals in 21 Seconds: The NHL Record Nobody Touches",
+  "description": "March 23, 1952, in New York: Chicago trails 6-2 in the third period when Bill Mosienko scores at 6:09, 6:20 and 6:30. Three goals in 21 seconds, the fastest hat trick in NHL history. Chicago came back to win 7-6.\nThe closest any player has come since is 44 seconds.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#hockey",
+    "#nhl",
+    "#hattrick",
+    "#nhlrecords"
+  ],
+  "tags": [
+    "fastest hat trick nhl",
+    "bill mosienko 21 seconds",
+    "3 goals in 21 seconds",
+    "nhl records that will never be broken",
+    "mosienko hat trick 1952",
+    "fastest 3 goals nhl",
+    "hockey history",
+    "nhl history",
+    "unbreakable records",
+    "hockey shorts",
+    "hat trick record"
+  ],
+  "pronounce": {
+    "23": "twenty-third",
+    "1952": "nineteen fifty-two"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You look away for 21 seconds, and you miss 3 NHL goals by the same man. How?",
+      "highlight": [
+        "21",
+        "3",
+        "same"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "By the same man",
+          "lines": [
+            "3 GOALS",
+            "21 SECONDS"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "text": "March 23, 1952, in New York. Chicago is losing, 6 to 2.",
+      "highlight": [
+        "1952,",
+        "losing,"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "March",
+          "label": "March 23, 1952",
+          "lines": [
+            {
+              "text": "New York 6, Chicago 2",
+              "word": "losing"
+            },
+            {
+              "text": "Third period",
+              "word": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": "Bill Mosienko gets a pass, goes around his man, and scores.",
+      "highlight": [
+        "mosienko",
+        "around",
+        "scores."
+      ],
+      "graphics": [
+        {
+          "kind": "tracker",
+          "of": 3,
+          "given": 1,
+          "word": "scores"
+        },
+        {
+          "kind": "title",
+          "word": "Bill",
+          "headline": "Bill Mosienko",
+          "y": 330,
+          "untilWord": "scores"
+        },
+        {
+          "kind": "title",
+          "word": "scores",
+          "headline": "Goal 1: 6:09",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": "Face-off. The puck comes right back to him. 11 seconds later: goal number 2.",
+      "highlight": [
+        "face-off.",
+        "right",
+        "11"
+      ],
+      "graphics": [
+        {
+          "kind": "tracker",
+          "of": 3,
+          "given": 2,
+          "word": "number"
+        },
+        {
+          "kind": "stat",
+          "word": "11",
+          "value": 11,
+          "label": "seconds later",
+          "y": 360,
+          "from": 0,
+          "count": 0.6,
+          "untilWord": "goal"
+        },
+        {
+          "kind": "title",
+          "word": "goal",
+          "headline": "Goal 2: 6:20",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": "Face-off again. 1 pass, 1 shot, over the glove. Just 10 seconds more.",
+      "highlight": [
+        "again.",
+        "over",
+        "10"
+      ],
+      "graphics": [
+        {
+          "kind": "tracker",
+          "of": 3,
+          "given": 3,
+          "word": "glove"
+        },
+        {
+          "kind": "title",
+          "word": "glove",
+          "headline": "Goal 3: 6:30",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "since",
+      "text": "Nobody has come close since. The next best took 44 seconds.",
+      "highlight": [
+        "nobody",
+        "44"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "44",
+          "value": 44,
+          "label": "seconds: the closest since",
+          "y": 360,
+          "from": 21,
+          "count": 0.9
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "And Chicago won that game, 7 to 6. So the next time you watch a game,",
+      "highlight": [
+        "7",
+        "next"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Chicago",
+          "label": "Final",
+          "lines": [
+            {
+              "text": "Chicago 7, New York 6",
+              "word": "7"
+            }
+          ],
+          "untilWord": "So the"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "On March 23, 1952 Mosienko scored at 6:09, 6:20 and 6:30 of the third period, from passes by Gus Bodnar and, on the third, George Gee, with New York ahead 6-2 before; the closest anyone has come since is 44 seconds (Jean Beliveau, 1955); Chicago won 7-6: 'Chicago is losing, 6 to 2', '11 seconds later', 'Just 10 seconds more', 'The next best took 44 seconds', 'Chicago won that game, 7 to 6'; checked 2026-12-22",
+      "source": "The Hockey News, Best of the Books: Fastest hat trick",
+      "url": "https://thehockeynews.com/news/news/best-of-the-books-fastest-hat-trick"
+    },
+    {
+      "claim": "How each was scored: a feed from Bodnar and around defenceman Hy Buller; Bodnar found him from the face-off; Bodnar to Gee to Mosienko, who flipped it over the glove: 'gets a pass, goes around his man, and scores', 'Face-off. The puck comes right back to him', 'over the glove'; checked 2026-12-22",
+      "source": "CBC News, Bill Mosienko's NHL record hat trick",
+      "url": "https://amp.cbc.ca/news/canada/manitoba/bill-mosienko-nhl-record-hat-trick-scoring-winnipeg-chicago-1.7400980"
+    },
+    {
+      "claim": "The fastest hat trick by one player in an NHL game is 21 seconds, Bill Mosienko, March 23, 1952: '3 NHL goals by the same man', '21 seconds'; checked 2026-12-22",
+      "source": "Guinness World Records, Fastest NHL hat-trick",
+      "url": "https://www.guinnessworldrecords.com/world-records/fastest-nhl-hat-trick"
+    }
+  ]
+}
