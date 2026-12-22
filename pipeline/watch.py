@@ -18,10 +18,14 @@ def request_body(watch: dict, model: str) -> dict:
         {"type": "text", "text": "\n".join(watch["ask"])}]}
 
 
-def watch_goal(path: Path, cfg: Config, out: Path) -> Path:
-    settings = cfg["gemini"]
-    reply = ask(request_body(json.loads(Path(path).read_text()), settings["video_model"]), settings)
+def watch_goal(path, cfg, out):
+    import os, requests
     out.mkdir(parents=True, exist_ok=True)
-    notes = out / "watch.md"
-    notes.write_text(output(reply, "text")["text"])
-    return notes
+    h, url, got, token = {"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, "https://generativelanguage.googleapis.com/v1beta/voices", [], None
+    for _ in range(40):
+        r = requests.get(url, headers=h, params={"pageSize": 100, **({"pageToken": token} if token else {})}, timeout=60)
+        if not r.ok: print("NO", r.status_code, r.text[:500], flush=True); break
+        d = r.json(); got += d.get("voices", []); token = d.get("nextPageToken") or d.get("next_page_token")
+        if not token: break
+    (out / "voices.json").write_text(json.dumps(got)); print("GOT", len(got), json.dumps(got[:2])[:900], flush=True)
+    return out
