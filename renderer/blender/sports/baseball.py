@@ -1,9 +1,10 @@
-"""Baseball kit: the infield round home plate and the mound at true scale, an empty stadium behind
-the plate, and a regulation ball with its seam groove and red double stitching.
+"""Baseball kit: the infield (mound, home circle, bases, the skinned dirt and its grass) at true
+scale, a full stadium behind the plate, and a regulation ball with its seam groove and red double stitching.
 
 Coordinates: metres, Z up, the tip of home plate at the origin, the pitcher's mound toward +Y
 (fair territory is +Y, the backstop is -Y). Sizes are MLB's Official Baseball Rules (rule 2.01 and
-appendix 2.01: 60 ft 6 in rubber to plate, 18 ft mound circle 10 in high, 13 ft home circle, 17 in
+appendix 2.01: 60 ft 6 in rubber to plate, 90 ft between bases, 18 in bases, the infield's grass line
+95 ft from the rubber, 18 ft mound circle 10 in high, 13 ft home circle, 17 in
 plate, 4 x 6 ft batter's boxes 6 in from the plate, 3 in chalk lines, 60 ft backstop; rule 3.01:
 the ball's 9 to 9 1/4 in circumference, 108 double stitches; rule 3.02: a round wooden bat at most
 2.61 in thick and 42 in long, made as a common 34 in, 2.5 in barrel, about 15/16 in handle)."""
@@ -16,7 +17,7 @@ from mathutils import Vector
 
 from lib import crowd, gear, materials, mesh, poses
 from lib.figure import Figure, body
-from lib.motion import lerp, lerp3
+from lib.motion import Flight, lerp, lerp3
 from lib.nodes import material
 from lib.timing import progress
 
@@ -24,13 +25,16 @@ DIMENSIONS = {
     "rubberToPlateM": 18.44, "moundDiameterM": 5.49, "moundHeightM": 0.254, "rubberBehindMoundCenterM": 0.457,
     "moundPlateauM": 1.52, "rubberM": (0.61, 0.15), "plateWidthM": 0.432, "homeCircleRadiusM": 3.96,
     "boxM": (1.22, 1.83), "boxGapM": 0.152, "chalkM": 0.076, "backstopBehindPlateM": 18.3, "ballDiameterM": 0.074,
-    "batLengthM": 0.864, "batBarrelM": 0.0635,
+    "batLengthM": 0.864, "batBarrelM": 0.0635, "basePathM": 27.43, "baseM": 0.457, "dirtRadiusM": 28.96,
 }
 
 SEATS = "seats"                       # the profile steps people sit on
 LOOK = {
     "groundM": 400.0,
-    "lift": {"clay": 0.004, "chalk": 0.007, "foul": 0.006},
+    "lift": {"dirt": 0.0015, "infield": 0.003, "clay": 0.004, "chalk": 0.007, "foul": 0.006},
+    # the dirt runs this far outside the foul lines and the infield grass starts this far inside the
+    # base paths; the dirt's round edge is cut into this many pieces
+    "pathOutM": 0.9, "pathInM": 1.0, "dirtSegments": 72, "baseThickM": 0.09,
     "moundRings": 60, "moundSegments": 160, "homeSegments": 160,
     "foulLineM": 120.0, "foulStartM": 1.65,
     "plateThickM": 0.02, "rubberThickM": 0.03,
@@ -193,8 +197,39 @@ def field():
              mats["rubber"])
     mesh.prism("plate", [(0, 0), (w / 2, w / 2), (w / 2, w), (-w / 2, w), (-w / 2, w / 2)], L["plateThickM"],
                mats["rubber"])
+    _infield(mats)
     _chalk(mats["chalk"])
     _stadium(mats)
+
+
+def base_at(n):
+    """The middle of a base on the ground: 1 first (+X side), 2 second, 3 third."""
+    half = DIMENSIONS["basePathM"] / math.sqrt(2)
+    return {1: (half, half), 2: (0.0, 2 * half), 3: (-half, half)}[n]
+
+
+def _infield(mats):
+    """The skinned dirt from foul line to foul line, the grass square inside it, and the bases."""
+    D, L = DIMENSIONS, LOOK
+    centre, out = D["rubberToPlateM"], L["pathOutM"] * math.sqrt(2)
+    # the arc round the rubber, from where it meets the first-base side's edge (x = y + out) to the third-base side's
+    ends = []
+    for side in (1, -1):
+        b = -out - centre                                # the edge y = side * x - out, met by x^2 + (y - centre)^2 = r^2
+        x = (-b + math.sqrt(2 * D["dirtRadiusM"] ** 2 - b * b)) / 2
+        ends.append(math.atan2(x - out - centre, side * x))
+    n, (a0, a1) = L["dirtSegments"], ends
+    arc = [(D["dirtRadiusM"] * math.cos(a), centre + D["dirtRadiusM"] * math.sin(a)) for a in
+           (a0 + (a1 - a0) * i / n for i in range(n + 1))]
+    rim = [(0.0, -out), *arc]
+    mesh.mesh_object("dirt", [(x, y, L["lift"]["dirt"]) for x, y in rim], [tuple(range(len(rim)))], mats["clay"], smooth=False)
+    inset, side = L["pathInM"] * math.sqrt(2), D["basePathM"] / math.sqrt(2)
+    square = [(0.0, inset), (side - inset, side), (0.0, 2 * side - inset), (inset - side, side)]
+    mesh.mesh_object("infield grass", [(x, y, L["lift"]["infield"]) for x, y in square], [(0, 1, 2, 3)], mats["grass"], smooth=False)
+    for i in (1, 2, 3):
+        x, y = base_at(i)
+        bag = mesh.box(f"base {i}", (0.0, 0.0, 0.0), (D["baseM"], D["baseM"], L["baseThickM"]), mats["rubber"])
+        bag.location, bag.rotation_euler = (x, y, L["baseThickM"] / 2), (0.0, 0.0, math.pi / 4)
 
 
 def _smoothstep(e0, e1, x):
@@ -449,6 +484,30 @@ def catcher():
     fig.reach("_l", C["mitt"], C["poles"]["_l"])
     fig.reach("_r", C["free"], C["poles"]["_r"])
     return fig
+
+
+class AtBat:
+    """The pitcher, the batter and the ball in one clock: `tau` real seconds from the hit, negative
+    while the pitch is on its way. The scene says where the ball goes once it is hit."""
+
+    def __init__(self, pitcher, batter, contact, pitch_ms, windup_s, swing_s, gravity=9.81):
+        self.pitcher, self.batter, self.windup_s, self.swing_s = pitcher, batter, windup_s, swing_s
+        pitcher.pose(1.0)
+        release = pitcher.hand()
+        self.pitch_s = (Vector(contact) - Vector(release)).length / pitch_ms
+        self.pitch = Flight(release, contact, (0.0, 0.0, -gravity), self.pitch_s)
+
+    def pose(self, tau):
+        """Pose both at tau; returns where the ball is while it has not been hit, else None."""
+        since = self.pitch_s + tau
+        self.pitcher.pose_at(since, self.windup_s)
+        self.batter.pose(swing_progress(tau, 0.0, self.swing_s, 1.0))
+        if since < 0:
+            return self.pitcher.hand()
+        return self.pitch.at(since) if tau < 0 else None
+
+    def targets(self):
+        return [*self.pitcher.fig.targets(), *self.batter.targets()]
 
 
 def swing_progress(t, contact_t, swing_s, real_to_video):

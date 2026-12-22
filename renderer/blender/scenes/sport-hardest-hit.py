@@ -120,28 +120,20 @@ def _park(direction):
 
 # ---- the play ----
 
-class Play:
-    """Where the ball is `tau` real seconds after the hit."""
+class Hits:
+    """Where the ball goes from the bat: `back` at the pitcher, or `homer` out of the park."""
 
-    def __init__(self, release, pitcher_y):
-        g = (0.0, 0.0, -CFG["gravityMs2"])
-        self.contact = CFG["contact"]
-        pitch_ms = CFG["pitchMph"] * CFG["mphToMs"] * (1 - CFG["pitchLoss"] / 2)
-        self.pitch_s = (Vector(release) - Vector(self.contact)).length / pitch_ms
-        self.pitch = Flight(release, self.contact, g, self.pitch_s)
-        far = [c + (e - c) * CFG["beyond"] for c, e in zip(self.contact, (CFG["passM"][0], pitcher_y, CFG["passM"][1]))]
-        exit_ms = CFG["exitMph"] * CFG["mphToMs"]
-        self.back = Flight(self.contact, far, g, (Vector(far) - Vector(self.contact)).length / exit_ms)
+    def __init__(self, pitcher_y):
+        g, contact = (0.0, 0.0, -CFG["gravityMs2"]), CFG["contact"]
+        far = [c + (e - c) * CFG["beyond"] for c, e in zip(contact, (CFG["passM"][0], pitcher_y, CFG["passM"][1]))]
+        self.back = Flight(contact, far, g, (Vector(far) - Vector(contact)).length / (CFG["exitMph"] * CFG["mphToMs"]))
         H, a = CFG["homer"], math.radians(CFG["homer"]["deg"])
         r = H["ft"] * CFG["ftToM"]
         self.homer_way = (math.sin(a), math.cos(a))
-        self.homer = Flight(self.contact, (r * math.sin(a), r * math.cos(a), H["endZ"]), g, H["seconds"])
+        self.homer = Flight(contact, (r * math.sin(a), r * math.cos(a), H["endZ"]), g, H["seconds"])
 
-    def hit(self, homer):
+    def __getitem__(self, homer):
         return self.homer if homer else self.back
-
-    def ball(self, tau, homer):
-        return self.pitch.at(self.pitch_s + tau) if tau < 0 else self.hit(homer).at(tau)
 
 
 def _trail(name, flight, radius):
@@ -154,21 +146,22 @@ def build(timing):
     lighting.stadium_day()
     pitcher_y = CFG["contact"][1] + CFG["pitcherFt"] * CFG["ftToM"]
     pitcher = baseball.Pitcher(pitcher_y - 0.35)         # his hand lets go just ahead of where he lands
-    pitcher.pose(1.0)
-    play = Play(pitcher.hand(), pitcher_y)
+    hits = Hits(pitcher_y)
     print(f"54 ft takes {CFG['pitcherFt'] * CFG['ftToM'] / (CFG['exitMph'] * CFG['mphToMs']):.4f} s", flush=True)
-    _park(play.homer_way)
-    batter = baseball.Batter(play.contact, left_handed=True)
+    _park(hits.homer_way)
+    pitch_ms = CFG["pitchMph"] * CFG["mphToMs"] * (1 - CFG["pitchLoss"] / 2)
+    at_bat = baseball.AtBat(pitcher, baseball.Batter(CFG["contact"], left_handed=True), CFG["contact"], pitch_ms,
+                            CFG["windupS"], CFG["swingS"], CFG["gravityMs2"])
     baseball.catcher()
 
     ball = baseball.ball()
     M, T, S, G = CFG["marker"], CFG["trail"], CFG["splash"], CFG["measure"]
     marker = draw.sphere("marker", M["radiusM"], draw.glow("marker", M))
-    trails = {True: _trail("homer", play.homer, T["homerM"]), False: _trail("comebacker", play.back, T["backM"])}
+    trails = {True: _trail("homer", hits.homer, T["homerM"]), False: _trail("comebacker", hits.back, T["backM"])}
     ring = [(math.cos(2 * math.pi * i / 64), math.sin(2 * math.pi * i / 64), 0.0) for i in range(65)]
     splash = draw.tube("splash", ring, S["tubeM"] / S["radiusM"], draw.glow("splash", S))
-    splash.location = play.homer.at(play.homer.seconds)
-    line = [(play.contact[0], play.contact[1], G["liftM"]), (play.contact[0], pitcher_y, G["liftM"])]
+    splash.location = hits.homer.at(hits.homer.seconds)
+    line = [(CFG["contact"][0], CFG["contact"][1], G["liftM"]), (CFG["contact"][0], pitcher_y, G["liftM"])]
     measure = draw.tube("measure", line, G["radiusM"], draw.glow("measure", G))
 
     clock = Track(timing, CFG["clock"])
@@ -190,14 +183,12 @@ def build(timing):
         tau = clock.at(t)
         homer = any(a <= t < b for a, b in homer_spans)
         far = homer and t >= far_from
-        pitcher.pose_at(play.pitch_s + tau, CFG["windupS"])
+        at = at_bat.pose(tau) or hits[homer].at(tau)
         if not homer:
             glove(tau)
-        batter.pose(baseball.swing_progress(tau, 0.0, CFG["swingS"], 1.0))
-        at = pitcher.hand() if play.pitch_s + tau < 0 else play.ball(tau, homer)
         ball.location, marker.location = (CFG["hide"], at) if far else (at, CFG["hide"])
-        head = max(0.0, tau) / play.hit(homer).seconds
-        tail = max(0.0, tau - T["lengthS"]["homer" if homer else "comebacker"]) / play.hit(homer).seconds
+        head = max(0.0, tau) / hits[homer].seconds
+        tail = max(0.0, tau - T["lengthS"]["homer" if homer else "comebacker"]) / hits[homer].seconds
         for of_homer, tube in trails.items():
             on = of_homer == homer and tau > 0 and (far or not homer)
             draw.reveal(tube, tail if on else 0.0, min(1.0, head) if on else 0.0)
@@ -208,5 +199,5 @@ def build(timing):
 
     curves = [*trails.values(), measure]
     rig.bake(timing, update, [(ball, ("location",)), (marker, ("location",)), (splash, ("scale",)), *cam.targets(),
-                              *pitcher.fig.targets(), *batter.targets(), *[x for c in curves for x in draw.reveal_targets(c)]],
+                              *at_bat.targets(), *[x for c in curves for x in draw.reveal_targets(c)]],
              cuts=[*cam.cuts(), far_from])
