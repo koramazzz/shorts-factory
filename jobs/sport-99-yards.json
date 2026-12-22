@@ -1,14 +1,14 @@
 {
  "id": "sport-99-yards",
- "status": "failed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-99-yards.py",
- "commit": "42f129b4fff2b5a98337757f0bec6b49e6f20bd9",
- "created": "2026-12-22T08:27:12+00:00",
- "attempts": 3,
- "worker": "\u00f6mer",
- "claimed_at": "2026-12-22T08:39:43+00:00",
- "finished_at": "2026-12-22T08:41:07+00:00",
- "error": "narration: python.exe exited 1:\nSampling:  11%|\u2588         | 112/1000 [00:02<00:20, 42.53it/s]\nProcessing audio with duration 00:04.339\nscene 3 take 3/3: heard 19/19 words; extra: 10 against; noise: men a full defense. -> extra words: 10 against\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 58, in narrate_job\n    narration = tts.narrate(cfg, topic[\"scenes\"], engine=engine, aligner=aligner, pronounce=topic.get(\"pronounce\", {}),\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 138, in narrate\n    take = speak_scene(cfg, engine, aligner, scene[\"text\"], respell(scene[\"text\"], pronounce), i + 1, first_take)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 110, in speak_scene\n    raise NarrationError(f\"scene {number} {text!r}: no take of {takes} says the script; the best: \"\npipeline.tts.NarrationError: scene 3 'The runner this play was drawn for misreads the call, and walks off. 10 men against a full defense.': no take of 3 says the script; the best: heard 19/19 words; extra: against; noise: 10 men a full defense. 10 men against a full defense. (extra words: against)",
+ "commit": "1b362433ba6e38adc7f3066dc72cadddd4064b3f",
+ "created": "2026-12-22T08:59:52+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
  "clip": null,
  "video": {
   "width": 1080,
@@ -294,7 +294,7 @@
      "exaggeration": 0.7,
      "cfg_weight": 0.4,
      "seed": 38,
-     "takes": 3,
+     "takes": 6,
      "require_check": true
     }
    },
