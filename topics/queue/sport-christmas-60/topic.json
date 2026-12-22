@@ -1,0 +1,265 @@
+{
+  "id": "sport-christmas-60",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "60 Points on Christmas Day. And He Lost.",
+  "description": "December 25, 1984: Bernard King of New York scores 60 against New Jersey, the most points anyone has scored in an NBA game on Christmas Day. He had 40 at halftime, and finished with 19 baskets and 22 free throws. New Jersey still won, 120-114.\nSecond on the list: Wilt Chamberlain, 59 points in 1961.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+    "#shorts",
+    "#nba",
+    "#basketball",
+    "#nbachristmas",
+    "#bernardking"
+  ],
+  "tags": [
+    "most points on christmas day nba",
+    "bernard king 60 points",
+    "bernard king christmas 1984",
+    "nba christmas day record",
+    "nba christmas games",
+    "christmas day nba history",
+    "wilt chamberlain 59 christmas",
+    "knicks nets 1984",
+    "nba records",
+    "basketball shorts",
+    "nba history"
+  ],
+  "pronounce": {
+    "25": "twenty-fifth",
+    "1984": "nineteen eighty-four",
+    "1961": "nineteen sixty-one"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You score 60 points on Christmas Day, an NBA record, but you still lose the game. How?",
+      "highlight": [
+        "60",
+        "christmas",
+        "lose"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "Christmas Day record",
+          "lines": [
+            "60 POINTS"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "text": "December 25, 1984, in New York. It is the only NBA game of the day, so everybody is watching.",
+      "highlight": [
+        "1984,",
+        "only"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "December",
+          "label": "December 25, 1984",
+          "lines": [
+            {
+              "text": "New York vs. New Jersey",
+              "word": "New"
+            },
+            {
+              "text": "The only game that day",
+              "word": "only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "text": "Bernard King scores from the left. From the right. By halftime he has 40.",
+      "highlight": [
+        "king",
+        "left.",
+        "right.",
+        "40."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Bernard",
+          "headline": "Bernard King",
+          "y": 330,
+          "untilWord": "By"
+        },
+        {
+          "kind": "stat",
+          "word": "40",
+          "value": 40,
+          "label": "points by halftime",
+          "y": 360,
+          "from": 0,
+          "count": 0.7
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "text": "All of his teammates together have just 24.",
+      "highlight": [
+        "teammates",
+        "24."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "teammates",
+          "label": "New York at halftime",
+          "lines": [
+            {
+              "text": "Bernard King: 40",
+              "word": "together"
+            },
+            {
+              "text": "Everyone else: 24",
+              "word": "24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nets",
+      "text": "Then New Jersey comes back, and takes the lead.",
+      "highlight": [
+        "back,",
+        "lead."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "New",
+          "headline": "New Jersey comes back",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "sixty",
+      "text": "King ends with 19 baskets and 22 free throws. That is 60 points.",
+      "highlight": [
+        "19",
+        "22",
+        "60"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "19",
+          "label": "Bernard King",
+          "lines": [
+            {
+              "text": "19 baskets: 38",
+              "word": "19"
+            },
+            {
+              "text": "22 free throws: 22",
+              "word": "22"
+            }
+          ],
+          "untilWord": "That"
+        },
+        {
+          "kind": "stat",
+          "word": "60",
+          "value": 60,
+          "label": "points",
+          "y": 360,
+          "from": 38,
+          "count": 0.6
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "text": "New Jersey wins, 120 to 114.",
+      "highlight": [
+        "wins,",
+        "120"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "wins",
+          "label": "Final",
+          "lines": [
+            {
+              "text": "New Jersey 120",
+              "word": "120"
+            },
+            {
+              "text": "New York 114",
+              "word": "114"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "1 man can break a record. It takes a team to win. Follow for more.",
+      "highlight": [
+        "1",
+        "team"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "record",
+          "label": "The Christmas record",
+          "lines": [
+            {
+              "text": "Bernard King: 60, 1984",
+              "word": "record"
+            },
+            {
+              "text": "Wilt Chamberlain: 59, 1961",
+              "word": "team"
+            }
+          ],
+          "untilWord": "Follow"
+        },
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "In the highest-scoring performance in Christmas Day history, Bernard King scored 60 for New York in a 120-114 loss to New Jersey in 1984; Wilt Chamberlain had 59 in 1961: 'You score 60 points on Christmas Day, an NBA record, but you still lose the game', 'New Jersey wins, 120 to 114', 'Wilt Chamberlain: 59, 1961'; checked 2026-12-22",
+      "source": "NBA.com, NBA on Christmas Day: history",
+      "url": "https://www.nba.com/news/nba-on-christmas-day-history"
+    },
+    {
+      "claim": "There was just one NBA game that Christmas Day: 'It is the only NBA game of the day'; checked 2026-12-22",
+      "source": "NBA.com, #NYK70 1984: Bernard King Scores 60 on Christmas Day",
+      "url": "https://www.nba.com/knicks/nyk70-1984-bernard-king-scores-60-on-christmas-day"
+    },
+    {
+      "claim": "King had 40 in the first half and New York led 64-54, before New Jersey came back from the third quarter on: 'By halftime he has 40', 'All of his teammates together have just 24' (64 - 40), 'Then New Jersey comes back'; checked 2026-12-22",
+      "source": "Barstool Sports, On This Date in Sports December 25, 1984",
+      "url": "https://www.barstoolsports.com/blog/904725/on-this-date-in-sports-december-25-1984"
+    },
+    {
+      "claim": "19 of 30 from the field and 22 of 26 free throws: '19 baskets and 22 free throws. That is 60 points' (2 x 19 + 22); checked 2026-12-22",
+      "source": "StatMuse, most points in a single game on Christmas",
+      "url": "https://www.statmuse.com/nba/ask/most-pts-in-single-game-on-christmas"
+    }
+  ]
+}
