@@ -1,15 +1,19 @@
 {
  "id": "sport-christmas-60",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-christmas-60.py",
  "commit": "629b39910231af8611d021f2f325d573e7d9c9ab",
  "created": "2026-12-22T19:26:09+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T19:29:28+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-22T20:24:38+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-christmas-60/blender.mp4",
+  "ref": "f7aa597e934b721c6eef0238302701c885b9ed0b",
+  "render_seconds": 3279.7
+ },
  "video": {
   "width": 1080,
   "height": 1920,
