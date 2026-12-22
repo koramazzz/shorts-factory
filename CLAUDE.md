@@ -67,6 +67,7 @@ renderer/scenes/<id>.js    one overlay module per topic
 renderer/blender/          Blender library (lib/, sports/), run.py, scenes/<id>.py per blender topic
 worker/                    the Blender render worker on the owner's Windows PC (see its README.md)
 .github/workflows/         render in CI, publish the video as an artifact
+goals/<id>/                 pixel goals: call.json, the commentary spoken by the Commentary workflow (branch call-<id>)
 latest-render (branch)     the newest video + metadata, force-pushed by every render
 scout-<id> (branches)      a topic's candidate footage sheets, force-pushed by its scout run
 clips (branch)             AI clips of "ai"-format topics, <id>/<shot>.mp4; Blender renders, <id>/blender.mp4

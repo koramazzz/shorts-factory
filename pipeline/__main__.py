@@ -10,6 +10,8 @@
                                           narrate a blender job and write its timeline (the PC's worker
                                           runs this with the speech engine's Python)
   python -m pipeline voice-check          print what blender jobs are narrated with, or fail
+  python -m pipeline call <call.json> <out_dir>
+                                          speak a pixel goal's commentary, one file per take
   python -m pipeline meta <ledger> [--dry-run]
                                           post due videos to Instagram and Facebook, update the ledger
 """
@@ -59,6 +61,9 @@ def main(argv: list) -> int:
     elif argv[:1] == ["voice-check"]:
         from .blender import check_narration
         print(check_narration(load_config()))
+    elif len(argv) >= 3 and argv[0] == "call":
+        from .call import make_call
+        print(*make_call(Path(argv[1]), load_config(), Path(argv[2])))
     elif len(argv) >= 2 and argv[0] == "meta":
         from .publish import run
         for row in run(load_config(), Path(argv[1]), dry_run="--dry-run" in argv):
