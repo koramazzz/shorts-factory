@@ -624,6 +624,31 @@ def _turn(v, deg):
     return (v[0] * math.cos(a) - v[1] * math.sin(a), v[0] * math.sin(a) + v[1] * math.cos(a))
 
 
+def hold_stick(f, stick, xy, heading, pose, stick_deg):
+    """Stand a figure at xy facing heading (unit x, y) in pose; the stick, held at its top by the
+    right hand, leans stick_deg left of heading and the left hand grips it lower down. Returns the
+    blade's (heel, toe direction)."""
+    f.place((xy[0], xy[1], 0.0), facing_deg(heading))
+    f.pose(pose)
+    f.plant(skate_height())
+    top = f.position("wrist_r")
+    lean = _turn(heading, stick_deg)
+    heel = stick.heel_toward(top, lean)
+    stick.hold(top, heel, lean)
+    grip = Vector(top).lerp(Vector(heel), HOLD["lowerGrip"])
+    out, down = HOLD["elbowPole"]
+    left = _turn(heading, 90.0)
+    f.reach("_l", grip, (left[0] * out, left[1] * out, down))
+    return heel, lean
+
+
+def puck_spot(stick, heel, toe_direction):
+    """Where the puck's centre lies on the ice against a blade's forehand face."""
+    mid = stick.blade_middle(heel, toe_direction)
+    fore = _turn(toe_direction, HOLD["forehandDeg"])
+    return (mid[0] + fore[0] * HOLD["puckGapM"], mid[1] + fore[1] * HOLD["puckGapM"], DIMENSIONS["puckM"][1] / 2)
+
+
 class Skater:
     """A dressed figure with a stick, skating a route; its root height follows its bent legs."""
 
@@ -633,31 +658,15 @@ class Skater:
         self.stick = Stick(name, self.fig.mats["accent"])
 
     def set(self, xy, heading, pose, stick_deg):
-        """Stand at xy facing heading (unit x, y) in pose; the stick, held at its top by the right
-        hand, leans stick_deg left of heading and the left hand grips it lower down. Returns the
-        blade's (heel, toe direction)."""
-        f = self.fig
-        f.place((xy[0], xy[1], 0.0), facing_deg(heading))
-        f.pose(pose)
-        f.plant(skate_height())
-        top = f.position("wrist_r")
-        lean = _turn(heading, stick_deg)
-        heel = self.stick.heel_toward(top, lean)
-        self.stick.hold(top, heel, lean)
-        grip = Vector(top).lerp(Vector(heel), HOLD["lowerGrip"])
-        out, down = HOLD["elbowPole"]
-        left = _turn(heading, 90.0)
-        f.reach("_l", grip, (left[0] * out, left[1] * out, down))
-        return heel, lean
+        """hold_stick for this skater."""
+        return hold_stick(self.fig, self.stick, xy, heading, pose, stick_deg)
 
     def targets(self):
         return self.fig.targets() + self.stick.targets()
 
     def puck_spot(self, heel, toe_direction):
-        """Where the puck's centre lies on the ice against the blade's forehand face."""
-        mid = self.stick.blade_middle(heel, toe_direction)
-        fore = _turn(toe_direction, HOLD["forehandDeg"])
-        return (mid[0] + fore[0] * HOLD["puckGapM"], mid[1] + fore[1] * HOLD["puckGapM"], DIMENSIONS["puckM"][1] / 2)
+        """puck_spot on this skater's blade."""
+        return puck_spot(self.stick, heel, toe_direction)
 
 
 def stride(base, t, hz, amount=1.0):
@@ -719,6 +728,11 @@ class Goalie:
         heel = frame @ Vector((*G["heel"], 0.0))
         toe = turn @ Vector((1.0, 0.0, 0.0))
         self.stick.hold(f.position("wrist_r"), heel, (toe.x, toe.y))
+
+    def play(self, xy, heading, pose, stick_deg):
+        """Out of the crease with the puck like a skater, both hands on the stick; returns where the
+        puck lies on his blade."""
+        return puck_spot(self.stick, *hold_stick(self.fig, self.stick, xy, heading, pose, stick_deg))
 
     def targets(self):
         return self.fig.targets() + self.stick.targets()
