@@ -1,14 +1,14 @@
 {
  "id": "sport-hardest-hit",
- "status": "claimed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-hardest-hit.py",
  "commit": "46975259465c9eab50e0bf6c7d73195c0ba4f542",
  "created": "2026-12-22T08:15:38+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T08:24:35+00:00",
- "finished_at": null,
- "error": null,
+ "finished_at": "2026-12-22T08:26:16+00:00",
+ "error": "narration: python.exe exited 1:\nSampling:  15%|\u2588\u258d        | 146/1000 [00:07<00:45, 18.70it/s]\nProcessing audio with duration 00:05.622\nscene 1 take 3/3: heard 15/17 words; extra: have; noise: You 0 .3 seconds before a; misheard: 0.3->0 .3, 122.9->122 .9 -> extra words: have\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 58, in narrate_job\n    narration = tts.narrate(cfg, topic[\"scenes\"], engine=engine, aligner=aligner, pronounce=topic.get(\"pronounce\", {}),\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 138, in narrate\n    take = speak_scene(cfg, engine, aligner, scene[\"text\"], respell(scene[\"text\"], pronounce), i + 1, first_take)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\tts.py\", line 110, in speak_scene\n    raise NarrationError(f\"scene {number} {text!r}: no take of {takes} says the script; the best: \"\npipeline.tts.NarrationError: scene 1 'You have 0.3 seconds before a 122.9 mph hit reaches the mound. But can you even move?': no take of 3 says the script; the best: heard 15/17 words; extra: Move.; noise: Move.; misheard: 0.3->0 .3, 122.9->122 .9 (extra words: Move.)",
  "clip": null,
  "video": {
   "width": 1080,
