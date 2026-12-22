@@ -1,0 +1,367 @@
+{
+ "id": "sport-99-yards",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-99-yards.py",
+ "commit": "cdf7d736de3326f1bad6342e0782e14f8146d58f",
+ "created": "2026-12-22T08:13:27+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-99-yards",
+  "format": "blender",
+  "ending": "loop",
+  "title": "The NFL Record You Can Tie but Never Break",
+  "description": "99 yards: the longest run in NFL history, and nobody can ever go further. A play from scrimmage cannot start closer than about 1 yard from your own goal line.\nOn January 3, 1983, Tony Dorsett ran 99 yards with only 10 men on the field: Ron Springs, who was meant to carry the ball, misread the call and left. The old record was 97 yards. Derrick Henry tied the 99 on December 6, 2018.\nFields drawn to the NFL's true dimensions, with generic faceless figures in neutral kits: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+   "#shorts",
+   "#nfl",
+   "#football",
+   "#tonydorsett",
+   "#nflhistory"
+  ],
+  "tags": [
+   "longest run in nfl history",
+   "tony dorsett 99 yard run",
+   "derrick henry 99 yard run",
+   "99 yard touchdown run",
+   "nfl record that can never be broken",
+   "10 men on the field",
+   "ron springs",
+   "unbreakable nfl records",
+   "nfl history",
+   "football shorts",
+   "longest rushing touchdown"
+  ],
+  "overlay": "doc",
+  "pronounce": {
+   "3": "third",
+   "1983": "nineteen eighty-three",
+   "2018": "twenty eighteen"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You can tie this NFL record, but never break it: 99 yards. How did he do it with only 10 men?",
+    "highlight": [
+     "never",
+     "99",
+     "10"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Unbreakable record",
+      "lines": [
+       "99 YARDS"
+      ],
+      "highlight": 0,
+      "instant": true,
+      "untilWord": "How"
+     },
+     {
+      "kind": "headline",
+      "kicker": "One man missing",
+      "lines": [
+       "10 MEN"
+      ],
+      "highlight": 0,
+      "word": "How"
+     }
+    ]
+   },
+   {
+    "id": "spot",
+    "text": "January 3, 1983. Dallas starts at its own 1-yard line.",
+    "highlight": [
+     "1983.",
+     "1-yard"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "January",
+      "label": "January 3, 1983",
+      "lines": [
+       {
+        "text": "Own 1-yard line",
+        "word": "own"
+       },
+       {
+        "text": "99 yards to go",
+        "word": "1-yard"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "missing",
+    "text": "The runner this play was drawn for misreads the call, and walks off. 10 men against 11.",
+    "highlight": [
+     "misreads",
+     "off.",
+     "10"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "runner",
+      "label": "The mistake",
+      "lines": [
+       {
+        "text": "Wrong man leaves",
+        "word": "misreads"
+       }
+      ],
+      "untilWord": "10"
+     },
+     {
+      "kind": "stat",
+      "word": "10",
+      "value": 10,
+      "label": "against 11",
+      "y": 360,
+      "from": 11,
+      "count": 0.3
+     }
+    ]
+   },
+   {
+    "id": "run",
+    "text": "So Tony Dorsett takes it instead. Out of his own end zone. The 20. The 50. Nobody catches him.",
+    "highlight": [
+     "dorsett",
+     "20.",
+     "50.",
+     "nobody"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "Tony",
+      "label": "Not meant to get the ball",
+      "lines": [
+       {
+        "text": "Tony Dorsett",
+        "word": "Tony"
+       }
+      ],
+      "untilWord": "The 20"
+     },
+     {
+      "kind": "stat",
+      "word": "The 20",
+      "value": 20,
+      "label": "yard line",
+      "y": 360,
+      "from": 1,
+      "count": 0.6,
+      "untilWord": "The 50"
+     },
+     {
+      "kind": "stat",
+      "word": "The 50",
+      "value": 50,
+      "label": "yard line, halfway",
+      "y": 360,
+      "from": 20,
+      "count": 0.6
+     }
+    ]
+   },
+   {
+    "id": "record",
+    "text": "99 yards. 2 more than any run before it.",
+    "highlight": [
+     "99",
+     "2"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "99",
+      "value": 99,
+      "label": "yards: a new record",
+      "y": 360,
+      "from": 50,
+      "count": 0.6
+     }
+    ]
+   },
+   {
+    "id": "tie",
+    "text": "In 2018, Derrick Henry ran 99 too. And 100? There is no room for it. So",
+    "highlight": [
+     "henry",
+     "99",
+     "100?"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "2018",
+      "label": "December 6, 2018",
+      "lines": [
+       {
+        "text": "Derrick Henry",
+        "word": "Derrick"
+       },
+       {
+        "text": "99 yards: tied",
+        "word": "99"
+       }
+      ],
+      "untilWord": "And 100"
+     },
+     {
+      "kind": "card",
+      "word": "And 100",
+      "label": "Your own goal line is behind you",
+      "lines": [
+       {
+        "text": "100? Impossible",
+        "word": "100"
+       }
+      ],
+      "untilWord": "So"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "Tony Dorsett ran 99 yards on January 3, 1983 at Minnesota from the Dallas 1; Ron Springs, for whom the play was called, misread it and left the field, so Dallas had 10 men; it broke a 97-yard record: 'January 3, 1983. Dallas starts at its own 1-yard line', 'The runner this play was drawn for misreads the call, and walks off', '10 men against 11', '2 more than any run before it' (99 - 97); checked 2026-12-22",
+    "source": "Pro Football Hall of Fame, Fact or Fiction: the longest run in NFL history came on a broken play",
+    "url": "https://profootballhof.com/news/fact-or-fiction-the-longest-run-in-nfl-history-came-on-a-broken-play"
+   },
+   {
+    "claim": "The Cowboys had 10 men on the field on Dorsett's 99-yard run: 'with only 10 men'; checked 2026-12-22",
+    "source": "CBS News Texas, Moment 11",
+    "url": "https://www.cbsnews.com/texas/news/moment-11"
+   },
+   {
+    "claim": "Derrick Henry tied Dorsett's NFL record with a 99-yard touchdown run on December 6, 2018: 'In 2018, Derrick Henry ran 99 too', 'You can tie this NFL record'; checked 2026-12-22",
+    "source": "NFL.com, Derrick Henry ties NFL record with historic 99-yard TD",
+    "url": "https://www.nfl.com/news/derrick-henry-ties-nfl-record-with-historic-99-yard-td-0ap3000000996734"
+   },
+   {
+    "claim": "The field is 360 feet long with its two 30-foot end zones, 100 yards from goal line to goal line, so a play that starts at a team's own 1 can gain 99 at most (the Hall of Fame and NFL.com above say the record can only be tied): 'never break it', 'And 100? There is no room for it'; checked 2026-12-22",
+    "source": "NFL Football Operations, NFL Rulebook, Rule 1, Section 1 (dimensions)",
+    "url": "https://operations.nfl.com/media/gsaaatbb/2023-rulebook.pdf"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 3,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
