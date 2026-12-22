@@ -1,15 +1,19 @@
 {
  "id": "sport-two-teams",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-two-teams.py",
  "commit": "b06a808ae7c813464dc6c8c1238e42de9e94612f",
  "created": "2026-12-22T09:25:45+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T12:25:41+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-22T13:01:06+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-two-teams/blender.mp4",
+  "ref": "19f9fb2cf313496ed006ae0a5571578799150cc7",
+  "render_seconds": 2086.6
+ },
  "video": {
   "width": 1080,
   "height": 1920,
