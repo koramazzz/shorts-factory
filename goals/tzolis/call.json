@@ -1,0 +1,15 @@
+{
+  "lines": [
+    {"text": "Rice... on halfway. Looks up... goes long! Over the top!", "style": "live football commentator on air, quick and alert, energy building"},
+    {"text": "Tzolis! Kills it dead! Off Gabriel's head... back to Tzolis!", "style": "live football commentator, speaking rapidly, voice rising with the attack"},
+    {"text": "Drives inside! He's in the box! Still going!", "style": "live football commentator, speaking rapidly, loud and breathless, on the edge of his seat"},
+    {"text": "<shout> TZOLIS! OHHH! WHAT A GOAL! WHAT A STRIKE!", "style": "football commentator screaming a goal at the top of his voice, hoarse, words stretched, overwhelmed"},
+    {"text": "Top corner! Arsenal one, Manchester United nil!", "style": "football commentator still shouting over a roaring crowd, thrilled"}
+  ],
+  "takes": [
+    {"name": "fenrir", "voice": "Fenrir"},
+    {"name": "algenib", "voice": "Algenib"},
+    {"name": "sadachbia", "voice": "Sadachbia"},
+    {"name": "orus", "voice": "Orus"}
+  ]
+}
