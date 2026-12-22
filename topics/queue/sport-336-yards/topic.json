@@ -1,0 +1,268 @@
+{
+  "id": "sport-336-yards",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "336 Yards in 1 NFL Game: Who Did It?",
+  "description": "Who caught 336 yards in one NFL game? Three clues, a 3-second countdown, then the answer: the most receiving yards in a game in NFL history.\nNovember 26, 1989: 15 catches, 40 of the yards in overtime, a 20-17 win. The closest anyone has come since is 329, by Calvin Johnson in 2013.\nFields drawn to the NFL's true dimensions, with generic faceless figures in neutral kits: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#nfltrivia",
+    "#footballquiz"
+  ],
+  "tags": [
+    "most receiving yards in a game",
+    "flipper anderson 336 yards",
+    "nfl trivia",
+    "nfl quiz",
+    "guess the nfl player",
+    "calvin johnson 329 yards",
+    "nfl records",
+    "flipper anderson",
+    "football trivia",
+    "who holds the record for most receiving yards in a game",
+    "sports quiz shorts"
+  ],
+  "pronounce": {
+    "26": "twenty-sixth",
+    "1989": "nineteen eighty-nine"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Can you name the man who caught 336 yards in 1 NFL game, before the clock hits 0?",
+      "highlight": [
+        "336",
+        "1"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "Who did this?",
+          "lines": [
+            "336 YARDS",
+            "IN 1 GAME"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "text": "That is more than 3 full fields, goal line to goal line.",
+      "highlight": [
+        "3",
+        "fields,"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "3",
+          "value": 3,
+          "label": "fields, and more",
+          "y": 360,
+          "from": 0,
+          "count": 0.6,
+          "suffix": "+"
+        }
+      ]
+    },
+    {
+      "id": "clue1",
+      "text": "Clue 1: November 26, 1989. His team's star receiver is out hurt.",
+      "highlight": [
+        "1989.",
+        "star"
+      ],
+      "graphics": [
+        {
+          "kind": "tracker",
+          "of": 3,
+          "given": 1
+        },
+        {
+          "kind": "card",
+          "word": "Clue",
+          "label": "Clue 1",
+          "lines": [
+            {
+              "text": "November 26, 1989",
+              "word": "November"
+            },
+            {
+              "text": "The star receiver is out",
+              "word": "star"
+            }
+          ],
+          "y": 290
+        }
+      ]
+    },
+    {
+      "id": "clue2",
+      "text": "Clue 2: 15 catches, and the last 40 yards came in overtime.",
+      "highlight": [
+        "15",
+        "40",
+        "overtime."
+      ],
+      "graphics": [
+        {
+          "kind": "tracker",
+          "of": 3,
+          "given": 2
+        },
+        {
+          "kind": "card",
+          "word": "Clue",
+          "label": "Clue 2",
+          "lines": [
+            {
+              "text": "15 catches",
+              "word": "15",
+              "count": 15
+            },
+            {
+              "text": "40 yards in overtime",
+              "word": "40"
+            }
+          ],
+          "y": 290
+        }
+      ]
+    },
+    {
+      "id": "clue3",
+      "text": "Clue 3: he shares his nickname with a TV dolphin.",
+      "highlight": [
+        "nickname",
+        "dolphin."
+      ],
+      "graphics": [
+        {
+          "kind": "tracker",
+          "of": 3,
+          "given": 3
+        },
+        {
+          "kind": "card",
+          "word": "Clue",
+          "label": "Clue 3",
+          "lines": [
+            {
+              "text": "His nickname?",
+              "word": "nickname"
+            },
+            {
+              "text": "A TV dolphin",
+              "word": "TV"
+            }
+          ],
+          "y": 290
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": "Who was it? 3... 2... 1...",
+      "highlight": [
+        "3...",
+        "2...",
+        "1..."
+      ],
+      "graphics": [
+        {
+          "kind": "tracker",
+          "of": 3,
+          "given": 3
+        },
+        {
+          "kind": "title",
+          "headline": "Who was it?",
+          "y": 330
+        },
+        {
+          "kind": "countdown",
+          "beats": [
+            "3...",
+            "2...",
+            "1..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "text": "Flipper Anderson. 336 yards, and nobody has beaten it.",
+      "highlight": [
+        "flipper",
+        "336",
+        "nobody"
+      ],
+      "graphics": [
+        {
+          "kind": "reveal",
+          "word": "Flipper",
+          "name": "Flipper Anderson",
+          "lines": [
+            {
+              "text": "336 yards in 1 game",
+              "word": "336"
+            },
+            {
+              "text": "Still the NFL record",
+              "word": "nobody"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "7 yards more than anyone since. Follow for more.",
+      "highlight": [
+        "7",
+        "since."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "7",
+          "value": 7,
+          "label": "yards more than anyone since",
+          "y": 360,
+          "from": 0,
+          "count": 0.5,
+          "prefix": "+"
+        },
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Willie 'Flipper' Anderson caught 15 passes for 336 yards for the Rams at New Orleans on November 26, 1989, 40 of the yards in overtime (296 at the end of regulation), with Henry Ellard out with a hamstring injury; nickname from an aunt who said he cried like the TV dolphin: '336 yards in 1 NFL game', 'November 26, 1989. His team's star receiver is out hurt', '15 catches, and the last 40 yards came in overtime', 'he shares his nickname with a TV dolphin'; checked 2026-12-22",
+      "source": "Pro Football Hall of Fame, Decade by decade: the 1980s and Flipper's record",
+      "url": "https://profootballhof.com/football-history/decade-by-decade-the-1980s-and-flipper-s-record"
+    },
+    {
+      "claim": "Most receiving yards in a game: Anderson 336 (1989), then Calvin Johnson 329 (October 27, 2013): 'nobody has beaten it', '7 yards more than anyone since' (336 - 329); checked 2026-12-22",
+      "source": "FOX Sports, Most receiving yards in a single NFL game; StatMuse, most receiving yards in a game",
+      "url": "https://foxsports.com/stories/nfl/most-receiving-yards-single-nfl-game"
+    },
+    {
+      "claim": "Own calculation: 336 / 100 yards from goal line to goal line = 3.36 fields: 'more than 3 full fields, goal line to goal line'; checked 2026-12-22",
+      "source": "NFL Football Operations, NFL Rulebook, Rule 1, Section 1 (dimensions: 360 feet with the end zones)",
+      "url": "https://operations.nfl.com/media/gsaaatbb/2023-rulebook.pdf"
+    }
+  ]
+}
