@@ -1,19 +1,15 @@
 {
  "id": "sport-music-city",
- "status": "composing",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-music-city.py",
- "commit": "479f35fea90cac03729c786a7d5af0687b9374ff",
- "created": "2026-12-22T09:17:10+00:00",
- "attempts": 1,
- "worker": "\u00f6mer",
- "claimed_at": "2026-12-22T11:09:05+00:00",
- "finished_at": "2026-12-22T11:50:56+00:00",
+ "commit": "2431d9c6a69f3297344672b7404410f218d225e0",
+ "created": "2026-12-22T12:36:51+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
  "error": null,
- "clip": {
-  "path": "sport-music-city/blender.mp4",
-  "ref": "db9c44b09070115b53561acd33d66d68f47d3b24",
-  "render_seconds": 2485.7
- },
+ "clip": null,
  "video": {
   "width": 1080,
   "height": 1920,
@@ -403,6 +399,5 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null,
- "composed_at": "2026-12-22T11:53:31+00:00"
+ "timeline": null
 }
