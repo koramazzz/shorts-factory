@@ -25,10 +25,11 @@ import bpy
 import numpy as np
 from mathutils import Quaternion, Vector
 
-from lib import gear, materials, mesh, poses
+from lib import gear, lighting, materials, mesh, poses
 from lib.figure import Figure
-from lib.motion import facing_deg, lerp3
+from lib.motion import ease, facing_deg, lerp3
 from lib.nodes import material
+from lib.timing import progress
 
 FT, IN, YD = 0.3048, 0.0254, 0.9144
 
@@ -88,6 +89,9 @@ DOME_LIGHTS = {
     "lamps": {"grid": (5, 3), "spacingM": (24.0, 20.0), "heightM": 38.0, "sizeM": (8.0, 5.0), "watts": 9000.0},
     "color": (1.0, 0.95, 0.88),
 }
+# an afternoon game: the sun high enough to clear the bowl's upper deck
+DAY = {**lighting.STADIUM_DAY, "skyStrength": 0.12,
+       "floods": [{"azimuthDeg": 62, "elevationDeg": 58, "strength": 4.6}]}
 # poses for the figure (lib/skeleton.py: joint angles in degrees): the kicker's stance, run-up
 # strides, plant, contact and follow-through; the holder kneeling; a lineman blocking and set in his
 # stance; a sprint (the left foot landing, then the right knee driving past it; the other half is its
@@ -141,6 +145,9 @@ THROW = {
 RUN = {"cycleM": 4.4,               # metres covered in one full stride cycle (both feet) at a sprint
        "tuckAt": 0.72, "tuckOut": 0.05,      # the tucked ball: along the forearm (0 elbow, 1 wrist), and above it
        "palmAt": 0.75}              # a ball in the hand: from the wrist (0) to the fingertip (1)
+# a place kick (metres and seconds): the run-up, the swing into the ball, the follow-through, and
+# where the kicking man's other foot lands beside it
+KICK = {"runUpM": 5.0, "runUpS": 0.9, "swingS": 0.22, "followS": 0.4, "sideM": 0.16, "behindM": 0.25, "gatherM": 1.5}
 GEAR = {
     "helmet": {"pad": (0.026, 0.03, 0.024), "cut": [(0, 0.03), (45, 0.02), (70, -0.07), (100, -0.125), (150, -0.10),
                                                      (180, -0.095)],
@@ -597,6 +604,24 @@ class Player:
 
     def targets(self):
         return self.fig.targets()
+
+
+class Kicker:
+    """A man who kicks the ball off a tee toward -X at second `hit` of the scene's own clock."""
+
+    def __init__(self, kit, tee, hit, height=1.85):
+        self.man, self.tee, self.hit = Player("kicker", height, kit), tee, hit
+
+    def update(self, tau):
+        K, P, s, way = KICK, POSES, tau - self.hit, (-1.0, 0.0)
+        plant = (self.tee[0] + K["behindM"], self.tee[1] - K["sideM"])
+        run = K["runUpM"] * progress(s, -K["runUpS"] - K["swingS"], -K["swingS"])
+        if s < -K["swingS"]:
+            self.man.run((plant[0] + K["runUpM"] - run, plant[1]), way, run, amount=min(1.0, run / K["gatherM"]))
+        elif s < 0:
+            self.man.stand(plant, way, poses.mix(P["plant"], P["contact"], ease(progress(s, -K["swingS"], 0.0))))
+        else:
+            self.man.stand(plant, way, poses.mix(P["contact"], P["follow"], ease(progress(s, 0.0, K["followS"]))))
 
 
 def point_ball(ball, at, axis, spin=0.0):
