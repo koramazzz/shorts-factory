@@ -106,10 +106,10 @@
     },
     {
       "id": "rule",
-      "text": "Here is the rule. On a return, you can throw sideways, or backward. Never forward.",
+      "text": "Here is the rule. On a return, you can throw sideways or backward, but never forward.",
       "highlight": [
-        "sideways,",
-        "backward.",
+        "sideways",
+        "backward,",
         "never"
       ],
       "graphics": [
@@ -274,7 +274,7 @@
       "url": "https://nfl.com/100/originals/100-greatest/plays-4"
     },
     {
-      "claim": "'A runner may throw a backward pass at any time' (Rule 8, Section 7); only 'the offensive team may make one forward pass from behind the line during each down' (Rule 8, Section 1), so none is allowed on a kick return; a pass parallel to the line counts as backward: 'you can throw sideways, or backward. Never forward'; checked 2026-12-22",
+      "claim": "'A runner may throw a backward pass at any time' (Rule 8, Section 7); only 'the offensive team may make one forward pass from behind the line during each down' (Rule 8, Section 1), so none is allowed on a kick return; a pass parallel to the line counts as backward: 'you can throw sideways or backward, but never forward'; checked 2026-12-22",
       "source": "NFL Football Operations, NFL Video Rulebook, Backward Pass and Forward Pass",
       "url": "https://edge-operations.nfl.com/the-rules/nfl-video-rulebook/backward-pass"
     }
