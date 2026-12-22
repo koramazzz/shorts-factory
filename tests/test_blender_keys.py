@@ -1,0 +1,55 @@
+"""Moments, keyed numbers and pose blending of the Blender library, the parts a scene's CFG leans on."""
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "renderer" / "blender"))
+
+from lib import poses  # noqa: E402
+from lib.keys import Track, around, resolve, when  # noqa: E402
+from lib.timing import Timing  # noqa: E402
+
+TIMELINE = {"total": 4.0, "scenes": [
+    {"id": "hook", "start": 0.0, "duration": 2.0, "words": [
+        {"w": "Watch", "t0": 0.25, "t1": 0.55}, {"w": "this.", "t0": 0.65, "t1": 1.15}]},
+    {"id": "run", "start": 2.0, "duration": 2.0, "words": [{"w": "Go!", "t0": 0.51, "t1": 0.9}]},
+]}
+
+
+@pytest.fixture
+def timing():
+    return Timing(TIMELINE, 30)
+
+
+@pytest.mark.parametrize("key, second", [
+    (("scene", "run"), 2.0), (("sceneEnd", "hook"), 2.0), (("word", "this", "hook"), 0.65),
+    (("end", "this", "hook"), 1.15), (("word", "go", "run", -0.5), 2.01), (("scene", "run", 0.25), 2.25)])
+def test_a_moment_is_found_from_the_narration(timing, key, second):
+    assert when(timing, key) == pytest.approx(second)
+
+
+def test_a_cut_lands_on_a_whole_frame(timing):
+    key = resolve(timing, [{"when": ("word", "go", "run"), "cut": True}])[0]
+    assert key["t"] == timing.time(timing.first_frame(2.51))
+
+
+def test_keys_out_of_order_are_refused(timing):
+    with pytest.raises(ValueError, match="out of order"):
+        resolve(timing, [{"when": ("scene", "run")}, {"when": ("scene", "hook")}])
+
+
+def test_a_cut_holds_the_earlier_key(timing):
+    keys = resolve(timing, [{"when": ("scene", "hook")}, {"when": ("scene", "run"), "cut": True}])
+    assert around(keys, 1.99)[2] == 0.0 and around(keys, 2.0)[0] is keys[1]
+
+
+def test_a_track_glides_holds_and_jumps(timing):
+    track = Track(timing, [{"when": ("scene", "hook"), "v": 0.0}, {"when": ("scene", "hook", 1.0), "v": 10.0, "hold": True},
+                           {"when": ("scene", "run"), "v": 50.0}])
+    assert [track.at(t) for t in (-1.0, 0.5, 1.5, 2.0, 9.0)] == [0.0, 5.0, 10.0, 50.0, 50.0]
+
+
+def test_onto_changes_only_the_named_joints():
+    assert poses.onto({"head": (10, 0, 0), "waist": (4, 0, 0)}, {"waist": (8, 0, 0)}, 0.5) == \
+        {"head": (10, 0, 0), "waist": (6, 0, 0)}

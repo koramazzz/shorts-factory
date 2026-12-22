@@ -10,8 +10,10 @@ import math
 import bpy
 from mathutils import Vector
 
-from lib import camera, lighting, mesh, rig
+from lib import lighting, mesh, rig
+from lib.director import Camera
 from lib.figure import Figure
+from lib.keys import when
 from lib.motion import Flight, ease, lerp, lerp3
 from lib.nodes import material
 from lib.poses import mix
@@ -35,9 +37,7 @@ CFG = {
     "holder": {"sideM": 0.5, "backM": 0.12, "elbowPole": (0.3, 0.6, -0.2), "tries": 4},
     "line": {"count": 7, "spacingM": 0.95, "backM": 0.55, "wingBackM": 1.3, "wingOutM": 1.0},
     "fStop": 4.0,
-    # Camera keys: when (see _when), eye, look (a point, or "ball"), vertical fov; "cut" jumps to the
-    # key instead of gliding into it.
-    # Eyes and looks are metres from the hold spot (x downfield), so they follow the kit's field.
+    # camera keys (lib/director.py); eyes and looks are metres from the hold spot (x downfield)
     "camera": [
         {"when": ("scene", "hook"), "eye": (-5.5, 0.6, 1.05), "look": (4, -0.2, 0.55), "fov": 38},
         {"when": ("scene", "moment"), "eye": (-4.4, 0.5, 0.95), "look": (4, -0.2, 0.6), "fov": 36},
@@ -62,15 +62,6 @@ CFG = {
     "kickWords": {"approach": ("end", "apart.", "target"), "contact": ("word", "kick", "kick"),
                   "bar": ("end", "comfortably.", "kick")},
 }
-
-
-def _when(timing, key):
-    """Video second of a key: ("scene", id) is the scene's start, ("word" | "end", phrase, scene id)
-    when the phrase starts or ends in that scene."""
-    if key[0] == "scene":
-        return timing.scene(key[1])[0]
-    kind, phrase, scene_id = key
-    return timing.at(phrase, scene_id, end=kind == "end")
 
 
 def _emission(name, color, strength):
@@ -130,48 +121,6 @@ def _line(snap_x):
         f.plant()
 
 
-class Camera:
-    """The camera keys of CFG, resolved to video seconds; poses glide (eased) or cut between keys."""
-
-    def __init__(self, timing, origin, ball):
-        self.keys = [{**k, "t": self._time(timing, k)} for k in CFG["camera"]]
-        self.origin, self.ball = origin, ball
-        self.focus = mesh.link(bpy.data.objects.new("focus", None))
-        self.cam = camera.create(focus=self.focus, fstop=CFG["fStop"])
-
-    @staticmethod
-    def _time(timing, key):
-        """A key's video second; a cut lands on the whole frame rig.bake treats as its first."""
-        t = _when(timing, key["when"])
-        return timing.time(timing.first_frame(t)) if key.get("cut") else t
-
-    def _look(self, key):
-        if key["look"] == "ball":
-            return list(self.ball.location)
-        return self._at(key["look"])
-
-    def _at(self, p):
-        return [p[0] + self.origin[0], p[1] + self.origin[1], p[2]]
-
-    def update(self, t):
-        keys = self.keys
-        i = max([j for j, k in enumerate(keys) if k["t"] <= t] or [0])
-        a = keys[i]
-        b = keys[min(i + 1, len(keys) - 1)]
-        k = 0.0 if b is a or b.get("cut") else ease(progress(t, a["t"], b["t"]))
-        eye = lerp3(self._at(a["eye"]), self._at(b["eye"]), k)
-        look = lerp3(self._look(a), self._look(b), k)
-        camera.aim(self.cam, eye, look, lerp(a["fov"], b["fov"], k))
-        self.focus.location = look
-
-    def targets(self):
-        return [self.cam, self.cam.data, (self.focus, ("location",))]
-
-    def cuts(self):
-        """Video seconds where the picture cuts, so motion blur does not smear across them."""
-        return [k["t"] for k in self.keys if k.get("cut")]
-
-
 def build(timing):
     football.field(dome=True)
     lighting.indoor_arena(football.DOME_LIGHTS)
@@ -195,10 +144,10 @@ def build(timing):
 
     glows = _glows(snap_x, spot)
     trail_curve = _trail()
-    cam = Camera(timing, (spot[0], spot[1]), ball)
+    cam = Camera(timing, [{**k, "on": "spot"} for k in CFG["camera"]], CFG["fStop"], {"spot": lambda: (*spot, 0.0)})
 
-    W = {k: _when(timing, v) for k, v in CFG["kickWords"].items()}
-    show = {k: _when(timing, v) for k, v in CFG["glows"].items()}
+    W = {k: when(timing, v) for k, v in CFG["kickWords"].items()}
+    show = {k: when(timing, v) for k, v in CFG["glows"].items()}
     F, P = CFG["flight"], football.POSES
     bar = football.crossbar_top()
     flight = Flight(rest, (bar[0], 0.0, bar[2] + F["barClearM"]), (0, 0, -CFG["gravity"]), F["seconds"])
