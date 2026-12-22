@@ -28,6 +28,13 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 - AI etiketi kapalı (3D animasyon); YouTube "çocuklara özel değil".
 - TikTok'ta eski plandan kalan genel videolar zamanlı olabilir.
 
+## Güncelleme: 22 Aralık öğlen
+- Ömer seri üretimi başlattı: günde 5 video, 4 platform. Plan, saatler ve konu havuzu: `docs/yayin-plani.md`. Limit sorunu yok.
+- PC'de mümkün olduğunca GPU: render, denoise ve Chatterbox GPU'da, video kodlama NVENC (yedek x264), Blender en fazla 4 CPU çekirdeği. Worker ayarı açılışta okur; ayar değişince worker bir kez yeniden başlamalı.
+- Yeni video yazmak artık hızlı: sahne `CFG` anahtarlarıyla yönetilir (`lib/keys.py`, `lib/director.py`), grafikler `topic.json`'da veri (`overlay: "doc"`), oyuncular kitlerde (atıcı/vurucu/koşucu, koşan-atan-yakalayan futbolcu, tekmeci, patenci, kaleci), tribünler dolu.
+- Ses: satır sonunda tek başına kısa cümle ya da rakam ("Gone.", "0.4.", "hits 0?") bırakma; Chatterbox uzatıyor. Yanlış duyulan sayı artık geçmez.
+- Analiz panosu: https://claude.ai/artifact/HkZ8Z7M43ryaNwjNPtG6CD (65 video; spor videoları izlenmenin %37'si; ilk 2 saniyede büyük yazı ve aydınlık sahne tutuyor).
+
 ## Açık işler / sonraki adımlar
 - Ömer 19 Ara gece 8–10 spor videosu istedi, sonra "şimdilik dur, limit harcamayalım" dedi; işler durduruldu. Repo'da kalan: boş taslak `topics/drafts/sport-tennis-net` (gece partisi için açılmıştı) ve eski `topics/drafts/earth-v7`.
 - Gece partisi planı (yeniden başlarsa): üç paralel kulvar: beyzbol+hokey, NFL+NBA, yeni kitler (tenis, golf, futbol; her biri `renderer/blender/sports/` altında gerçek ölçekli yeni modül). Türler dönüşümlü: bilim/kural, rekor/ölçek, efsane an, quiz "Who did this?" (sport-fifty-39 gibi sesli 3-2-1 geri sayımla). Her video `blender` formatında, yt-script hook skoru eşiği, kaynaklı rakamlar, 28–40 sn anlatım, kuyruğa almadan önce bpy ile düşük çözünürlüklü kare kontrolü; hazır olan hemen kuyruğa.
