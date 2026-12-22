@@ -35,10 +35,6 @@ concurrency:
   group: ${{ github.event.inputs.mode == 'scout' && format('scout-{0}', github.event.inputs.topic) || 'render' }}
   cancel-in-progress: false
 
-env:
-  # a package mirror that hangs is given up on and asked again, not waited for until the job times out
-  APT_PATIENCE: -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=4
-
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -48,7 +44,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: sudo apt-get $APT_PATIENCE update -qq && sudo apt-get $APT_PATIENCE install -y -qq ffmpeg
+      - run: .github/scripts/install-ffmpeg.sh
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
 
@@ -65,7 +61,7 @@ jobs:
           cache: pip
       - name: Install
         run: |
-          sudo apt-get $APT_PATIENCE update -qq && sudo apt-get $APT_PATIENCE install -y -qq ffmpeg
+          .github/scripts/install-ffmpeg.sh
           pip install -r requirements.txt
       - name: Scout
         id: scout
@@ -119,9 +115,9 @@ jobs:
 
       - name: Install
         if: steps.pick.outputs.topic != ''
-        timeout-minutes: 10
+        timeout-minutes: 20
         run: |
-          sudo apt-get $APT_PATIENCE update -qq && sudo apt-get $APT_PATIENCE install -y -qq ffmpeg
+          .github/scripts/install-ffmpeg.sh
           pip install -r requirements.txt
           npm ci --prefix renderer
 
