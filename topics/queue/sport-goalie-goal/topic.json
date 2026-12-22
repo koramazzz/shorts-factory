@@ -1,0 +1,218 @@
+{
+  "id": "sport-goalie-goal",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "A Goalie Scored From 180 Feet Away",
+  "description": "December 8, 1987: Boston trails Philadelphia by 2 and pulls its goalie for an extra attacker. With 1:12 left, Philadelphia goalie Ron Hextall gets the puck near his own net and shoots it down the ice, 120 feet in the air and 60 more along the ice, into the empty net. He was the first goalie in NHL history to score by shooting the puck.\nOn October 1, 2026, Igor Shesterkin became the 12th.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#hockey",
+    "#nhl",
+    "#goalie",
+    "#nhlhistory"
+  ],
+  "tags": [
+    "goalie goal",
+    "ron hextall goal",
+    "first goalie to score nhl",
+    "goalie scores empty net",
+    "can a goalie score in hockey",
+    "igor shesterkin goalie goal",
+    "nhl goalie goals",
+    "why do teams pull the goalie",
+    "hockey history",
+    "hockey shorts",
+    "nhl records"
+  ],
+  "pronounce": {
+    "8": "eighth",
+    "1987": "nineteen eighty-seven",
+    "2026": "twenty twenty-six"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You are an NHL goalie, and you never leave your end. But can you score from 180 feet away?",
+      "highlight": [
+        "never",
+        "score",
+        "180"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "From his own end",
+          "lines": [
+            "GOALIE GOAL",
+            "180 FEET"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "text": "December 8, 1987. Boston is down by 2, so its goalie leaves, and an extra attacker comes on. Now the net is empty.",
+      "highlight": [
+        "1987.",
+        "2,",
+        "empty."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "December",
+          "label": "December 8, 1987",
+          "lines": [
+            {
+              "text": "Philadelphia leads by 2",
+              "word": "2,"
+            },
+            {
+              "text": "Boston pulls its goalie",
+              "word": "leaves,"
+            }
+          ],
+          "untilWord": "Now"
+        },
+        {
+          "kind": "title",
+          "word": "Now",
+          "headline": "The net is empty",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "chance",
+      "text": "Boston sends the puck in deep. But Philadelphia's goalie, Ron Hextall, gets there first.",
+      "highlight": [
+        "deep.",
+        "hextall,"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Ron",
+          "headline": "Ron Hextall",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "shot",
+      "text": "He lifts it over everyone: 120 feet through the air, then 60 more along the ice. Goal!",
+      "highlight": [
+        "120",
+        "60",
+        "goal!"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "120",
+          "value": 120,
+          "label": "feet through the air",
+          "y": 360,
+          "from": 0,
+          "count": 0.7,
+          "untilWord": "then"
+        },
+        {
+          "kind": "stat",
+          "word": "60",
+          "value": 60,
+          "label": "feet along the ice",
+          "y": 360,
+          "from": 0,
+          "count": 0.6,
+          "untilWord": "Goal"
+        },
+        {
+          "kind": "title",
+          "word": "Goal",
+          "headline": "Goal!",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "text": "No NHL goalie had ever scored with a shot before.",
+      "highlight": [
+        "no",
+        "shot"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "ever",
+          "headline": "The first in NHL history",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "text": "Why so rare? Miss the net, and it is icing: the next face-off is right in front of you.",
+      "highlight": [
+        "rare?",
+        "miss",
+        "icing:"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Miss",
+          "headline": "If you miss: icing",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "By October 2026, only 12 goalies had done it. Follow for more.",
+      "highlight": [
+        "12"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "12",
+          "value": 12,
+          "label": "goalies, ever",
+          "y": 360,
+          "from": 0,
+          "count": 0.5,
+          "untilWord": "Follow"
+        },
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Hextall scored with 1:12 left in Philadelphia's 5-2 win over Boston (4-2 before it), lifting the puck 120 feet to the Bruins' blue line, from where it slid 60 feet into the empty net; he was the first NHL goalie to score by shooting: 'score from 180 feet away' (120 + 60), 'Boston is down by 2', '120 feet through the air, then 60 more along the ice', 'No NHL goalie had ever scored with a shot before'; checked 2026-12-22",
+      "source": "The Philadelphia Inquirer, December 9, 1987, page 49",
+      "url": "https://www.newspapers.com/newspage/169757971/"
+    },
+    {
+      "claim": "Boston had pulled Rejean Lemelin for a sixth attacker; Hextall played a cross-ice dump-in, settled it and shot it into the empty net on December 8, 1987; Igor Shesterkin became the 12th goalie to shoot and score in October 2026: 'its goalie leaves, and an extra attacker comes on', 'Boston sends the puck in deep', 'By October 2026, only 12 goalies had done it'; checked 2026-12-22",
+      "source": "NHL.com, Shesterkin goalie goal stirs memories for Hextall",
+      "url": "https://www.nhl.com/news/new-york-rangers-igor-shesterkin-goalie-goal-stirs-memories-for-ron-hextall"
+    },
+    {
+      "claim": "A puck shot from behind the centre line past the far goal line is icing, and the face-off goes back to the end of the team that iced it: 'Miss the net, and it is icing: the next face-off is right in front of you'; checked 2026-12-22",
+      "source": "Wikipedia, Icing (ice hockey)",
+      "url": "https://en.wikipedia.org/wiki/Icing_(ice_hockey)"
+    }
+  ]
+}
