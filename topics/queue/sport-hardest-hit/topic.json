@@ -1,0 +1,240 @@
+{
+  "id": "sport-hardest-hit",
+  "format": "blender",
+  "ending": "follow",
+  "title": "Could You Dodge the Hardest Hit in Baseball?",
+  "description": "122.9 mph: the hardest ball ever hit in a major league game since tracking began in 2015. Oneil Cruz hit it 432 feet into the Allegheny River on May 25, 2025. But what if it came straight back at the mound?\nAfter his follow-through a pitcher is about 54 feet from the bat. At 122.9 mph the ball covers that in 0.3 seconds. The average time to react to a ball from there is about 0.4.\nRecreated in 3D on a field drawn to true scale, with generic faceless figures. The real hit was a home run, not a line drive. Not affiliated with or endorsed by MLB.",
+  "hashtags": [
+    "#shorts",
+    "#baseball",
+    "#mlb",
+    "#oneilcruz",
+    "#sportsscience"
+  ],
+  "tags": [
+    "hardest hit ball ever",
+    "oneil cruz 122.9 mph",
+    "hardest hit home run mlb",
+    "fastest exit velocity ever",
+    "exit velocity record",
+    "statcast record",
+    "pitcher reaction time",
+    "line drive at pitcher",
+    "oneil cruz home run river",
+    "baseball science",
+    "baseball shorts",
+    "mlb records"
+  ],
+  "overlay": "doc",
+  "pronounce": {
+    "mph": "mile per hour",
+    "25": "twenty-fifth",
+    "2025": "twenty twenty-five"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You have 0.3 seconds before a 122.9 mph hit reaches the mound. But can you even move?",
+      "highlight": [
+        "0.3",
+        "122.9",
+        "move?"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "Hardest hit ever",
+          "lines": [
+            "122.9 MPH"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "text": "Oneil Cruz hit it on May 25, 2025: the hardest ball since tracking began. It flew 432 feet, into a river.",
+      "highlight": [
+        "cruz",
+        "hardest",
+        "432",
+        "river."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Oneil",
+          "label": "May 25, 2025",
+          "lines": [
+            {
+              "text": "Oneil Cruz",
+              "word": "Oneil"
+            },
+            {
+              "text": "Hardest hit since 2015",
+              "word": "hardest"
+            }
+          ],
+          "untilWord": "It flew"
+        },
+        {
+          "kind": "stat",
+          "word": "432",
+          "value": 432,
+          "label": "into the river",
+          "y": 360,
+          "from": 0,
+          "suffix": " ft"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": "Now send it back up the middle.",
+      "highlight": [
+        "back",
+        "middle."
+      ],
+      "graphics": []
+    },
+    {
+      "id": "mound",
+      "text": "After the throw, a pitcher is just 54 feet from the bat.",
+      "highlight": [
+        "54",
+        "bat."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "54",
+          "value": 54,
+          "label": "from the bat",
+          "y": 360,
+          "from": 0,
+          "suffix": " ft",
+          "count": 0.6
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "text": "At that speed, the ball needs 0.3 seconds. Watch. Gone.",
+      "highlight": [
+        "0.3",
+        "gone."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "0.3",
+          "value": 0.3,
+          "label": "to reach you",
+          "y": 360,
+          "from": 0,
+          "decimals": 1,
+          "suffix": " s",
+          "count": 0.4
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "text": "And the average time to react from there? 0.4.",
+      "highlight": [
+        "react",
+        "0.4."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "0.4",
+          "value": 0.4,
+          "label": "to react",
+          "y": 360,
+          "from": 0.3,
+          "decimals": 1,
+          "suffix": " s",
+          "count": 0.3
+        }
+      ]
+    },
+    {
+      "id": "slow",
+      "text": "So slow it down. The ball is already past you, and your glove is still on its way.",
+      "highlight": [
+        "past",
+        "glove"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "ball",
+          "label": "In slow motion",
+          "lines": [
+            {
+              "text": "Ball: gone",
+              "word": "ball"
+            },
+            {
+              "text": "Glove: still moving",
+              "word": "glove"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "The hardest hit ever beats you by a tenth of a second. Follow for more.",
+      "highlight": [
+        "beats",
+        "tenth"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "beats",
+          "label": "Too fast by",
+          "lines": [
+            {
+              "text": "0.1 seconds",
+              "word": "tenth"
+            }
+          ],
+          "untilWord": "Follow"
+        },
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Oneil Cruz's 122.9 mph home run on May 25, 2025, 432 feet into the Allegheny River, the hardest-hit ball since Statcast began tracking in 2015: '122.9 mph', 'Oneil Cruz hit it on May 25, 2025', 'the hardest ball since tracking began', 'It flew 432 feet, into a river'; checked 2026-12-22",
+      "source": "MLB.com, Oneil Cruz hits 122.9 mph home run",
+      "url": "https://www.mlb.com/pirates/news/oneil-cruz-hits-122-9-mph-home-run"
+    },
+    {
+      "claim": "The hardest-hit ball of 2026 was 119.0 mph, so 122.9 mph is still the record: 'The hardest hit ever'; checked 2026-12-22",
+      "source": "MLB.com, Top Statcast plays of 2026",
+      "url": "https://www.mlb.com/news/top-statcast-plays-of-2026"
+    },
+    {
+      "claim": "After release and follow-through a pitcher is 'approximately 54 feet from the impact point where bat meets ball', and the average time to react to a ball hit from that distance is about 0.4 seconds; a 113 mph ball gets there in 0.315 s: 'just 54 feet from the bat', 'the average time to react from there? 0.4'; checked 2026-12-22",
+      "source": "The NCAA News, April 12, 1999, Randall W. Dick, NCAA assistant director of sports sciences",
+      "url": "https://ncaanewsarchive.s3.amazonaws.com/1999/19990412/active/3608n39.html"
+    },
+    {
+      "claim": "Own calculation: 122.9 mph = 180.3 ft/s, so 54 ft takes 0.2996 s before air drag (the same sum gives the article's own 0.315 s to within 0.011 s at 113 mph): 'You have 0.3 seconds', 'the ball needs 0.3 seconds', 'beats you by a tenth of a second' (0.4 - 0.3); checked 2026-12-22",
+      "source": "Calculation from the two sources above",
+      "url": "https://ncaanewsarchive.s3.amazonaws.com/1999/19990412/active/3608n39.html"
+    }
+  ]
+}
