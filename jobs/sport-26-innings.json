@@ -1,0 +1,321 @@
+{
+ "id": "sport-26-innings",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-26-innings.py",
+ "commit": "1dc347219d79e48caf31194c6724cf489a0e900a",
+ "created": "2026-12-22T22:12:03+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-26-innings",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "26 Innings. 2 Pitchers. No Winner.",
+  "description": "May 1, 1920, Boston: the longest game in major league history by innings. Brooklyn scored in the fifth, Boston in the sixth, and then nobody scored for 20 innings. Leon Cadore and Joe Oeschger each pitched all 26 innings. It took 3 hours and 50 minutes, and the umpire stopped it at 1-1 because it was too dark to see.\nCadore later guessed that he had thrown close to 300 pitches, Oeschger about 250; nobody counted.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by MLB.",
+  "hashtags": [
+   "#shorts",
+   "#baseball",
+   "#mlb",
+   "#mlbhistory",
+   "#pitcher"
+  ],
+  "tags": [
+   "longest mlb game ever",
+   "26 inning game",
+   "leon cadore joe oeschger",
+   "longest game in baseball history",
+   "1920 baseball",
+   "pitcher threw 26 innings",
+   "most innings pitched in a game",
+   "baseball tie game",
+   "mlb records",
+   "baseball history",
+   "baseball shorts"
+  ],
+  "pronounce": {
+   "1920": "nineteen twenty",
+   "Cadore": "Kadoor",
+   "Oeschger": "Eshker"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "2 pitchers throw 26 innings in 1 afternoon, and nobody wins. How long can an arm last?",
+    "highlight": [
+     "26",
+     "nobody",
+     "arm"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "The longest game",
+      "lines": [
+       "26 INNINGS"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "when",
+    "text": "May 1920, in Boston. Brooklyn scores a run in the fifth, and Boston gets it back in the sixth.",
+    "highlight": [
+     "1920,",
+     "fifth,",
+     "sixth."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "May",
+      "label": "May 1, 1920",
+      "lines": [
+       {
+        "text": "Brooklyn 1",
+        "word": "fifth"
+       },
+       {
+        "text": "Boston 1",
+        "word": "sixth"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "zeros",
+    "text": "Then, nothing. For 20 innings in a row, nobody scores.",
+    "highlight": [
+     "nothing.",
+     "20"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "20",
+      "value": 20,
+      "label": "innings without a run",
+      "y": 360,
+      "from": 0,
+      "count": 1.0
+     }
+    ]
+   },
+   {
+    "id": "arms",
+    "text": "And nobody replaces the pitchers. Leon Cadore and Joe Oeschger throw every inning, for almost 3 full games.",
+    "highlight": [
+     "cadore",
+     "oeschger",
+     "every"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "Leon",
+      "label": "All 26 innings",
+      "lines": [
+       {
+        "text": "Leon Cadore",
+        "word": "Leon"
+       },
+       {
+        "text": "Joe Oeschger",
+        "word": "Joe"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pitches",
+    "text": "Cadore later guessed he threw close to 300 pitches.",
+    "highlight": [
+     "300"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "300",
+      "value": 300,
+      "label": "pitches, his guess",
+      "y": 360,
+      "from": 0,
+      "count": 0.8,
+      "prefix": "~"
+     }
+    ]
+   },
+   {
+    "id": "dark",
+    "text": "After 3 hours and 50 minutes, it is too dark to see. The umpire stops the game, at 1 to 1.",
+    "highlight": [
+     "50",
+     "dark",
+     "stops"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "3",
+      "label": "Too dark to play",
+      "lines": [
+       {
+        "text": "3 hours 50 minutes",
+        "word": "3"
+       },
+       {
+        "text": "Final: 1-1",
+        "word": "umpire"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "close",
+    "text": "The longest game in the majors, and still no winner. Follow for more.",
+    "highlight": [
+     "longest",
+     "no"
+    ],
+    "graphics": [
+     {
+      "kind": "follow",
+      "word": "Follow",
+      "text": "Follow for more",
+      "y": 1250
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "May 1, 1920, Braves Field: Brooklyn scored in the fifth, Boston tied it in the sixth, then 20 scoreless innings; both pitchers went all 26 (Cadore thought he threw close to 300 pitches, Oeschger about 250); 3 hours 50 minutes; called because of darkness at 1-1: 'Brooklyn scores a run in the fifth, and Boston gets it back in the sixth', 'For 20 innings in a row, nobody scores', 'Cadore later guessed he threw close to 300 pitches', 'too dark to see'; checked 2026-12-23",
+    "source": "SABR, May 1, 1920: An extreme exercise in futility",
+    "url": "https://sabr.org/gamesproj/game/may-1-1920-extreme-exercise-futility-braves-dodgers-play-26-innings-no-decision"
+   },
+   {
+    "claim": "The longest game by innings in major league history: 26 innings, 1-1, 3 hours and 50 minutes: 'The longest game in the majors', 'almost 3 full games' (26 of 27 innings); checked 2026-12-23",
+    "source": "MLB.com, The longest games in MLB history",
+    "url": "https://www.mlb.com/news/longest-games-in-baseball-history-c275773542"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
