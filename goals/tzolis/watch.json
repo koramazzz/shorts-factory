@@ -1,14 +1,12 @@
 {
   "video": "https://www.youtube.com/watch?v=RLaeXE1EaGE",
-  "start": 88,
-  "end": 108,
-  "fps": 12,
+  "start": 84,
+  "end": 114,
+  "fps": 2,
   "ask": [
-    "Arsenal (red, white sleeves) v Manchester United (blue): a long ball and a goal by Tzolis, live from about 1:30 to 1:38, then the celebration. Watch every frame. Times as m:ss.s of the full video. Say what you see, and say plainly when a detail is too small to see; do not guess names or numbers.",
-    "1. From the moment the long ball drops near the left touchline (about 1:33) until the shot, follow the BALL frame by frame, every 0.25 s: which player (red or blue; the scorer or another man) it is nearest to, on the ground or in the air, moving which way. Two accounts disagree: one says the scorer controls it and goes alone; the other says a team-mate heads it back to him. Which one do the pictures support, and in which frames?",
-    "2. The scorer every 0.25 s from 1:33 to 1:38.5: running, braking, crouched or upright; which way he faces; arms; which foot plays the ball.",
-    "3. The nearest two blue players and the one who slides: every 0.5 s, what each does and how far from the scorer (in metres, roughly).",
-    "4. The goalkeeper from 1:37 to 1:39: his steps, which side he dives to on the screen, arm high or low, how he lands.",
-    "5. From the goal to 1:48: which way on the screen the scorer runs, what he does with his arms, whether he slides on his knees and when, who reaches him first and how they celebrate."
+    "Listen to the main football commentator's delivery from 1:24 to 1:54, around the goal at about 1:38. I do not need his words written out: describe HOW he speaks, so that another voice can be directed to deliver different words in the same manner.",
+    "For each phrase he says, in order, one line: start and end time (m:ss.s, as exactly as you can hear), number of words, what kind of phrase it is (names the player, says where he is, reacts, gives the full name, gives a fact, sums up), volume from 1 (murmur) to 10 (full roar), pitch (low, middle, high; rising, falling, flat), speed (slow, normal, fast), which word position carries the stress, which vowel he stretches and for how long, and the feeling (calm, curious, urgent, amazed, delighted).",
+    "Then every silence longer than 0.4 seconds: from when to when, and what the crowd does in it.",
+    "Then his accent, age and voice colour in one sentence, and in two sentences the overall arc: where he holds back, where he breaks, how he comes down."
   ]
 }
