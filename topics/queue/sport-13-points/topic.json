@@ -1,0 +1,250 @@
+{
+  "id": "sport-13-points",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "Down 8 With 35 Seconds Left. He Won It.",
+  "description": "December 9, 2004: Houston trails San Antonio 76-68 when Tracy McGrady starts shooting. A three with 35.0 on the clock, a four-point play, a three from 26 feet, a loose ball, and one more three with 1.7 seconds left. 13 points in about 33 seconds, and Houston wins 81-80.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+    "#shorts",
+    "#nba",
+    "#basketball",
+    "#tmac",
+    "#comeback"
+  ],
+  "tags": [
+    "tracy mcgrady 13 points in 33 seconds",
+    "tmac 13 in 35",
+    "greatest nba comeback",
+    "rockets spurs december 9 2004",
+    "tracy mcgrady",
+    "nba clutch moments",
+    "four point play",
+    "buzzer beater",
+    "nba history",
+    "basketball shorts",
+    "fastest comeback nba"
+  ],
+  "pronounce": {
+    "9": "ninth",
+    "2004": "two thousand four"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You are down 8 with 35 seconds left. Fans walk out. So how do you still win?",
+      "highlight": [
+        "8",
+        "35",
+        "win?"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "35 seconds left",
+          "lines": [
+            "DOWN 8"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": "December 9, 2004. Tracy McGrady scores a three with 35 seconds left.",
+      "highlight": [
+        "2004.",
+        "mcgrady",
+        "three"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "December",
+          "label": "December 9, 2004",
+          "lines": [
+            {
+              "text": "Tracy McGrady",
+              "word": "Tracy"
+            },
+            {
+              "text": "Down 5, 35 seconds left",
+              "word": "three"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": "Next one: he is hit while shooting. It goes in anyway, and he makes the free throw. That is 4 points.",
+      "highlight": [
+        "hit",
+        "anyway,",
+        "4"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "hit",
+          "headline": "Fouled!",
+          "y": 330,
+          "untilWord": "It goes"
+        },
+        {
+          "kind": "title",
+          "word": "anyway",
+          "headline": "It counts",
+          "y": 330,
+          "untilWord": "That is"
+        },
+        {
+          "kind": "stat",
+          "word": "4",
+          "value": 4,
+          "label": "points on 1 play",
+          "y": 360,
+          "from": 0,
+          "count": 0.4,
+          "prefix": "+"
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": "11 seconds left: a third three, from 26 feet. Now they are down just 2.",
+      "highlight": [
+        "11",
+        "26",
+        "2."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "11",
+          "headline": "11 seconds left",
+          "y": 330,
+          "untilWord": "from"
+        },
+        {
+          "kind": "stat",
+          "word": "26",
+          "value": 26,
+          "label": "from the basket",
+          "y": 360,
+          "from": 0,
+          "count": 0.4,
+          "suffix": " ft",
+          "untilWord": "Now"
+        },
+        {
+          "kind": "title",
+          "word": "Now",
+          "headline": "Down 2",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "slip",
+      "text": "San Antonio only has to hold the ball. But the man holding it slips.",
+      "highlight": [
+        "hold",
+        "slips."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "slips",
+          "headline": "He slips!",
+          "kicker": "8 seconds left",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "text": "McGrady grabs it, runs up the court, and shoots with 1.7 seconds left. Good. Houston wins, 81 to 80.",
+      "highlight": [
+        "1.7",
+        "good.",
+        "81"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "1.7",
+          "value": 1.7,
+          "label": "seconds left",
+          "y": 360,
+          "from": 6,
+          "decimals": 1,
+          "count": 0.5,
+          "untilWord": "Good"
+        },
+        {
+          "kind": "card",
+          "word": "Good",
+          "label": "Final",
+          "lines": [
+            {
+              "text": "Houston 81",
+              "word": "81"
+            },
+            {
+              "text": "San Antonio 80",
+              "word": "80"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "13 points in 33 seconds. Never leave early. Follow for more.",
+      "highlight": [
+        "13",
+        "33",
+        "never"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "13",
+          "label": "Tracy McGrady",
+          "lines": [
+            {
+              "text": "13 points",
+              "word": "13"
+            },
+            {
+              "text": "33 seconds",
+              "word": "33"
+            }
+          ],
+          "untilWord": "Follow"
+        },
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Final-minute sequence of the December 9, 2004 game: McGrady's three at 35.0 (Spurs 76-71), a three with a foul on Tim Duncan and the free throw at 24.3 (78-75), a three from 26 feet at 11.2 (80-78), Devin Brown slips and loses the ball at 7.9, McGrady picks it up and hits the last three at 1.7 (81-80); fans had left: 'down 8 with 35 seconds left' (76-68 before his first three), 'Fans walk out', '4 points', '11 seconds left: a third three, from 26 feet. Now they are down just 2', 'the man holding it slips', 'shoots with 1.7 seconds left', 'Houston wins, 81 to 80'; checked 2026-12-22",
+      "source": "Houston Chronicle, Rockets flashback: 11 years since Tracy McGrady's 13 points in 35 seconds",
+      "url": "https://blog.chron.com/ultimaterockets/2015/12/rockets-flashback-today-marks-11-years-since-tracy-mcgradys-13-points-in-35-seconds"
+    },
+    {
+      "claim": "13 points in 33 seconds (35.0 to 1.7 on the clock is 33.3 s): '13 points in 33 seconds'; checked 2026-12-22",
+      "source": "ESPN, 13 points in 33 seconds; NBA.com, OTD: Tracy McGrady erupts for 13 points in 33 seconds",
+      "url": "https://www.nba.com/watch/video/this-day-in-history-tracy-mcgrady-led-the-houston-rockets-to-comeback-against-spurs"
+    }
+  ]
+}
