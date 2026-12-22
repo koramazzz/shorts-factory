@@ -181,9 +181,10 @@ def yard_line_x(yards_from_goal, end=1):
     return goal_line_x(end) - end * yards_from_goal * DIMENSIONS["yardM"]
 
 
-def field(dome=False):
+def field(dome=False, posts_on_goal_line=False):
     """Turf, every painted mark, both goalposts and the stadium bowl; with dome, a fixed roof over
-    it (light it with lighting.indoor_arena(DOME_LIGHTS))."""
+    it (light it with lighting.indoor_arena(DOME_LIGHTS)); with posts_on_goal_line, the goalposts
+    where the NFL had them until 1974."""
     L = LOOK
     turf = materials.grass(**L["turf"])
     paint = materials.chalk(**L["paint"])
@@ -192,7 +193,7 @@ def field(dome=False):
     _quads("markings", _marking_rects(), L["lift"]["paint"], paint)
     _numbers(paint)
     for end in (-1, 1):
-        goalpost(end)
+        goalpost(end, goal_line_x(end) if posts_on_goal_line else end_line_x(end))
     _stadium()
     if dome:
         _dome()
@@ -337,11 +338,11 @@ def _bend(a, corner, b, radius, steps=8):
     return [tuple((1 - t) ** 2 * p0 + 2 * (1 - t) * t * c + t ** 2 * p1) for t in np.linspace(0, 1, steps)]
 
 
-def goalpost(end=1):
-    """A single-standard (gooseneck) goalpost over the end line at that end."""
+def goalpost(end, x):
+    """A single-standard (gooseneck) goalpost at that end, its crossbar over the line at x."""
     D, L = DIMENSIONS, LOOK["goalpost"]
     gold = _solid(f"goalpost {end}", L["color"], L["rough"])
-    x, top = end_line_x(end), D["crossbarTopM"]
+    top = D["crossbarTopM"]
     r = D["postDiameterM"] / 2
     bar_z = top - r
     half = D["crossbarM"] / 2
