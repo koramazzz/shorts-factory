@@ -141,6 +141,8 @@ BALL = {"tuckAt": 0.72, "tuckOut": 0.05,     # the tucked ball: along the forear
 # a place kick (metres and seconds): the run-up, the swing into the ball, the follow-through, and
 # where the kicking man's other foot lands beside it
 KICK = {"runUpM": 5.0, "runUpS": 0.9, "swingS": 0.22, "followS": 0.4, "sideM": 0.16, "behindM": 0.25, "gatherM": 1.5}
+# the holder kneels at sideM to the right of the ball, his left index fingertip on its top tip
+HOLDER = {"sideM": 0.5, "backM": 0.12, "elbowPole": (0.3, 0.6, -0.2), "tries": 4}
 GEAR = {
     "helmet": {"pad": (0.026, 0.03, 0.024), "cut": [(0, 0.03), (45, 0.02), (70, -0.07), (100, -0.125), (150, -0.10),
                                                      (180, -0.095)],
@@ -594,8 +596,25 @@ class Player:
         return self.fig.targets()
 
 
+def holder(kit, height, spot, tip, direction):
+    """The man who holds the ball for a place kick, facing the direction (x, y) of the kick: he kneels
+    beside it, then his arm reaches until his fingertip (not his wrist) lands on its top tip."""
+    H = HOLDER
+    fig = Figure("holder", height, kit, facing_deg=facing_deg(direction), outfit=OUTFIT)
+    dress(fig)
+    turn = fig.root.matrix_basis.to_3x3()
+    fig.place(Vector((spot[0], spot[1], 0.0)) - turn @ Vector((H["sideM"], -H["backM"], 0.0)))
+    fig.pose(POSES["kneel"])
+    fig.plant()
+    wrist, pole = Vector(tip), turn @ Vector(H["elbowPole"])
+    for _ in range(H["tries"]):
+        fig.reach("_l", wrist, pole)
+        wrist += Vector(tip) - Vector(fig.fingertip("_l"))
+    return fig
+
+
 class Kicker:
-    """A man who kicks the ball off a tee toward -X at second `hit` of the scene's own clock."""
+    """A man who kicks the ball off a tee (or out of a holder's hand) toward -X at second `hit` of the scene's own clock."""
 
     def __init__(self, kit, tee, hit, height=1.85):
         self.man, self.tee, self.hit = Player("kicker", height, kit), tee, hit

@@ -8,7 +8,6 @@ Every move is timed to the narration's words."""
 import math
 
 import bpy
-from mathutils import Vector
 
 from lib import lighting, mesh, rig
 from lib.director import Camera
@@ -33,8 +32,6 @@ CFG = {
     "heightM": 1.85,
     "kicker": {"stanceBackM": 2.3, "stanceSideM": 1.5, "plantBackM": 0.32, "plantSideM": 0.3,
                "backswingS": 0.16, "followS": 0.35},
-    # the holder kneels at sideM to the right of the ball, his left index fingertip on its top tip
-    "holder": {"sideM": 0.5, "backM": 0.12, "elbowPole": (0.3, 0.6, -0.2), "tries": 4},
     "line": {"count": 7, "spacingM": 0.95, "backM": 0.55, "wingBackM": 1.3, "wingOutM": 1.0},
     "fStop": 4.0,
     # camera keys (lib/director.py); eyes and looks are metres from the hold spot (x downfield)
@@ -87,26 +84,6 @@ class Glow:
         self.obj.scale = (ease(progress(t, start, start + CFG["glow"]["growS"])), 1.0, 1.0)
 
 
-def _holder(spot, tip):
-    """The kneeling holder beside the ball, facing the snapper, his left index fingertip on the
-    ball's top tip: he kneels sideM to the ball's right, then his arm reaches until the fingertip
-    (not the wrist) lands on the tip."""
-    H = CFG["holder"]
-    fig = Figure("holder", CFG["heightM"], CFG["kit"], facing_deg=90, outfit=football.OUTFIT)
-    football.dress(fig)
-    left = fig.root.matrix_basis.to_3x3() @ Vector((1.0, 0.0, 0.0))
-    forward = fig.root.matrix_basis.to_3x3() @ Vector((0.0, -1.0, 0.0))
-    fig.place(Vector((spot[0], spot[1], 0.0)) - left * H["sideM"] - forward * H["backM"])
-    fig.pose(football.POSES["kneel"])
-    fig.plant()
-    wrist = Vector(tip)
-    pole = fig.root.matrix_basis.to_3x3() @ Vector(H["elbowPole"])
-    for _ in range(H["tries"]):
-        fig.reach("_l", wrist, pole)
-        wrist += Vector(tip) - Vector(fig.fingertip("_l"))
-    return fig
-
-
 def _line(snap_x):
     """The protection: a line of blockers centred on the snap, facing downfield, and two wings."""
     L, P = CFG["line"], football.POSES
@@ -133,7 +110,7 @@ def build(timing):
     ball.rotation_euler = (0.0, -tilt, 0.0)
     ball.location = rest
 
-    _holder(spot, (spot[0] - 2 * half * math.sin(tilt), spot[1], 2 * half * math.cos(tilt)))
+    football.holder(CFG["kit"], CFG["heightM"], spot, (spot[0] - 2 * half * math.sin(tilt), spot[1], 2 * half * math.cos(tilt)), (1.0, 0.0))
     _line(snap_x)
     K = CFG["kicker"]
     kicker = Figure("kicker", CFG["heightM"], CFG["kit"], outfit=football.OUTFIT)
