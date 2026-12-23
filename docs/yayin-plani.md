@@ -14,17 +14,18 @@ Yayın defteri: `reports` dalı, `uploads/schedule.json`.
 | 23 Ara | sport-hardest-hit | sport-336-yards | sport-zamboni | sport-free-kick | sport-no-catch |
 | 24 Ara | sport-two-slams | sport-goaltend | sport-goalie-goal | sport-yellow-line | sport-two-teams |
 | 25 Ara | sport-half-foot | sport-christmas-60 | sport-triple-alone | sport-icing-87 | sport-26-innings |
+| 26 Ara | sport-one-eighth | sport-wrong-way | sport-first-mask | sport-24-seconds | sport-snow-plow |
 
 Günü belli olanlar: `sport-five-ways` 31 Ara, `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
 
 ## Konu havuzu (hepsi yazılmadan önce kaynakla doğrulanacak)
 
 - NBA: tek çeyrekte 37 sayı (Klay Thompson, 23 Oca 2015: 23 Ocak'ta çıkar); orta sahadan sayılmayan son saniye atışı kuralı; 48 dakikada 0 dinlenme.
-- NFL: 64 yarda (Tom Dempsey, yarım ayakla, 1970); tek maçta 6 touchdown; "Hail Mary" fiziği; oyun
+- NFL: maçı tam 1 sayıyla bitirmek (2015 kuralı, hiç olmadı); tek maçta 6 touchdown; "Hail Mary" fiziği; oyun
   kurucunun kendi pasını yakalaması (Marcus Mariota, 6 Oca 2018: 6 Ocak'ta çıkar).
-- MLB: 1 atışla 3 out (tek başına üçlü oyun); 26 inning süren maç (1 May 1920); topun 0,4 saniyede
+- MLB: topun 0,4 saniyede
   aldığı karar; knuckleball neden dönmez; vuruş yapmadan kazanılan maç.
-- NHL: icing kuralını doğuran maç (Boston 87 kez, 3 Ara 1931); buzun kalınlığı ve
+- NHL: buzun kalınlığı ve
   sıcaklığı; sopası kırılan oyuncu ne yapabilir.
 - Yeni kit isteyenler: tenis filesi neden ortada alçak (taslak `sport-tennis-net`), golfte delikli top,
   futbolda (soccer) 11 metre penaltının 0,4 saniyesi.
