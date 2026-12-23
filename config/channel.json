@@ -121,7 +121,7 @@
     "wind": {"gain": 0.10, "band": [180, 700], "swell_hz": 0.5, "swell": 0.7, "seed": 21},
     "crowd": {"gain": 0.07, "band": [350, 1500], "swell_hz": 1.6, "swell": 0.4, "seed": 31},
     "cheer": {"gain": 0.34, "band": [500, 2600], "swell_hz": 5.0, "swell": 0.35, "seed": 41, "rise": 0.25, "fall": 2.6},
-    "engine": {"gain": 0.09, "hz": 27, "wobble": 0.04, "harmonics": 14, "dull": 0.8, "rattle": 0.5, "band": [300, 1800], "rise": 0.3, "seed": 51},
+    "engine": {"gain": 0.09, "hz": 27, "wobble": 0.04, "harmonics": 40, "dull": 0.45, "rattle": 0.5, "band": [300, 1800], "rise": 0.3, "seed": 51},
     "kick": {"gain": 0.6, "hz": 85, "fall": 0.07, "slap": 0.5, "band": [900, 5000], "seed": 61}
   },
   "fx": {
