@@ -52,3 +52,4 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 - Karar bekleyen: spor videoları aynı kanalda mı devam, yeni kanal mı? (Şimdilik aynı kanalda test edildi.) Performansa bakarak karar verilecek.
 - Limit önemli: Ömer limit harcamak istemediğini söyledi; büyük üretimden önce ona sor.
 - İleriye bırakılan fikirler: çocuk kanalı, Minecraft/GTA6 kanalları, "AI güncel durumda ne yapıyor" kanalı.
+- 23 Aralık 11:53: Ömer Shorts/piksel işinin olmayacağını düşünüyor, YouTube'a uzun video istiyor ve yt-* becerilerinin tam kullanılmasını istedi. Piksel goller durdu. İlk uzun videonun araştırması, paketi, senaryosu ve planı claude.ai dokümanında: https://claude.ai/artifact/De2x8zEjXntCHL9DoNECCH ("6 Times Someone Outsmarted an Entire League"). Onayı bekleniyor; onaydan önce 27 Aralık için yeni Shorts konusu yazma, sayıyı ona sor.
