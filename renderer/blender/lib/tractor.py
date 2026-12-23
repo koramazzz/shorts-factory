@@ -95,12 +95,17 @@ class Tractor:
         D, f = T["driver"], self.driver
         f.place(place @ Vector((*D["at"], D["liftM"])), facing_deg((0.0, 1.0)) + math.degrees(yaw))
         f.pose(D["pose"])
-        for side, (gx, gy, gz) in zip(("_r", "_l"), self.grips):
-            f.reach(side, place @ Vector((gx, gy - 0.06, gz + 0.03)), turn @ Vector((0.6 if side == "_r" else -0.6, 0.0, -1.0)))
+        self.hold_wheel()
         for ball, across, phase, (vx, vy, vz) in self.spray:
             s = (t / S["seconds"] + phase) % 1.0 * S["seconds"]
             z = 0.1 + vz * s - 4.9 * s * s
             ball.location = place @ Vector((across + vx * s, ahead + 0.25 + vy * s, z)) if sweeping and z > 0 else HIDE
+
+    def hold_wheel(self):
+        """Put the driver's hands on the wheel, however he is posed."""
+        place = Matrix.Translation(self.root.location) @ Matrix.Rotation(self.root.rotation_euler.z, 4, "Z")
+        for side, (gx, gy, gz) in zip(("_r", "_l"), self.grips):
+            self.driver.reach(side, place @ Vector((gx, gy - 0.06, gz + 0.03)), place.to_3x3() @ Vector((0.6 if side == "_r" else -0.6, 0.0, -1.0)))
 
     def brush_y(self):
         """How far along the field the brush is."""

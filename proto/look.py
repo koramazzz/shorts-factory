@@ -15,7 +15,7 @@ render.configure(s, cfg["video"], look, {"device": "CPU", "denoise_on_gpu": Fals
 s.render.use_motion_blur = False
 out = Path("/home/claude/work/st/prisoner"); out.mkdir(parents=True, exist_ok=True)
 for f in out.glob("*"): f.unlink()
-pick = [round(q["t"][0] + q["seconds"] * 0.62, 2) for q in m.SHOTS] if sys.argv[1] == "all" else list(map(float, sys.argv[1].split(",")))
+pick = [round(q["t"][0] + q["seconds"] * 0.6, 2) for q in m.SHOTS] if sys.argv[1] == "all" else list(map(float, sys.argv[1].split(",")))
 for t in pick:
     a = time.time(); film.update(t); s.render.filepath = str(out / f"{t:05.1f}.png"); bpy.ops.render.render(write_still=True); print("SHOT", t, round(time.time() - a, 1), flush=True)
 from PIL import Image

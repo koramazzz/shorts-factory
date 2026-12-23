@@ -20,6 +20,7 @@ from mathutils import Matrix, Vector, noise
 
 from . import mesh, sculpt
 from .nodes import material
+from .person import Person
 from .skeleton import RIG, Skeleton
 
 ASSET = Path(__file__).resolve().parent.parent / "assets" / "figure" / "body.npz"
@@ -30,6 +31,7 @@ LOOK = {   # lengths are fractions of standing height; colours linear RGB
     "subsurf": 1,
     "egg": {"radii": (0.0443, 0.0541, 0.0638), "chin": 1.3, "lift": 0.0032, "rings": 22, "segments": 48},
     "shoe": {"grow": 1.07, "voxel": 0.0027, "smooth": 12},
+    "ownNeck": {"fromZ": 0.80, "halfX": 0.085},   # with a person's face, the body here is his own skin
     "hide": 2,                  # body faces this many edges inside a garment's edge are left out
     # the default outfit: a short-sleeved jersey and pants to just below the knee
     "outfit": {
@@ -121,8 +123,9 @@ def _outfit(key):
 
 class Figure:
     def __init__(self, name="figure", height=1.85, kit=None, location=(0.0, 0.0, 0.0), facing_deg=0.0,
-                 outfit=None, accent=None):
-        """kit: the garments' vinyl tint (default: the body's own vinyl); accent: the gear's colour."""
+                 outfit=None, accent=None, person=None, tints=None):
+        """kit: the garments' vinyl tint (default: the body's own vinyl); accent: the gear's colour; person: whose
+        real face (and clothes, if they have any) he wears instead of the plain head (see person.py)."""
         self.name, self.h = name, height
         d = body()
         self.mats = {"vinyl": vinyl(f"{name} vinyl"), "kit": vinyl(f"{name} kit", kit),
@@ -131,13 +134,25 @@ class Figure:
         self.root = self._armature()
         self.keyed = [b for b in d["bone_names"] if b in self.skeleton.drive or b in self.skeleton.curls]
         self._last = {}
+        self.person = Person(self, person, tints) if person else None
+        if person and self.person.dressed:
+            self.head = self.person.parts["skin"]
+            self.place(location, facing_deg)
+            self.pose({})
+            return
         shells, showing = _outfit(json.dumps(outfit or LOOK["outfit"], sort_keys=True))
+        if person:                                       # his own neck shows, not the plain one
+            own = (d["verts"][:, 2] > LOOK["ownNeck"]["fromZ"]) & (np.abs(d["verts"][:, 0]) < LOOK["ownNeck"]["halfX"])
+            showing = showing[~np.all(own[showing], axis=1)]
         self._skin(f"{name} body", d["verts"], showing, self.mats["vinyl"])
         for garment, (chosen, verts, gfaces) in shells.items():
             self._garment(garment, verts, gfaces, outfit or LOOK["outfit"])
         for side in RIG["sides"].values():
             self._shoe(side)
-        self._egg()
+        if person:
+            self.head = self.person.parts["skin"]
+        else:
+            self._egg()
         self.place(location, facing_deg)
         self.pose({})
 
@@ -196,6 +211,8 @@ class Figure:
 
     @staticmethod
     def _subsurf(obj, levels):
+        if not levels:
+            return
         sub = obj.modifiers.new("smooth", "SUBSURF")
         sub.levels = sub.render_levels = levels
 
@@ -254,6 +271,9 @@ class Figure:
     # ---- what gear is built round (rest pose, the figure's own frame) ----
     def skull(self):
         """Centre (at eye height) and half-size of the cranium, metres."""
+        if self.person:
+            centre, half = self.person.skull
+            return centre * self.h, half * self.h
         d = body()
         return d["skull_centre"] * self.h, d["skull_half"] * self.h
 
@@ -302,6 +322,12 @@ class Figure:
         low = min(self.position(a)[2] for a in ("ankle_l", "ankle_r"))
         self.root.location.z += ground + self.rest("ankle_l")[2] - low
 
+    def face(self):
+        """World position of the middle of his face (between the eyes) as posed now."""
+        centre, half = self.skull()
+        m, t = self.skeleton.transform("head")
+        return list(self.root.matrix_basis @ Vector(m @ (centre - np.array([0.0, half[1], 0.0])) + t))
+
     def position(self, joint: str) -> list:
         """World position of a joint as posed now."""
         return list(self.root.matrix_basis @ Vector(self.skeleton.position(joint)))
@@ -337,5 +363,6 @@ class Figure:
     def targets(self):
         """What rig.bake keys for this figure: where it stands and every moving bone."""
         return [(self.root, ("location", "rotation_euler", "scale"))] + \
-               [(self.root.pose.bones[b], ("rotation_quaternion",)) for b in self.keyed]
+               [(self.root.pose.bones[b], ("rotation_quaternion",)) for b in self.keyed] + \
+               (self.person.targets() if self.person else [])
 

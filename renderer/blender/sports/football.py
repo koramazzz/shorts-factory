@@ -558,8 +558,8 @@ def ball(name="football"):
 class Player:
     """A faceless football player who stands, runs and handles the ball; directions are (x, y)."""
 
-    def __init__(self, name, height, kit=None, accent=None):
-        self.fig = Figure(name, height, kit, outfit=OUTFIT, accent=accent)
+    def __init__(self, name, height, kit=None, accent=None, person=None):
+        self.fig = Figure(name, height, kit, outfit=OUTFIT, accent=accent, person=person)
         dress(self.fig)
 
     def stand(self, xy, direction, pose):

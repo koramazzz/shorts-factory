@@ -29,12 +29,13 @@ def helmet(fig, name, spec, mat):
     radii = half + np.array(spec["pad"])
     cut = [(a, centre[2] + dz) for a, dz in spec["cut"]]
     obj = _shell(f"{fig.name} {name}", centre, radii, lambda d: _interp(cut, d), lambda d: _interp(spec["brim"], d),
-                 spec["rows"], spec["segments"], spec["thickM"], mat)
+                 spec["rows"], spec["segments"], spec["thickM"], mat, spec.get("full", 1.0))
     fig.hang(obj, "head")
     return obj, centre, radii
 
 
-def _shell(name, centre, radii, cut, brim, rows, segments, thick, mat):
+def _shell(name, centre, radii, cut, brim, rows, segments, thick, mat, full=1.0):
+    """full: below 1 the dome is boxier than an ellipsoid, as a real head is."""
     cx, cy, cz = centre
     rx, ry, rz = radii
     verts, faces = [], []
@@ -44,8 +45,11 @@ def _shell(name, centre, radii, cut, brim, rows, segments, thick, mat):
         dx, dy = math.sin(a), -math.cos(a)
         low = cut(deg)
         out = max(brim(deg), 0.006)                     # at least a small rolled lip
-        dome = [(math.cos(e), cz + rz * math.sin(e)) for e in np.linspace(math.pi / 2, 0.0, rows // 2 + 1)]
-        wall = [(1.0 - 0.06 * k ** 2, cz + (low - cz) * k) for k in np.linspace(0.0, 1.0, rows - rows // 2 + 1)[1:]]
+        # the dome comes down to its equator, or stops where it is cut above it; walls go on from there
+        end = math.asin(min(1.0, max(0.0, low - cz) / rz) ** (1 / full))
+        dome = [(max(math.cos(e), 0.0) ** full, cz + rz * math.sin(e) ** full) for e in np.linspace(math.pi / 2, end, rows // 2 + 1)]
+        foot_r, foot_z = dome[-1]
+        wall = [(foot_r - 0.06 * k ** 2, foot_z + (min(low, foot_z - 0.002) - foot_z) * k) for k in np.linspace(0.0, 1.0, rows - rows // 2 + 1)[1:]]
         prof = dome + wall
         for r, z in prof:
             verts.append((cx + dx * rx * r, cy + dy * ry * r, z))
