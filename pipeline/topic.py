@@ -70,6 +70,11 @@ def check_blender_scene(topic: dict, scenes_dir: Path) -> None:
         raise TopicError(f"blender topic {topic['id']!r} has no scene module {Path(scenes_dir) / topic['id']}.py")
 
 
+def check_profile(topic: dict, profiles: dict) -> None:
+    if topic.get("profile", next(iter(profiles))) not in profiles:
+        raise TopicError(f"unknown profile {topic['profile']!r}; use one of {sorted(profiles)}")
+
+
 def _check_shots(scene: dict) -> None:
     """A scene may be cut into shots; every shot after the first starts on a word of the script."""
     script = [normalize(w) for w in scene["text"].split()]
@@ -138,5 +143,7 @@ def resolve(raw: dict, topic_dir: Path) -> dict:
 
 def load_topic(topic_dir: Path) -> dict:
     topic = validate(resolve(json.loads((Path(topic_dir) / "topic.json").read_text()), topic_dir))
-    check_blender_scene(topic, load_config().path("blender_scenes"))
+    cfg = load_config()
+    check_profile(topic, cfg["profiles"])
+    check_blender_scene(topic, cfg.path("blender_scenes"))
     return topic

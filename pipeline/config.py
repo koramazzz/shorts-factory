@@ -24,6 +24,12 @@ class Config:
     def merged(self, overrides: dict) -> "Config":
         return Config(deep_merge(self.data, overrides), self.root)
 
+    def for_topic(self, topic: dict) -> "Config":
+        """This configuration as a topic wants it: its profile's (config profiles, such as "long"
+        for a horizontal video), then its own overrides."""
+        profile = self.data["profiles"][topic["profile"]] if "profile" in topic else {}
+        return self.merged(profile).merged(topic.get("overrides", {}))
+
 
 def load_config(path: Path = DEFAULT_CONFIG, root: Path = ROOT) -> Config:
     return Config(json.loads(Path(path).read_text()), root)

@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 
 from pipeline.config import load_config
-from pipeline.topic import TopicError, check_blender_scene, load_topic, validate
+from pipeline.topic import TopicError, check_blender_scene, check_profile, load_topic, validate
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -127,3 +127,20 @@ def test_blender_topic_needs_its_scene_module(topic, tmp_path):
     (tmp_path / "t.py").write_text("def build(timing): pass\n")
     check_blender_scene(t, tmp_path)
     check_blender_scene(topic, tmp_path / "missing")          # other formats need none
+
+
+# ---- profiles ----
+
+def test_a_topic_takes_its_profile_and_then_its_own_overrides():
+    base = load_config()
+    long = base.for_topic({"profile": "long", "overrides": {"video": {"crf": 1}}})
+    assert (long["video"]["width"], long["video"]["height"]) == (1920, 1080)
+    assert long["video"]["crf"] == 1 and long["video"]["fps"] == base["video"]["fps"]
+    assert base.for_topic({}).data == base.data
+
+
+def test_an_unknown_profile_is_refused():
+    with pytest.raises(TopicError, match="unknown profile"):
+        check_profile({"profile": "square"}, {"long": {}})
+    check_profile({"profile": "long"}, {"long": {}})
+    check_profile({}, {"long": {}})

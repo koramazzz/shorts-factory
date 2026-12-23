@@ -22,7 +22,7 @@ log = logging.getLogger("pipeline")
 
 def build(topic_dir: Path) -> Path:
     topic = load_topic(topic_dir)
-    cfg = load_config().merged(topic.get("overrides", {}))
+    cfg = load_config().for_topic(topic)
     if topic.get("format") == BLENDER:
         log.info("blender render")
         tl, samples, rate = blender.rendered_timeline(topic, cfg)

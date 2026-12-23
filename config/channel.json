@@ -156,6 +156,7 @@
       "count": "900 190px Inter"
     },
     "caption": {
+      "show": true,
       "y": 1500,
       "maxWords": 6,
       "animation": "fade",
@@ -533,6 +534,14 @@
       },
       "error_lines": 20,
       "clip_warn_mb": 50
+    }
+  },
+  "profiles": {
+    "long": {
+      "video": {"width": 1920, "height": 1080},
+      "voice": {"tail": 0.55, "engines": {"chatterbox": {"exaggeration": 0.5}}},
+      "music": {"gain": 0.11, "ducked": 0.05},
+      "style": {"caption": {"show": false}}
     }
   }
 }

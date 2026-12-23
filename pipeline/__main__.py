@@ -36,7 +36,7 @@ def next_topic() -> None:
 def topic_and_config(topic_dir: Path):
     from .topic import load_topic
     topic = load_topic(topic_dir)
-    return topic, load_config().merged(topic.get("overrides", {}))
+    return topic, load_config().for_topic(topic)
 
 
 def main(argv: list) -> int:

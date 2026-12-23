@@ -224,7 +224,9 @@
     });
   }
   function captions(scene, t) {
-    const C = STYLE.caption, groups = chunks(scene.words, C.maxWords);
+    const C = STYLE.caption;
+    if (!C.show) return;
+    const groups = chunks(scene.words, C.maxWords);
     const g = groups.find((c, i) => t >= c[0].t0 &&
       (i === groups.length - 1 ? t <= c[c.length - 1].t1 + C.linger : t < groups[i + 1][0].t0));
     if (!g) return;
