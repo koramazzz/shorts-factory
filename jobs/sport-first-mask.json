@@ -1,15 +1,19 @@
 {
  "id": "sport-first-mask",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-first-mask.py",
  "commit": "0ea9504020ce4e97a76bd651fb3711a72e5867bb",
  "created": "2026-12-23T08:24:58+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T08:29:04+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T09:15:05+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-first-mask/blender.mp4",
+  "ref": "c5477a28e69c26089518330622f55d0b4c95d788",
+  "render_seconds": 2737.6
+ },
  "video": {
   "width": 1080,
   "height": 1920,
