@@ -4,40 +4,21 @@ The whole field lies under a sheet of snow with one lane left out of it. That la
 snow slabs that vanish one by one as the sweeper's brush passes, so the turf shows only where it has
 been. The tractor drives across the field (along Y) to the spot of the kick, which goes toward -X."""
 import math
-import random
 
-import bpy
-from mathutils import Vector
-
-from lib import draw, lighting, mesh, poses, rig
+from lib import draw, lighting, poses, rig
 from lib.director import Camera
 from lib.figure import Figure
 from lib.keys import Track, when
 from lib.motion import Flight, ease, facing_deg
-from lib.nodes import material
+from lib.snow import Snowfall, Snowfield
 from lib.timing import progress
+from lib.tractor import Tractor
 from sports import football
 
 LIGHT, DARK = None, (0.05, 0.055, 0.07)
 CFG = {
     "yards": 33, "snapAheadYards": 7, "end": -1, "kickerM": 1.83, "menM": 1.88, "gravityMs2": 9.81,
-    "snow": {"deepM": 0.055, "groundM": 250.0, "color": (0.80, 0.84, 0.90), "shade": (0.60, 0.66, 0.76), "patchScale": 0.5, "grainScale": 45.0, "rough": 0.85, "bumpM": 0.03},
-    "lane": {"widthM": 1.75, "fromY": -30.0, "toY": 1.3, "slabM": 0.35, "bankM": 0.09},
-    "flakes": {"count": 5200, "sizeM": (0.008, 0.017), "boxM": (30.0, 30.0, 11.0), "fallMs": 1.5, "driftMs": 0.5, "seed": 12, "color": (0.95, 0.97, 1.0), "glow": 0.5},
-    # the tractor (metres; it drives along +Y, x across, y from its rear axle): made of plain shapes
-    "tractor": {
-        "body": (0.62, 0.16, 0.03), "dark": (0.03, 0.03, 0.035), "bristle": (0.42, 0.36, 0.18), "seat": (0.05, 0.05, 0.055),
-        "boxes": [("hood", (0.0, 1.02, 0.66), (0.50, 0.92, 0.40), "body"), ("frame", (0.0, 0.62, 0.40), (0.34, 1.60, 0.14), "dark"),
-                  ("fenders", (0.0, 0.0, 0.70), (0.98, 0.70, 0.07), "body"), ("seat base", (0.0, 0.08, 0.78), (0.44, 0.42, 0.10), "seat"),
-                  ("seat back", (0.0, -0.13, 0.98), (0.44, 0.09, 0.36), "seat"), ("brush cover", (0.0, 2.02, 0.56), (1.62, 0.42, 0.05), "body"),
-                  ("arm", (0.0, 1.70, 0.36), (0.14, 0.62, 0.10), "dark")],
-        "wheels": [((-0.44, 0.0), 0.36, 0.24), ((0.44, 0.0), 0.36, 0.24), ((-0.38, 1.18), 0.22, 0.16), ((0.38, 1.18), 0.22, 0.16)],
-        "lug": {"count": 12, "size": (0.05, 0.03)}, "brush": {"y": 2.02, "radiusM": 0.27, "widthM": 1.55, "rings": 14, "turnRadS": 16.0},
-        "wheelAt": {"y": 0.62, "z": 1.02, "radiusM": 0.17, "tubeM": 0.016, "tiltDeg": 38.0},
-        "driver": {"heightM": 1.76, "kit": (0.10, 0.12, 0.07), "at": (0.0, 0.02), "liftM": -0.03,
-                   "pose": {"hip_l": (-84, -8, 0), "knee_l": (72, 0, 0), "hip_r": (-84, 8, 0), "knee_r": (72, 0, 0), "waist": (6, 0, 0), "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)}},
-        "spray": {"count": 240, "sizeM": (0.008, 0.032), "seconds": 0.7, "speedMs": (1.2, 3.4), "upMs": (1.0, 2.8), "seed": 4},
-    },
+    "lane": {"widthM": 1.75, "fromY": -30.0, "toY": 1.3},
     "drive": [                                               # where the tractor's rear axle is along the field (m)
         {"when": ("scene", "hook"), "v": -15.0}, {"when": ("sceneEnd", "hook"), "v": -6.5, "hold": True},
         {"when": ("scene", "when"), "v": -40.0, "cut": True}, {"when": ("scene", "plow"), "v": -31.5, "cut": True}, {"when": ("word", "He drives", "plow"), "v": -31.5},
@@ -86,151 +67,7 @@ CFG = {
     ],
     "away": (0.0, 80.0, 0.0), "hide": (0.0, 0.0, -50.0),
 }
-KICK_WAY, RUSH_WAY, ACROSS = (-1.0, 0.0), (1.0, 0.0), (0.0, 1.0)
-
-
-def _paint(name, color, rough=0.45):
-    return material(name, lambda g: g.principled(Base_Color=(*color, 1), Roughness=rough))
-
-
-def _snow():
-    S = CFG["snow"]
-
-    def build(g):
-        co = g.coords()
-        color = g.mix((g.noise(co, S["patchScale"], 5), "Factor"), (*S["shade"], 1), (*S["color"], 1))
-        bump = g.bump((g.noise(co, S["grainScale"], 6, 0.65), "Factor"), 0.8, S["bumpM"])
-        return g.principled(Base_Color=color, Roughness=S["rough"], Normal=(bump, "Normal"), Subsurface_Weight=0.15)
-
-    return material("snow", build)
-
-
-class Snowfield:
-    """Snow over everything but one lane across the field at x; the lane's own slabs vanish up to
-    where it has been swept, leaving a low bank on each side."""
-
-    def __init__(self, x):
-        S, L = CFG["snow"], CFG["lane"]
-        mat, h, g, w = _snow(), S["deepM"], S["groundM"] / 2, L["widthM"] / 2
-        for name, (x0, x1), (y0, y1) in (("left", (-g, x - w), (-g, g)), ("right", (x + w, g), (-g, g)),
-                                         ("before", (x - w, x + w), (-g, L["fromY"])), ("after", (x - w, x + w), (L["toY"], g))):
-            mesh.box(f"snow {name}", ((x0 + x1) / 2, (y0 + y1) / 2, h / 2), (x1 - x0, y1 - y0, h), mat)
-        n = round((L["toY"] - L["fromY"]) / L["slabM"])
-        deep = (L["toY"] - L["fromY"]) / n
-        self.slabs = []
-        for i in range(n):
-            y = L["fromY"] + (i + 0.5) * deep
-            self.slabs.append((y, mesh.box(f"slab {i}", (x, y, h / 2), (2 * w, deep, h), mat)))
-        ys = [L["fromY"] + j * (L["toY"] - L["fromY"]) / 80 for j in range(81)]
-        rng = random.Random(7)
-        self.banks = [draw.tube(f"bank {side}", [(x + side * (w + 0.02 + rng.uniform(-0.04, 0.05)), y, h * 0.7) for y in ys], L["bankM"], mat) for side in (-1, 1)]
-
-    def sweep(self, y):
-        L = CFG["lane"]
-        for at, slab in self.slabs:
-            slab.location.z = -1.0 if at < y else 0.0
-        for bank in self.banks:
-            draw.reveal(bank, 0.0, progress(y, L["fromY"], L["toY"]))
-
-    def targets(self):
-        return [*[(s, ("location",)) for _, s in self.slabs], *[x for b in self.banks for x in draw.reveal_targets(b)]]
-
-
-class Snowfall:
-    """Flakes in a box round a point, falling for ever: two copies of one mesh, one above the other."""
-
-    def __init__(self):
-        F = CFG["flakes"]
-        rng, (bx, by, bz) = random.Random(F["seed"]), F["boxM"]
-        mat = material("flakes", lambda g: g.principled(Base_Color=(*F["color"], 1), Roughness=0.9, Emission_Color=(*F["color"], 1), Emission_Strength=F["glow"]))
-        verts, faces = [], []
-        for _ in range(F["count"]):
-            c, r, n = Vector((rng.uniform(-bx, bx) / 2, rng.uniform(-by, by) / 2, rng.uniform(0, bz))), rng.uniform(*F["sizeM"]), len(verts)
-            verts += [c + Vector(d) * r for d in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1))]
-            faces += [(n + a, n + b, n + e) for a, b, e in ((0, 2, 4), (2, 1, 4), (1, 3, 4), (3, 0, 4), (2, 0, 5), (1, 2, 5), (3, 1, 5), (0, 3, 5))]
-        first = mesh.mesh_object("flakes", verts, faces, mat)
-        self.copies = [first, mesh.link(first.copy())]
-
-    def update(self, t, centre):
-        F = CFG["flakes"]
-        height = F["boxM"][2]
-        for i, obj in enumerate(self.copies):
-            obj.location = (centre[0] + F["driftMs"] * math.sin(0.7 * t), centre[1], i * height - (F["fallMs"] * t) % height)
-
-    def targets(self):
-        return [(o, ("location",)) for o in self.copies]
-
-
-class Tractor:
-    """A small tractor with a turning brush in front and its driver, hung from one empty at the
-    middle of its rear axle on the ground; at(y) drives it along the lane at x."""
-
-    def __init__(self, x):
-        T = CFG["tractor"]
-        self.x, self.root = x, mesh.link(bpy.data.objects.new("tractor", None))
-        mats = {k: _paint(f"tractor {k}", T[k], 0.35 if k == "body" else 0.7) for k in ("body", "dark", "bristle", "seat")}
-        for name, at, size, key in T["boxes"]:
-            part = self._hang(mesh.box(name, at, size, mats[key]))
-            soft = part.modifiers.new("soft", "BEVEL")
-            soft.width, soft.segments = min(size) * 0.3, 3
-        self.wheels = [self._wheel(i, at, r, w, mats["dark"]) for i, (at, r, w) in enumerate(T["wheels"])]
-        B = T["brush"]
-        half, n = B["widthM"] / 2, 4 * B["rings"]
-        profile = [(-half, 0.0), *[(-half + 2 * half * i / n, B["radiusM"] * (1.0 if i % 4 in (1, 2) else 0.86)) for i in range(n + 1)], (half, 0.0)]
-        self.brush = self._hang(mesh.lathe("brush", profile, 28, mats["bristle"]))
-        self.brush.location, self.brush.rotation_mode = (0.0, B["y"], B["radiusM"] * 0.96), "ZYX"      # it spins on its own axis, then lies across
-        W = T["wheelAt"]
-        tilt = math.radians(W["tiltDeg"])
-        ring = [(W["radiusM"] * math.cos(a), W["y"] - W["radiusM"] * math.sin(a) * math.cos(tilt), W["z"] + W["radiusM"] * math.sin(a) * math.sin(tilt))
-                for a in (2 * math.pi * i / 40 for i in range(41))]
-        self._hang(draw.tube("steering wheel", ring, W["tubeM"], mats["dark"]))
-        self._hang(draw.tube("column", [(0.0, W["y"], W["z"]), (0.0, W["y"] + 0.22, W["z"] - 0.30)], W["tubeM"], mats["dark"]))
-        self.grips = [(s * W["radiusM"], W["y"] - 0.03, W["z"]) for s in (1, -1)]
-        D = T["driver"]
-        self.driver = Figure("driver", D["heightM"], D["kit"])
-        football.gear.helmet(self.driver, "cap", {**football.GEAR["helmet"], "cut": [(0, 0.035), (60, 0.02), (90, -0.05), (180, -0.06)], "brim": [(0, 0.05), (45, 0.02), (60, 0.0)],
-                                                  "pad": (0.012, 0.014, 0.012), "thickM": 0.006}, self.driver.mats["accent"])
-        rng, S = random.Random(T["spray"]["seed"]), T["spray"]
-        white = _paint("spray", CFG["snow"]["color"], 0.9)
-        self.spray = [(draw.sphere(f"spray {i}", rng.uniform(*S["sizeM"]), white, 5, 7), rng.uniform(-half, half), rng.random(),
-                       (rng.uniform(-1.4, -0.4), rng.uniform(*S["speedMs"]), rng.uniform(*S["upMs"]))) for i in range(S["count"])]
-
-    def _hang(self, obj):
-        obj.parent = self.root
-        return obj
-
-    def _wheel(self, i, at, radius, width, mat):
-        L = CFG["tractor"]["lug"]
-        tyre = mesh.lathe(f"wheel {i}", [(-width / 2, 0.0), (-width / 2, radius * 0.86), (-width * 0.36, radius), (width * 0.36, radius), (width / 2, radius * 0.86), (width / 2, 0.0)], 40, mat)
-        for j in range(L["count"]):
-            a = 2 * math.pi * j / L["count"]
-            lug = mesh.box(f"lug {i} {j}", (0.0, 0.0, 0.0), (L["size"][0], L["size"][1] * 2, width * 0.9), mat)
-            lug.location, lug.rotation_euler, lug.parent = (radius * math.cos(a), radius * math.sin(a), 0.0), (0.0, 0.0, a), tyre
-        tyre.location, tyre.rotation_mode = (*at, radius), "ZYX"
-        return self._hang(tyre), radius
-
-    def at(self, y, t, sweeping):
-        T, S = CFG["tractor"], CFG["tractor"]["spray"]
-        self.root.location = (self.x, y, 0.0)
-        for wheel, radius in self.wheels:
-            wheel.rotation_euler = (0.0, math.pi / 2, -y / radius)
-        self.brush.rotation_euler = (0.0, math.pi / 2, -T["brush"]["turnRadS"] * t)
-        D, f = T["driver"], self.driver
-        f.place((self.x + D["at"][0], y + D["at"][1], D["liftM"]), facing_deg(ACROSS))
-        f.pose(D["pose"])
-        for side, grip in zip(("_r", "_l"), self.grips):
-            f.reach(side, (self.x + grip[0], y + grip[1] - 0.06, grip[2] + 0.03), (0.6 if side == "_r" else -0.6, 0.0, -1.0))
-        for ball, x, phase, (vx, vy, vz) in self.spray:
-            s = (t / S["seconds"] + phase) % 1.0 * S["seconds"]
-            z = 0.1 + vz * s - 4.9 * s * s
-            ball.location = (self.x + x + vx * s, y + T["brush"]["y"] + 0.25 + vy * s, z) if sweeping and z > 0 else CFG["hide"]
-
-    def brush_y(self):
-        return self.root.location.y + CFG["tractor"]["brush"]["y"]
-
-    def targets(self):
-        return [(self.root, ("location",)), (self.brush, ("rotation_euler",)), *[(w, ("rotation_euler",)) for w, _ in self.wheels],
-                *[(b, ("location",)) for b, *_ in self.spray], *self.driver.targets()]
+KICK_WAY, RUSH_WAY = (-1.0, 0.0), (1.0, 0.0)
 
 
 def _lines(snap_x):
@@ -255,7 +92,8 @@ def build(timing):
     end, F, S, K, A, T, half = CFG["end"], CFG["flight"], CFG["slip"], CFG["coach"], CFG["angry"], CFG["trail"], football.DIMENSIONS["ballLengthM"] / 2
     spot = (football.end_line_x(end) - end * CFG["yards"] * football.DIMENSIONS["yardM"], 0.0)
     bar = football.crossbar_top(end)
-    snow, fall, tractor = Snowfield(spot[0]), Snowfall(), Tractor(spot[0])
+    L, straight = CFG["lane"], lambda y: spot[0]
+    snow, fall, tractor = Snowfield(straight, L["fromY"], L["toY"], L["widthM"]), Snowfall(), Tractor(straight)
     rest = (*spot, half)
     ball = football.ball()
     holder = football.holder(LIGHT, CFG["menM"], spot, (*spot, 2 * half), KICK_WAY)
@@ -288,7 +126,7 @@ def build(timing):
     def update(t):
         now = next(sid for sid, (a, _) in reversed(spans.items()) if t >= a)
         y = drive.at(t)
-        tractor.at(y, t, sweeping=now in ("hook", "plow") and y > CFG["lane"]["fromY"] - 1.0)
+        tractor.at(y, t, sweeping=now in ("hook", "plow") and y > L["fromY"] - 1.0)
         snow.sweep(swept.get(now, -99.0) if now not in ("hook", "plow") else tractor.brush_y())
         fall.update(t, cam.focus.location)
         for fig, place in lines:
