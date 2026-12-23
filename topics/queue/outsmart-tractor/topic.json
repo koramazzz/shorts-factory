@@ -1,0 +1,240 @@
+{
+  "id": "outsmart-tractor",
+  "format": "blender",
+  "profile": "long",
+  "overlay": "story",
+  "title": "6 Times Someone Outsmarted an Entire League: the tractor (test)",
+  "description": "December 12, 1982: New England and Miami are tied 0-0 in the snow with 4:45 left, and a sweeper on the sideline decides the game.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [],
+  "tags": [
+    "snowplow game",
+    "nfl history"
+  ],
+  "pronounce": {
+    "12": "twelfth",
+    "1982": "nineteen eighty-two"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "fx": [],
+      "highlight": [],
+      "text": "How do you win when nobody can score, before the clock runs out, and never break a rule? In 1982, 1 NFL team called a tractor.",
+      "sounds": [
+        {
+          "kind": "wind"
+        },
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "engine",
+          "word": "In 1982",
+          "at": -0.1
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "fx": [],
+      "highlight": [],
+      "text": "December 12, 1982. New England against Miami. The snow has been falling all day. 0 to 0, and there are 4 minutes 45 seconds left.",
+      "graphics": [
+        {
+          "kind": "lower",
+          "word": "December",
+          "at": 0.2,
+          "untilWord": "0",
+          "kicker": "December 12, 1982",
+          "headline": "New England vs Miami"
+        },
+        {
+          "kind": "score",
+          "word": "0",
+          "teams": [
+            {
+              "name": "New England",
+              "score": 0
+            },
+            {
+              "name": "Miami",
+              "score": 0
+            }
+          ],
+          "clock": "4:45 left"
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "wind"
+        },
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "range",
+      "fx": [],
+      "highlight": [],
+      "text": "New England is close enough to kick. 33 yards. On a dry field, that is nothing. Here, the kicker cannot find the grass.",
+      "graphics": [
+        {
+          "kind": "score",
+          "instant": true,
+          "teams": [
+            {
+              "name": "New England",
+              "score": 0
+            },
+            {
+              "name": "Miami",
+              "score": 0
+            }
+          ],
+          "clock": "4:45 left"
+        },
+        {
+          "kind": "lower",
+          "word": "33",
+          "untilWord": "Here",
+          "kicker": "The kick",
+          "headline": "33 yards"
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "wind"
+        },
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "sweeper",
+      "fx": [],
+      "highlight": [],
+      "text": "But there is a sweeper on the sideline. It is there to clear the yard lines, so the officials can see them. That is allowed. Both teams know it.",
+      "graphics": [
+        {
+          "kind": "lower",
+          "word": "clear",
+          "untilWord": "That",
+          "kicker": "Its job",
+          "headline": "Clear the yard lines"
+        },
+        {
+          "kind": "lower",
+          "word": "That",
+          "kicker": "In the rules",
+          "headline": "Allowed"
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "wind"
+        },
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "engine",
+          "word": "clear"
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "fx": [],
+      "highlight": [],
+      "text": "The New England coach looks at the sweeper. Then he looks at the spot where the ball will go. And he waves.",
+      "sounds": [
+        {
+          "kind": "wind"
+        },
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "engine",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "fx": [],
+      "highlight": [],
+      "text": "The driver starts down the yard line, just like he is supposed to. Then he turns. Just a little. Just enough to clean 1 patch of grass.",
+      "sounds": [
+        {
+          "kind": "wind"
+        },
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "engine"
+        }
+      ]
+    },
+    {
+      "id": "kick",
+      "fx": [],
+      "highlight": [],
+      "text": "The ball goes down. The kick goes up. And it is good. 3 to nothing. Nobody scores again.",
+      "graphics": [
+        {
+          "kind": "score",
+          "word": "3",
+          "teams": [
+            {
+              "name": "New England",
+              "score": 3
+            },
+            {
+              "name": "Miami",
+              "score": 0
+            }
+          ],
+          "clock": "4:45 left",
+          "end": {
+            "word": "Nobody",
+            "clock": "Final"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "wind"
+        },
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "kick",
+          "word": "up",
+          "at": -0.3
+        },
+        {
+          "kind": "cheer",
+          "word": "good",
+          "at": 0.1
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "December 12, 1982, New England against Miami in snow, 0-0 with 4:45 left before a 33-yard field goal; the sweeper was used under an emergency ground rule to clear the yard markers; coach Ron Meyer motioned to operator Mark Henderson, who swept along the yard markers, then veered left to clear a patch for the kick; final 3-0; checked 2026-12-23",
+      "source": "Wikipedia, Snowplow Game",
+      "url": "https://en.wikipedia.org/wiki/Snowplow_Game"
+    },
+    {
+      "claim": "With enough footing to attempt the kick, Smith made it: 'the kicker cannot find the grass'; checked 2026-12-23",
+      "source": "Patriots.com, Top 10 most memorable games in Foxboro",
+      "url": "https://www.patriots.com/news/top-10-most-memorable-games-in-foxboro-1-121176"
+    }
+  ]
+}
