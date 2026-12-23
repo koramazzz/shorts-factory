@@ -1,15 +1,19 @@
 {
  "id": "outsmart-tractor",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/outsmart-tractor.py",
  "commit": "78a0131642dd9eccd3cc7042a17a8a11d7669220",
  "created": "2026-12-23T08:20:00+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T10:04:17+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T11:09:05+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "outsmart-tractor/blender.mp4",
+  "ref": "88c43c17c3fdcefbc9c5dddae41c1c87a9cedf96",
+  "render_seconds": 3852.4
+ },
  "video": {
   "width": 1920,
   "height": 1080,
