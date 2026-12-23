@@ -1,15 +1,19 @@
 {
  "id": "sport-26-innings",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-26-innings.py",
  "commit": "1dc347219d79e48caf31194c6724cf489a0e900a",
  "created": "2026-12-22T22:12:03+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T00:08:26+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T01:01:55+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-26-innings/blender.mp4",
+  "ref": "b6ebe6119c22f0fd9062703e20a751c553f5c547",
+  "render_seconds": 3184.4
+ },
  "video": {
   "width": 1080,
   "height": 1920,
