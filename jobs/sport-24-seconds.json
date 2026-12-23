@@ -1,15 +1,19 @@
 {
  "id": "sport-24-seconds",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-24-seconds.py",
  "commit": "908b7daecbedbb556fa800f7c622e3f93e3ec32c",
  "created": "2026-12-23T08:30:53+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T09:15:22+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T10:04:01+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-24-seconds/blender.mp4",
+  "ref": "61f24717e1878b298de3fd45f043c2cc6a0122c9",
+  "render_seconds": 2897.0
+ },
  "video": {
   "width": 1080,
   "height": 1920,
