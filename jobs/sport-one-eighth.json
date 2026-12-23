@@ -1,0 +1,343 @@
+{
+ "id": "sport-one-eighth",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-one-eighth.py",
+ "commit": "f768dbfba3cfde38e9fac9429378af04c56480fd",
+ "created": "2026-12-23T08:43:37+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-one-eighth",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "The 3-Foot-7 Batter Nobody Could Strike Out",
+  "description": "August 19, 1951: the St. Louis Browns send Eddie Gaedel to the plate against Detroit. He is 3 feet 7 inches tall, he wears the number 1/8, and he has strict orders not to swing. Crouched, his strike zone is about 1.5 inches high. He walks on 4 pitches and leaves to a standing ovation.\nThe league cancelled his contract 2 days later. He is still the shortest player in major league history, with a perfect on-base record: 1 for 1.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by MLB.",
+  "hashtags": [
+   "#shorts",
+   "#baseball",
+   "#mlb",
+   "#eddiegaedel",
+   "#baseballhistory"
+  ],
+  "tags": [
+   "eddie gaedel",
+   "shortest player in mlb history",
+   "number 1/8 baseball",
+   "bill veeck stunt",
+   "st louis browns 1951",
+   "smallest strike zone ever",
+   "perfect on base percentage",
+   "strangest mlb moments",
+   "baseball history",
+   "mlb history",
+   "baseball shorts"
+  ],
+  "pronounce": {
+   "19": "nineteenth",
+   "1951": "nineteen fifty-one",
+   "Gaedel": "Guh-dell",
+   "1/8": "one eighth"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "A batter who is 3 feet 7 inches tall steps up to the plate. How do you throw him a strike?",
+    "highlight": [
+     "3",
+     "7",
+     "strike?"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Major league batter",
+      "lines": [
+       "3 FT 7 IN"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "when",
+    "text": "August 19, 1951, in St. Louis. The owner signs Eddie Gaedel in secret, and gives him the number 1/8.",
+    "highlight": [
+     "1951,",
+     "secret,",
+     "1/8."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "August",
+      "label": "August 19, 1951",
+      "lines": [
+       {
+        "text": "Eddie Gaedel",
+        "word": "Eddie"
+       },
+       {
+        "text": "Number: 1/8",
+        "word": "1/8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "orders",
+    "text": "His orders are simple. Crouch down low, and do not swing.",
+    "highlight": [
+     "crouch",
+     "not"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "orders",
+      "label": "His orders",
+      "lines": [
+       {
+        "text": "Crouch low",
+        "word": "Crouch"
+       },
+       {
+        "text": "Do not swing",
+        "word": "not"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "zone",
+    "text": "Now look at his strike zone: about 1.5 inches high. A baseball is almost 3.",
+    "highlight": [
+     "1.5",
+     "3."
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "1.5",
+      "value": 1.5,
+      "label": "inches high",
+      "y": 360,
+      "from": 0,
+      "decimals": 1,
+      "count": 0.5,
+      "untilWord": "A baseball"
+     },
+     {
+      "kind": "title",
+      "word": "A baseball",
+      "headline": "A baseball is taller",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "walk",
+    "text": "Ball 1. Ball 2. Ball 3. Ball 4. He walks to first, and the crowd stands up for him.",
+    "highlight": [
+     "1.",
+     "2.",
+     "3.",
+     "4.",
+     "stands"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "1",
+      "value": 4,
+      "label": "balls, 0 strikes",
+      "y": 360,
+      "from": 0,
+      "count": 2.0,
+      "untilWord": "He walks"
+     },
+     {
+      "kind": "title",
+      "word": "crowd",
+      "headline": "A standing ovation",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "ban",
+    "text": "2 days later, the league cancels his contract. He never bats again.",
+    "highlight": [
+     "cancels",
+     "never"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "2",
+      "label": "2 days later",
+      "lines": [
+       {
+        "text": "Contract cancelled",
+        "word": "cancels"
+       },
+       {
+        "text": "Career: 1 trip to the plate",
+        "word": "never"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "So who has a perfect record in the major leagues, on base every time?",
+    "highlight": [
+     "perfect",
+     "every"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "perfect",
+      "headline": "On base: 1 out of 1",
+      "y": 330
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "Eddie Gaedel, 3 feet 7 inches, batted for the St. Louis Browns against Detroit on August 19, 1951; he was smuggled in to keep the signing secret, wore number 1/8, was ordered to squat low and not to swing, had a strike zone described as 1.5 inches high, walked on four pitches and left to a standing ovation; the league voided the contract two days later: 'signs Eddie Gaedel in secret', 'the number 1/8', 'Crouch down low, and do not swing', 'about 1.5 inches high', 'Ball 1 ... Ball 4', 'the crowd stands up for him', '2 days later, the league cancels his contract'; checked 2026-12-23",
+    "source": "SABR, Eddie Gaedel (biography)",
+    "url": "https://sabr.org/bioproj/person/eddie-gaedel/"
+   },
+   {
+    "claim": "The shortest player in a big league game; his contract was voided two days after his debut and he retired with a flawless on-base percentage: 'He never bats again', 'a perfect record in the major leagues, on base every time'; checked 2026-12-23",
+    "source": "MLB.com, In one appearance, Eddie Gaedel made history",
+    "url": "https://www.mlb.com/news/in-one-appearance-eddie-gaedel-made-history/c-145266976"
+   },
+   {
+    "claim": "A baseball measures 9 to 9.25 inches round, so 2.86 to 2.94 inches across: 'A baseball is almost 3'; checked 2026-12-23",
+    "source": "Official Baseball Rules, Rule 3.01 (own calculation of the diameter)",
+    "url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/wqn5ah4c3qtivwx3jatm.pdf"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
