@@ -1,0 +1,34 @@
+{
+  "id": "prisoner",
+  "format": "blender",
+  "profile": "long",
+  "overlay": "doc",
+  "title": "prisoner",
+  "description": "",
+  "tags": [],
+  "hashtags": [],
+  "sources": [],
+  "overrides": {
+    "video": {
+      "fps": 24
+    },
+    "voice": {
+      "tail": 50.6
+    },
+    "blender": {
+      "render": {
+        "samples": 40,
+        "view_transform": "AgX",
+        "look": "AgX - High Contrast"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "film",
+      "text": "The tractor is ready.",
+      "highlight": [],
+      "fx": []
+    }
+  ]
+}
