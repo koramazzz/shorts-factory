@@ -1,15 +1,19 @@
 {
  "id": "sport-goaltend",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-goaltend.py",
  "commit": "945e425b9a943cece74557828cd02103b11d5157",
  "created": "2026-12-22T19:39:07+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-22T22:13:11+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T00:08:10+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-goaltend/blender.mp4",
+  "ref": "261936ab73becdb7f3fa9eedef1d95ce2aa42552",
+  "render_seconds": 6875.2
+ },
  "video": {
   "width": 1080,
   "height": 1920,
