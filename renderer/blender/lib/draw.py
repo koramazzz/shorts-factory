@@ -1,10 +1,12 @@
-"""What a scene draws over its set: glowing lines, trails, arrows and see-through markers."""
+"""What a scene draws over its set: glowing lines, trails, arrows, lettering and see-through markers."""
 import math
 
 import bpy
 
 from . import mesh
 from .nodes import material
+
+TEXT = {"sizePerCap": 1.38, "bold": 0.012, "extrudeM": 0.01}      # the built-in font: its size for a cap height of 1, its weight
 
 
 def glow(name, look):
@@ -53,6 +55,17 @@ def reveal_targets(obj):
 def sphere(name, radius, mat, rings=24, segments=32):
     profile = [(-radius * math.cos(math.pi * i / rings), radius * math.sin(math.pi * i / rings)) for i in range(rings + 1)]
     return mesh.lathe(name, profile, segments, mat)
+
+
+def text(name, body, height, at, mat):
+    """Upright lettering of cap height `height`, facing -Y, centred on at (x, y, z)."""
+    data = bpy.data.curves.new(name, "FONT")
+    data.body, data.size, data.align_x, data.align_y = body, height * TEXT["sizePerCap"], "CENTER", "CENTER"
+    data.offset, data.extrude = TEXT["bold"] * height, TEXT["extrudeM"]
+    data.materials.append(mat)
+    obj = mesh.link(bpy.data.objects.new(name, data))
+    obj.location, obj.rotation_euler = at, (math.pi / 2, 0.0, 0.0)
+    return obj
 
 
 def arrow(name, length, shaft, head, mat, segments=24):

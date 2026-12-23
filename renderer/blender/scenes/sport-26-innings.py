@@ -80,17 +80,6 @@ def _ink(name, color, strength):
     return material(name, lambda g: g.principled(Base_Color=(*color, 1), Roughness=0.6, Emission_Color=(*color, 1), Emission_Strength=strength))
 
 
-def _digit(name, text, height, at, mat):
-    """A painted number standing up, facing home plate, centred on at (x, y, z)."""
-    data = bpy.data.curves.new(name, "FONT")
-    data.body, data.size, data.align_x, data.align_y = text, height * 1.38, "CENTER", "CENTER"
-    data.offset, data.extrude = 0.012 * height, 0.01
-    data.materials.append(mat)
-    obj = mesh.link(bpy.data.objects.new(name, data))
-    obj.location, obj.rotation_euler = at, (math.pi / 2, 0.0, 0.0)
-    return obj
-
-
 class Scoreboard:
     """26 innings in a row, Brooklyn over Boston; fill(t) paints the late innings one after another."""
 
@@ -106,10 +95,10 @@ class Scoreboard:
         ink, run = _ink("ink", B["ink"], B["inkGlow"]), _ink("run", B["run"], B["runGlow"])
         self.late = []
         for i in range(1, self.n + 1):
-            _digit(f"inning {i}", str(i), B["headM"], (self.x(i), front, B["headZ"]), ink)
+            draw.text(f"inning {i}", str(i), B["headM"], (self.x(i), front, B["headZ"]), ink)
             for half, z in zip(("top", "bottom"), B["rowsZ"]):
                 scored = B["runs"].get((half, i), 0)
-                obj = _digit(f"{half} {i}", str(scored), B["digitM"], (self.x(i), front, z), run if scored else ink)
+                obj = draw.text(f"{half} {i}", str(scored), B["digitM"], (self.x(i), front, z), run if scored else ink)
                 if i > B["early"]:
                     self.late.append((obj, (i - B["early"] - 1 + (half == "bottom") * 0.5) / (self.n - B["early"])))
         self.span = [when(timing, B[k]) for k in ("from", "to")]
