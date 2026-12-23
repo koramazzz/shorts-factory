@@ -180,6 +180,20 @@ and mix stay in CI. Every other format keeps Kokoro in CI.
      queue); the new job replaces the old. Failed compose (status composing, topic still in
      rendering): fix it, then run the Render workflow by hand with topic=topics/rendering/<id>.
 
+## Long videos
+
+The channel's direction since 23 December 2026: horizontal YouTube videos of 8 to 10 minutes that tell
+several sports stories, made with the full `yt-*` workflow (niche data, title and thumbnail, scored
+hook, script, plan). A long video is made in parts of about a minute, each an ordinary blender topic
+with `"profile": "long"` (config `profiles.long`: 1920x1080, calmer voice, no burned-in captions) and
+`"overlay": "story"` (`renderer/scenes/story.js`: name plates and the score strip). A part stays
+near a minute so its render fits the worker's time limit.
+
+- Frame for the wide picture: the camera's field of view is vertical, so shots go closer (22 to 38
+  degrees), change every 3 to 5 seconds, and what is shown is what that sentence says.
+- Men who hold one pose are statues (`lib/statue.py`: one shared mesh per pose), so a crowded field
+  stays light; only men who move keep their skeleton.
+
 Sports rights (these protect the channel): no broadcast or league footage; no league, team,
 sponsor or event logos; no team names, numbers or real team colour schemes on kits; no likeness of
 real athletes (faces, signature looks): people are only the generic faceless figure in a neutral
