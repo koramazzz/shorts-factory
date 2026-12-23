@@ -1,0 +1,207 @@
+{
+  "id": "sport-24-seconds",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "Why the NBA Shot Clock Is Exactly 24 Seconds",
+  "description": "November 22, 1950: Fort Wayne beats Minneapolis 19-18, still the lowest score in NBA history. With no shot clock, a team could just hold the ball.\nSyracuse owner Danny Biasone and his general manager Leo Ferris looked at the games people enjoyed: about 60 shots per team, 120 in all. A game is 48 minutes, or 2,880 seconds. 2,880 divided by 120 is 24. The clock arrived for the 1954-55 season, and scoring went from 79.5 to 93.1 points a team.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+    "#shorts",
+    "#nba",
+    "#basketball",
+    "#shotclock",
+    "#nbahistory"
+  ],
+  "tags": [
+    "why is the shot clock 24 seconds",
+    "nba shot clock history",
+    "danny biasone",
+    "leo ferris",
+    "lowest scoring nba game",
+    "19-18 nba game",
+    "fort wayne pistons minneapolis lakers 1950",
+    "nba rules explained",
+    "nba history",
+    "basketball rules",
+    "basketball shorts"
+  ],
+  "pronounce": {
+    "1950": "nineteen fifty",
+    "1954": "nineteen fifty-four",
+    "Biasone": "Bee-a-zone"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "NBA teams get exactly 24 seconds to shoot. Why 24, and not 20 or 30?",
+      "highlight": [
+        "24",
+        "20",
+        "30?"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "The shot clock",
+          "lines": [
+            "WHY 24?"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "text": "November 1950. Fort Wayne beats Minneapolis, 19 to 18. That is the final score.",
+      "highlight": [
+        "19",
+        "18.",
+        "final"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Fort",
+          "label": "Final score, 1950",
+          "lines": [
+            {
+              "text": "Fort Wayne 19",
+              "word": "19"
+            },
+            {
+              "text": "Minneapolis 18",
+              "word": "18."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stall",
+      "text": "There is no clock, so Fort Wayne just holds the ball. Minute after minute. The crowd boos.",
+      "highlight": [
+        "no",
+        "holds",
+        "boos."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "no",
+          "headline": "1950: no shot clock",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "text": "Then team owner Danny Biasone looks at the games he enjoyed. Each team took about 60 shots.",
+      "highlight": [
+        "biasone",
+        "60"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Danny",
+          "headline": "Danny Biasone",
+          "kicker": "Owner, Syracuse",
+          "y": 330,
+          "untilWord": "Each"
+        },
+        {
+          "kind": "stat",
+          "word": "60",
+          "value": 60,
+          "label": "shots per team",
+          "y": 360,
+          "from": 0,
+          "count": 0.6
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "text": "So 120 shots, in 48 minutes. That is 2,880 seconds. Divide it, and you get 24.",
+      "highlight": [
+        "120",
+        "2,880",
+        "24."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "120",
+          "label": "The napkin math",
+          "lines": [
+            {
+              "text": "48 minutes = 2,880 s",
+              "word": "2,880"
+            },
+            {
+              "text": "2,880 ÷ 120 shots",
+              "word": "Divide"
+            },
+            {
+              "text": "= 24 seconds",
+              "word": "24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "text": "In 1954, the clock arrives. Scoring jumps from 79 points a team to 93.",
+      "highlight": [
+        "1954,",
+        "79",
+        "93."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "93",
+          "value": 93,
+          "label": "points a team",
+          "y": 360,
+          "from": 79,
+          "count": 0.8
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So the next time that buzzer sounds, you will know why",
+      "highlight": [
+        "buzzer",
+        "why"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "On November 22, 1950 Fort Wayne held the ball for most of the game to beat Minneapolis 19-18 and the crowd was enraged; Biasone: teams took about 60 shots, 120 for both, in a 48-minute game, and 2,880 seconds divided by 120 is 24: '19 to 18', 'just holds the ball', 'Each team took about 60 shots', 'So 120 shots, in 48 minutes. That is 2,880 seconds. Divide it, and you get 24'; checked 2026-12-23",
+      "source": "Sports Illustrated Vault, In the Nick of Time",
+      "url": "https://vault.si.com/vault/1989/11/06/in-the-nick-of-time-thirty-five-years-ago-the-24-second-clock-was-created-the-invention-of-danny-biasone-a-bowling-alley-proprietor-and-owner-of-the-syracuse-nationals-the-clock-may-have-saved-pro-basketball-whose-fans-had-grow"
+    },
+    {
+      "claim": "Boos lined the Minneapolis Auditorium; it remains the lowest scoring game in league history: 'The crowd boos'; checked 2026-12-23",
+      "source": "Sports Illustrated, How the NBA Was Saved on the Back of a Napkin",
+      "url": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan"
+    },
+    {
+      "claim": "The clock was used from the 1954-55 season and scoring rose from 79.5 to 93.1 points a game: 'In 1954, the clock arrives', 'from 79 points a team to 93'; checked 2026-12-23",
+      "source": "NBA.com, Season Recap 1954-55",
+      "url": "https://www.nba.com/history/season-recap/1954-55"
+    },
+    {
+      "claim": "Biasone looked at the box scores of the games he enjoyed: 'looks at the games he enjoyed'; checked 2026-12-23",
+      "source": "Yardbarker, How long is the NBA shot clock?",
+      "url": "https://www.yardbarker.com/nba/articles/how_long_is_the_nba_shot_clock/s1_15524_29735417"
+    }
+  ]
+}
