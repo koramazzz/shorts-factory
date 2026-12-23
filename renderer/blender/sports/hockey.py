@@ -599,11 +599,12 @@ def skate_height():
     return LOOK["kit"]["holderM"][2] + LOOK["kit"]["bladeM"][2]
 
 
-def dress(fig):
-    """Hockey gear on a figure dressed in LOOK["outfit"]: helmet, gauntlet gloves and skates (a
-    holder and a steel blade under each boot), all in its accent but the steel."""
+def dress(fig, helmet=True):
+    """Hockey gear on a figure dressed in LOOK["outfit"]: helmet (none in the early NHL), gauntlet gloves
+    and skates (a holder and a steel blade under each boot), all in its accent but the steel."""
     K, accent = LOOK["kit"], fig.mats["accent"]
-    gear.helmet(fig, "helmet", K["helmet"], accent)
+    if helmet:
+        gear.helmet(fig, "helmet", K["helmet"], accent)
     steel = plain(f"{fig.name} steel", K["steel"], 0.2, Metallic=1.0)
     d = body()
     for side, S in (("_l", ".L"), ("_r", ".R")):
@@ -652,9 +653,9 @@ def puck_spot(stick, heel, toe_direction):
 class Skater:
     """A dressed figure with a stick, skating a route; its root height follows its bent legs."""
 
-    def __init__(self, name, height, kit):
+    def __init__(self, name, height, kit, helmet=True):
         self.fig = Figure(name, height=height, kit=kit, outfit=LOOK["outfit"])
-        dress(self.fig)
+        dress(self.fig, helmet)
         self.stick = Stick(name, self.fig.mats["accent"])
 
     def set(self, xy, heading, pose, stick_deg):
@@ -687,14 +688,16 @@ def wrist_shot(k):
 
 
 class Goalie:
-    """A goalkeeper: pads on his shins, a cage, a catching glove, and a blocker over his stick."""
+    """A goalkeeper: pads on his shins, a helmet with a cage (bare: neither), a catching glove, and a
+    blocker over his stick."""
 
-    def __init__(self, name, height, kit):
+    def __init__(self, name, height, kit, bare=False):
         self.fig = Figure(name, height=height, kit=kit, outfit=LOOK["outfit"])
         f, K = self.fig, LOOK["kit"]
-        dress(f)
-        _, centre, radii = gear.helmet(f, "mask", K["helmet"], f.mats["accent"])
-        gear.cage(f, "cage", centre, radii, K["cage"], f.mats["accent"])
+        dress(f, helmet=False)
+        if not bare:
+            _, centre, radii = gear.helmet(f, "mask", K["helmet"], f.mats["accent"])
+            gear.cage(f, "cage", centre, radii, K["cage"], f.mats["accent"])
         gear.mitt(f, "_l", K["catcher"], f.mats["accent"])
         P, B = K["pads"], K["blocker"]
         for side, S in (("_l", ".L"), ("_r", ".R")):
