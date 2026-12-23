@@ -3,7 +3,7 @@
  "status": "queued",
  "scene": "renderer/blender/scenes/outsmart-tractor.py",
  "commit": "78a0131642dd9eccd3cc7042a17a8a11d7669220",
- "created": "2026-12-23T09:46:27+00:00",
+ "created": "2026-12-23T08:20:00+00:00",
  "attempts": 0,
  "worker": null,
  "claimed_at": null,
