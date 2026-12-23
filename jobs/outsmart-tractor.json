@@ -1,6 +1,6 @@
 {
  "id": "outsmart-tractor",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/outsmart-tractor.py",
  "commit": "78a0131642dd9eccd3cc7042a17a8a11d7669220",
  "created": "2026-12-23T08:20:00+00:00",
@@ -361,5 +361,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T11:11:19+00:00"
 }
