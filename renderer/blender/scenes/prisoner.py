@@ -19,9 +19,9 @@ CFG = {
     "world": ((0.055, 0.085, 0.14), 0.10), "haze": {"density": 0.008, "anisotropy": 0.55, "color": (0.80, 0.88, 1.0), "boxM": (150.0, 150.0, 26.0)},
     # each shot's lights: position (m), watts, colour, size (m)
     "back": {"color": (0.72, 0.85, 1.0), "sizeM": 2.2, "spotDeg": 62.0}, "warm": {"color": (1.0, 0.62, 0.30), "sizeM": 1.0, "spotDeg": 75.0},
-    "lamps": {"at": [(-0.17, 1.50, 0.70), (0.17, 1.50, 0.70)], "watts": 260.0, "color": (1.0, 0.86, 0.62), "spotDeg": 58.0, "radiusM": 0.052, "glow": 60.0},
+    "lamps": {"at": [(-0.17, 1.50, 0.70), (0.17, 1.50, 0.70)], "watts": 900.0, "color": (1.0, 0.86, 0.62), "spotDeg": 58.0, "radiusM": 0.052, "glow": 60.0},
     "fStop": 2.2, "exposure": 0.0, "laneX": -22.86,
-    "flakes": {"count": 6500, "sizeM": (0.004, 0.012), "glow": 0.0, "fallMs": 1.5},
+    "flakes": {"count": 15000, "sizeM": (0.004, 0.013), "glow": 0.25, "fallMs": 1.5},
     "run": {"speedMs": 5.4}, "away": (0.0, 90.0, 0.0),
 }
 X = CFG["laneX"]
@@ -47,7 +47,10 @@ SHOTS = [
 ]
 for _i, _s in enumerate(SHOTS):
     _s["t"] = (round(sum(q["seconds"] for q in SHOTS[:_i]), 3), round(sum(q["seconds"] for q in SHOTS[:_i + 1]), 3))
-CLOTH = {"light": ((0.42, 0.43, 0.45), (0.05, 0.055, 0.07)), "dark": ((0.035, 0.05, 0.085), (0.03, 0.032, 0.04)), "coat": ((0.035, 0.04, 0.055), (0.035, 0.04, 0.055))}      # jersey, sleeves and legs
+PARKA = {"jersey": {"from": 0.495, "sleeve": 0.93, "collarDrop": -0.022, "offset": 0.046, "smooth": 60, "gap": 0.006, "folds": (0.011, 11.0), "solid": 0.004},
+         "pants": {"top": 0.573, "hem": 0.075, "offset": 0.024, "smooth": 30, "gap": 0.0054, "folds": (0.005, 12.0), "solid": 0.0016}}
+WOOL = {"cut": [(0, 0.052), (70, 0.02), (110, -0.03), (180, -0.05)], "brim": [(0, 0.012), (180, 0.012)], "pad": (0.014, 0.016, 0.022), "thickM": 0.012, "rows": 24, "segments": 64}
+CLOTH = {"light": ((0.42, 0.43, 0.45), (0.05, 0.055, 0.07)), "dark": ((0.035, 0.05, 0.085), (0.03, 0.032, 0.04)), "coat": ((0.055, 0.07, 0.10), (0.02, 0.022, 0.028)), "grounds": ((0.16, 0.10, 0.045), (0.03, 0.035, 0.05))}      # jersey, sleeves and legs
 ELBOWS = {"_l": (1.0, 0.1, -0.4), "_r": (-1.0, 0.1, -0.4)}
 COLD = [{"_l": (-0.074, -0.131, 0.665), "_r": (0.080, -0.153, 0.636)}, {"_l": (0.098, -0.022, 0.555), "_r": (-0.098, -0.022, 0.555)}, None]
 
@@ -117,11 +120,19 @@ class Film:
             for i, at in enumerate(spots):
                 self.men.append((g, i, self._statue(kit, (g + i) % 3).copy(f"man {g} {i}"), at, math.radians(facing_deg(facing))))
         self.kicker = dress(football.Player("kicker", 1.83, None).fig, "light")
-        self.coach = dress(Figure("coach", 1.80, None), "coat")
-        dress(self.tractor.driver, "coat")
-        gear.helmet(self.coach, "cap", TRACTOR["cap"], self.coach.mats["accent"])
+        self.coach = dress(Figure("coach", 1.80, None, outfit=PARKA), "coat")
+        self._driver()
+        for man, wool in ((self.coach, (0.02, 0.022, 0.03)), (self.tractor.driver, (0.20, 0.03, 0.025))):
+            gear.helmet(man, "wool hat", WOOL, material(f"{man.name} wool", lambda g, c=wool: g.principled(Base_Color=(*c, 1), Roughness=1.0)))
         self.focus = mesh.link(bpy.data.objects.new("focus", None))
         self.cam = camera.create(focus=self.focus, fstop=CFG["fStop"])
+
+    def _driver(self):
+        """The man on the tractor in a work coat, in place of the library's plain driver."""
+        old = self.tractor.driver
+        for obj in (*old.root.children_recursive, old.root):
+            bpy.data.objects.remove(obj)
+        self.tractor.driver = dress(Figure("henderson", TRACTOR["driver"]["heightM"], None, outfit=PARKA), "grounds")
 
     statues = {}
 

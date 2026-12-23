@@ -37,7 +37,9 @@ for query in want["search"]:
         ImageDraw.Draw(sheet).text((6, r * TILE[1] + 6), f"{c.id} {c.duration:.0f}s", fill="yellow", stroke_width=2, stroke_fill="black", font_size=20)
     sheet.save(out / f"{query.replace(' ', '-')}.jpg", quality=80)
 for clip_id in want["clips"]:
-    download(pixabay.by_id(clip_id, "video").file_url, out / f"{clip_id}.mp4", 300)
+    raw = download(pixabay.by_id(clip_id, "video").file_url, Path(f"/tmp/p/{clip_id}-raw.mp4"), 300)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-t", "25", "-an", "-vf", "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080",
+                    "-c:v", "libx264", "-crf", "19", "-maxrate", "16M", "-bufsize", "32M", str(out / f"{clip_id}.mp4")], check=True)
 for name, url in want["pictures"].items():
     r = requests.get(url, headers={"User-Agent": "shorts-factory/1.0 (github.com/koramazzz/shorts-factory)"}, timeout=60)
     r.raise_for_status(); (out / name).write_bytes(r.content)
