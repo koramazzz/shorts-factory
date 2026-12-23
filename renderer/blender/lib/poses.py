@@ -7,7 +7,7 @@ from .motion import ease
 
 REST = {}
 STAND = {"shoulder_l": (5, -8, 0), "shoulder_r": (5, 8, 0), "elbow_l": (-15, 0, 0), "elbow_r": (-15, 0, 0)}
-CELEBRATE = {"shoulder_l": (-165, -20, 0), "shoulder_r": (-165, 20, 0), "elbow_l": (-25, 0, 0), "elbow_r": (-25, 0, 0),
+CELEBRATE = {"shoulder_l": (-165, 22, 0), "shoulder_r": (-165, -22, 0), "elbow_l": (-25, 0, 0), "elbow_r": (-25, 0, 0),
              "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)}
 
 # a sprint: the left foot landing, then the right knee driving past it; the other half of the stride is
