@@ -1,14 +1,14 @@
 {
  "id": "prisoner",
- "status": "claimed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/prisoner.py",
  "commit": "9547da7c684c6b0fcd08fb24d04499710ce9806f",
  "created": "2026-12-23T13:00:03+00:00",
  "attempts": 2,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T13:35:56+00:00",
- "finished_at": "2026-12-23T13:35:34+00:00",
- "error": null,
+ "finished_at": "2026-12-23T13:36:23+00:00",
+ "error": "narration: python.exe exited 1:\nSampling:   3%|\u258e         | 33/1000 [00:01<00:23, 40.57it/s]\u2705 EOS token detected! Stopping generation at step 36\n\nSampling:   4%|\u258e         | 35/1000 [00:01<00:28, 33.36it/s]\nProcessing audio with duration 00:01.119\nscene 1 take 1/6: heard 4/4 words -> says the script\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 73, in <module>\n    sys.exit(main(sys.argv[1:]))\n             ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\__main__.py\", line 58, in main\n    narrate_job(json.loads(Path(argv[1]).read_text()), load_config(), Path(argv[2]))\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\blender.py\", line 61, in narrate_job\n    tl = timeline.build(topic, narration.scenes, no_footage, cfg[\"shots\"][\"cut_lead\"])\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\koram\\shorts-factory\\pipeline\\timeline.py\", line 78, in build\n    return {\"id\": topic[\"id\"], \"overlay\": topic[\"overlay\"], \"data\": topic.get(\"data\", {}),\n                                          ~~~~~^^^^^^^^^^^\nKeyError: 'overlay'",
  "clip": null,
  "video": {
   "width": 1920,
