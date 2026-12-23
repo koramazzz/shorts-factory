@@ -165,6 +165,7 @@
   };
 
   window.DOC = {
+    kinds: KINDS,                     // an overlay module may add its own (scenes/story.js)
     setup(k, style) { K = k; D = style.doc; },
     scene(t, scene, T) {
       K.backdrop(T, 1 - K.brollVisible(scene, t));
