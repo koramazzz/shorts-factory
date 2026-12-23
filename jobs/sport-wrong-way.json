@@ -1,15 +1,19 @@
 {
  "id": "sport-wrong-way",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-wrong-way.py",
  "commit": "4299bdb7d06e572d28efaa712d4ea243f362da99",
  "created": "2026-12-23T08:47:27+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T11:33:24+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T12:22:06+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-wrong-way/blender.mp4",
+  "ref": "ad8e489ceca61fc54105ef6c9560d7ccc33937da",
+  "render_seconds": 2894.1
+ },
  "video": {
   "width": 1080,
   "height": 1920,
