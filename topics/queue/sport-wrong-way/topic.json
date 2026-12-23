@@ -1,0 +1,248 @@
+{
+  "id": "sport-wrong-way",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "He Ran 66 Yards the Wrong Way",
+  "description": "October 25, 1964, San Francisco: Minnesota leads 27-17 in the fourth quarter. Defensive end Jim Marshall scoops up a fumble and runs 66 yards, all alone, into the end zone. His own end zone. He throws the ball away to celebrate, and San Francisco gets 2 points for a safety.\nMinnesota still won, 27-22. Marshall went on to a 20-year career.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#jimmarshall",
+    "#nflhistory"
+  ],
+  "tags": [
+    "wrong way run",
+    "jim marshall wrong way run",
+    "nfl player runs the wrong way",
+    "vikings 49ers 1964",
+    "funniest nfl plays",
+    "biggest nfl mistakes",
+    "what is a safety in football",
+    "nfl history",
+    "football fails",
+    "football rules explained",
+    "football shorts"
+  ],
+  "pronounce": {
+    "25": "twenty-fifth",
+    "1964": "nineteen sixty-four"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "He picks up a loose ball and runs 66 yards to the end zone. So why does the other team thank him?",
+      "highlight": [
+        "66",
+        "why",
+        "thank"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "All alone",
+          "lines": [
+            "66 YARDS"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "text": "October 25, 1964. Minnesota leads San Francisco by 10.",
+      "highlight": [
+        "1964.",
+        "10."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "October",
+          "label": "October 25, 1964",
+          "lines": [
+            {
+              "text": "Minnesota 27",
+              "word": "leads"
+            },
+            {
+              "text": "San Francisco 17",
+              "word": "Francisco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scoop",
+      "text": "San Francisco drops the ball. Jim Marshall scoops it up, and sees open grass.",
+      "highlight": [
+        "drops",
+        "marshall",
+        "open"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Jim",
+          "headline": "Jim Marshall",
+          "kicker": "Minnesota",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": "So he runs. The 50. The 20. Nobody is even chasing him.",
+      "highlight": [
+        "50.",
+        "20.",
+        "nobody"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "The 50",
+          "value": 50,
+          "label": "yard line",
+          "y": 360,
+          "from": 34,
+          "count": 0.5,
+          "untilWord": "The 20"
+        },
+        {
+          "kind": "stat",
+          "word": "The 20",
+          "value": 20,
+          "label": "yard line",
+          "y": 360,
+          "from": 50,
+          "count": 0.5
+        }
+      ]
+    },
+    {
+      "id": "yell",
+      "text": "On the sideline, his teammates run along, screaming: go back!",
+      "highlight": [
+        "teammates",
+        "back!"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "screaming",
+          "headline": "Go back!",
+          "kicker": "His own team",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "oops",
+      "text": "He throws the ball away to celebrate. Then an opponent pats his arm: thanks, Jim.",
+      "highlight": [
+        "celebrate.",
+        "thanks,"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "celebrate",
+          "headline": "Touchdown?",
+          "y": 330,
+          "untilWord": "Then"
+        },
+        {
+          "kind": "title",
+          "word": "thanks",
+          "headline": "Thanks, Jim.",
+          "kicker": "The other team",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "It is his own end zone. 2 points for San Francisco.",
+      "highlight": [
+        "own",
+        "2"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "own",
+          "label": "The wrong end zone",
+          "lines": [
+            {
+              "text": "Safety: 2 points",
+              "word": "2"
+            },
+            {
+              "text": "27 to 19",
+              "word": "Francisco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "Minnesota still wins, 27 to 22. Run fast, but look up first. Follow for more.",
+      "highlight": [
+        "27",
+        "look"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Minnesota",
+          "label": "Final",
+          "lines": [
+            {
+              "text": "Minnesota 27",
+              "word": "27"
+            },
+            {
+              "text": "San Francisco 22",
+              "word": "22."
+            }
+          ],
+          "untilWord": "Follow"
+        },
+        {
+          "kind": "follow",
+          "word": "Follow",
+          "text": "Follow for more",
+          "y": 1250
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "October 25, 1964 in San Francisco: the Vikings led 27-17 in the fourth quarter, Marshall recovered the 49ers' fumble, tossed the ball in celebration, a 49er patted him on the arm and said 'Thanks, Jim', and the Vikings won 27-22: 'leads San Francisco by 10 in the fourth quarter', 'throws the ball away to celebrate', 'pats his arm: thanks, Jim', 'Minnesota still wins, 27 to 22'; checked 2026-12-23",
+      "source": "NFL.com, NFL 100 Greatest Plays, No. 54",
+      "url": "https://nfl.com/100/originals/100-greatest/plays-54"
+    },
+    {
+      "claim": "He scooped up the fumble and raced 66 yards to the wrong end zone while his teammates ran down the far side of the field telling him to go back; 2 points for the 49ers: '66 yards', 'his teammates run along with him', 'go back', '2 points for San Francisco'; checked 2026-12-23",
+      "source": "49ers.com, 75 for 75: Marshall's Wrong-Way Run",
+      "url": "https://www.49ers.com/news/75-for-75-marshall-s-wrong-way-run"
+    },
+    {
+      "claim": "He looked around, apparently surprised that no one was chasing him: 'Nobody is even chasing him'; checked 2026-12-23",
+      "source": "NBC Sports, Jim Marshall's wrong-way run, 55 years later",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-marshalls-wrong-way-run-55-years-later"
+    },
+    {
+      "claim": "The scoring: 27-17, then the safety (66-yard) for 27-19, then a field goal for 27-22; a run of 66 yards to his own goal line starts at the San Francisco 34, so he passes the 50 and his own 20: '27 to 19', 'The 50. The 20.'; checked 2026-12-23",
+      "source": "Pro Football Reference, Minnesota Vikings at San Francisco 49ers, October 25th, 1964",
+      "url": "https://www.pro-football-reference.com/boxscores/196410250sfo.htm"
+    }
+  ]
+}
