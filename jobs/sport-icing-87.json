@@ -1,15 +1,19 @@
 {
  "id": "sport-icing-87",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-icing-87.py",
  "commit": "380016d56bbf099f1b83219a0ea4c1eed3a9194f",
  "created": "2026-12-22T22:23:41+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T01:31:08+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T02:42:11+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-icing-87/blender.mp4",
+  "ref": "e199089ae4cb9fbe5680c945bc9e6e9b4897c57a",
+  "render_seconds": 4236.5
+ },
  "video": {
   "width": 1080,
   "height": 1920,
