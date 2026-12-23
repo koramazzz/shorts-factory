@@ -32,8 +32,8 @@ voice, vr = sf.read(A / f"{VOICE}.wav"); LEAD, TAIL = 0.6, 4.2
 END = LEAD + len(voice) / vr + TAIL
 at = lambda phrase, n=0, shift=-0.12: LEAD + said(phrase, n) + shift
 CUTS = [   # when it starts, what it is, from which second of it
-    (0.0, "silhouette", 0.0), (at("woke up"), "clip:51771", 7.0), (at("his name"), "driver", 0.0), (at("and he's doing"), "clip:51771", 11.5),
-    (at("and today"), "clip:90453", 3.0), (at("drive"), "reveal", 0.0), (at("it's december"), "aerial", 0.0), (at("it has been"), "line", 0.0), (at("two field"), "posts", 0.0), (at("there's ice"), "foot", 0.0), (at("then"), "clip:90453", 13.0), (at("the new england coach"), "run", 0.0),
+    (0.0, "silhouette", 0.0), (at("woke up"), "clip:51771", 5.0), (at("his name"), "driver", 0.0), (at("and he's doing"), "clip:51771", 8.6),
+    (at("and today"), "clip:345020", 0.5), (at("drive"), "reveal", 0.0), (at("it's december"), "aerial", 0.0), (at("it has been"), "line", 0.0), (at("two field"), "posts", 0.0), (at("there's ice"), "foot", 0.0), (at("then"), "clip:90453", 3.0), (at("the new england coach"), "run", 0.0),
     (at("it's not"), "run to us", 0.0), (at("it's the guy"), "him", 0.0), (at("and he says"), "order", 0.0), (at("do something", 0, 0.35), "go", 0.3)]
 PLATES = [   # from, to, small line, big line
     (at("mark henderson"), at("and he's doing"), "THE MAN ON THE TRACTOR", "Mark Henderson, 24"), (at("15 years"), at("and today"), "SERVING", "15 years for burglary"),
@@ -83,7 +83,11 @@ def picture(kind, s, seconds):
         return cv2.convertScaleAbs(cv2.multiply(f, (0.80, 0.68, 0.58, 0)), alpha=0.95, beta=-12)
     if kind.startswith("clip:"):
         f = source(kind[5:]).at(s)
-        if kind != "clip:51771":
+        if kind == "clip:51771":                          # close on the bars, so they fill the picture; closer still the second time
+            z = 0.50 if s < 8.6 else 0.36; h, w = f.shape[:2]; cw, ch = int(w * z), int(h * z); k = int(w * 0.004 * (s - 5))
+            x, y = int(w * 0.50 - cw / 2) + k, int(h * 0.60 - ch / 2)
+            f = cv2.convertScaleAbs(cv2.resize(f[y:y + ch, x:x + cw], (W, H), interpolation=cv2.INTER_CUBIC), alpha=2.0)
+        else:
             g = cv2.cvtColor(cv2.cvtColor(f, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
             f = cv2.multiply(cv2.addWeighted(f, 0.3, g, 0.7, 0), (0.98, 0.86, 0.76, 0))
         return f
@@ -109,9 +113,10 @@ grains = [cv2.GaussianBlur(rng.normal(128, 15, (H, W)).astype(np.float32), (0, 0
 def plate_image(small, big):
     fs, fb = FONT(30, True), FONT(76, True)
     im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im)
-    d.text((132, 748), " ".join(small), font=fs, fill=(232, 74, 52, 255)); d.text((128, 784), big, font=fb, fill=(240, 240, 236, 255))
+    d.text((132, 748), " ".join(small), font=fs, fill=(255, 104, 80, 255)); d.text((128, 784), big, font=fb, fill=(240, 240, 236, 255))
     d.rectangle((104, 752, 110, 868), fill=(214, 60, 44, 255))
-    a = np.asarray(im); return a[..., 2::-1].copy(), a[..., 3]
+    a = np.asarray(im); shade = cv2.GaussianBlur(cv2.dilate(a[..., 3], np.ones((25, 25), np.uint8)), (0, 0), 28)
+    return a[..., 2::-1].copy(), a[..., 3], cv2.convertScaleAbs(shade, alpha=0.8)
 
 
 plates = [(a, b, *plate_image(s, t)) for a, b, s, t in PLATES]
@@ -119,9 +124,10 @@ plates = [(a, b, *plate_image(s, t)) for a, b, s, t in PLATES]
 
 def finish(f, t, k):
     f = cv2.multiply(bloom(f), vignette, scale=1 / 255)
-    for a, b, rgb, alpha in plates:
+    for a, b, rgb, alpha, shade in plates:
         if a <= t < b:
             o = min(1, (t - a) / 0.5, (b - t) / 0.3); m = cv2.merge([cv2.convertScaleAbs(alpha, alpha=o)] * 3)
+            f = cv2.multiply(f, 255 - cv2.merge([cv2.convertScaleAbs(shade, alpha=o)] * 3), scale=1 / 255)
             f = cv2.add(cv2.multiply(f, 255 - m, scale=1 / 255), cv2.multiply(rgb, m, scale=1 / 255))
     f = cv2.addWeighted(f, 1.0, cv2.merge([grains[k % 6]] * 3), 0.55, -0.55 * 128)
     bar = 108; f[:bar] = 0; f[-bar:] = 0                  # a 2.4:1 picture
@@ -151,7 +157,7 @@ def sound():
 
 wav = A / f"mix-{VOICE}.wav"; sf.write(wav, sound(), RATE)
 enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium",
-                        "-crf", "20", "-maxrate", "5M", "-bufsize", "10M", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
+                        "-crf", "20", "-maxrate", "5M", "-bufsize", "10M", "-pix_fmt", "yuv420p", "-af", "acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=4dB,loudnorm=I=-14:TP=-1.5:LRA=7", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 print("length", round(END, 1), [(round(a, 1), k) for a, k, _ in CUTS], flush=True)
 only = [float(x) for x in sys.argv[4].split(",")] if len(sys.argv) > 4 else None
 for k in range(int(END * FPS)) if only is None else [int(x * FPS) for x in only]:
