@@ -1,6 +1,6 @@
 {
  "id": "sport-snow-plow",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-snow-plow.py",
  "commit": "9090ee53f0d85e3f9abd58b473d65c745d67842c",
  "created": "2026-12-23T08:52:05+00:00",
@@ -324,5 +324,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T13:36:52+00:00"
 }
