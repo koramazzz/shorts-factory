@@ -17,8 +17,8 @@ for a,v in g['kicks']:
     n=int(.08*R); s=int(V(a)*R); x=np.arange(n)/R; k=v*(np.sin(2*np.pi*150*x*np.exp(-x*12))*np.exp(-x*55)+rng.normal(size=n)*.3*np.exp(-x*170)); kick[s:s+n]+=k[:max(0,N-s)]
 voice=np.zeros(N)
 if len(sys.argv)>3:
-    for i,at in json.load(open(sys.argv[3])):
-        a,r=sf.read(f"{sys.argv[4]}{i}.wav"); a=a if a.ndim==1 else a[:,0]; a=resample_poly(a,R,r); a/=np.abs(a).max(); s=int(at*R); e=min(N,s+len(a)); voice[s:e]+=a[:e-s]
-    voice=band(voice,130,7000); voice=np.tanh(voice*2.4)*.62
+    for i,at,level in json.load(open(sys.argv[3])):
+        a,r=sf.read(f"{sys.argv[4]}{i}.wav"); a=a if a.ndim==1 else a[:,0]; a=resample_poly(a,R,r); a=np.tanh(a/np.abs(a).max()*2.4)*level; s=int(at*R); e=min(N,s+len(a)); voice[s:e]+=a[:e-s]
+    voice=band(voice,130,7000); voice*=.62
 mix=voice*.72+crowd*(.38 if voice.any() else .8)+kick*.12
 mix=sosfilt(butter(4,9000,fs=R,output='sos'),mix)*env([(0,1),(T-.25,1),(T,0)]); sf.write(sys.argv[2],np.stack([mix]*2,1)*.8,R); print('seconds',round(T,1),'goal at',round(G,1), {a:round(V(a),2) for a in (2,3.3,4.5,7.9,8.8,10,10.8,11.5,12.4,13)})
