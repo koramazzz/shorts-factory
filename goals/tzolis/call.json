@@ -2,58 +2,53 @@
   "lines": [
     {
       "at": 0.15,
-      "text": "RICE! Goes LONG!",
-      "style": "English live television football commentator in a packed roaring stadium, loud and alert at once, fast, the last word stretched, something is on"
+      "text": "Rice... oh, that's a lovely long ball.",
+      "style": "English live television football commentator, mid-match and settled, warm, unhurried, half to himself, admiring the pass, quiet crowd"
     },
     {
-      "at": 2.1,
-      "text": "Zohliss is AWAY!",
-      "style": "English live television football commentator in a packed roaring stadium, excited, fast, voice lifting, the last word punched"
-    },
-    {
-      "at": 3.95,
-      "text": "Brings it DOWN!",
-      "style": "English live television football commentator in a packed roaring stadium, excited, admiring, quick, louder"
+      "at": 2.55,
+      "text": "Zohliss... brings it down BEAUTIFULLY!",
+      "style": "English live television football commentator, leaning in, pleased surprise, voice lifting on the last word, still controlled"
     },
     {
       "at": 4.75,
-      "text": "Gabriel... back to ZOHLISS!",
-      "style": "English live television football commentator in a packed roaring stadium, very fast, urgent, rising through the line to a shout"
+      "text": "Gabriel... gives it back.",
+      "style": "English live television football commentator, quicker and a little louder, sensing something is on, matter of fact but tense"
     },
     {
-      "at": 6.1,
-      "text": "Here he COMES!",
-      "style": "English live television football commentator in a packed roaring stadium, shouting, breathless, on his feet, higher"
+      "at": 5.75,
+      "text": "Zohliss, coming inside...",
+      "style": "English live television football commentator, urgent now, faster, pitch climbing, hanging on the last word as if holding his breath"
     },
     {
       "at": 6.95,
-      "text": "In the AREA!",
-      "style": "English live television football commentator in a packed roaring stadium, shouting louder and higher, frantic"
+      "text": "STILL going...",
+      "style": "English live television football commentator, breathless, higher, louder, on the edge of his seat, last word left hanging"
     },
     {
       "at": 7.62,
-      "text": "<shout> ZOHLIIISS!",
-      "style": "English live television football commentator in a packed roaring stadium, screaming the name at the very top of his voice"
+      "text": "<shout> he HITS it...",
+      "style": "English live television football commentator, shouting, very fast, pitch jumping up"
     },
     {
       "at": 8.15,
-      "text": "<scream> OHHHHHHH! WHAT A HIIIIT!",
-      "style": "English live television football commentator in a packed roaring stadium, completely losing his mind, screaming, hoarse, voice cracking, vowels stretched as long as his breath lasts"
+      "text": "<scream> OHHHHHHH! WHAT A GOAL!",
+      "style": "English live television football commentator, exploding, screaming with joy, completely losing himself, voice cracking, the first vowel held as long as his breath lasts"
     },
     {
       "at": 10.7,
       "text": "<shout> CHRISTOS ZOHLISS!",
-      "style": "English live television football commentator in a packed roaring stadium, ecstatic, screaming over the crowd, surname stretched"
+      "style": "English live television football commentator, ecstatic, roaring over a roaring stadium, surname stretched"
     },
     {
       "at": 12.4,
       "text": "The man from GREEEECE!",
-      "style": "English live television football commentator in a packed roaring stadium, ecstatic, still screaming, last word stretched long"
+      "style": "English live television football commentator, ecstatic, still roaring, last word stretched long"
     },
     {
       "at": 14.2,
-      "text": "And he is off the mark for Arsenal in the LEEEAGUE!",
-      "style": "English live television football commentator in a packed roaring stadium, ecstatic, roaring, held high, last word stretched long"
+      "text": "Off the mark for Arsenal in the LEEEAGUE!",
+      "style": "English live television football commentator, ecstatic, roaring, held high, then laughing with delight on the last word"
     }
   ],
   "takes": [
@@ -66,12 +61,8 @@
       "voice": "en-gb-training-1"
     },
     {
-      "name": "liverpool57",
-      "voice": "en-gb-podcaster-11"
-    },
-    {
-      "name": "fenrir",
-      "voice": "Fenrir"
+      "name": "winchester46b",
+      "voice": "en-gb-tutor-9"
     }
   ]
 }
