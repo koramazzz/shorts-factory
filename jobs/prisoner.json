@@ -1,15 +1,19 @@
 {
  "id": "prisoner",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/prisoner.py",
  "commit": "fa915364377213f7e980250acffa1ae1a60444ef",
  "created": "2026-12-23T16:49:28+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T16:50:07+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T18:04:10+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "prisoner/blender.mp4",
+  "ref": "3b5a4816b6b974f2736bec995d69a981794cc9cf",
+  "render_seconds": 4415.3
+ },
  "video": {
   "width": 1920,
   "height": 1080,
