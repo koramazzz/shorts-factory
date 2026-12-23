@@ -1,6 +1,6 @@
 {
  "id": "sport-26-innings",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-26-innings.py",
  "commit": "1dc347219d79e48caf31194c6724cf489a0e900a",
  "created": "2026-12-22T22:12:03+00:00",
@@ -321,5 +321,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T01:04:38+00:00"
 }
