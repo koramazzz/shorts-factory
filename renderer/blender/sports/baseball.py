@@ -498,9 +498,9 @@ class Batter:
         return self.fig.targets() + [(self.bat, ("location", "rotation_euler"))]
 
 
-def catcher():
+def catcher(kit=None):
     C = PLAYERS["catcher"]
-    fig = Figure("catcher", height=C["height"], location=C["at"], facing_deg=180.0)
+    fig = Figure("catcher", height=C["height"], kit=kit, location=C["at"], facing_deg=180.0)
     dress(fig, "catcher")
     fig.pose(POSES["catcher"])
     fig.plant(C["at"][2])
