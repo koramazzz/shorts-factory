@@ -1,6 +1,6 @@
 {
  "id": "sport-wrong-way",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-wrong-way.py",
  "commit": "4299bdb7d06e572d28efaa712d4ea243f362da99",
  "created": "2026-12-23T08:47:27+00:00",
@@ -369,5 +369,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T12:24:34+00:00"
 }
