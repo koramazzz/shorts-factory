@@ -1,15 +1,19 @@
 {
  "id": "sport-snow-plow",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-snow-plow.py",
  "commit": "9090ee53f0d85e3f9abd58b473d65c745d67842c",
  "created": "2026-12-23T08:52:05+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T12:22:19+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T13:34:18+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-snow-plow/blender.mp4",
+  "ref": "32408254db0c129fb8b62a386f032fd89065d4bf",
+  "render_seconds": 4288.6
+ },
  "video": {
   "width": 1080,
   "height": 1920,
