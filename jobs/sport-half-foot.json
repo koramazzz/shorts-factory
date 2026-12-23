@@ -1,15 +1,19 @@
 {
  "id": "sport-half-foot",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-half-foot.py",
  "commit": "8651721f7f400a23cae1a6b702bdc4e430ec95aa",
  "created": "2026-12-22T22:20:41+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T01:02:09+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T01:30:55+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-half-foot/blender.mp4",
+  "ref": "f626f42d1559e61024b716e179e3605692740659",
+  "render_seconds": 1691.3
+ },
  "video": {
   "width": 1080,
   "height": 1920,
