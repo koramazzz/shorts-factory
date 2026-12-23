@@ -1,0 +1,324 @@
+{
+ "id": "sport-snow-plow",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-snow-plow.py",
+ "commit": "9090ee53f0d85e3f9abd58b473d65c745d67842c",
+ "created": "2026-12-23T08:52:05+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-snow-plow",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "A Snowplow Won This NFL Game",
+  "description": "December 12, 1982, near Boston: New England and Miami are tied 0-0 in heavy snow with 4:45 left. New England wants to try a 33-yard field goal, and coach Ron Meyer sends in the man on the sweeper. Mark Henderson, on work release from prison, clears a spot for kicker John Smith. The kick is good, and it is the only score of the game: 3-0.\nMiami's coach, Don Shula, was furious. The tractor's driver was not worried.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+   "#shorts",
+   "#nfl",
+   "#football",
+   "#snowgame",
+   "#nflhistory"
+  ],
+  "tags": [
+   "snowplow game",
+   "snow plow game 1982",
+   "patriots dolphins snow game",
+   "mark henderson snowplow",
+   "john smith field goal",
+   "strangest nfl games",
+   "nfl snow games",
+   "don shula angry",
+   "nfl history",
+   "football in the snow",
+   "football shorts"
+  ],
+  "pronounce": {
+   "12": "twelfth",
+   "1982": "nineteen eighty-two"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "A tractor drives onto the field, in the middle of an NFL game. How did it decide who won?",
+    "highlight": [
+     "tractor",
+     "middle",
+     "won?"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "Mid-game",
+      "lines": [
+       "A TRACTOR"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ]
+   },
+   {
+    "id": "when",
+    "text": "December 12, 1982. New England against Miami, in the snow. Late in the game, it is still 0 to 0.",
+    "highlight": [
+     "1982.",
+     "snow.",
+     "0"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "December",
+      "label": "December 12, 1982",
+      "lines": [
+       {
+        "text": "New England 0, Miami 0",
+        "word": "0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "slip",
+    "text": "New England wants to try a 33-yard kick. But nobody can even see the grass.",
+    "highlight": [
+     "33-yard",
+     "grass."
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "33-yard",
+      "value": 33,
+      "label": "yards to the posts",
+      "y": 360,
+      "from": 0,
+      "count": 0.6
+     }
+    ]
+   },
+   {
+    "id": "plow",
+    "text": "So the coach waves at the man on the snow sweeper. He drives out and cleans 1 spot: right where the ball will go.",
+    "highlight": [
+     "coach",
+     "cleans",
+     "1"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "cleans",
+      "headline": "1 clean spot",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "kick",
+    "text": "Miami is screaming. The kick is up, and it is good. 3 to nothing.",
+    "highlight": [
+     "screaming.",
+     "good.",
+     "3"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "good",
+      "headline": "It's good!",
+      "y": 330,
+      "untilWord": "3"
+     },
+     {
+      "kind": "card",
+      "word": "3",
+      "label": "Final",
+      "lines": [
+       {
+        "text": "New England 3",
+        "word": "3"
+       },
+       {
+        "text": "Miami 0",
+        "word": "nothing"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "driver",
+    "text": "And the driver? Mark Henderson, a prisoner let out for the day to work here.",
+    "highlight": [
+     "henderson,",
+     "prisoner"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Mark",
+      "headline": "Mark Henderson",
+      "kicker": "The driver",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "close",
+    "text": "He said: what's the most they could do? Put me in jail? Follow for more.",
+    "highlight": [
+     "most",
+     "jail?"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "put",
+      "headline": "\"Put me in jail?\"",
+      "y": 330,
+      "untilWord": "Follow"
+     },
+     {
+      "kind": "follow",
+      "word": "Follow",
+      "text": "Follow for more",
+      "y": 1250
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "December 12, 1982, New England against Miami in snow, 0-0 with 4:45 left before a 33-yard field goal; coach Ron Meyer motioned to operator Mark Henderson, who drove a tractor with a snow sweeper across the field, veered left off the yard markers and cleared a patch for kicker John Smith; final 3-0: 'it is still 0 to 0', 'a 33-yard kick', 'the coach waves at the man on the snow sweeper', 'He drives out and cleans 1 spot', '3 to nothing'; checked 2026-12-23",
+    "source": "Wikipedia, Snowplow Game",
+    "url": "https://en.wikipedia.org/wiki/Snowplow_Game"
+   },
+   {
+    "claim": "Screams of protest from the Dolphins; Henderson: \"What's the most they could do? Put me in jail?\": 'Miami is screaming', 'what's the most they could do? Put me in jail?'; checked 2026-12-23",
+    "source": "ESPN Classic, December 12, 1982",
+    "url": "https://www.espn.com/classic/s/moment001212snowplow.html"
+   },
+   {
+    "claim": "Henderson was an inmate at nearby Walpole State Prison on work release; Smith, now with enough footing to attempt the kick, made it: 'a prisoner let out for the day to work here', 'nobody can even see the grass'; checked 2026-12-23",
+    "source": "Patriots.com, Top 10 most memorable games in Foxboro",
+    "url": "https://www.patriots.com/news/top-10-most-memorable-games-in-foxboro-1-121176"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
