@@ -1,15 +1,19 @@
 {
  "id": "sport-one-eighth",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-one-eighth.py",
  "commit": "f768dbfba3cfde38e9fac9429378af04c56480fd",
  "created": "2026-12-23T08:43:37+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-23T11:09:18+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-23T11:33:11+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-one-eighth/blender.mp4",
+  "ref": "204c3e5f0efa22f3bdd8c8f2d69a8404037b9f7c",
+  "render_seconds": 1406.0
+ },
  "video": {
   "width": 1080,
   "height": 1920,
