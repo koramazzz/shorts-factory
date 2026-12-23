@@ -37,7 +37,7 @@ CUTS = [   # when it starts, what it is, from which second of it
     (at("he's looking"), "looking", 0.0), (at("it's not"), "run to us", 0.0), (at("it's the guy"), "him", 0.0), (at("and he says"), "order", 0.0), (at("get on"), "says", 0.0), (at("and do"), "hears", 0.0), (at("do something", 0, 0.45), "go", 0.0)]
 PLATES = [   # from, to, small line, big line
     (at("mark henderson"), at("and he's doing"), "THE MAN ON THE TRACTOR", "Mark Henderson, 24"), (at("15 years"), at("and today"), "SERVING", "15 years for burglary"),
-    (at("december"), at("it has been"), "DECEMBER 12, 1982", "New England vs Miami"), (at("under"), at("the new england coach"), "UNDER 5 MINUTES LEFT", "0 – 0")]
+    (at("december"), at("it has been"), "DECEMBER 12, 1982", "New England vs Miami"), (at("under five"), at("he's looking"), "UNDER 5 MINUTES LEFT", "0 – 0")]
 def font(size, weight):
     f = ImageFont.truetype(str(next((A / "fonts").glob("*.ttf"))), size); f.set_variation_by_axes([82, weight] if f.get_variation_axes()[0]["maximum"] <= 100 else [weight, 82]); return f
 
