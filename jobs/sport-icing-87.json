@@ -1,6 +1,6 @@
 {
  "id": "sport-icing-87",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-icing-87.py",
  "commit": "380016d56bbf099f1b83219a0ea4c1eed3a9194f",
  "created": "2026-12-22T22:23:41+00:00",
@@ -334,5 +334,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T02:44:36+00:00"
 }
