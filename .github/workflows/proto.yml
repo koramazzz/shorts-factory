@@ -2,7 +2,7 @@ name: Prototype
 on:
   push:
     branches: [long-prototype]
-    paths: ["proto/want.json", "goals/prisoner/call.json"]
+    paths: ["proto/want.json", "proto/human.json", "goals/prisoner/call.json"]
 permissions:
   contents: write
 jobs:
@@ -25,3 +25,4 @@ jobs:
           changed="$(git diff --name-only HEAD~1)"
           if echo "$changed" | grep -q call.json; then python -m pipeline call goals/prisoner/call.json /tmp/call && publish call-prisoner /tmp/call; fi
           if echo "$changed" | grep -q want.json; then python proto/fetch.py /tmp/assets && publish proto-assets /tmp/assets; fi
+          if echo "$changed" | grep -q human.json; then python proto/human.py /tmp/human && publish proto-human /tmp/human; fi

@@ -1,0 +1,5 @@
+{
+ "base": "https://files.makehumancommunity.org/asset_packs",
+ "mirror": "https://files2.makehumancommunity.org/asset_packs",
+ "packs": ["makehuman_system_assets", "bodyparts05", "gloves01", "shoes01", "skins02"]
+}
