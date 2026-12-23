@@ -1,6 +1,6 @@
 """Light rigs. Stadium day: a clear physical sky with the sun as one warm lamp. Stadium evening: a physical dusk sky low behind the stands for the ambient and the
 glow on the horizon, and the floodlights as a few soft, high, warm-white sun lamps from round the
-field. Indoor arena: a dark hall lit by a grid of soft rectangular lamps hung over the floor.
+field. Overcast: a grey winter sky. Indoor arena: a dark hall lit by a grid of soft rectangular lamps hung over the floor.
 Azimuth 0 puts a lamp on the -Y side of the scene (behind home plate in the baseball kit),
 shining toward +Y; azimuths turn counter-clockwise seen from above."""
 import math
@@ -75,6 +75,29 @@ def stadium_day(rig=STADIUM_DAY):
     return stadium_evening(rig)
 
 
+OVERCAST = {
+    "sky": (0.50, 0.54, 0.60), "skyStrength": 1.15, "floodColor": (0.92, 0.96, 1.0), "floodAngleDeg": 70.0,
+    "floods": [{"azimuthDeg": 40, "elevationDeg": 62, "strength": 1.7}],
+}
+
+
+def _plain_world(name, color, strength):
+    w = bpy.data.worlds.new(name)
+    w.use_nodes = True
+    bg = w.node_tree.nodes["Background"]
+    bg.inputs["Color"].default_value, bg.inputs["Strength"].default_value = (*color, 1.0), strength
+    bpy.context.scene.world = w
+
+
+def overcast(rig=OVERCAST):
+    """A grey winter day: an even cloudy sky, and one very soft lamp for the shadows' direction."""
+    _plain_world("clouds", rig["sky"], rig["skyStrength"])
+    lamps = floodlights(rig["floods"], rig["floodColor"])
+    for lamp in lamps:
+        lamp.data.angle = math.radians(rig["floodAngleDeg"])
+    return lamps
+
+
 INDOOR_ARENA = {
     "world": (0.004, 0.004, 0.005), "worldStrength": 1.0,
     "lamps": {"grid": (3, 4), "spacingM": (7.0, 8.0), "heightM": 13.0, "sizeM": (3.0, 1.6), "watts": 1100.0},
@@ -85,12 +108,7 @@ INDOOR_ARENA = {
 def indoor_arena(rig=INDOOR_ARENA):
     """Overhead lamps in a grid centred over the origin, shining straight down; pass a modified copy
     of INDOOR_ARENA to change the grid, height or power."""
-    w = bpy.data.worlds.new("hall")
-    w.use_nodes = True
-    bg = w.node_tree.nodes["Background"]
-    bg.inputs["Color"].default_value = (*rig["world"], 1.0)
-    bg.inputs["Strength"].default_value = rig["worldStrength"]
-    bpy.context.scene.world = w
+    _plain_world("hall", rig["world"], rig["worldStrength"])
     L = rig["lamps"]
     (nx, ny), (sx, sy) = L["grid"], L["spacingM"]
     lamps = []
