@@ -1,6 +1,6 @@
 {
  "id": "sport-one-eighth",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-one-eighth.py",
  "commit": "f768dbfba3cfde38e9fac9429378af04c56480fd",
  "created": "2026-12-23T08:43:37+00:00",
@@ -343,5 +343,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T11:35:27+00:00"
 }
