@@ -232,7 +232,7 @@ class Figure:
         egg.scale = [r * self.h for r in C["radii"]]
         egg.location = Vector(d["skull_centre"] * self.h) + Vector((0.0, 0.0, C["lift"] * self.h))
         self._subsurf(egg, 1)
-        self.hang(egg, "head")
+        self.head = self.hang(egg, "head")
 
     @staticmethod
     def _apply_modifiers(obj):
@@ -313,6 +313,13 @@ class Figure:
         local = m.inverted() @ Vector(target)
         self.skeleton.reach(side, list(local), list(m.to_3x3().inverted() @ Vector(pole)), limb)
         self._apply()
+
+    def hands_to(self, spots: dict, elbows: dict):
+        """Put his wrists at spots ({side: (x, y, z)} in his own frame, fractions of his height: hands
+        on hips, arms crossed), each elbow toward its direction there. Pose and place him first."""
+        frame = self.root.matrix_basis.copy()
+        for side, spot in spots.items():
+            self.reach(side, frame @ (Vector(spot) * self.h), frame.to_3x3() @ Vector(elbows[side]))
 
     def _apply(self):
         """Turn the armature's pose bones to the skeleton's pose (quaternions kept on one side

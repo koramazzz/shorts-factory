@@ -9,6 +9,7 @@ import numpy as np
 from mathutils import Matrix, Vector
 
 from . import mesh
+from .figure import LOOK
 from .skeleton import RIG
 
 
@@ -85,6 +86,40 @@ def cage(fig, name, centre, radii, spec, mat):
             p.co = (*q, 1.0)
     data.materials.append(mat)
     obj = mesh.link(bpy.data.objects.new(data.name, data))
+    fig.hang(obj, "head")
+    return obj
+
+
+def face_mask(fig, name, spec, mat):
+    """A plain moulded mask over the front of the head, spec gap off the face: from spec spanZ (below
+    and above the eyes) and spanDeg either side, with an opening (an ellipse: angle, height, half
+    width in degrees, half height) for each of spec holes."""
+    centre, (rx, ry, rz) = Vector(fig.head.location), (r + spec["gap"] for r in fig.head.scale)
+    low, high = spec["spanZ"]
+    across, up = spec["grid"]
+    verts, faces, at = [], [], []
+    for i in range(up + 1):
+        z = low + (high - low) * i / up
+        deep = rz * (LOOK["egg"]["chin"] if z < 0 else 1.0)
+        round_ = math.sqrt(max(0.0, 1.0 - (z / deep) ** 2))
+        narrow = 1.0 - spec["taper"] * (2 * i / up - 1) ** 2               # its outline rounds off at brow and chin
+        for j in range(across + 1):
+            deg = (2 * j / across - 1) * spec["spanDeg"] * narrow
+            a = math.radians(deg)
+            verts.append(centre + Vector((math.sin(a) * rx * round_, -math.cos(a) * ry * round_, z)))
+            at.append((deg, z))
+    n = across + 1
+    for i in range(up):
+        for j in range(across):
+            corners = (i * n + j, i * n + j + 1, (i + 1) * n + j + 1, (i + 1) * n + j)
+            deg, z = (sum(at[c][k] for c in corners) / 4 for k in (0, 1))
+            if all(((deg - d) / w) ** 2 + ((z - h) / t) ** 2 > 1 for d, h, w, t in spec["holes"]):
+                faces.append(corners)
+    obj = mesh.mesh_object(f"{fig.name} {name}", verts, faces, mat)
+    solid = obj.modifiers.new("thickness", "SOLIDIFY")
+    solid.thickness, solid.offset = spec["thickM"], 1.0
+    sub = obj.modifiers.new("smooth", "SUBSURF")
+    sub.levels = sub.render_levels = 1
     fig.hang(obj, "head")
     return obj
 
