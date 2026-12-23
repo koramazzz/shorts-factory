@@ -1,0 +1,207 @@
+{
+  "id": "sport-first-mask",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "The Night an NHL Goalie Refused to Play Without a Mask",
+  "description": "November 1, 1959, New York: a shot by Andy Bathgate hits Montreal goalie Jacques Plante in the face. 7 stitches later he tells his coach, Toe Blake, that he will only go back in with the mask he wears in practice. There is no backup goalie, so Blake gives in. Montreal wins 3-1, and Plante does not lose any of his first 11 games in the mask.\nHe was not the very first (Clint Benedict tried one in 1930), but he was the first to keep it on.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#hockey",
+    "#nhl",
+    "#jacquesplante",
+    "#nhlhistory"
+  ],
+  "tags": [
+    "first goalie mask",
+    "jacques plante mask",
+    "why do goalies wear masks",
+    "goalie without a mask",
+    "nhl history 1959",
+    "toe blake",
+    "andy bathgate shot",
+    "old time hockey",
+    "hockey history",
+    "nhl goalie",
+    "hockey shorts"
+  ],
+  "pronounce": {
+    "1": "first",
+    "1959": "nineteen fifty-nine",
+    "Plante": "Plont"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "NHL goalies used to stop the puck with nothing on their face. What changed it in one night?",
+      "highlight": [
+        "nothing",
+        "one"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "NHL goalies",
+          "lines": [
+            "NO MASK"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ]
+    },
+    {
+      "id": "shot",
+      "text": "November 1, 1959, in New York. A hard shot hits Montreal goalie Jacques Plante in the face.",
+      "highlight": [
+        "1959,",
+        "plante,",
+        "face."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "November",
+          "label": "November 1, 1959",
+          "lines": [
+            {
+              "text": "Jacques Plante",
+              "word": "Jacques"
+            },
+            {
+              "text": "Hit in the face",
+              "word": "face"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": "He needs 7 stitches. And in those days, teams have no backup goalie.",
+      "highlight": [
+        "7",
+        "no"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "7",
+          "label": "In the dressing room",
+          "lines": [
+            {
+              "text": "7 stitches",
+              "word": "7"
+            },
+            {
+              "text": "Backup goalies: 0",
+              "word": "backup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": "Plante owns a mask, but only for practice. His coach hates it. So Plante says: no mask, no game.",
+      "highlight": [
+        "practice.",
+        "hates",
+        "no"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "mask",
+          "headline": "His practice mask",
+          "y": 330,
+          "untilWord": "no mask"
+        },
+        {
+          "kind": "title",
+          "word": "no mask",
+          "headline": "No mask, no game.",
+          "kicker": "Plante",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": "The coach gives in. Plante skates back out with it on, and Montreal wins.",
+      "highlight": [
+        "back",
+        "wins."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Montreal",
+          "label": "Final",
+          "lines": [
+            {
+              "text": "Montreal 3",
+              "word": "Montreal"
+            },
+            {
+              "text": "New York 1",
+              "word": "wins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "streak",
+      "text": "He keeps it on. His first 11 games in the mask? Not a single loss.",
+      "highlight": [
+        "11",
+        "not"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "11",
+          "value": 11,
+          "label": "games, 0 losses",
+          "y": 360,
+          "from": 0,
+          "count": 0.8
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Today, every goalie wears one. It is hard to believe that",
+      "highlight": [
+        "every"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "every",
+          "headline": "Today: everyone",
+          "y": 330
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Early in the first period a hard shot by the Rangers' Andy Bathgate struck Plante in the face; he received seven stitches, told coach Toe Blake he would not return without the mask he wore in practice, and without a backup goalie Blake relented; Plante went 10-0-1 in the mask that November: 'hits him in the face', '7 stitches', 'no backup goalie', 'only for practice', 'His coach hates it', 'no mask, no game', 'The coach gives in', 'His first 11 games in the mask? Not a single loss'; checked 2026-12-23",
+      "source": "ESPN Classic, Plante don the mask",
+      "url": "https://www.espn.com/classic/s/add_plante_jacques.html"
+    },
+    {
+      "claim": "November 1, 1959, Madison Square Garden: Montreal won 3-1, the beginning of a 10-0-1 streak with Plante in goal for all 11 games: 'November 1, 1959, in New York', 'Montreal wins' (3-1); checked 2026-12-23",
+      "source": "NHL.com, Jacques Plante becomes first goalie to wear mask",
+      "url": "https://www.nhl.com/news/jacques-plante-becomes-first-goalie-to-wear-mask-290431748"
+    },
+    {
+      "claim": "Plante was not the first goaltender to wear a mask but the first in the NHL to wear it for good: 'NHL goalies used to stop the puck with nothing on their face. What changed it in one night?'; checked 2026-12-23",
+      "source": "NHL.com, Jacques Plante: 100 Greatest NHL Players",
+      "url": "https://www.nhl.com/news/jacques-plante-100-greatest-nhl-hockey-players-284177320"
+    }
+  ]
+}
