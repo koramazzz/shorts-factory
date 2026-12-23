@@ -10,93 +10,93 @@
   "videos": {
     "planets-gap": {
       "youtube": {
-        "status": "published"
+        "status": "deleted"
       },
       "tiktok": {
-        "status": "published"
+        "status": "deleted"
       },
       "instagram": {
         "status": "published"
       },
       "facebook": {
-        "status": "published"
+        "status": "deleted"
       },
       "published_title": "7 Planets, 1 Moon Gap: Do They Fit?"
     },
     "sun-scale": {
       "youtube": {
-        "status": "published"
+        "status": "deleted"
       },
       "tiktok": {
-        "status": "published"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "published",
+        "status": "deleted",
         "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
       },
       "facebook": {
-        "status": "published",
+        "status": "deleted",
         "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
       },
       "published_title": "Sun as a Basketball: Next Star 6,930 km"
     },
     "water-ball": {
       "youtube": {
-        "status": "published"
+        "status": "deleted"
       },
       "tiktok": {
-        "status": "published"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "published"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "published"
+        "status": "deleted"
       }
     },
     "mariana-everest": {
       "youtube": {
-        "status": "published"
+        "status": "deleted"
       },
       "tiktok": {
-        "status": "published"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "published"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "published"
+        "status": "deleted"
       }
     },
     "iss-sunrises": {
       "youtube": {
-        "status": "published"
+        "status": "deleted"
       },
       "tiktok": {
-        "status": "published"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "published",
+        "status": "deleted",
         "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
       },
       "facebook": {
-        "status": "published",
+        "status": "deleted",
         "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
       }
     },
     "lightning-sun": {
       "youtube": {
-        "status": "published"
+        "status": "deleted"
       },
       "tiktok": {
-        "status": "published"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "published",
+        "status": "deleted",
         "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
       },
       "facebook": {
-        "status": "published",
+        "status": "deleted",
         "note": "has views in the 7 Dec daily report (reports/latest.json); missing from the Business Suite list checked on 8 Dec"
       }
     },
@@ -104,7 +104,7 @@
       "slot": "2026-12-08T17:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/kzP1DMKq7ZA"
       },
       "tiktok": {
@@ -115,27 +115,27 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "ice-ship": {
       "slot": "2026-12-08T20:00:00+03:00",
       "format": "ai",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/NufjR6X0jQQ",
         "note": "YouTube slot moved to 2026-12-18T17:00+03:00 (original slot passed during the upload limit)"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "AI-generated label on"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec for 18 Dec 23:00 (its 8 Dec slot had passed), on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec for 18 Dec 23:00 (its 8 Dec slot had passed), on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
       }
     },
@@ -143,24 +143,24 @@
       "slot": "2026-12-08T23:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/YEPHavsWBZo"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "angel-steps": {
       "slot": "2026-12-09T02:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/0U8RBBxoPEY",
         "note": "YouTube slot moved to 2026-12-18T20:00+03:00 (original slot passed during the upload limit)"
       },
@@ -168,51 +168,51 @@
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "squid-eye": {
       "slot": "2026-12-09T14:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/I5o2mlrWM-A"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "banana-clone": {
       "slot": "2026-12-09T17:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/UoQ3UQdyhBU"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "cash-stack": {
       "slot": "2026-12-09T20:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/UD1nsoywVmM"
       },
       "tiktok": {
@@ -222,31 +222,31 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "bee-jar": {
       "slot": "2026-12-09T23:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/LNYEsfl9lrY"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "people-circle": {
       "slot": "2026-12-10T02:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/EyVfVslt_mc"
       },
       "tiktok": {
@@ -256,24 +256,24 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "cloud-weight": {
       "slot": "2026-12-10T14:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/8hxcF0fySCI"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "fastball": {
@@ -297,58 +297,58 @@
       "slot": "2026-12-10T20:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/Oq_WIL36YHg"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "cleo-moon": {
       "slot": "2026-12-10T23:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/T0Yp9OP5Qlo"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "fish-memory": {
       "slot": "2026-12-11T02:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/wZt3EFT-6cY"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "blind-spot": {
       "slot": "2026-12-11T14:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/LFJEUq7LHR8"
       },
       "tiktok": {
@@ -358,31 +358,31 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "ice-canyon": {
       "slot": "2026-12-11T17:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/cXpD5DE4m0g"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "gold-cube": {
       "slot": "2026-12-11T20:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/5eebSzrXPZ0"
       },
       "tiktok": {
@@ -392,38 +392,38 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "iguana-raft": {
       "slot": "2026-12-11T23:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/aWPub74TCMQ"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "gravity-tunnel": {
       "slot": "2026-12-12T02:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/tFl7jw0HroE"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
         "status": "scheduled"
@@ -433,24 +433,24 @@
       "slot": "2026-12-12T14:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/RS3MENzTOg0"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "microwave": {
       "slot": "2026-12-12T17:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/Srme2yC0jdc"
       },
       "tiktok": {
@@ -460,31 +460,31 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "no-birds": {
       "slot": "2026-12-12T20:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/x4aJCKpDHtA"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "wall-moon": {
       "slot": "2026-12-12T23:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/96VBVUjBPpI"
       },
       "tiktok": {
@@ -494,65 +494,65 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "olive-press": {
       "slot": "2026-12-13T02:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/AQDjB4SolEQ"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "shadow-earth": {
       "slot": "2026-12-13T14:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/AHaxG5cHySc"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "phantom-jam": {
       "slot": "2026-12-13T17:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/WbuY6Z_nrAk"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "ear-chain": {
       "slot": "2026-12-13T20:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/QsUN3Zjh5VM"
       },
       "tiktok": {
@@ -562,25 +562,25 @@
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "proto-tower": {
       "slot": "2026-12-13T23:00:00+03:00",
       "format": "ai",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/fMJ1HuvgrMI"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec at the 13 Dec 23:00 slot, on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec at the 13 Dec 23:00 slot, on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
       }
     },
@@ -588,7 +588,7 @@
       "slot": "2026-12-14T02:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/OjzwfCgRTbI"
       },
       "tiktok": {
@@ -605,18 +605,18 @@
       "slot": "2026-12-14T14:00:00+03:00",
       "format": "ai",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/96vbwE_thEU"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec at the 14 Dec 14:00 slot, on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec at the 14 Dec 14:00 slot, on Omer's request; no AI label option there, so the caption says 'AI-generated visuals.' and Omer adds the AI label in the app after it posts"
       }
     },
@@ -624,171 +624,171 @@
       "slot": "2026-12-14T17:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/Q9Q1VVVrFc0"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "rainbow-ring": {
       "slot": "2026-12-14T20:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/xpnr8URI8Q4"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "big-digger": {
       "slot": "2026-12-14T23:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/u2dMXUrfrwg"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "rogue-wave": {
       "slot": "2026-12-15T02:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/9iulPjsF43c"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "toilet-swirl": {
       "slot": "2026-12-15T14:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/Jqtml23deUE"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "sea-cable": {
       "slot": "2026-12-15T17:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/baivQXk8Ohw"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "paper-fold": {
       "slot": "2026-12-15T20:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/mZC-3ZCnutA"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "sky-river": {
       "slot": "2026-12-15T23:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/EVp3wSWyB7A"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "jet-wing": {
       "slot": "2026-12-16T02:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/GoDzRcIwKE4"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "steak-sear": {
       "slot": "2026-12-16T14:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/VFxkqsKug7I"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -796,35 +796,35 @@
       "slot": "2026-12-16T17:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/LROxCrnnlL8"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "chameleon-color": {
       "slot": "2026-12-16T20:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/8gsbSYVvCZg"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -832,18 +832,18 @@
       "slot": "2026-12-16T23:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/K4QJePRa5NI"
       },
       "tiktok": {
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -851,18 +851,18 @@
       "slot": "2026-12-17T02:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/05702aE25OI"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -870,35 +870,35 @@
       "slot": "2026-12-17T14:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/w8a-f8VO89E"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
         "status": "scheduled"
       },
       "facebook": {
-        "status": "scheduled"
+        "status": "deleted"
       }
     },
     "tulip-virus": {
       "slot": "2026-12-17T17:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/-pC0E93kqgc"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -906,18 +906,18 @@
       "slot": "2026-12-17T23:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/lACUh2NIg7M"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -925,18 +925,18 @@
       "slot": "2026-12-18T14:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/gfc8WlK6g1g"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -944,19 +944,19 @@
       "slot": "2026-12-18T20:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/iAQtK81nHes",
         "note": "YouTube slot 2026-12-19T02:00+03:00: 20:00 there is taken by angel-steps (moved by the 9 Dec backlog session); description over 5,000 characters, source excerpts shortened (every source name and link kept)"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -964,7 +964,7 @@
       "slot": "2026-12-19T14:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/SJG3pwbYmD8",
         "note": "description over 5,000 characters: script quotes dropped from the source lines (every source name and link kept); scheduled back to back with other footage videos on Omer's request"
       },
@@ -972,11 +972,11 @@
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "Business Suite"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "Business Suite"
       }
     },
@@ -984,19 +984,19 @@
       "slot": "2026-12-17T20:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/kJp20JAvOEM",
         "note": "description: angle brackets in source math replaced with words (YouTube rejects < and >)"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -1004,18 +1004,18 @@
       "slot": "2026-12-18T02:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/ayub-myvi0k"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -1023,19 +1023,19 @@
       "slot": "2026-12-18T17:00:00+03:00",
       "format": "3d",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/cU4zYTDUjD8",
         "note": "YouTube slot 2026-12-18T23:00+03:00: 17:00 there is taken by ice-ship (moved by the 9 Dec backlog session)"
       },
       "tiktok": {
-        "status": "scheduled"
+        "status": "deleted"
       },
       "instagram": {
         "status": "scheduled",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "scheduled in Business Suite on 11 Dec (upload works again)"
       }
     },
@@ -1043,7 +1043,7 @@
       "slot": "2026-12-19T17:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/eTT4YDQAoPE",
         "note": "description over 5,000 characters: long quotes in the source lines shortened (every source name and link kept); scheduled back to back with other footage videos on Omer's request"
       },
@@ -1051,11 +1051,11 @@
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "Business Suite"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "Business Suite"
       }
     },
@@ -1063,7 +1063,7 @@
       "slot": "2026-12-19T20:00:00+03:00",
       "format": "footage",
       "youtube": {
-        "status": "scheduled",
+        "status": "deleted",
         "link": "https://youtube.com/shorts/xkCbUUGpGM8",
         "note": "scheduled back to back with other footage videos on Omer's request"
       },
@@ -1071,11 +1071,11 @@
         "status": "scheduled"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "Business Suite"
       },
       "facebook": {
-        "status": "scheduled",
+        "status": "deleted",
         "note": "Business Suite"
       }
     },
@@ -1498,7 +1498,7 @@
       }
     }
   },
-  "updated": "2026-12-23T15:07:00+00:00",
+  "updated": "2026-12-23T17:11:35+00:00",
   "notes": [
     "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
     "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
@@ -1515,6 +1515,7 @@
     "15 Dec 08:51-09:00 UTC: no new releases (61 releases, all in the ledger), topics/queue is absent/empty and the nightly Render run (15 Dec 03:37 UTC) rendered nothing, so no platform was opened and nothing was scheduled. The schedule still ends at 19 Dec 20:00; every free slot from 19 Dec 23:00 to 25 Dec needs new renders.",
     "22 Dec: from today only 3D (blender) sports videos, 5 a day (Omer). Slots Istanbul 14:00, 17:00, 20:00, 23:00, 02:00. The Business Suite Reels composer drops the caption: after scheduling, add it with Gonderiyi yonet > (Reels videosunu / Gonderiyi) duzenle on each Instagram and Facebook post, then check the list; done for all 18 posts below.",
     "24-26 Dec: 8 videos scheduled on 4 platforms on 23 Dec; Meta captions were kept this time",
-    "26 Dec: 5 shorts scheduled on 4 platforms. Meta dropped every caption at first save; re-entered through edit and seen in the list."
+    "26 Dec: 5 shorts scheduled on 4 platforms. Meta dropped every caption at first save; re-entered through edit and seen in the list.",
+    "23 Dec 2026: the owner had the old science and history videos under 500 (YouTube), 1000 (Instagram, Facebook) and 100 (TikTok) views deleted; sports kept. Facebook and TikTok keep them in the trash for 30 days."
   ]
 }
