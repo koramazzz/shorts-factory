@@ -71,7 +71,7 @@ def render(topic: dict, cfg, tl: dict, samples, rate: int, footage: list) -> Pat
 
     log.info("audio")
     mix_path = work / "mix.wav"
-    sf.write(mix_path, audio.mix(samples, rate, tl, cfg), cfg["video"]["audio_rate"])
+    sf.write(mix_path, audio.mix(samples, rate, tl, cfg, topic), cfg["video"]["audio_rate"])
 
     video = compose.finish(scene_files, mix_path, out_dir / f"{topic['id']}.mp4", cfg)
     used = [name for name, path in textures.items() if path]

@@ -2,6 +2,8 @@
 licensing questions."""
 import numpy as np
 
+from . import ambience
+
 
 def midi_hz(note: float) -> float:
     return 440.0 * 2 ** ((note - 69) / 12)
@@ -60,7 +62,8 @@ def resample(audio: np.ndarray, src: int, dst: int) -> np.ndarray:
     return np.interp(np.arange(n) / dst, np.arange(len(audio)) / src, audio)
 
 
-def mix(voice: np.ndarray, voice_rate: int, timeline: dict, cfg) -> np.ndarray:
+def mix(voice: np.ndarray, voice_rate: int, timeline: dict, cfg, topic: dict = None) -> np.ndarray:
+    """The narration over its music, with the scenes' effects and the sounds the topic asks for."""
     rate, m, fx = cfg["video"]["audio_rate"], cfg["music"], cfg["fx"]
     voice = resample(voice, voice_rate, rate)
     voice = voice * cfg["voice"]["peak"] / max(1e-9, np.abs(voice).max())
@@ -76,6 +79,9 @@ def mix(voice: np.ndarray, voice_rate: int, timeline: dict, cfg) -> np.ndarray:
             start = max(0, int((scene["start"] + cue["at"] - lead) * rate))
             end = min(total, start + len(samples))
             out[start:end] += samples[: end - start]
+
+    if topic:
+        out += ambience.track(topic, timeline, cfg["ambience"], total, rate)
 
     fade = int(m["fade_out"] * rate)
     out[-fade:] *= np.linspace(1, 0, fade)
