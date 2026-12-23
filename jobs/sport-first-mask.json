@@ -1,6 +1,6 @@
 {
  "id": "sport-first-mask",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-first-mask.py",
  "commit": "0ea9504020ce4e97a76bd651fb3711a72e5867bb",
  "created": "2026-12-23T08:24:58+00:00",
@@ -328,5 +328,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T09:21:38+00:00"
 }
