@@ -1,6 +1,6 @@
 {
  "id": "sport-half-foot",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-half-foot.py",
  "commit": "8651721f7f400a23cae1a6b702bdc4e430ec95aa",
  "created": "2026-12-22T22:20:41+00:00",
@@ -357,5 +357,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-23T01:33:12+00:00"
 }
