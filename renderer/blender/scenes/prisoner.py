@@ -1,7 +1,8 @@
-"""prisoner (prototype): the 1982 snow game told as a night story. Five shots on fixed seconds, lit
-from behind through falling snow and haze, so men read as silhouettes."""
+"""prisoner (prototype): the 1982 snow game told as a night story, first half: from the prison to the coach's order. Shots
+on fixed seconds, lit from behind through falling snow and haze. prisoner_2.py is the second half, on the same film set."""
 import math
 
+import bmesh
 import bpy
 from mathutils import Vector
 
@@ -23,7 +24,12 @@ CFG = {
     "lamps": {"at": [(-0.17, 1.50, 0.70), (0.17, 1.50, 0.70)], "watts": 900.0, "color": (1.0, 0.86, 0.62), "spotDeg": 58.0, "radiusM": 0.052, "glow": 60.0},
     "fStop": 2.2, "exposure": 0.0, "laneX": -22.86,
     "flakes": {"count": 15000, "sizeM": (0.004, 0.013), "glow": 0.25, "fallMs": 1.5},
+    "bank": {"radiusM": 0.065, "points": 260, "jitterM": (-0.045, 0.05)}, "spray": {"count": 420, "sizeM": (0.003, 0.012)},
     "run": {"speedMs": 5.4}, "away": (0.0, 90.0, 0.0),
+    # the stadium behind everything: banks of floodlights on the rim (out of focus they are discs of light), the crowd just lit
+    "banks": {"at": [(-52, 63), (-18, 65), (16, 65), (50, 63), (-52, -63), (-18, -65), (16, -65), (50, -63), (-73, 26), (-73, -26), (73, 26), (73, -26)], "zM": 23.0,
+              "grid": (7, 2), "gapM": 1.25, "lampM": 0.40, "color": (0.80, 0.90, 1.0), "glow": 26.0},
+    "stands": {"at": [(0, 24, 58), (0, -24, -58), (-34, 0, 0), (34, 0, 0)], "zM": 20.0, "watts": 16000.0, "color": (0.62, 0.76, 1.0), "sizeM": 34.0},
 }
 X = CFG["laneX"]
 # seconds, eye from/to, look from/to, vertical field of view, focus point, back light (from, watts), warm light (from, watts)
@@ -51,15 +57,38 @@ SHOTS = [
     shot("order", 1.6, ((X + 1.5, -34.2, 1.90), (X + 1.4, -34.0, 1.87)), ((X - 0.35, -28.0, 1.30), (X - 0.35, -28.0, 1.30)), 31.0, ((X - 5.0, -10.0, 13.0), 27000.0), ((X + 5.0, -36.0, 4.0), 420.0), focus=(X - 0.75, -28.4, 1.5)),
     shot("says", 2.2, ((X - 0.10, -30.6, 1.52), (X - 0.14, -30.4, 1.54)), ((X - 0.75, -28.3, HEAD - 0.06), (X - 0.75, -28.3, HEAD - 0.05)), 10.0, ((X - 6.0, -14.0, 11.0), 24000.0), ((X + 1.5, -30.9, 2.2), 480.0), face=("coach", 0.05)),
     shot("hears", 2.1, ((X - 0.80, -29.55, 1.44), (X - 0.74, -29.70, 1.44)), ((X, -31.40, 1.50), (X, -31.42, 1.51)), 8.5, ((X + 4.0, -41.0, 8.0), 22000.0), ((X - 2.4, -29.0, 2.2), 480.0), face=("henderson", 0.04)),
-    shot("go", 5.0, ((X - 1.9, -12.0, 0.50), (X - 1.7, -12.6, 0.55)), ((X, -24.0, 0.85), (X, -18.0, 0.80)), 24.0, ((X + 5.0, -44.0, 13.0), 46000.0), ((X - 9.0, -22.0, 4.0), 300.0)),
+    shot("go", 2.6, ((X - 1.9, -12.0, 0.50), (X - 1.7, -12.6, 0.55)), ((X, -24.0, 0.85), (X, -18.0, 0.80)), 24.0, ((X + 5.0, -44.0, 13.0), 46000.0), ((X - 9.0, -22.0, 4.0), 300.0)),
 ]
-for _i, _s in enumerate(SHOTS):
-    _s["t"] = (round(sum(q["seconds"] for q in SHOTS[:_i]), 3), round(sum(q["seconds"] for q in SHOTS[:_i + 1]), 3))
+
+
+def on_clock(shots):
+    """Give each shot its start and end, one after the other."""
+    at = 0.0
+    for q in shots:
+        q["t"] = (round(at, 3), round(at + q["seconds"], 3)); at += q["seconds"]
+    return shots
+
+
+on_clock(SHOTS)
+# the men who only stand: uniform, pose (None: against the cold), places, facing
+CROWD = [
+    ("light", None, [(-28.6, -4.6), (-28.3, -2.2), (-28.7, 0.4), (-28.2, 2.6), (-28.8, 5.0)], (-1.0, 0.1)),
+    ("dark", None, [(-31.2, -3.4), (-31.6, -0.8), (-31.0, 1.6), (-31.5, 4.0), (-33.0, 6.4)], (1.0, 0.0)),
+    ("light", None, [(-10.4, -28.4), (-8.4, -28.9), (-6.0, -28.5), (-3.8, -28.8), (-1.6, -28.3), (0.8, -28.9), (3.0, -28.5), (-12.4, -28.8), (-14.6, -28.4), (5.2, -28.8)], (0.0, 1.0)),
+]
 WOOL = {"cut": [(0, 0.048), (50, 0.040), (80, 0.016), (110, -0.014), (180, -0.050)], "brim": [(0, 0.008), (180, 0.008)], "pad": (0.010, 0.011, 0.026), "full": 0.80, "thickM": 0.009, "rows": 24, "segments": 64}
-CLOTH = {"light": ((0.42, 0.45, 0.50), (0.05, 0.055, 0.07)), "dark": ((0.035, 0.05, 0.085), (0.03, 0.032, 0.04))}      # jersey, sleeves and legs
-TINTS = {"coach": {"clothes": (0.42, 0.50, 0.78), "brows": (0.8, 0.7, 0.6)}, "henderson": {"clothes": (1.0, 0.80, 0.55), "brows": (1.1, 0.8, 0.55)}}
+CLOTH = {   # two neutral uniforms, nobody's real colours
+    "light": {"jersey": (0.52, 0.54, 0.57), "pants": (0.045, 0.05, 0.06), "sleeves": (0.06, 0.065, 0.075), "socks": (0.50, 0.51, 0.53),
+              "stripe": (0.045, 0.05, 0.06), "gloves": (0.012, 0.012, 0.014), "helmet": (0.055, 0.06, 0.072)},
+    "dark": {"jersey": (0.030, 0.042, 0.075), "pants": (0.36, 0.37, 0.39), "sleeves": (0.30, 0.31, 0.33), "socks": (0.030, 0.042, 0.075),
+             "stripe": (0.52, 0.53, 0.55), "gloves": (0.012, 0.012, 0.014), "helmet": (0.030, 0.036, 0.055)}}
+# where the stripes run: socks (heights) and jersey sleeves (shares of the arm), fractions; the pants' seam (how far to the side)
+STRIPES = {"socks": (0.200, 0.226), "sleeve": (0.33, 0.40), "seam": 0.93, "glove": 0.97, "armR": 0.085}
+FOLDS = {"jersey": 0.016, "pants": 0.013, "sleeves": 0.007, "socks": 0.005, "stripe": 0.010, "gloves": 0.004}      # how deep the cloth creases, metres
+TINTS = {"coach": {"clothes": (0.62, 0.66, 0.80), "hair": (0.45, 0.36, 0.30), "brows": (0.8, 0.7, 0.6)}, "henderson": {"clothes": (1.0, 0.80, 0.55), "brows": (1.1, 0.8, 0.55)}}
 FACES = ("player1", "player2", "player3")
 ELBOWS = {"_l": (1.0, 0.1, -0.4), "_r": (-1.0, 0.1, -0.4)}
+STILL = {"block": football.POSES["block"], "cheer": poses.CELEBRATE}
 COLD = [{"_l": (-0.074, -0.131, 0.665), "_r": (0.080, -0.153, 0.636)}, {"_l": (0.098, -0.022, 0.555), "_r": (-0.098, -0.022, 0.555)}, None]
 
 
@@ -94,19 +123,86 @@ def knit(g, color):
     return g.principled(Base_Color=g.mix((height, 0), (*dark, 1), (*color, 1)), Roughness=1.0, Sheen_Weight=0.6, Normal=(g.bump((height, 0), 0.7, 0.004), "Normal"))
 
 
+def player(name, height, cloth, person):
+    """A player in a winter uniform."""
+    man = football.Player(name, height, accent=CLOTH[cloth]["helmet"], person=person, outfit=football.WINTER)
+    dress(man.fig, cloth)
+    return man
+
+
 def dress(fig, cloth):
-    """Winter clothes: the figure's arms and legs in cloth too; only its face and hands' owner stays pale."""
-    jersey, limbs = CLOTH[cloth]
-    paint = {"jersey": fabric(f"{fig.name} jersey", jersey), "limbs": fabric(f"{fig.name} limbs", limbs)}
+    """A player's uniform in real cloth: jersey with a sleeve stripe, pants with a seam, sleeves, gloves and striped socks."""
+    paint = {k: fabric(f"{cloth} {k}", CLOTH[cloth][k], depth) for k, depth in FOLDS.items()}
     for obj in fig.root.children_recursive:
-        if obj.type != "MESH" or (fig.person and obj in fig.person.parts.values()) or obj is fig.head:
-            continue
-        for slot in obj.material_slots:
-            if slot.material == fig.mats["vinyl"]:
-                slot.material = paint["limbs"]
-            elif slot.material == fig.mats["kit"]:
-                slot.material = paint["jersey"]
+        used = {slot.material for slot in obj.material_slots}
+        worn = obj.name.split(" ")[-1].split(".")[0]
+        if fig.mats["kit"] in used:
+            _paint(obj, fig, [paint[worn], paint["stripe"]], _on_seam if worn == "pants" else _on_sleeve)
+        elif fig.mats["vinyl"] in used and worn == "body":
+            _paint(obj, fig, [paint["sleeves"], paint["gloves"], paint["socks"], paint["stripe"]], _under)
+        elif worn == "shoe":
+            obj.material_slots[0].material = paint["gloves"]
     return fig
+
+
+def _paint(obj, fig, mats, which):
+    """Give each face of obj, a mesh in its rest pose, one of mats: which(centre as a fraction of height, normal, arm share).
+    The mesh is first cut along the stripes' edges, so they are clean."""
+    obj.data.materials.clear()
+    for m in mats:
+        obj.data.materials.append(m)
+    head = {b.name: b.head_local.copy() for b in fig.root.data.bones}
+    arms = {side: (head[f"upperarm01{side}"], head[f"wrist{side}"] - head[f"upperarm01{side}"]) for side in (".L", ".R")}
+
+    def arm_share(p):
+        a, arm = arms[".L" if p.x > 0 else ".R"]
+        along = (p - a).dot(arm) / arm.length_squared
+        return along if (p - a - arm * along).length < STRIPES["armR"] * fig.h else -1.0
+
+    def cut(chosen, at, normal):
+        faces = [f for f in bm.faces if chosen(f.calc_center_median())]
+        bmesh.ops.bisect_plane(bm, geom=list({g for f in faces for g in (f, *f.edges, *f.verts)}), plane_co=at, plane_no=normal, dist=1e-5)
+
+    bm = bmesh.new(); bm.from_mesh(obj.data)
+    for z in STRIPES["socks"]:
+        cut(lambda c: c.z < 0.3 * fig.h, (0.0, 0.0, z * fig.h), (0.0, 0.0, 1.0))
+    for side, (a, arm) in arms.items():
+        for share in (*STRIPES["sleeve"], STRIPES["glove"]):
+            cut(lambda c: (c.x > 0) == (side == ".L") and arm_share(c) > 0.2, a + arm * share, arm)
+    bm.to_mesh(obj.data); bm.free()
+    for f in obj.data.polygons:
+        f.material_index = which(f.center / fig.h, f.normal, arm_share(f.center))
+
+
+def _on_seam(c, n, arm):
+    return int(abs(n.x) > STRIPES["seam"] and c.x * n.x > 0)
+
+
+def _on_sleeve(c, n, arm):
+    return int(STRIPES["sleeve"][0] < arm < STRIPES["sleeve"][1])
+
+
+def _under(c, n, arm):
+    if c.z > 0.35:
+        return int(arm > STRIPES["glove"])
+    return 3 if STRIPES["socks"][0] < c.z < STRIPES["socks"][1] else 2
+
+
+def _stadium_lights():
+    """The floodlight banks on the rim and the light that falls on the crowd (kept out of the haze)."""
+    B, S = CFG["banks"], CFG["stands"]
+    glow = draw.glow("floodlight", {"color": B["color"], "strength": B["glow"], "alpha": 1.0})
+    for x, y in B["at"]:
+        along = (0, 1) if abs(x) > 70 else (1, 0)
+        for i in range(B["grid"][0]):
+            for j in range(B["grid"][1]):
+                off = (i - (B["grid"][0] - 1) / 2) * B["gapM"]
+                lamp = draw.sphere(f"flood {x} {y} {i} {j}", B["lampM"], glow, 8, 12)
+                lamp.location = (x + along[0] * off, y + along[1] * off, B["zM"] + j * B["gapM"])
+    for x, y0, y in S["at"]:
+        data = bpy.data.lights.new("stands", "AREA"); data.energy, data.color, data.size = S["watts"], S["color"], S["sizeM"]
+        obj = mesh.link(bpy.data.objects.new("stands", data)); obj.visible_volume_scatter = False
+        _aim(obj, (x, y0, S["zM"]), (x if y else (72 if x > 0 else -72), y, 9.0))
 
 
 def blink(s, *times):
@@ -115,14 +211,22 @@ def blink(s, *times):
 
 
 class Film:
+    """The set, the cast and the camera of the night; a half gives its shots and acts them out (play)."""
+    shots, crowd, lane_to = SHOTS, CROWD, 1.3
+
+    @staticmethod
+    def lane(y):
+        """x of the middle of the swept lane at y."""
+        return X
+
     def __init__(self):
         football.field()
         w = bpy.data.worlds.new("night"); w.use_nodes = True
         w.node_tree.nodes["Background"].inputs["Color"].default_value, w.node_tree.nodes["Background"].inputs["Strength"].default_value = (*CFG["world"][0], 1), CFG["world"][1]
         bpy.context.scene.world = w
-        _haze()
-        SNOW["flakes"].update(CFG["flakes"])
-        self.snow, self.fall, self.tractor = Snowfield(lambda y: X, -30.0, 1.3, 1.75), Snowfall(), Tractor(lambda y: X)
+        _haze(); _stadium_lights()
+        SNOW["flakes"].update(CFG["flakes"]); SNOW["bank"].update(CFG["bank"]); TRACTOR["spray"].update(CFG["spray"])
+        self.snow, self.fall, self.tractor = Snowfield(self.lane, -30.0, self.lane_to, 1.75), Snowfall(), Tractor(self.lane)
         self.back, self.warm = _spot("back", CFG["back"]), _spot("warm", CFG["warm"])
         L = CFG["lamps"]
         glow = draw.glow("headlamp", {"color": L["color"], "strength": L["glow"], "alpha": 1.0})
@@ -135,19 +239,23 @@ class Film:
             disc = draw.sphere(f"disc {i}", L["radiusM"], glow, 12, 16); disc.location, disc.parent = at, self.tractor.root
             self.lamps.append(lamp); self.discs.append(disc)
         self.men = []
-        for g, (kit, spots, facing) in enumerate([
-                ("light", [(-28.6, -4.6), (-28.3, -2.2), (-28.7, 0.4), (-28.2, 2.6), (-28.8, 5.0)], (-1.0, 0.1)),
-                ("dark", [(-31.2, -3.4), (-31.6, -0.8), (-31.0, 1.6), (-31.5, 4.0), (-33.0, 6.4)], (1.0, 0.0)),
-                ("dark", [(-10.4, -28.4), (-8.4, -28.9), (-6.0, -28.5), (-3.8, -28.8), (-1.6, -28.3), (0.8, -28.9), (3.0, -28.5), (-12.4, -28.8), (-14.6, -28.4), (5.2, -28.8)], (0.0, 1.0))]):
+        for g, (kit, pose, spots, facing) in enumerate(self.crowd):
             for i, at in enumerate(spots):
-                self.men.append((g, i, self._statue(kit, (g + i) % 3).copy(f"man {g} {i}"), at, math.radians(facing_deg(facing))))
-        self.kicker = dress(football.Player("kicker", 1.83, None, person="player2").fig, "light")
-        self.coach = Figure("coach", 1.80, person="coach", tints=TINTS["coach"])
+                self.men.append((g, i, self._statue(kit, (g + i) % 3, pose).copy(f"man {g} {i}"), at, math.radians(facing_deg(facing))))
+        self.faces = {}
+        self.acting = self.cast()
         self._driver()
-        for man, wool in ((self.coach, (0.02, 0.022, 0.03)), (self.tractor.driver, (0.20, 0.03, 0.025))):
-            gear.helmet(man, "wool hat", WOOL, material(f"{man.name} wool", lambda g, c=wool: knit(g, c)))
+        gear.helmet(self.tractor.driver, "wool hat", WOOL, material("red wool", lambda g: knit(g, (0.20, 0.03, 0.025))))
+        self.faces["henderson"] = self.tractor.driver
         self.focus = mesh.link(bpy.data.objects.new("focus", None))
         self.cam = camera.create(focus=self.focus, fstop=CFG["fStop"])
+
+    def cast(self):
+        """The men who act in this half (besides the driver); returns them."""
+        self.kicker = player("kicker", 1.83, "light", "player2").fig
+        self.coach = Figure("coach", 1.80, person="coach", tints=TINTS["coach"])
+        self.faces.update(coach=self.coach, kicker=self.kicker)
+        return [self.kicker, self.coach]
 
     def _driver(self):
         """The man on the tractor in a work coat, in place of the library's plain driver."""
@@ -158,39 +266,59 @@ class Film:
 
     statues = {}
 
-    def _statue(self, kit, cold):
-        if (kit, cold) not in self.statues:
-            fig = dress(football.Player(f"statue {len(self.statues)}", 1.88, None, person=FACES[cold]).fig, kit)
-            fig.pose(football.POSES["stance"])
-            if COLD[cold]:
+    def _statue(self, kit, cold, pose=None):
+        """A player standing for good: in a pose, or against the cold in one of three ways."""
+        if (kit, cold, pose) not in self.statues:
+            fig = player(f"statue {len(self.statues)}", 1.88, kit, FACES[cold]).fig
+            fig.pose(STILL[pose] if pose else football.POSES["stance"])
+            if COLD[cold] and not pose:
                 fig.hands_to(COLD[cold], ELBOWS)
             fig.plant()
-            self.statues[(kit, cold)] = Statue(fig)
-        return self.statues[(kit, cold)]
+            self.statues[(kit, cold, pose)] = Statue(fig)
+        return self.statues[(kit, cold, pose)]
 
     def update(self, t):
-        shot = next(s for s in reversed(SHOTS) if t >= s["t"][0])
-        sid, k = shot["id"], progress(t, *shot["t"])
-        s = t - shot["t"][0]
-        eye, look = lerp3(*shot["eye"], ease(k)), lerp3(*shot["look"], ease(k))
-        running, stopped = sid.startswith("run"), sid == "looking"
-        x = -4.0 if stopped else (6.0 if sid == "run" else -2.0) - CFG["run"]["speedMs"] * s * 0.95
-        on = (x, SIDE, 0.0) if shot["on"] else (0.0, 0.0, 0.0)
-        eye, look = ([a + b for a, b in zip(p, on)] for p in (eye, look))
-        # the tractor waits with its lamps off, lights them when it is told to go, then comes at us
-        lit = 1.0 if sid == "go" else 0.0
+        shot = next(s for s in reversed(self.shots) if t >= s["t"][0])
+        k, s = progress(t, *shot["t"]), t - shot["t"][0]
+        on = self.play(shot["id"], s, k, t)
+        eye, look = ([a + b for a, b in zip(lerp3(*shot[p], ease(k)), on)] for p in ("eye", "look"))
+        if shot["face"]:
+            who, below = shot["face"]
+            focus = self.faces[who].face(); look = (focus[0], focus[1], focus[2] - below)
+        else:
+            focus = shot["focus"] or look
+        camera.aim(self.cam, eye, look, shot["fov"])
+        self.focus.location = focus
+        self.fall.update(t, lerp3(eye, look, min(1.0, 9.0 / math.dist(eye, look))))
+        for lamp, key in ((self.back, "back"), (self.warm, "warm")):
+            at, watts = shot[key]
+            _aim(lamp, [a + b for a, b in zip(at, on)], look); lamp.data.energy = watts
+
+    def tractor_at(self, y, t, going, lit=None, clean=-30.0):
+        """The tractor at y on its lane, its brush turning when it is going, and the lane clean behind it (standing: clean up
+        to `clean`); its lamps are lit when it is going, or as `lit` says."""
+        lit = going if lit is None else lit
         for lamp, disc in zip(self.lamps, self.discs):
             lamp.data.energy = CFG["lamps"]["watts"] * lit
             disc.scale = (1, 1, 1) if lit else (0.001,) * 3
-        y = lerp(-27.5, -17.0, k) if sid == "go" else -31.5
-        self.tractor.at(y, t, sweeping=sid == "go")
-        self.snow.sweep(self.tractor.brush_y() if sid == "go" else -30.0)
-        self.fall.update(t, lerp3(eye, look, min(1.0, 9.0 / math.dist(eye, look))))
+        self.tractor.at(y, t, sweeping=going)
+        self.snow.sweep(self.tractor.brush_y() if going else clean)
+
+    def stand(self, t, here):
+        """The still men shift on their feet; here(group): whether the group is on set."""
         for g, i, obj, at, turn in self.men:
-            here = (sid == "line" and g < 2) or ((running or stopped) and g == 2)
             beat = 2 * math.pi * (0.23 * t + 0.37 * (3 * g + i))
-            obj.location = (*at, 0.0) if here else CFG["away"]
+            obj.location = (*at, 0.0) if here(g) else CFG["away"]
             obj.rotation_euler = (math.radians(1.8) * math.sin(beat), 0.0, turn + math.radians(4.0) * math.sin(0.6 * beat))
+
+    def play(self, sid, s, k, t):
+        """Everybody's part in shot sid, s seconds (k of the way) in; returns where the camera's own coordinates start."""
+        running, stopped = sid.startswith("run"), sid == "looking"
+        x = -4.0 if stopped else (6.0 if sid == "run" else -2.0) - CFG["run"]["speedMs"] * s * 0.95
+        on = (x, SIDE, 0.0) if running or stopped else (0.0, 0.0, 0.0)
+        # the tractor waits with its lamps off, lights them when it is told to go, then comes at us
+        self.tractor_at(lerp(-27.5, -17.0, k) if sid == "go" else -31.5, t, sid == "go")
+        self.stand(t, lambda g: (sid == "line" and g < 2) or ((running or stopped) and g == 2))
         if sid == "foot":
             dig = math.sin(2 * math.pi * 0.9 * s) if s < 1.1 else 0.0
             slip = ease(progress(s, 1.1, 1.4)) * (1 - 0.5 * ease(progress(s, 1.6, 2.2)))
@@ -224,19 +352,8 @@ class Film:
             self.coach.person.express(frown=0.85, talk=mouth, blink=blink(s, 1.55))
         else:
             self.coach.place(CFG["away"], 0.0)
-
         self._drive(sid, s)
-        if shot["face"]:
-            who, below = shot["face"]
-            at = {"coach": self.coach, "kicker": self.kicker, "henderson": self.tractor.driver}[who].face()
-            look, focus = (at[0], at[1], at[2] - below), at
-        else:
-            focus = shot["focus"] or look
-        camera.aim(self.cam, eye, look, shot["fov"])
-        self.focus.location = focus
-        for lamp, key in ((self.back, "back"), (self.warm, "warm")):
-            at, watts = shot[key]
-            _aim(lamp, [a + b for a, b in zip(at, on)], look); lamp.data.energy = watts
+        return on
 
     def _drive(self, sid, s):
         """The man at the wheel: waits, sees that it is him they want, and takes it."""
@@ -251,9 +368,12 @@ class Film:
     def targets(self):
         return [(self.cam, ("location", "rotation_euler")), (self.cam.data, ("lens",)), (self.focus, ("location",)), *[(o, ("location", "rotation_euler")) for o in (self.back, self.warm)],
                 *[(l.data, ("energy",)) for l in (self.back, self.warm, *self.lamps)], *[(d, ("scale",)) for d in self.discs], *[(m[2], ("location", "rotation_euler")) for m in self.men],
-                *self.snow.targets(), *self.fall.targets(), *self.tractor.targets(), *self.kicker.targets(), *self.coach.targets()]
+                *self.snow.targets(), *self.fall.targets(), *self.tractor.targets(), *[x for man in self.acting for x in man.targets()]]
+
+
+def bake(film, timing):
+    rig.bake(timing, film.update, film.targets(), cuts=[s["t"][0] for s in film.shots[1:]])
 
 
 def build(timing):
-    film = Film()
-    rig.bake(timing, film.update, film.targets(), cuts=[s["t"][0] for s in SHOTS[1:]])
+    bake(Film(), timing)
