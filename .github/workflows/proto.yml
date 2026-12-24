@@ -2,7 +2,7 @@ name: Prototype
 on:
   push:
     branches: [long-prototype]
-    paths: ["proto/want.json", "proto/human.json", "goals/prisoner/call.json"]
+    paths: ["proto/want.json", "proto/human.json", "goals/*/call.json"]
 permissions:
   contents: write
 jobs:
@@ -23,6 +23,6 @@ jobs:
         run: |
           publish() { git init -q -b "$1" "$2"; git -C "$2" config user.name bot; git -C "$2" config user.email actions@users.noreply.github.com; git -C "$2" add .; git -C "$2" commit -q -m "$1"; git -C "$2" push -q -f "$REMOTE" "$1"; }
           changed="$(git diff --name-only HEAD~1)"
-          if echo "$changed" | grep -q call.json; then python -m pipeline call goals/prisoner/call.json /tmp/call && publish call-prisoner /tmp/call; fi
-          if echo "$changed" | grep -q want.json; then python proto/fetch.py /tmp/assets && publish proto-assets /tmp/assets; fi
+          for f in $(echo "$changed" | grep -E "^goals/.*/call.json$" || true); do id="$(basename "$(dirname "$f")")"; python -m pipeline call "$f" "/tmp/call-$id" && publish "call-$id" "/tmp/call-$id"; done
+          if echo "$changed" | grep -q want.json; then python proto/fetch.py /tmp/assets && publish "$(python -c "import json;print(json.load(open('proto/want.json')).get('branch','proto-look'))")" /tmp/assets; fi
           if echo "$changed" | grep -q human.json; then python proto/human.py /tmp/human && publish proto-human /tmp/human; fi

@@ -1,13 +1,15 @@
 {
- "search": [],
- "clips": [
-  "51771",
-  "90453",
-  "345020",
-  "88738"
+ "search": [
+  "typewriter",
+  "meeting room dark",
+  "old telephone",
+  "stadium lights night",
+  "office corridor night",
+  "prison door",
+  "press microphone",
+  "snow blizzard night"
  ],
- "pictures": {
-  "stadium.png": "https://commons.wikimedia.org/wiki/Special:FilePath/Foxborostade.png"
- },
- "note": "second try"
+ "clips": [],
+ "pictures": {},
+ "note": "part two"
 }
