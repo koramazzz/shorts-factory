@@ -9,9 +9,9 @@ IN, FONT = Path("/home/claude/work/thumb"), next(Path("/home/claude/work/lp/font
 WHITE, YELLOW = (255, 255, 255), (255, 214, 10)
 # picture: lines of (words, size, colour), the text block's left top corner
 COVERS = {
-    "tractor": ([("A", 150, WHITE), ("TRACTOR?", 210, YELLOW)], (40, 24)),
-    "face": ([("HE'S IN", 170, WHITE), ("PRISON", 250, YELLOW)], (46, 170)),
-    "swerve": ([("100%", 250, YELLOW), ("LEGAL", 250, WHITE)], (690, 120)),
+    "tractor": ([("A", 130, WHITE), ("TRACTOR?", 148, YELLOW)], (560, 40)),
+    "face": ([("HE'S IN", 150, WHITE), ("PRISON", 184, YELLOW)], (636, 190)),
+    "swerve": ([("100%", 220, YELLOW), ("LEGAL", 194, WHITE)], (712, 140)),
 }
 
 
@@ -42,7 +42,7 @@ if __name__ == "__main__":
     for name, (lines, at) in COVERS.items():
         src = Image.open(IN / f"{name}.png").convert("RGB").resize((1280, 720), Image.LANCZOS)
         made.append(words(grade(src), lines, at)); made[-1].save(IN / f"cover-{name}.jpg", quality=93)
-    sheet = Image.new("RGB", (1280, 720 + 160), (18, 18, 18))                       # as large pictures, and as small as a phone shows them
+    sheet = Image.new("RGB", (1280, 720), (18, 18, 18))                             # as large pictures, and as small as a phone shows them
     for i, im in enumerate(made):
         sheet.paste(im.resize((640, 360)), (i % 2 * 640, i // 2 * 360)); sheet.paste(im.resize((168, 94), Image.LANCZOS), (700 + i * 180, 420))
     sheet.save(IN / "sheet.jpg", quality=90)

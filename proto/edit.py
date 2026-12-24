@@ -42,7 +42,7 @@ CARDS = [("1932", "HOCKEY", "87 times in one night"), ("1950", "BASKETBALL", "Th
          ("1978", "FOOTBALL", "The fumble that wasn't"), ("1982", "FOOTBALL", "The tractor"), ("2008", "HOCKEY", "The man who turned around")]
 CARD_AT = [float(x) for x in np.linspace(at("this is six"), at("and every time"), len(CARDS), endpoint=False)]
 CUTS = [   # when it starts, what it is, from which second of it
-    (0.0, "clip:51771", 5.0), (at("an nfl"), "lights", 0.0), (at("game", 0, 0.1), "brush", 0.0), (at("and break"), "grin", 0.0), (at("in 1982"), "hero", 0.0), (at("and the league"), "clip:272756", 1.5),
+    (0.0, "clip:51771", 5.0), (at("an nfl"), "lights", 0.0), (at("game", 0, 0.1), "brush", 0.0), (at("and break", 0, 0.38), "grin", 0.0), (at("in 1982", 0, -0.4), "hero", 0.0), (at("and the league"), "clip:272756", 1.5),
     (at("this isn't"), "ball", 0.0), *[(t, f"card:{i}", 0.0) for i, t in enumerate(CARD_AT)], (at("and every time"), "clip:131993", 2.0), (at("write a"), "clip:1334", 3.0), (at("it starts"), "silhouette", 0.0),
     (at("his name"), "driver", 0.0), (at("and he's doing"), "clip:20837", 0.5),
     (at("and today"), "clip:345020", 0.5), (at("drive"), "reveal", 0.0), (at("it's december"), "aerial", 0.0), (at("it has been"), "line", 0.0), (at("two field"), "posts", 0.0), (at("there's ice"), "foot", 0.0), (at("these guys"), "cold", 0.0), (at("then"), "clip:90453", 3.0), (at("the new england coach"), "run", 0.0),
