@@ -1,4 +1,4 @@
-"""edit.py <voice> <film.mp4 | stills dir> <out.mp4>: the prisoner's story cut to a reading of it: the film's shots, real footage,
+"""edit.py <voice 1,voice 2> <film 1,film 2 (mp4 or a folder of stills)> <out.mp4> [seconds,...]: the prisoner's story cut to its reading: the film's shots, real footage,
 the stadium from above, plates, bloom, grain, real snow in front, and the sound of the place."""
 import json
 import subprocess
@@ -14,11 +14,17 @@ R = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(R)]
 from pipeline import ambience, audio
 from pipeline.config import load_config
 
-VOICE, FILM, OUT = sys.argv[1], Path(sys.argv[2]), sys.argv[3]      # voice: the folder with the reading and its name, <folder>/<name>
+VOICES, FILMS, OUT = sys.argv[1].split(","), [Path(p) for p in sys.argv[2].split(",")], sys.argv[3]      # a voice is <folder>/<name>, without its ending
 A, W, H, FPS, RATE = Path("/home/claude/work/lp"), 1920, 1080, 24, 48000
-LENGTHS = {"silhouette": 3.5, "driver": 3.4, "reveal": 2.4, "line": 4.9, "posts": 3.2, "foot": 2.4, "cold": 2.9, "run": 3.5, "looking": 2.1, "run to us": 3.7, "him": 2.7, "order": 1.6, "says": 2.2, "hears": 2.1, "go": 5.0}
-STARTS = {k: sum(list(LENGTHS.values())[:i]) for i, k in enumerate(LENGTHS)}
-words = [(w[0].strip().lower().strip(".,?!'"), w[1], w[2]) for w in json.loads(Path(f"{VOICE}.words.json").read_text())]
+LENGTHS = [   # the shots of the two films and how long they are
+    {"silhouette": 3.5, "driver": 3.4, "reveal": 2.4, "line": 4.9, "posts": 3.2, "foot": 2.4, "cold": 2.9, "run": 3.5, "looking": 2.1, "run to us": 3.7, "him": 2.7, "order": 1.6, "says": 2.2, "hears": 2.1, "go": 2.6},
+    {"along": 3.5, "eyes": 3.3, "turn": 3.8, "patch": 4.4, "scream": 3.3, "ready": 1.3, "kick": 1.9, "flight": 1.9, "joy": 3.8, "furious": 4.0, "rule": 1.9, "asked": 3.0, "answer": 5.6}]
+SHOTS = {k: (film, sum(list(q.values())[:i]), q[k]) for film, q in enumerate(LENGTHS) for i, k in enumerate(q)}      # shot -> film, start, length
+LEAD, GAP, TAIL = 0.6, 1.7, 2.3                          # silence before the reading, between its halves and after it
+readings = [sf.read(f"{v}.wav") for v in VOICES]
+OPENS = [LEAD, LEAD + len(readings[0][0]) / readings[0][1] + GAP]        # when each half of the reading starts
+END = OPENS[1] + len(readings[1][0]) / readings[1][1] + TAIL
+words = [(w[0].strip().lower().strip(".,?!'"), w[1] + begins, w[2] + begins) for v, begins in zip(VOICES, OPENS) for w in json.loads(Path(f"{v}.words.json").read_text())]
 
 
 def said(phrase, n=0):
@@ -28,16 +34,18 @@ def said(phrase, n=0):
     return words[hits[n]][1]
 
 
-voice, vr = sf.read(f"{VOICE}.wav"); LEAD, TAIL = 0.6, 4.2
-END = LEAD + len(voice) / vr + TAIL
-at = lambda phrase, n=0, shift=-0.12: LEAD + said(phrase, n) + shift
+at = lambda phrase, n=0, shift=-0.12: said(phrase, n) + shift
+second = lambda s: OPENS[1] + s                          # a second of the second half: its film runs on the reading's clock
 CUTS = [   # when it starts, what it is, from which second of it
     (0.0, "silhouette", 0.0), (at("woke up"), "clip:51771", 5.0), (at("his name"), "driver", 0.0), (at("and he's doing"), "clip:51771", 8.6),
     (at("and today"), "clip:345020", 0.5), (at("drive"), "reveal", 0.0), (at("it's december"), "aerial", 0.0), (at("it has been"), "line", 0.0), (at("two field"), "posts", 0.0), (at("there's ice"), "foot", 0.0), (at("these guys"), "cold", 0.0), (at("then"), "clip:90453", 3.0), (at("the new england coach"), "run", 0.0),
-    (at("he's looking"), "looking", 0.0), (at("it's not"), "run to us", 0.0), (at("it's the guy"), "him", 0.0), (at("and he says"), "order", 0.0), (at("get on"), "says", 0.0), (at("and do"), "hears", 0.0), (at("do something", 0, 0.45), "go", 0.0)]
+    (at("he's looking"), "looking", 0.0), (at("it's not"), "run to us", 0.0), (at("it's the guy"), "him", 0.0), (at("and he says"), "order", 0.0), (at("get on"), "says", 0.0), (at("and do"), "hears", 0.0), (at("do something", 0, 0.45), "go", 0.0),
+    *[(second(SHOTS[k][1]), k, 0.0) for k in ("along", "eyes", "turn", "patch", "scream", "ready", "kick", "flight", "joy", "furious")],
+    (second(31.2), "clip:145399", 7.6), (second(33.1), "clip:108946", 6.0), (second(36.9), "rule", 0.0), (second(38.8), "clip:1335", 3.0), (second(40.4), "asked", 0.0), (second(43.4), "answer", 0.0)]
 PLATES = [   # from, to, small line, big line
     (at("mark henderson"), at("and he's doing"), "THE MAN ON THE TRACTOR", "Mark Henderson, 24"), (at("15 years"), at("and today"), "SERVING", "15 years for burglary"),
-    (at("december"), at("it has been"), "DECEMBER 12, 1982", "New England vs Miami"), (at("under five"), at("he's looking"), "UNDER 5 MINUTES LEFT", "0 – 0")]
+    (at("december"), at("it has been"), "DECEMBER 12, 1982", "New England vs Miami"), (at("under five"), at("he's looking"), "UNDER 5 MINUTES LEFT", "0 – 0"),
+    (second(23.6), second(27.1), "THE ONLY POINTS OF THE GAME", "3 – 0"), (second(28.2), second(31.1), "MIAMI'S COACH", "Don Shula"), (second(33.3), second(36.8), "THE COMMISSIONER", "Pete Rozelle")]
 def font(size, weight):
     f = ImageFont.truetype(str(next((A / "fonts").glob("*.ttf"))), size); f.set_variation_by_axes([82, weight] if f.get_variation_axes()[0]["maximum"] <= 100 else [weight, 82]); return f
 
@@ -61,14 +69,13 @@ class Source:
         return self.last
 
 
+LIFT = {"clip:108946": 1.4}                               # dark footage, made brighter
 sources = {}
 def source(name):
-    if name not in sources: sources[name] = Source(FILM if name == "film" else A / "a" / f"{name}.mp4")
+    if name not in sources: sources[name] = Source(FILMS[name] if isinstance(name, int) else A / "a" / f"{name}.mp4")
     return sources[name]
 
 
-still_dir = FILM.is_dir()
-stills = sorted(FILM.glob("*.png")) if still_dir else []
 aerial = cv2.imread(str(A / "a/stadium.png"))
 aerial = cv2.resize(aerial, None, fx=3.2, fy=3.2, interpolation=cv2.INTER_LANCZOS4)
 
@@ -90,10 +97,12 @@ def picture(kind, s, seconds):
         else:
             g = cv2.cvtColor(cv2.cvtColor(f, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
             f = cv2.multiply(cv2.addWeighted(f, 0.3, g, 0.7, 0), (0.98, 0.86, 0.76, 0))
+            f = cv2.convertScaleAbs(f, alpha=LIFT.get(kind, 1.0))
         return f
-    if still_dir:
-        return cv2.resize(cv2.imread(str(stills[list(LENGTHS).index(kind) % len(stills)])), (W, H))
-    return source("film").at(STARTS[kind] + min(s, LENGTHS[kind] - 0.05) + 0.5 / FPS)
+    film, start, length = SHOTS[kind]
+    if FILMS[film].is_dir():
+        return cv2.resize(cv2.imread(str(sorted(FILMS[film].glob("*.png"))[list(LENGTHS[film]).index(kind)])), (W, H))
+    return source(film).at(start + min(s, length - 0.05) + 0.5 / FPS)
 
 
 def bloom(f):
@@ -139,32 +148,67 @@ def finish(f, t, k):
 VOICE_CHAIN = ("highpass=f=65,equalizer=f=120:t=q:w=0.9:g=5,equalizer=f=380:t=q:w=1.1:g=-3.5,equalizer=f=2900:t=q:w=1.0:g=3.5,equalizer=f=7500:t=h:w=4000:g=1.5,"
                "acompressor=threshold=-24dB:ratio=4:attack=4:release=90:makeup=6dB,asoftclip=type=tanh:threshold=0.9,acompressor=threshold=-14dB:ratio=3:attack=2:release=60:makeup=2dB,"
                "deesser=i=0.35,volume=9dB,alimiter=limit=0.82:attack=3:release=50:level=false")
-BEDS = {"wind": 0.022, "high wind": 0.008, "crowd": 0.012, "engine": 0.055, "door": 0.075, "note": 0.35}     # how loud each thing round the voice is
+BEDS = {"wind": 0.022, "high wind": 0.008, "crowd": 0.012, "cheer": 0.070, "engine": 0.055, "door": 0.075, "kick": 0.30, "bell": 0.035, "keys": 0.10, "note": 0.35}     # how loud each thing round the voice is
 DUCK_DB = 7.0                                             # and how much lower still while he speaks
 
 
-def spoken():
-    """The reading through the voice chain, at the mix's rate."""
+def spoken(voice):
+    """A reading through the voice chain, at the mix's rate."""
     to = A / "voice-chain.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{VOICE}.wav", "-af", f"aresample={RATE}," + VOICE_CHAIN, "-ac", "1", str(to)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{voice}.wav", "-af", f"aresample={RATE}," + VOICE_CHAIN, "-ac", "1", str(to)], check=True)
     return sf.read(to)[0]
 
 
+def clang():
+    """A cell door shutting."""
+    t = np.arange(int(2.2 * RATE)) / RATE
+    ring = sum(a * np.sin(2 * np.pi * f * t + p) * np.exp(-t / d) for a, f, p, d in ((1, 58, 0, .12), (.5, 143, 1, .5), (.35, 311, 2, .7), (.22, 527, 0, .6), (.14, 918, 1, .4), (.08, 1467, 2, .3)))
+    return ring + 0.5 * ambience.band_noise(len(t), RATE, 300, 3000, 9) * np.exp(-t / 0.02)
+
+
+def thump():
+    """A boot through a football."""
+    t = np.arange(int(0.5 * RATE)) / RATE
+    return np.sin(2 * np.pi * (95 * t - 60 * t ** 2)) * np.exp(-t / 0.07) + 0.5 * ambience.band_noise(len(t), RATE, 400, 4000, 5) * np.exp(-t / 0.012)
+
+
+def bell():
+    """An old telephone ringing once."""
+    t = np.arange(int(1.5 * RATE)) / RATE
+    beats = (0.55 + 0.45 * np.sign(np.sin(2 * np.pi * 20 * t))) * np.clip(np.minimum(t / 0.02, np.exp(-np.maximum(t - 0.9, 0) / 0.16)), 0, 1)
+    return beats * sum(a * np.sin(2 * np.pi * f * t) for a, f in ((1, 1050), (.8, 1320), (.3, 2640), (.2, 3170)))
+
+
+def key(seed):
+    """One strike of a typewriter."""
+    t = np.arange(int(0.12 * RATE)) / RATE
+    return ambience.band_noise(len(t), RATE, 900, 6500, seed) * np.exp(-t / 0.010) + 0.4 * np.sin(2 * np.pi * 210 * t) * np.exp(-t / 0.02)
+
+
 def sound():
-    n = int(END * RATE); cfg = load_config()["ambience"]; out = np.zeros(n)
-    v = spoken(); i = int(LEAD * RATE); said_ = np.zeros(n); said_[i:i + len(v)] = v[:n - i]
-    def bed(kind, a, b, gain, **over):
-        m = int((b - a) * RATE); x = ambience.KINDS[kind](m, RATE, {**cfg[kind], **over}); f = int(0.35 * RATE)
-        x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); j = int(a * RATE); out[j:j + m] += (x * gain)[:n - j]
-    dark = at("woke up"), at("his name")
-    bed("wind", 0, END, BEDS["wind"]); bed("wind", 0, END, BEDS["high wind"], band=[700, 2200], swell_hz=0.3, seed=77); bed("crowd", at("it's december"), END, BEDS["crowd"])
-    bed("engine", at("do something", 0, 0.1), END, BEDS["engine"])
-    for k in (dark[0] + 0.05, at("and he's doing") + 0.05):                       # a cell door shutting
-        t = np.arange(int(2.2 * RATE)) / RATE
-        clang = sum(a * np.sin(2 * np.pi * f * t + p) * np.exp(-t / d) for a, f, p, d in ((1, 58, 0, .12), (.5, 143, 1, .5), (.35, 311, 2, .7), (.22, 527, 0, .6), (.14, 918, 1, .4), (.08, 1467, 2, .3)))
-        clang += 0.5 * ambience.band_noise(len(t), RATE, 300, 3000, 9) * np.exp(-t / 0.02); j = int(k * RATE); out[j:j + len(t)] += clang * BEDS["door"]
-    t = np.arange(n) / RATE                                                        # one low held note that opens at the end
-    swell = np.interp(t, [0, 3, at("then"), at("it's the guy") - .1, at("it's the guy"), at("and he says"), at("do something") + .4, END], [0, .05, .05, .11, 0.0, 0.03, .13, 0])
+    n = int(END * RATE); cfg = load_config()["ambience"]; out, said_ = np.zeros(n), np.zeros(n)
+    for voice, begins in zip(VOICES, OPENS):
+        v = spoken(voice); i = int(begins * RATE); said_[i:i + len(v)] += v[:n - i]
+
+    def put(x, a, gain):
+        j = int(a * RATE); out[j:j + len(x)] += (x * gain)[:n - j]
+
+    def bed(kind, a, b, gain, fade=(0.35, 0.35), **over):
+        x = ambience.KINDS[kind](int((b - a) * RATE), RATE, {**cfg[kind], **over}); f, g = (int(q * RATE) for q in fade)
+        x[:f] *= np.linspace(0, 1, f); x[-g:] *= np.linspace(1, 0, g); put(x, a, gain)
+
+    kick, cheer = second(20.95), second(21.75)
+    bed("wind", 0, END, BEDS["wind"]); bed("wind", 0, END, BEDS["high wind"], band=[700, 2200], swell_hz=0.3, seed=77)
+    bed("crowd", at("it's december"), second(31.2), BEDS["crowd"]); bed("crowd", cheer, second(29.0), BEDS["cheer"], fade=(0.5, 4.5), seed=21)
+    bed("engine", at("do something", 0, 0.1), second(15.2), BEDS["engine"], fade=(0.35, 1.2)); bed("engine", second(36.9), second(38.9), BEDS["engine"] * 0.6)
+    for a in (at("woke up"), at("and he's doing")):
+        put(clang(), a + 0.05, BEDS["door"])
+    put(thump(), kick, BEDS["kick"]); put(bell(), second(32.6), BEDS["bell"])
+    for i, a in enumerate((38.85, 39.02, 39.13, 39.34, 39.47, 39.66, 39.80, 39.90, 40.12)):
+        put(key(i), second(a), BEDS["keys"])
+    t = np.arange(n) / RATE                                                        # one low held note: it opens at the order, stops at the kick, comes back for the answer
+    swell = np.interp(t, [0, 3, at("then"), at("it's the guy") - .1, at("it's the guy"), at("and he says"), at("do something") + .4, second(5.7), second(10.4), second(15), second(20.6), kick, second(27.2), second(36), second(43.5), second(45.7), second(46.8), END],
+                         [0, .05, .05, .11, 0.0, 0.03, .13, .05, .10, .04, .13, 0, .03, .05, .03, 0, .08, 0])
     out += BEDS["note"] * swell * sum(a * np.sin(2 * np.pi * f * t + 0.6 * np.sin(2 * np.pi * 0.07 * t + f)) for a, f in ((1, 55), (.6, 82.4), (.35, 110.3), (.2, 164.6)))
     talk = np.interp(t, np.arange(0, n, 480) / RATE, np.sqrt(np.convolve((said_ ** 2)[::480][:len(np.arange(0, n, 480))], np.ones(35) / 35, "same")))
     out *= 10 ** (-DUCK_DB / 20 * np.clip(talk / 0.05, 0, 1))
@@ -172,7 +216,7 @@ def sound():
     return np.clip(said_ + out, -0.98, 0.98)
 
 
-wav = A / f"mix-{Path(VOICE).name}.wav"; sf.write(wav, sound(), RATE)
+wav = A / "mix.wav"; sf.write(wav, sound(), RATE)
 enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium",
                         "-crf", "20", "-maxrate", "5M", "-bufsize", "10M", "-pix_fmt", "yuv420p", "-af", "alimiter=limit=0.84:level=false", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 print("length", round(END, 1), [(round(a, 1), k) for a, k, _ in CUTS], flush=True)
