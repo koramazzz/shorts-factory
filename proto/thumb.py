@@ -12,9 +12,9 @@ OUT = Path("/home/claude/work/thumb"); OUT.mkdir(parents=True, exist_ok=True)
 SMILE = {"smile": 0.95, "raise": 0.45}
 # name: the shot, the tractor along the field, how the driver holds his head and face, f-stop
 THUMBS = {
-    "tractor": (shot("tractor", 1.0, ((-28.3, 2.5, 1.55),) * 2, ((-24.55, -3.3, 1.12),) * 2, 27.0, ((-17.0, -22.0, 12.0), 60000.0), ((-28.0, 1.5, 3.2), 1500.0), focus=(-24.5, -3.4, 1.5)), -3.4, (-2, 4, 22), 8.0),
-    "face": (shot("face", 1.0, ((X - 1.25, -8.5, 1.42),) * 2, ((X + 0.42, -11.4, 1.44),) * 2, 15.0, ((X + 4.0, -20.0, 7.0), 30000.0), ((X - 2.6, -8.2, 2.3), 800.0), focus=(X, -11.4, 1.5)), -11.42, (-3, 3, 16), 2.8),
-    "swerve": (shot("swerve", 1.0, ((X - 2.0, 4.4, 9.2),) * 2, ((X - 1.0, -5.2, 0.0),) * 2, 36.0, ((X + 7.0, -34.0, 15.0), 60000.0), ((X - 9.0, 0.0, 6.0), 1500.0), focus=(X - 1.0, -4.0, 0.8)), -4.4, (0, 0, 0), 8.0),
+    "tractor": (shot("tractor", 1.0, ((-27.9, 1.5, 1.30),) * 2, ((-25.35, -3.4, 1.10),) * 2, 26.0, ((-17.0, -17.0, 9.0), 26000.0), ((-28.5, 0.5, 3.0), 1100.0), focus=(-24.6, -3.4, 1.5)), -3.4, (-2, 4, 26), 2.0),
+    "face": (shot("face", 1.0, ((X - 1.05, -8.9, 1.42),) * 2, ((X - 0.26, -11.4, 1.50),) * 2, 10.5, ((X + 3.0, -17.0, 5.0), 14000.0), ((X - 2.4, -9.0, 2.1), 520.0), focus=(X, -11.35, 1.5)), -11.42, (-3, 3, 18), 2.0),
+    "swerve": (shot("swerve", 1.0, ((X - 2.6, 2.6, 8.0),) * 2, ((X - 2.3, -4.6, 0.0),) * 2, 34.0, ((X + 9.0, -20.0, 9.0), 16000.0), ((X - 9.0, 0.0, 6.0), 900.0), focus=(X - 1.0, -4.0, 0.8)), -4.4, (0, 0, 0), 8.0),
 }
 
 
@@ -33,6 +33,8 @@ class Film(prisoner_3.Film):
 
 for o in list(bpy.data.objects): bpy.data.objects.remove(o)
 cfg, scene, film = load_config().for_topic({"profile": "long"}), bpy.context.scene, Film()
+for o in [o for o in bpy.data.objects if o.name.startswith("haze")]: bpy.data.objects.remove(o)      # clean air: a small picture needs contrast
+for o in [o for o in bpy.data.objects if o.name.startswith("stands")]: o.data.energy *= 0.22                 # and a quiet background
 look = {**cfg["blender"]["render"], "samples": int(sys.argv[2]) if len(sys.argv) > 2 else 48, "view_transform": "AgX", "look": "AgX - High Contrast", "exposure": 0.35}
 render.configure(scene, cfg["video"], look, {"device": "CPU", "denoise_on_gpu": False, "threads": 0, "resolution_percentage": 67})
 scene.render.use_motion_blur, scene.render.resolution_x, scene.render.resolution_y, scene.render.resolution_percentage = False, 1280, 720, int(sys.argv[3]) if len(sys.argv) > 3 else 100
