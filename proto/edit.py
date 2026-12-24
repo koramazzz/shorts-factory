@@ -160,7 +160,7 @@ def finish(f, t, k):
             f = cv2.add(cv2.multiply(f, 255 - m, scale=1 / 255), cv2.multiply(rgb, m, scale=1 / 255))
     f = cv2.addWeighted(f, 1.0, cv2.merge([grains[k % 6]] * 3), 0.55, -0.55 * 128)
     bar = 108; f[:bar] = 0; f[-bar:] = 0                  # a 2.4:1 picture
-    fade = min(1, t / 0.8, max(0, END - 0.5 - t) / 0.5)
+    fade = min(1, max(0, END - 0.5 - t) / 0.5)         # no fade in: the first frame is already the picture
     return cv2.convertScaleAbs(f, alpha=fade) if fade < 1 else f
 
 
