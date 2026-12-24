@@ -90,13 +90,23 @@ def garment_masks(outfit):
     return out
 
 
-def _offset(garment, z):
-    """How far a garment stands off the body: its offset, plus pads (if any) growing from their
-    "from" height to their "to" height (shoulder pads under a jersey)."""
-    if "pads" not in garment:
-        return garment["offset"]
-    P = garment["pads"]
-    return garment["offset"] + P["extra"] * np.clip((z - P["from"]) / (P["to"] - P["from"]), 0.0, 1.0)
+def _offset(garment, verts):
+    """How far a garment stands off the body: its offset, plus "pads" (if any) growing from their
+    "from" height to their "to" height (shoulder pads under a jersey) and above it from nothing at
+    the neck outwards ("neckX": from, to), plus "loose" (if any) shrinking from its "from" height to
+    its "to" height (a jersey that hangs from the chest instead of hugging the waist)."""
+    z, out = verts[:, 2], np.full(len(verts), garment["offset"])
+    if "pads" in garment:
+        P = garment["pads"]
+        share = np.clip((z - P["from"]) / (P["to"] - P["from"]), 0.0, 1.0)
+        if "neckX" in P:
+            a, b = P["neckX"]
+            share = np.where(z > P["to"], share * np.clip((np.abs(verts[:, 0]) - a) / (b - a), 0.0, 1.0), share)
+        out += P["extra"] * share
+    if "loose" in garment:
+        L = garment["loose"]
+        out += L["extra"] * (1.0 - np.clip((z - L["from"]) / (L["to"] - L["from"]), 0.0, 1.0))
+    return out
 
 
 @lru_cache(maxsize=None)
@@ -109,7 +119,7 @@ def _outfit(key):
     for name, chosen in masks.items():
         G = outfit[name]
         gfaces = faces[np.all(chosen[faces], axis=1)]
-        v = sculpt.drape(d["verts"], d["normals"], gfaces, chosen, _offset(G, d["verts"][:, 2]), G["smooth"], G["gap"])
+        v = sculpt.drape(d["verts"], d["normals"], gfaces, chosen, _offset(G, d["verts"]), G["smooth"], G["gap"])
         amp, scale = G["folds"]
         for i in np.flatnonzero(chosen):
             v[i] += d["normals"][i] * amp * noise.noise(Vector(v[i] * scale * np.array((1.0, 1.0, 0.35))))

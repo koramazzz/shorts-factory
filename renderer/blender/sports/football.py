@@ -84,6 +84,15 @@ OUTFIT = {
     "pants": {"top": 0.573, "hem": 0.27, "offset": 0.0141, "smooth": 50, "gap": 0.0054,
               "folds": (0.0032, 14.8), "solid": 0.0016},
 }
+# the same in the cold: big pads under a jersey that hangs loose, creased cloth
+WINTER = {
+    "jersey": {"from": 0.522, "sleeve": 0.46, "collarDrop": 0.004, "offset": 0.0195, "smooth": 300,
+               "gap": 0.0050, "folds": (0.0062, 21.0), "solid": 0.0022,
+               "pads": {"from": 0.72, "to": 0.80, "extra": 0.040, "neckX": (0.0, 0.09)},
+               "loose": {"from": 0.55, "to": 0.735, "extra": 0.030}},
+    "pants": {"top": 0.560, "hem": 0.262, "offset": 0.0175, "smooth": 40, "gap": 0.0060,
+              "folds": (0.0050, 19.0), "solid": 0.0020},
+}
 # the dome's light: big soft lamps hung in a grid under the roof (see lighting.indoor_arena)
 DOME_LIGHTS = {
     "world": (0.01, 0.01, 0.012), "worldStrength": 1.0,
@@ -558,8 +567,8 @@ def ball(name="football"):
 class Player:
     """A faceless football player who stands, runs and handles the ball; directions are (x, y)."""
 
-    def __init__(self, name, height, kit=None, accent=None, person=None):
-        self.fig = Figure(name, height, kit, outfit=OUTFIT, accent=accent, person=person)
+    def __init__(self, name, height, kit=None, accent=None, person=None, outfit=None):
+        self.fig = Figure(name, height, kit, outfit=outfit or OUTFIT, accent=accent, person=person)
         dress(self.fig)
 
     def stand(self, xy, direction, pose):
@@ -597,11 +606,11 @@ class Player:
         return self.fig.targets()
 
 
-def holder(kit, height, spot, tip, direction):
+def holder(kit, height, spot, tip, direction, person=None, outfit=None):
     """The man who holds the ball for a place kick, facing the direction (x, y) of the kick: he kneels
     beside it, then his arm reaches until his fingertip (not his wrist) lands on its top tip."""
     H = HOLDER
-    fig = Figure("holder", height, kit, facing_deg=facing_deg(direction), outfit=OUTFIT)
+    fig = Figure("holder", height, kit, facing_deg=facing_deg(direction), outfit=outfit or OUTFIT, person=person)
     dress(fig)
     turn = fig.root.matrix_basis.to_3x3()
     fig.place(Vector((spot[0], spot[1], 0.0)) - turn @ Vector((H["sideM"], -H["backM"], 0.0)))
@@ -617,8 +626,9 @@ def holder(kit, height, spot, tip, direction):
 class Kicker:
     """A man who kicks the ball off a tee (or out of a holder's hand) toward -X at second `hit` of the scene's own clock."""
 
-    def __init__(self, kit, tee, hit, height=1.85):
-        self.man, self.tee, self.hit = Player("kicker", height, kit), tee, hit
+    def __init__(self, kit, tee, hit, height=1.85, man=None):
+        """man: a Player already made, to kick it instead of a new one."""
+        self.man, self.tee, self.hit = man or Player("kicker", height, kit), tee, hit
 
     def update(self, tau):
         K, P, s, way = KICK, POSES, tau - self.hit, (-1.0, 0.0)
