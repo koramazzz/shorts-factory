@@ -2,12 +2,12 @@
  "id": "prisoner",
  "overlay": "doc",
  "data": {},
- "total": 45.547,
+ "total": 43.247,
  "scenes": [
   {
    "id": "film",
    "start": 0.0,
-   "duration": 45.547,
+   "duration": 43.247,
    "words": [
     {
      "w": "The",
