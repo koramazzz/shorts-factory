@@ -1,6 +1,6 @@
 """A real face, and real clothes, on the figure's skeleton: the baked people of assets/people (see tools/bake_people.py). The
 faces are invented, nobody's likeness. A person is made of parts (skin, eyes, brows, lashes, teeth, clothes) that bend with the
-figure's bones; the face also has expressions (blink, frown, talk, press, raise), each from 0 to 1."""
+figure's bones; the face also has expressions (blink, frown, talk, press, raise, smile, and gaze, the eyes to his left), each from 0 to 1."""
 import json
 from pathlib import Path
 
@@ -55,10 +55,18 @@ def _hair(g, tex, tint):
     return g.principled(Base_Color=g.multiply((im, "Color"), (*tint, 1)), Alpha=(im, "Alpha"), Roughness=0.6)
 
 
-def _cloth(g, tex, tint, rough=None):
-    """The garment's own texture, tinted, with snow settling where it faces up."""
+def _cloth(g, tex, tint, rough=None, folds=0.0):
+    """The garment's own texture, tinted, with snow settling where it faces up; folds: how deep the cloth creases (m)."""
     L, S = LOOK["cloth"], LOOK["snow"]
-    colour = g.multiply((g.node("ShaderNodeTexImage", image=_image(tex["color"])), "Color"), (*tint, 1)) if "color" in tex else (*tint, 1)
+    if "color" in tex:                                   # a tint's fourth number, if any, is how much of the texture's own colour stays
+        image = (g.node("ShaderNodeTexImage", image=_image(tex["color"])), "Color")
+        if len(tint) > 3:
+            grey = g.node("ShaderNodeHueSaturation", {"Saturation": tint[3]})
+            g.tree.links.new(image[0].outputs[image[1]], grey.inputs["Color"])
+            image = (grey, "Color")
+        colour = g.multiply(image, (*tint[:3], 1))
+    else:
+        colour = (*tint, 1)
     up = g.node("ShaderNodeSeparateXYZ"); g.tree.links.new(g.node("ShaderNodeNewGeometry").outputs["Normal"], up.inputs[0])
     flakes = g.ramp((g.noise(g.coords(), 260.0, 5.0), 0), [(0.50, (0, 0, 0)), (0.60, (1, 1, 1))])
     level = g.ramp((up, "Z"), [(0.35, (0, 0, 0)), (0.95, (1, 1, 1))])
@@ -68,16 +76,18 @@ def _cloth(g, tex, tint, rough=None):
     if "normal" in tex:
         n = g.node("ShaderNodeNormalMap", {"Strength": 1.2}); g.tree.links.new(g.node("ShaderNodeTexImage", image=_image(tex["normal"], True)).outputs["Color"], n.inputs["Color"])
         normal = (n, "Normal")
+    if folds:
+        normal = (g.bump((g.noise(g.coords(), 13.0, 3.0, 0.55), 0), 0.9, folds, normal), "Normal")
     inputs["Normal"] = (g.bump((g.noise(g.coords(), 1400.0, 2.0), 0), 0.4, L["weaveM"], normal), "Normal")
     return g.principled(**inputs)
 
 
-def fabric(name, color):
+def fabric(name, color, folds=0.0):
     """Plain cloth of one colour, with the weave and the settled snow of the baked clothes."""
-    return material(name, lambda g: _cloth(g, {}, color))
+    return material(name, lambda g: _cloth(g, {}, color, folds=folds))
 
 
-MATERIALS = {"skin": _skin, "eyes": _eye, "lashes": _hair, "brows": _hair, "teeth": lambda g, t, c: g.principled(Base_Color=(g.node("ShaderNodeTexImage", image=_image(t["color"])), "Color"), Roughness=0.25),
+MATERIALS = {"skin": _skin, "eyes": _eye, "lashes": _hair, "brows": _hair, "hair": _hair, "teeth": lambda g, t, c: g.principled(Base_Color=(g.node("ShaderNodeTexImage", image=_image(t["color"])), "Color"), Roughness=0.25),
              "clothes": _cloth, "gloves": lambda g, t, c: _cloth(g, t, c, LOOK["leather"]["rough"]), "boots": lambda g, t, c: _cloth(g, t, c, LOOK["leather"]["rough"])}
 _loaded = {}
 
