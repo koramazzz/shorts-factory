@@ -1,0 +1,65 @@
+"""Uniforms in real cloth on a figure in a kit's jersey and pants: a colour for each piece, a stripe round the sleeves and the
+socks, a seam down the pants. Neutral colours only: no team's, no number, no name."""
+import bmesh
+
+from .person import fabric
+
+
+def wear(fig, name, cloth, folds, stripes, hands=None):
+    """cloth: colours of the jersey, pants, sleeves (under the jersey), socks, stripe and gloves; folds: how deep each creases (m);
+    stripes: where they run on the socks (heights) and the jersey's sleeves (shares of the arm), how far to the side the pants'
+    seam is, where the gloves start, how thick an arm is; hands: a material for bare hands instead of gloves."""
+    paint = {k: fabric(f"{name} {k}", cloth[k], depth) for k, depth in folds.items()}
+    for obj in fig.root.children_recursive:
+        used = {slot.material for slot in obj.material_slots}
+        worn = obj.name.split(" ")[-1].split(".")[0]
+        if fig.mats["kit"] in used:
+            _paint(obj, fig, [paint[worn], paint["stripe"]], _on_seam if worn == "pants" else _on_sleeve, stripes)
+        elif fig.mats["vinyl"] in used and worn == "body":
+            _paint(obj, fig, [paint["sleeves"], hands or paint["gloves"], paint["socks"], paint["stripe"]], _under, stripes)
+        elif worn == "shoe":
+            obj.material_slots[0].material = paint["gloves"]
+    return fig
+
+
+def _paint(obj, fig, mats, which, stripes):
+    """Give each face of obj, a mesh in its rest pose, one of mats: which(stripes, centre as a fraction of height, normal, arm share).
+    The mesh is first cut along the stripes' edges, so they are clean."""
+    obj.data.materials.clear()
+    for m in mats:
+        obj.data.materials.append(m)
+    head = {b.name: b.head_local.copy() for b in fig.root.data.bones}
+    arms = {side: (head[f"upperarm01{side}"], head[f"wrist{side}"] - head[f"upperarm01{side}"]) for side in (".L", ".R")}
+
+    def arm_share(p):
+        a, arm = arms[".L" if p.x > 0 else ".R"]
+        along = (p - a).dot(arm) / arm.length_squared
+        return along if (p - a - arm * along).length < stripes["armR"] * fig.h else -1.0
+
+    def cut(chosen, at, normal):
+        faces = [f for f in bm.faces if chosen(f.calc_center_median())]
+        bmesh.ops.bisect_plane(bm, geom=list({g for f in faces for g in (f, *f.edges, *f.verts)}), plane_co=at, plane_no=normal, dist=1e-5)
+
+    bm = bmesh.new(); bm.from_mesh(obj.data)
+    for z in stripes["socks"]:
+        cut(lambda c: c.z < 0.3 * fig.h, (0.0, 0.0, z * fig.h), (0.0, 0.0, 1.0))
+    for side, (a, arm) in arms.items():
+        for share in (*stripes["sleeve"], stripes["glove"]):
+            cut(lambda c: (c.x > 0) == (side == ".L") and arm_share(c) > 0.2, a + arm * share, arm)
+    bm.to_mesh(obj.data); bm.free()
+    for f in obj.data.polygons:
+        f.material_index = which(stripes, f.center / fig.h, f.normal, arm_share(f.center))
+
+
+def _on_seam(stripes, c, n, arm):
+    return int(abs(n.x) > stripes["seam"] and c.x * n.x > 0)
+
+
+def _on_sleeve(stripes, c, n, arm):
+    return int(stripes["sleeve"][0] < arm < stripes["sleeve"][1])
+
+
+def _under(stripes, c, n, arm):
+    if c.z > 0.35:
+        return int(arm > stripes["glove"])
+    return 3 if stripes["socks"][0] < c.z < stripes["socks"][1] else 2

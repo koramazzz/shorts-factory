@@ -2,15 +2,13 @@
 on fixed seconds, lit from behind through falling snow and haze. prisoner_2.py is the second half, on the same film set."""
 import math
 
-import bmesh
 import bpy
-from mathutils import Vector
 
-from lib import camera, draw, gear, mesh, poses, rig
+from lib import draw, film, gear, mesh, poses, uniform
 from lib.figure import Figure
-from lib.motion import ease, facing_deg, lerp, lerp3
+from lib.film import aim, bake, blink, dark_world, haze, on_clock, shot
+from lib.motion import ease, facing_deg, lerp
 from lib.nodes import material
-from lib.person import fabric
 from lib.snow import LOOK as SNOW, Snowfall, Snowfield
 from lib.statue import Statue
 from lib.timing import progress
@@ -34,11 +32,6 @@ CFG = {
 X = CFG["laneX"]
 # seconds, eye from/to, look from/to, vertical field of view, focus point, back light (from, watts), warm light (from, watts)
 DRIVER = (X - 0.05, -31.42, 1.44)
-def shot(id, seconds, eye, look, fov, back, warm, focus=None, on=None, face=None):
-    """face: whose face the camera is on, and how far below his eyes the middle of the picture is (m)."""
-    return {"id": id, "seconds": seconds, "eye": eye, "look": look, "fov": fov, "back": back, "warm": warm, "focus": focus, "on": on, "face": face}
-
-
 PARKED = ((X + 9.0, -43.0, 11.0), 30000.0)
 HEAD = 1.66                                              # a standing man's eyes, metres
 SIDE = -26.6                                             # the sideline the coach comes down
@@ -59,14 +52,6 @@ SHOTS = [
     shot("hears", 2.1, ((X - 0.80, -29.55, 1.44), (X - 0.74, -29.70, 1.44)), ((X, -31.40, 1.50), (X, -31.42, 1.51)), 8.5, ((X + 4.0, -41.0, 8.0), 22000.0), ((X - 2.4, -29.0, 2.2), 480.0), face=("henderson", 0.04)),
     shot("go", 2.6, ((X - 1.9, -12.0, 0.50), (X - 1.7, -12.6, 0.55)), ((X, -24.0, 0.85), (X, -18.0, 0.80)), 24.0, ((X + 5.0, -44.0, 13.0), 46000.0), ((X - 9.0, -22.0, 4.0), 300.0)),
 ]
-
-
-def on_clock(shots):
-    """Give each shot its start and end, one after the other."""
-    at = 0.0
-    for q in shots:
-        q["t"] = (round(at, 3), round(at + q["seconds"], 3)); at += q["seconds"]
-    return shots
 
 
 on_clock(SHOTS)
@@ -92,28 +77,6 @@ STILL = {"block": football.POSES["block"], "cheer": poses.CELEBRATE}
 COLD = [{"_l": (-0.074, -0.131, 0.665), "_r": (0.080, -0.153, 0.636)}, {"_l": (0.098, -0.022, 0.555), "_r": (-0.098, -0.022, 0.555)}, None]
 
 
-def _spot(name, L):
-    data = bpy.data.lights.new(name, "SPOT")
-    data.color, data.shadow_soft_size, data.spot_size, data.spot_blend = L["color"], L["sizeM"], math.radians(L["spotDeg"]), 0.6
-    return mesh.link(bpy.data.objects.new(name, data))
-
-
-def _aim(lamp, at, target):
-    lamp.location = at
-    lamp.rotation_euler = (Vector(target) - Vector(at)).to_track_quat("-Z", "Y").to_euler()
-
-
-def _haze():
-    H = CFG["haze"]
-    mat = bpy.data.materials.new("haze"); mat.use_nodes = True
-    tree = mat.node_tree; tree.nodes.clear()
-    out, vol = tree.nodes.new("ShaderNodeOutputMaterial"), tree.nodes.new("ShaderNodeVolumeScatter")
-    vol.inputs["Density"].default_value, vol.inputs["Anisotropy"].default_value, vol.inputs["Color"].default_value = H["density"], H["anisotropy"], (*H["color"], 1)
-    tree.links.new(vol.outputs[0], out.inputs["Volume"])
-    x, y, z = H["boxM"]
-    mesh.box("haze", (0.0, 0.0, z / 2 + 0.02), (x, y, z), mat)
-
-
 def knit(g, color):
     """Ribbed wool: ribs running up the hat, fuzz between them."""
     ribs = g.node("ShaderNodeTexWave", {"Vector": g.coords(), "Scale": 34.0, "Distortion": 1.2, "Detail": 2.0, "Detail Scale": 6.0})
@@ -131,61 +94,7 @@ def player(name, height, cloth, person):
 
 
 def dress(fig, cloth):
-    """A player's uniform in real cloth: jersey with a sleeve stripe, pants with a seam, sleeves, gloves and striped socks."""
-    paint = {k: fabric(f"{cloth} {k}", CLOTH[cloth][k], depth) for k, depth in FOLDS.items()}
-    for obj in fig.root.children_recursive:
-        used = {slot.material for slot in obj.material_slots}
-        worn = obj.name.split(" ")[-1].split(".")[0]
-        if fig.mats["kit"] in used:
-            _paint(obj, fig, [paint[worn], paint["stripe"]], _on_seam if worn == "pants" else _on_sleeve)
-        elif fig.mats["vinyl"] in used and worn == "body":
-            _paint(obj, fig, [paint["sleeves"], paint["gloves"], paint["socks"], paint["stripe"]], _under)
-        elif worn == "shoe":
-            obj.material_slots[0].material = paint["gloves"]
-    return fig
-
-
-def _paint(obj, fig, mats, which):
-    """Give each face of obj, a mesh in its rest pose, one of mats: which(centre as a fraction of height, normal, arm share).
-    The mesh is first cut along the stripes' edges, so they are clean."""
-    obj.data.materials.clear()
-    for m in mats:
-        obj.data.materials.append(m)
-    head = {b.name: b.head_local.copy() for b in fig.root.data.bones}
-    arms = {side: (head[f"upperarm01{side}"], head[f"wrist{side}"] - head[f"upperarm01{side}"]) for side in (".L", ".R")}
-
-    def arm_share(p):
-        a, arm = arms[".L" if p.x > 0 else ".R"]
-        along = (p - a).dot(arm) / arm.length_squared
-        return along if (p - a - arm * along).length < STRIPES["armR"] * fig.h else -1.0
-
-    def cut(chosen, at, normal):
-        faces = [f for f in bm.faces if chosen(f.calc_center_median())]
-        bmesh.ops.bisect_plane(bm, geom=list({g for f in faces for g in (f, *f.edges, *f.verts)}), plane_co=at, plane_no=normal, dist=1e-5)
-
-    bm = bmesh.new(); bm.from_mesh(obj.data)
-    for z in STRIPES["socks"]:
-        cut(lambda c: c.z < 0.3 * fig.h, (0.0, 0.0, z * fig.h), (0.0, 0.0, 1.0))
-    for side, (a, arm) in arms.items():
-        for share in (*STRIPES["sleeve"], STRIPES["glove"]):
-            cut(lambda c: (c.x > 0) == (side == ".L") and arm_share(c) > 0.2, a + arm * share, arm)
-    bm.to_mesh(obj.data); bm.free()
-    for f in obj.data.polygons:
-        f.material_index = which(f.center / fig.h, f.normal, arm_share(f.center))
-
-
-def _on_seam(c, n, arm):
-    return int(abs(n.x) > STRIPES["seam"] and c.x * n.x > 0)
-
-
-def _on_sleeve(c, n, arm):
-    return int(STRIPES["sleeve"][0] < arm < STRIPES["sleeve"][1])
-
-
-def _under(c, n, arm):
-    if c.z > 0.35:
-        return int(arm > STRIPES["glove"])
-    return 3 if STRIPES["socks"][0] < c.z < STRIPES["socks"][1] else 2
+    return uniform.wear(fig, cloth, CLOTH[cloth], FOLDS, STRIPES)
 
 
 def _stadium_lights():
@@ -202,32 +111,23 @@ def _stadium_lights():
     for x, y0, y in S["at"]:
         data = bpy.data.lights.new("stands", "AREA"); data.energy, data.color, data.size = S["watts"], S["color"], S["sizeM"]
         obj = mesh.link(bpy.data.objects.new("stands", data)); obj.visible_volume_scatter = False
-        _aim(obj, (x, y0, S["zM"]), (x if y else (72 if x > 0 else -72), y, 9.0))
+        aim(obj, (x, y0, S["zM"]), (x if y else (72 if x > 0 else -72), y, 9.0))
 
 
-def blink(s, *times):
-    """How far the eyes are shut at second s, blinking at these times."""
-    return max(max(0.0, 1.0 - abs(s - t) / 0.09) for t in times)
-
-
-class Film:
+class Film(film.Film):
     """The set, the cast and the camera of the night; a half gives its shots and acts them out (play)."""
-    shots, crowd, lane_to = SHOTS, CROWD, 1.3
+    shots, look, crowd, lane_to = SHOTS, CFG, CROWD, 1.3
 
     @staticmethod
     def lane(y):
         """x of the middle of the swept lane at y."""
         return X
 
-    def __init__(self):
+    def set(self):
         football.field()
-        w = bpy.data.worlds.new("night"); w.use_nodes = True
-        w.node_tree.nodes["Background"].inputs["Color"].default_value, w.node_tree.nodes["Background"].inputs["Strength"].default_value = (*CFG["world"][0], 1), CFG["world"][1]
-        bpy.context.scene.world = w
-        _haze(); _stadium_lights()
+        dark_world(*CFG["world"]); haze(CFG["haze"]); _stadium_lights()
         SNOW["flakes"].update(CFG["flakes"]); SNOW["bank"].update(CFG["bank"]); TRACTOR["spray"].update(CFG["spray"])
         self.snow, self.fall, self.tractor = Snowfield(self.lane, -30.0, self.lane_to, 1.75), Snowfall(), Tractor(self.lane)
-        self.back, self.warm = _spot("back", CFG["back"]), _spot("warm", CFG["warm"])
         L = CFG["lamps"]
         glow = draw.glow("headlamp", {"color": L["color"], "strength": L["glow"], "alpha": 1.0})
         self.lamps, self.discs = [], []
@@ -242,13 +142,9 @@ class Film:
         for g, (kit, pose, spots, facing) in enumerate(self.crowd):
             for i, at in enumerate(spots):
                 self.men.append((g, i, self._statue(kit, (g + i) % 3, pose).copy(f"man {g} {i}"), at, math.radians(facing_deg(facing))))
-        self.faces = {}
-        self.acting = self.cast()
         self._driver()
         gear.helmet(self.tractor.driver, "wool hat", WOOL, material("red wool", lambda g: knit(g, (0.20, 0.03, 0.025))))
         self.faces["henderson"] = self.tractor.driver
-        self.focus = mesh.link(bpy.data.objects.new("focus", None))
-        self.cam = camera.create(focus=self.focus, fstop=CFG["fStop"])
 
     def cast(self):
         """The men who act in this half (besides the driver); returns them."""
@@ -277,22 +173,8 @@ class Film:
             self.statues[(kit, cold, pose)] = Statue(fig)
         return self.statues[(kit, cold, pose)]
 
-    def update(self, t):
-        shot = next(s for s in reversed(self.shots) if t >= s["t"][0])
-        k, s = progress(t, *shot["t"]), t - shot["t"][0]
-        on = self.play(shot["id"], s, k, t)
-        eye, look = ([a + b for a, b in zip(lerp3(*shot[p], ease(k)), on)] for p in ("eye", "look"))
-        if shot["face"]:
-            who, below = shot["face"]
-            focus = self.faces[who].face(); look = (focus[0], focus[1], focus[2] - below)
-        else:
-            focus = shot["focus"] or look
-        camera.aim(self.cam, eye, look, shot["fov"])
-        self.focus.location = focus
-        self.fall.update(t, lerp3(eye, look, min(1.0, 9.0 / math.dist(eye, look))))
-        for lamp, key in ((self.back, "back"), (self.warm, "warm")):
-            at, watts = shot[key]
-            _aim(lamp, [a + b for a, b in zip(at, on)], look); lamp.data.energy = watts
+    def air(self, t, at):
+        self.fall.update(t, at)
 
     def tractor_at(self, y, t, going, lit=None, clean=-30.0):
         """The tractor at y on its lane, its brush turning when it is going, and the lane clean behind it (standing: clean up
@@ -366,13 +248,8 @@ class Film:
                               "driver": {"frown": 0.25, "blink": blink(s, 0.9, 2.6)}}.get(sid, {"frown": 0.2}))
 
     def targets(self):
-        return [(self.cam, ("location", "rotation_euler")), (self.cam.data, ("lens",)), (self.focus, ("location",)), *[(o, ("location", "rotation_euler")) for o in (self.back, self.warm)],
-                *[(l.data, ("energy",)) for l in (self.back, self.warm, *self.lamps)], *[(d, ("scale",)) for d in self.discs], *[(m[2], ("location", "rotation_euler")) for m in self.men],
-                *self.snow.targets(), *self.fall.targets(), *self.tractor.targets(), *[x for man in self.acting for x in man.targets()]]
-
-
-def bake(film, timing):
-    rig.bake(timing, film.update, film.targets(), cuts=[s["t"][0] for s in film.shots[1:]])
+        return [*super().targets(), *[(l.data, ("energy",)) for l in self.lamps], *[(d, ("scale",)) for d in self.discs], *[(m[2], ("location", "rotation_euler")) for m in self.men],
+                *self.snow.targets(), *self.fall.targets(), *self.tractor.targets()]
 
 
 def build(timing):

@@ -1,6 +1,5 @@
 """prisoner_3 (prototype): the snow game's pick-ups: the pictures of the cold open, the kick over the bar in slow motion, and
 the faces again with lamps along the wall behind them. A shot named as in the first two halves takes that shot's place."""
-import math
 import random
 
 from lib import draw
