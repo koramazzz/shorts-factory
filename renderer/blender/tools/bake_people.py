@@ -22,6 +22,10 @@ SYSTEM, BEARDS, GLOVES, BOOTS, SKINS = "makehuman_system_assets", "bodyparts05/c
 FACE = {"eyes": f"{SYSTEM}/eyes/high-poly", "lashes": f"{SYSTEM}/eyelashes/eyelashes01", "teeth": f"{SYSTEM}/teeth/teeth_base"}
 OUTDOOR = {"clothes": f"{SYSTEM}/clothes/male_casualsuit05", "gloves": f"{GLOVES}/toigo_gloves_short", "boots": f"{BOOTS}/toigo_ankle_boots_male"}
 SUIT = {"clothes": f"{SYSTEM}/clothes/male_elegantsuit01", "boots": f"{BOOTS}/toigo_ankle_boots_male"}
+SHIRT = {"clothes": f"{SYSTEM}/clothes/male_casualsuit01", "boots": f"{BOOTS}/toigo_ankle_boots_male"}
+CAIN = {"macro": {"caucasian-male-young": 1.0}, "skin": f"{SYSTEM}/skins/young_caucasian_male", "eyes": "brown", "brows": "009", "hair": "short02",
+        "face": {"head/head-oval": 0.45, "chin/chin-width-decr": 0.2, "chin/chin-height-incr": 0.25, "nose/nose-scale-vert-incr": 0.25, "nose/nose-point-up": 0.2, "ears/*-ear-scale-incr": 0.4, "cheek/*-cheek-volume-decr": 0.3,
+                 "mouth/mouth-scale-horiz-incr": 0.35, "eyebrows/eyebrows-trans-up": 0.25}}
 # race and age shares, face sliders (targets/<path>, both sides for l-/r- ones), skin, eye colour, brows, clothes
 PEOPLE = {
     "henderson": {"macro": {"caucasian-male-young": 1.0}, "skin": f"{SYSTEM}/skins/young_caucasian_male2", "eyes": "blue", "brows": "012", "wear": OUTDOOR,
@@ -32,6 +36,17 @@ PEOPLE = {
                        "eyebrows/eyebrows-trans-down": 0.4, "mouth/mouth-lowerlip-volume-decr": 0.3}},
     "rival": {"macro": {"caucasian-male-young": 0.25, "caucasian-male-old": 0.75}, "skin": f"{SYSTEM}/skins/old_caucasian_male", "eyes": "brown", "brows": "001", "hair": "short04", "wear": OUTDOOR,
               "face": {"head/head-oval": 0.35, "chin/chin-jaw-drop-incr": 0.3, "chin/chin-width-decr": 0.25, "nose/nose-scale-vert-incr": 0.35, "nose/nose-hump-incr": 0.3, "cheek/*-cheek-volume-decr": 0.35, "mouth/mouth-laugh-lines-in": 0.5, "eyes/*-eye-bag-incr": 0.5}},
+    "eddie": {"macro": {"caucasian-male-young": 0.85, "caucasian-male-old": 0.15}, "skin": f"{SYSTEM}/skins/young_caucasian_male2", "eyes": "brown", "brows": "001", "hair": "short02",
+              "face": {"head/head-round": 0.45, "chin/chin-width-incr": 0.25, "chin/chin-height-decr": 0.25, "nose/nose-scale-horiz-incr": 0.35, "nose/nose-scale-vert-decr": 0.25, "ears/*-ear-scale-incr": 0.35, "cheek/*-cheek-volume-incr": 0.35,
+                       "forehead/forehead-scale-vert-incr": 0.3, "mouth/mouth-laugh-lines-in": 0.3}},
+    "owner": {"macro": {"caucasian-male-young": 0.6, "caucasian-male-old": 0.4}, "skin": f"{SYSTEM}/skins/middleage_caucasian_male", "eyes": "blue", "brows": "012", "hair": "short01", "wear": SHIRT,
+              "face": {"head/head-rectangular": 0.4, "head/head-fat-incr": 0.2, "chin/chin-jaw-drop-incr": 0.35, "nose/nose-scale-horiz-incr": 0.35, "nose/nose-hump-incr": 0.25, "mouth/mouth-scale-horiz-incr": 0.45, "mouth/mouth-laugh-lines-in": 0.6,
+                       "ears/*-ear-scale-incr": 0.35, "forehead/forehead-scale-vert-incr": 0.25}},
+    "umpire": {"macro": {"caucasian-male-young": 0.35, "caucasian-male-old": 0.65}, "skin": f"{SYSTEM}/skins/old_caucasian_male", "eyes": "grey", "brows": "009", "hair": "short02", "wear": SUIT,
+               "face": {"head/head-square": 0.6, "head/head-fat-incr": 0.55, "chin/chin-width-incr": 0.4, "nose/nose-scale-horiz-incr": 0.55, "mouth/mouth-laugh-lines-in": 0.6, "eyes/*-eye-bag-incr": 0.6, "eyebrows/eyebrows-trans-down": 0.4}},
+    "manager": {"macro": {"caucasian-male-young": 0.3, "caucasian-male-old": 0.7}, "skin": f"{SYSTEM}/skins/middleage_caucasian_male", "eyes": "blue", "brows": "001", "hair": "short04",
+                "face": {"head/head-oval": 0.4, "chin/chin-width-decr": 0.2, "nose/nose-scale-vert-incr": 0.4, "nose/nose-point-down": 0.3, "cheek/*-cheek-volume-decr": 0.4, "mouth/mouth-laugh-lines-in": 0.6, "eyes/*-eye-bag-incr": 0.4}},
+    "cain": CAIN, "cain-suit": {**CAIN, "wear": SUIT},
     "player1": {"macro": {"african-male-young": 1.0}, "skin": f"{SYSTEM}/skins/young_african_male", "eyes": "brown", "brows": "001", "face": {"head/head-oval": 0.3, "chin/chin-width-incr": 0.3, "cheek/*-cheek-bones-incr": 0.3}},
     "player2": {"macro": {"caucasian-male-young": 0.8, "asian-male-young": 0.2}, "skin": f"{SKINS}/jartur69_middleage_slavic_male_with_genitals_and_beard", "eyes": "grey", "brows": "012", "face": {"head/head-square": 0.5, "nose/nose-hump-incr": 0.5}},
     "player3": {"macro": {"african-male-young": 0.7, "caucasian-male-young": 0.3}, "skin": f"{SYSTEM}/skins/middleage_african_male", "eyes": "brown", "brows": "009", "face": {"head/head-round": 0.5, "head/head-fat-incr": 0.3, "chin/chin-width-incr": 0.5}},
