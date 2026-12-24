@@ -55,7 +55,7 @@ def _wave(hz, s):
 
 
 class Film(prisoner.Film):
-    shots, crowd, lane_to = SHOTS, CROWD, 14.0
+    shots, crowd, lane_to, drive = SHOTS, CROWD, 14.0, DRIVE
 
     @staticmethod
     def lane(y):
@@ -75,8 +75,8 @@ class Film(prisoner.Film):
         return [self.kicker, self.rival]
 
     def play(self, sid, s, k, t):
-        if sid in DRIVE:
-            self.tractor_at(lerp(*DRIVE[sid], k), t, True)
+        if sid in self.drive:
+            self.tractor_at(lerp(*self.drive[sid], k), t, True)
         else:
             self.tractor_at(-29.0 if sid == "rule" else -31.5, t, False, lit=sid == "rule", clean=-30.0 if sid in AFTER else self.lane_to)
         self.stand(t, lambda g: sid in ON_SET[g])

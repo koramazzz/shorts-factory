@@ -1,0 +1,38 @@
+{
+  "id": "prisoner-3",
+  "format": "blender",
+  "profile": "long",
+  "overlay": "doc",
+  "title": "prisoner-3",
+  "description": "",
+  "tags": [],
+  "hashtags": [],
+  "sources": [
+    "ESPN Classic, 'Snowplow game' (Mark Henderson, 24, on work release from a 15-year sentence; 33-yard kick, 3-0; Dolphins' protests; Shula livid)",
+    "Wikipedia, 'Snowplow Game' (signal with 4:45 left, veered left; Shula protested, Commissioner Pete Rozelle agreed but no rule barred it; the league banned such equipment afterwards; 'What are they gonna do, throw me in jail?'; tractor hangs in the Patriots Hall of Fame)",
+    "weather.gov Boston, 12 December 1982 snow; patriots.com history of the game"
+  ],
+  "overrides": {
+    "video": {
+      "fps": 24
+    },
+    "voice": {
+      "tail": 33.5
+    },
+    "blender": {
+      "render": {
+        "samples": 40,
+        "view_transform": "AgX",
+        "look": "AgX - High Contrast"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "film",
+      "text": "The tractor is ready.",
+      "highlight": [],
+      "fx": []
+    }
+  ]
+}
