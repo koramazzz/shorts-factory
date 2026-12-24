@@ -1,0 +1,39 @@
+{
+ "id": "prisoner-2",
+ "overlay": "doc",
+ "data": {},
+ "total": 41.747,
+ "scenes": [
+  {
+   "id": "film",
+   "start": 0.0,
+   "duration": 41.747,
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.25,
+     "t1": 0.33
+    },
+    {
+     "w": "tractor",
+     "t0": 0.33,
+     "t1": 0.47
+    },
+    {
+     "w": "is",
+     "t0": 0.47,
+     "t1": 0.73
+    },
+    {
+     "w": "ready.",
+     "t0": 0.73,
+     "t1": 0.95
+    }
+   ],
+   "highlight": [],
+   "shots": [],
+   "fx": [],
+   "graphics": []
+  }
+ ]
+}
