@@ -54,11 +54,22 @@ LOOK = {
             "grainWarp": 4.0, "rough": 0.28},
 }
 
+# a wool uniform of the 1950s: a jersey and pants that hang loose, creased, the pants down to the calf
+FLANNEL = {
+    "jersey": {"from": 0.515, "sleeve": 0.50, "collarDrop": 0.006, "offset": 0.0165, "smooth": 160, "gap": 0.0050,
+               "folds": (0.0060, 20.0), "solid": 0.0020, "loose": {"from": 0.53, "to": 0.74, "extra": 0.026}},
+    "pants": {"top": 0.560, "hem": 0.215, "offset": 0.0205, "smooth": 60, "gap": 0.0060, "folds": (0.0058, 17.0), "solid": 0.0020},
+}
+
 # the players' gear round the figure (metres round its skull and hand; pads as fractions of height)
 GEAR = {
     "batHelmet": {"pad": (0.017, 0.019, 0.016), "cut": [(0, 0.012), (40, 0.008), (62, -0.045), (90, -0.085),
                                                          (125, -0.075), (180, -0.06)],
                   "brim": [(0, 0.075), (45, 0.055), (70, 0.0)], "rows": 24, "segments": 64, "thickM": 0.007},
+    # a wool cap, sized for a man of capForM; it goes over his hair
+    "cap": {"pad": (0.013, 0.014, 0.017), "cut": [(0, 0.030), (60, 0.026), (100, 0.012), (180, -0.012)],
+            "brim": [(0, 0.078), (30, 0.066), (58, 0.004), (180, 0.002)], "rows": 24, "segments": 64, "thickM": 0.004, "full": 0.90},
+    "capForM": 1.85,
     "catHelmet": {"pad": (0.02, 0.022, 0.018), "cut": [(0, 0.055), (55, 0.045), (75, -0.10), (180, -0.11)],
                   "brim": [(0, 0.0)], "rows": 24, "segments": 64, "thickM": 0.007},
     "cage": {"gap": 0.04, "side": 0.01, "barsZ": (-0.115, -0.08, -0.045, -0.01, 0.025),
@@ -153,6 +164,15 @@ def dress(fig, role):
         gear.mitt(fig, "_l", G["glove"], accent)
     else:
         raise KeyError(f"no baseball role {role!r}")
+
+
+def cap(fig, mat, name="cap", turn=1.0):
+    """A wool cap on his head, scaled to him; turn -1: back to front, as a catcher wears it under his mask."""
+    k, spec = fig.h / GEAR["capForM"], GEAR["cap"]
+    size = {"pad": tuple(k * p for p in spec["pad"]), "thickM": k * spec["thickM"],
+            "cut": sorted((a if turn > 0 else 180 - a, k * z) for a, z in spec["cut"]),
+            "brim": sorted((a if turn > 0 else 180 - a, k * out) for a, out in spec["brim"])}
+    return gear.helmet(fig, name, {**spec, **size}, mat)[0]
 
 
 def _chest():
@@ -416,10 +436,11 @@ def ball():
 class Pitcher:
     """The faceless pitcher on the rubber; pose(k) sets his delivery, k 0 set, 1 release, FINISH."""
 
-    def __init__(self, release_y, kit=None):
-        """release_y: where along the field (m from the plate) his hand lets the ball go."""
-        self.fig = Figure("pitcher", height=PLAYERS["pitcher"]["height"], kit=kit)
-        dress(self.fig, "pitcher")
+    def __init__(self, release_y, kit=None, fig=None):
+        """release_y: where along the field (m from the plate) his hand lets the ball go; fig: a figure already dressed."""
+        self.fig = fig or Figure("pitcher", height=PLAYERS["pitcher"]["height"], kit=kit)
+        if fig is None:
+            dress(self.fig, "pitcher")
         self.home = Vector(rubber_front())
         self.stride = 0.0
         self.pose(1.0)
@@ -446,6 +467,62 @@ class Pitcher:
 
     def hand(self):
         return self.fig.position("wrist_r")
+
+
+class Hitter:
+    """A right-handed batter of any height with his bat, standing or crouched, or carrying it."""
+    # upright and as low as he can: his body, his hands (his own frame, facing -Y, for a man of 1.85 m) and the bat's direction
+    STANCE = {
+        "forM": 1.85,
+        "up": {"body": {"hip_l": (-14, -10, 0), "knee_l": (26, 0, 0), "hip_r": (-14, 10, 0), "knee_r": (26, 0, 0), "waist": (12, 0, -8)},
+               "hands": (-0.20, -0.20, 1.33), "bat": (-0.30, 0.42, 0.86)},
+        "low": {"body": {"hip_l": (-102, -14, 0), "knee_l": (112, 0, 0), "hip_r": (-102, 14, 0), "knee_r": (112, 0, 0), "ankle_l": (-24, 0, 0),
+                         "ankle_r": (-24, 0, 0), "waist": (48, 0, -8), "neck": (-22, 0, 0)},
+                "hands": (-0.18, -0.52, 0.98), "bat": (-0.35, 0.40, 0.85)},
+        "grip": (75, 45, 0), "grips": {"_l": 0.05, "_r": 0.14}, "wristFromGripM": 0.07,
+        "poles": {"_l": (0.3, 0.0, -1.0), "_r": (-0.6, -0.4, -1.0)},
+        "shoulder": {"hand": (-0.16, -0.30, 1.22), "bat": (-0.10, 0.86, 0.50)},        # one-handed on his right shoulder
+    }
+
+    def __init__(self, fig, mat=None):
+        self.fig, self.k = fig, fig.h / self.STANCE["forM"]
+        self.bat = bat(mat)
+        self.bat.scale = [self.k] * 3
+
+    def bat_up(self, xy, facing, crouch=0.0, head=72.0):
+        """In his stance at xy, crouch 0 upright .. 1 as low as he can, his head turned (degrees) to the pitcher."""
+        S = self.STANCE
+        a, b = S["up"], S["low"]
+        body_pose = poses.mix(a["body"], b["body"], crouch)
+        neck = body_pose.get("neck", (0.0, 0.0, 0.0))
+        self.fig.place((*xy, 0.0), facing)
+        self.fig.pose({**body_pose, "neck": (neck[0], neck[1], neck[2] + 0.45 * head), "head": (0.0, 0.0, 0.55 * head), "fingers_l": S["grip"], "fingers_r": S["grip"]})
+        self.fig.plant()
+        turn, ground = self.fig.root.matrix_basis.to_3x3(), Vector((*xy, 0.0))
+        along = (turn @ Vector(lerp3(a["bat"], b["bat"], crouch))).normalized()
+        self._hold(ground + turn @ (self.k * Vector(lerp3(a["hands"], b["hands"], crouch))) - along * S["wristFromGripM"] * self.k, along, turn, S["grips"])
+
+    def on_shoulder(self):
+        """The bat on his right shoulder, one hand on it. Pose and place him first."""
+        S = self.STANCE
+        turn, ground = self.fig.root.matrix_basis.to_3x3(), Vector((*self.fig.root.location.xy, self.fig.root.location.z))
+        along = (turn @ Vector(S["shoulder"]["bat"])).normalized()
+        self._hold(ground + turn @ (self.k * Vector(S["shoulder"]["hand"])), along, turn, {"_r": S["grips"]["_l"]})
+
+    def _hold(self, knob, along, turn, grips):
+        S = self.STANCE
+        self.bat.location = knob
+        self.bat.rotation_euler = Vector((0, 0, 1)).rotation_difference(along).to_euler()
+        for side, at in grips.items():
+            grip = knob + along * at * self.k
+            shoulder = Vector(self.fig.position(f"shoulder{side}"))
+            self.fig.reach(side, grip + (shoulder - grip).normalized() * S["wristFromGripM"] * self.k, turn @ Vector(S["poles"][side]))
+
+    def lay_bat(self, at, turn_deg):
+        self.bat.location, self.bat.rotation_euler = at, (math.pi / 2, 0.0, math.radians(turn_deg))
+
+    def targets(self):
+        return [(self.bat, ("location", "rotation_euler"))]
 
 
 class Batter:
