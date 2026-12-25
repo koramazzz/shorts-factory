@@ -1,15 +1,19 @@
 {
  "id": "stall-3",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/stall_3.py",
  "commit": "8fafc6dd476777316155efc0bc808f372d6be030",
  "created": "2026-12-25T05:54:12+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-25T09:06:43+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-25T10:01:04+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "stall-3/blender.mp4",
+  "ref": "48161c7126770197c5c3a04ae9f42f6369c97759",
+  "render_seconds": 3242.4
+ },
  "video": {
   "width": 1920,
   "height": 1080,
