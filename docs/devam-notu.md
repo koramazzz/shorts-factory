@@ -2,6 +2,11 @@
 
 Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı. Yeni sohbetteki Claude: önce bunu oku, sonra repo'daki CLAUDE.md'yi oku. Ömer kısa Türkçe yazar, sen de kısa Türkçe cevap ver. Karar onunsa (içerik, kanal yönü, para) soru kutusuyla sor; diğer her şeyde makul varsayılanı seç ve söyle.
 
+## 25 Aralık 14:00 — hikâye 1, 2, 3 bitti
+- Bitenler: `/home/claude/work/kar-hikayesi.mp4`, `eddie-hikayesi.mp4`, `stall-hikayesi.mp4` (üçü de Ömer'e gönderildi, 2 ve 3 için görüşü bekleniyor). Filmleri `clips` dalında; yeniden kurmak: `python3 proto/edit.py <hikâye> <çıktı>` (`long-prototype`).
+- Render: sahnede olmayan oyuncular artık hesaplanmıyor, yeni işlerde 24 örnek yeterli (`overrides.blender.render`).
+- Sırada: 87 icing (1932), Holy Roller (1978), Avery (2008), kapanış, açılış kartlarının resimleri, birleştirme.
+
 ## 25 Aralık 04:10 — uzun video, hikâye 2 ve 3
 - Dal `long-prototype`. Hikâye 1 (traktör) bitti. Hikâye 2 (Gaedel): işler `eddie`, `eddie-2`, `eddie-3`; hikâye 3 (19-18): `stall`, `stall-2`, `stall-3`; altısı da PC kuyruğunda, bitince `clips` dalında `<id>/blender.mp4`.
 - Kurgu: filmleri `/home/claude/work/lp/film/eddie-1..3.mp4` ve `stall-1..3.mp4` olarak koy, `python3 proto/edit.py eddie <çıktı>` / `stall <çıktı>`. Ortak kurgu odası `proto/cut.py`, hikâyeler `proto/stories/`.
