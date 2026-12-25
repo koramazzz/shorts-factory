@@ -2,6 +2,12 @@
 
 Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı. Yeni sohbetteki Claude: önce bunu oku, sonra repo'daki CLAUDE.md'yi oku. Ömer kısa Türkçe yazar, sen de kısa Türkçe cevap ver. Karar onunsa (içerik, kanal yönü, para) soru kutusuyla sor; diğer her şeyde makul varsayılanı seç ve söyle.
 
+## 25 Aralık 04:10 — uzun video, hikâye 2 ve 3
+- Dal `long-prototype`. Hikâye 1 (traktör) bitti. Hikâye 2 (Gaedel): işler `eddie`, `eddie-2`, `eddie-3`; hikâye 3 (19-18): `stall`, `stall-2`, `stall-3`; altısı da PC kuyruğunda, bitince `clips` dalında `<id>/blender.mp4`.
+- Kurgu: filmleri `/home/claude/work/lp/film/eddie-1..3.mp4` ve `stall-1..3.mp4` olarak koy, `python3 proto/edit.py eddie <çıktı>` / `stall <çıktı>`. Ortak kurgu odası `proto/cut.py`, hikâyeler `proto/stories/`.
+- Sesler: `call-eddie`, `call-stall` dalları (`/home/claude/work/v4`, `v5`); klipler `proto-assets-4`, `proto-assets-5`.
+- Sırada: hikâye 4 (87 icing, 1932), 5 (Holy Roller, 1978), 6 (Avery, 2008), kapanış, açılış kartlarının resimleri, birleştirme. Kapak seçimi (A/B/C) Ömer'de.
+
 ## Kim, ne
 - Ömer'in yüzsüz İngilizce Shorts kanalı "38 Seconds Of" (@38secondsof): YouTube, TikTok, Instagram, Facebook. Maskot "H", bio "Your brain, but bigger."
 - Üretim: GitHub repo `koramazzz/shorts-factory` (Python pipeline + Node/headless-Chrome overlay, GitHub Actions'ta render). Tüm kurallar repo'daki `CLAUDE.md`'de (clean code, SOLID/DRY/YAGNI, hiçbir şey hardcode değil, Chris Beams atomik commit'ler, `gh api` REST, push: `git -c push.negotiate=true push origin main`).
