@@ -16,6 +16,7 @@ from lib.timing import progress
 from sports import baseball
 
 CFG = {
+    "collar": {"half_wide": 0.042, "below": 0.862},      # the skin under a jersey, in body heights
     "world": ((0.60, 0.70, 0.86), 0.30), "haze": {"density": 0.0035, "anisotropy": 0.60, "color": (1.0, 0.86, 0.66), "boxM": (170.0, 170.0, 30.0)},
     "back": {"color": (1.0, 0.80, 0.54), "sizeM": 1.6, "spotDeg": 62.0}, "warm": {"color": (1.0, 0.90, 0.78), "sizeM": 1.4, "spotDeg": 75.0}, "fStop": 2.2,
     "sun": {"from": (-60.0, -34.0, 34.0), "strength": 2.6, "color": (1.0, 0.78, 0.52), "angleDeg": 1.2},
@@ -49,7 +50,8 @@ CLOTH = {   # two neutral wool uniforms, nobody's real colours
     "away": {"jersey": (0.30, 0.31, 0.32), "pants": (0.30, 0.31, 0.32), "sleeves": (0.03, 0.04, 0.075), "socks": (0.03, 0.04, 0.075), "stripe": (0.03, 0.04, 0.08), "gloves": (0.012, 0.011, 0.010), "cap": (0.025, 0.032, 0.065)}}
 FOLDS = {"jersey": 0.015, "pants": 0.016, "sleeves": 0.006, "socks": 0.004, "stripe": 0.006, "gloves": 0.002}
 STRIPES = {"socks": (0.135, 0.150), "sleeve": (0.44, 0.47), "seam": 2.0, "glove": 0.97, "armR": 0.085, "placket": 0.0050, "collar": 0.846}
-SKIN = (0.60, 0.36, 0.25)
+SKIN = {"player3": (0.105, 0.045, 0.026)}                # bare hands, where they are not DEFAULT_SKIN
+DEFAULT_SKIN = (0.60, 0.36, 0.25)
 SIT = {"hip_l": (-88, -9, 0), "hip_r": (-88, 9, 0), "knee_l": (86, 0, 0), "knee_r": (86, 0, 0), "waist": (44, 0, 0), "neck": (22, 0, 0), "shoulder_l": (-48, -4, 0), "shoulder_r": (-48, 4, 0), "elbow_l": (-52, 0, 0), "elbow_r": (-52, 0, 0)}
 CROSSED = {"_l": (-0.074, -0.131, 0.665), "_r": (0.080, -0.153, 0.636)}
 ELBOWS = {"_l": (1.0, 0.1, -0.4), "_r": (-1.0, 0.1, -0.4)}
@@ -69,8 +71,9 @@ def wool(name, color):
 def player(name, height, cloth, person, tints=None):
     """A ballplayer of the day: loose wool, bare hands, a cap."""
     fig = Figure(name, height, outfit=baseball.FLANNEL, person=person, tints=tints or TINTS.get(person))
-    bare = material("bare hands", lambda g: g.principled(Base_Color=(*SKIN, 1), Roughness=0.55, Subsurface_Weight=0.1))
+    bare = material("bare hands", lambda g: g.principled(Base_Color=(*SKIN.get(person, DEFAULT_SKIN), 1), Roughness=0.55, Subsurface_Weight=0.1))
     uniform.wear(fig, cloth, CLOTH[cloth], FOLDS, STRIPES, hands=bare)
+    uniform.tuck(fig, **CFG["collar"])
     baseball.belt(fig, fabric("belt leather", (0.015, 0.011, 0.009)))
     fig.cap = baseball.cap(fig, wool(f"{cloth} cap", CLOTH[cloth]["cap"]))
     return fig

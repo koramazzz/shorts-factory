@@ -69,3 +69,11 @@ def _under(stripes, c, n, arm):
     if c.z > 0.35:
         return int(arm > stripes["glove"])
     return 3 if stripes["socks"][0] < c.z < stripes["socks"][1] else 2
+
+
+def tuck(fig, half_wide, below):
+    """Cut away the skin that a loose collar covers, so that it never shows through the shoulders."""
+    skin = fig.person.parts["skin"].data
+    bm = bmesh.new(); bm.from_mesh(skin)
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if abs(v.co.x) > half_wide * fig.h and v.co.z < below * fig.h], context="VERTS")
+    bm.to_mesh(skin); bm.free()

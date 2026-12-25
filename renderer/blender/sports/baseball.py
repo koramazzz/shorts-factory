@@ -15,7 +15,7 @@ import bpy
 import numpy as np
 from mathutils import Vector
 
-from lib import crowd, gear, materials, mesh, poses
+from lib import crowd, draw, gear, materials, mesh, poses
 from lib.figure import Figure, body
 from lib.motion import Flight, lerp, lerp3
 from lib.nodes import material
@@ -68,9 +68,10 @@ GEAR = {
                                                          (125, -0.075), (180, -0.06)],
                   "brim": [(0, 0.075), (45, 0.055), (70, 0.0)], "rows": 24, "segments": 64, "thickM": 0.007},
     # a wool cap, sized for a man of capForM; it goes over his hair
-    "cap": {"pad": (0.013, 0.014, 0.017), "cut": [(0, 0.030), (60, 0.026), (100, 0.012), (180, -0.012)],
-            "brim": [(0, 0.078), (30, 0.066), (58, 0.004), (180, 0.002)], "rows": 24, "segments": 64, "thickM": 0.004, "full": 0.90},
-    "capForM": 1.85,
+    "cap": {"pad": (0.013, 0.014, 0.010), "cut": [(0, 0.030), (60, 0.026), (100, 0.012), (180, -0.012)],
+            "brim": [(0, 0.078), (30, 0.066), (58, 0.004), (180, 0.002)], "rows": 24, "segments": 64, "thickM": 0.004, "full": 0.80},
+    "capForM": 1.85, "capHairM": 0.034,                  # hair shows up to here above the eyes
+    "capSeams": {"count": 6, "radiusM": 0.0011, "buttonM": 0.0075},
     "catHelmet": {"pad": (0.02, 0.022, 0.018), "cut": [(0, 0.055), (55, 0.045), (75, -0.10), (180, -0.11)],
                   "brim": [(0, 0.0)], "rows": 24, "segments": 64, "thickM": 0.007},
     "cage": {"gap": 0.04, "side": 0.01, "barsZ": (-0.115, -0.08, -0.045, -0.01, 0.025),
@@ -173,7 +174,31 @@ def cap(fig, mat, name="cap", turn=1.0):
     size = {"pad": tuple(k * p for p in spec["pad"]), "thickM": k * spec["thickM"],
             "cut": sorted((a if turn > 0 else 180 - a, k * z) for a, z in spec["cut"]),
             "brim": sorted((a if turn > 0 else 180 - a, k * out) for a, out in spec["brim"])}
-    return gear.helmet(fig, name, {**spec, **size}, mat)[0]
+    if fig.person and "hair" in fig.person.parts:
+        _under_cap(fig.person.parts["hair"].data, fig.skull()[0][2] + k * GEAR["capHairM"])
+    shell, centre, radii = gear.helmet(fig, name, {**spec, **size}, mat)
+    _seams(fig, centre, radii, spec["full"], k, mat)
+    return shell
+
+
+def _seams(fig, centre, radii, full, k, mat):
+    """The six panels of a cap, sewn together up to its button."""
+    S = GEAR["capSeams"]
+    for i in range(S["count"]):
+        a = 2 * math.pi * (i + 0.5) / S["count"]
+        curve = [(math.cos(e) ** full, math.sin(e) ** full) for e in (math.radians(d) for d in range(24, 90, 3))]
+        points = [(centre[0] + math.sin(a) * radii[0] * r, centre[1] - math.cos(a) * radii[1] * r, centre[2] + radii[2] * z) for r, z in curve]
+        fig.hang(draw.tube(f"{fig.name} seam {i}", points, k * S["radiusM"], mat), "head")
+    button = draw.sphere(f"{fig.name} button", k * S["buttonM"], mat, 8, 12)
+    button.location, button.scale = (centre[0], centre[1], centre[2] + radii[2]), (1.0, 1.0, 0.5)
+    fig.hang(button, "head")
+
+
+def _under_cap(hair, top):
+    """Cut away the hair a cap would press flat: everything above top."""
+    bm = bmesh.new(); bm.from_mesh(hair)
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z > top], context="VERTS")
+    bm.to_mesh(hair); bm.free()
 
 
 def belt(fig, mat):
@@ -488,7 +513,7 @@ class Hitter:
                 "hands": (-0.18, -0.52, 0.98), "bat": (-0.35, 0.40, 0.85)},
         "grip": (75, 45, 0), "grips": {"_l": 0.05, "_r": 0.14}, "wristFromGripM": 0.07,
         "poles": {"_l": (0.3, 0.0, -1.0), "_r": (-0.6, -0.4, -1.0)},
-        "shoulder": {"hand": (-0.16, -0.30, 1.22), "bat": (-0.10, 0.86, 0.50)},        # one-handed on his right shoulder
+        "shoulder": {"hand": (-0.17, -0.27, 1.20), "bat": (-0.16, 0.62, 0.77)},        # one-handed on his right shoulder
     }
 
     def __init__(self, fig, mat=None):

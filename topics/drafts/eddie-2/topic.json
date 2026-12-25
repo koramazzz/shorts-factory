@@ -1,0 +1,40 @@
+{
+  "id": "eddie-2",
+  "format": "blender",
+  "profile": "long",
+  "overlay": "doc",
+  "title": "eddie-2",
+  "description": "",
+  "tags": [],
+  "hashtags": [],
+  "sources": [
+    "SABR BioProject, Eddie Gaedel (3 ft 7 in, 26; the seven-foot cake; Ed Hurley: 'What the hell?'; Zack Taylor showed the contract; told to crouch and not to swing; a strike zone of an inch and a half; the number 1/8; voided two days later)",
+    "Wikipedia, 'Eddie Gaedel' (19 August 1951; contract filed late on Friday, not looked at before Monday; Veeck said he would be on the roof with a rifle; Bob Swift on his knees, Bob Cain laughing; four balls, all high; bowed twice; 18,369 people; contracts must now be approved by the Commissioner; died 1961; Cain the only figure from Major League Baseball at the funeral)",
+    "SABR National Pastime and LAist (Cain drove about 300 miles to the funeral); SI Vault 1996 (the only mourner with a baseball connection)",
+    "MLB.com, strike zone history (1950-62: armpits to the top of the knees)",
+    "Baseball-Reference, 1951 St. Louis Browns (last in the American League)"
+  ],
+  "overrides": {
+    "video": {
+      "fps": 24
+    },
+    "voice": {
+      "tail": 39.2
+    },
+    "blender": {
+      "render": {
+        "samples": 40,
+        "view_transform": "AgX",
+        "look": "AgX - High Contrast"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "film",
+      "text": "The batter is ready.",
+      "highlight": [],
+      "fx": []
+    }
+  ]
+}
