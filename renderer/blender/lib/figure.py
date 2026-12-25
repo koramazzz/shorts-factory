@@ -154,7 +154,8 @@ class Figure:
         if person:                                       # his own neck shows, not the plain one
             own = (d["verts"][:, 2] > LOOK["ownNeck"]["fromZ"]) & (np.abs(d["verts"][:, 0]) < LOOK["ownNeck"]["halfX"])
             showing = showing[~np.all(own[showing], axis=1)]
-        self._skin(f"{name} body", d["verts"], showing, self.mats["vinyl"])
+        if not (person and self.person.bare):            # else his own arms and legs show
+            self._skin(f"{name} body", d["verts"], showing, self.mats["vinyl"])
         for garment, (chosen, verts, gfaces) in shells.items():
             self._garment(garment, verts, gfaces, outfit or LOOK["outfit"])
         for side in RIG["sides"].values():

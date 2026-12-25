@@ -97,7 +97,8 @@ def fabric(name, color, folds=0.0, pins=None):
 
 
 MATERIALS = {"skin": _skin, "eyes": _eye, "lashes": _hair, "brows": _hair, "hair": _hair, "teeth": lambda g, t, c: g.principled(Base_Color=(g.node("ShaderNodeTexImage", image=_image(t["color"])), "Color"), Roughness=0.25),
-             "clothes": _cloth, "gloves": lambda g, t, c: _cloth(g, t, c, LOOK["leather"]["rough"]), "boots": lambda g, t, c: _cloth(g, t, c, LOOK["leather"]["rough"])}
+             "clothes": _cloth, "gloves": lambda g, t, c: _cloth(g, t, c, LOOK["leather"]["rough"]), "boots": lambda g, t, c: _cloth(g, t, c, LOOK["leather"]["rough"]),
+             "hat": _cloth}
 _loaded = {}
 
 
@@ -113,6 +114,7 @@ class Person:
     def __init__(self, fig, name, tints=None):
         info, d = load(name)
         self.dressed = any(p in info["parts"] for p in CLOTHES)
+        self.bare = not self.dressed and float(d["skin/verts"][:, 2].min()) < 0.5      # his arms and legs show, not just his head
         self.parts, self.faces = {}, []
         self.skull = self._skull(d["skin/verts"], float(d["eyes/verts"][:, 2].mean()))
         for part, tex in info["parts"].items():

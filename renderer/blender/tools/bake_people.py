@@ -50,6 +50,21 @@ PEOPLE = {
     "player1": {"macro": {"african-male-young": 1.0}, "skin": f"{SYSTEM}/skins/young_african_male", "eyes": "brown", "brows": "001", "face": {"head/head-oval": 0.3, "chin/chin-width-incr": 0.3, "cheek/*-cheek-bones-incr": 0.3}},
     "player2": {"macro": {"caucasian-male-young": 0.8, "asian-male-young": 0.2}, "skin": f"{SKINS}/jartur69_middleage_slavic_male_with_genitals_and_beard", "eyes": "grey", "brows": "012", "face": {"head/head-square": 0.5, "nose/nose-hump-incr": 0.5}},
     "player3": {"macro": {"african-male-young": 0.7, "caucasian-male-young": 0.3}, "skin": f"{SYSTEM}/skins/middleage_african_male", "eyes": "brown", "brows": "009", "face": {"head/head-round": 0.5, "head/head-fat-incr": 0.3, "chin/chin-width-incr": 0.5}},
+    # 1950, basketball: the players' own arms and legs show ("bare")
+    "center": {"bare": True, "macro": {"caucasian-male-young": 1.0}, "skin": f"{SYSTEM}/skins/young_caucasian_male2", "eyes": "brown", "brows": "012", "hair": "short04",
+               "face": {"head/head-rectangular": 0.5, "chin/chin-bones-incr": 0.3, "chin/chin-height-incr": 0.35, "nose/nose-scale-vert-incr": 0.2, "nose/nose-scale-horiz-decr": 0.2, "ears/*-ear-scale-incr": 0.5, "eyebrows/eyebrows-trans-down": 0.3, "cheek/*-cheek-volume-decr": 0.2}},
+    "giant": {"bare": True, "macro": {"caucasian-male-young": 0.8, "caucasian-male-old": 0.2}, "skin": f"{SYSTEM}/skins/young_caucasian_male", "eyes": "blue", "brows": "001", "hair": "short02",
+              "face": {"head/head-square": 0.55, "head/head-fat-incr": 0.2, "chin/chin-width-incr": 0.5, "chin/chin-jaw-drop-incr": 0.35, "nose/nose-scale-horiz-incr": 0.45, "nose/nose-hump-incr": 0.35, "mouth/mouth-scale-horiz-incr": 0.35, "eyes/*-eye-bag-incr": 0.3}},
+    "guard": {"bare": True, "macro": {"caucasian-male-young": 1.0}, "skin": f"{SYSTEM}/skins/young_caucasian_male", "eyes": "grey", "brows": "009", "hair": "short01",
+              "face": {"head/head-oval": 0.4, "nose/nose-point-up": 0.3, "chin/chin-width-decr": 0.2, "ears/*-ear-scale-incr": 0.3, "mouth/mouth-laugh-lines-in": 0.2}},
+    "schemer": {"macro": {"caucasian-male-young": 0.35, "caucasian-male-old": 0.65}, "skin": f"{SYSTEM}/skins/middleage_caucasian_male", "eyes": "grey", "brows": "001", "hair": "short02", "wear": SUIT,
+                "face": {"head/head-round": 0.4, "head/head-fat-incr": 0.3, "chin/chin-height-decr": 0.2, "nose/nose-point-down": 0.35, "nose/nose-scale-horiz-incr": 0.2, "mouth/mouth-scale-horiz-incr": 0.3, "mouth/mouth-laugh-lines-in": 0.5, "eyes/*-eye-bag-incr": 0.5, "forehead/forehead-scale-vert-incr": 0.35}},
+    "loser": {"macro": {"caucasian-male-young": 0.7, "caucasian-male-old": 0.3}, "skin": f"{SYSTEM}/skins/young_caucasian_male2", "eyes": "blue", "brows": "009", "hair": "short04", "wear": SUIT,
+              "face": {"head/head-rectangular": 0.35, "chin/chin-width-decr": 0.25, "nose/nose-scale-vert-incr": 0.35, "nose/nose-hump-incr": 0.25, "cheek/*-cheek-volume-decr": 0.4, "mouth/mouth-upperlip-volume-decr": 0.4, "eyebrows/eyebrows-trans-down": 0.3}},
+    "referee": {"macro": {"caucasian-male-young": 0.4, "caucasian-male-old": 0.6}, "skin": f"{SYSTEM}/skins/middleage_caucasian_male", "eyes": "brown", "brows": "012", "hair": "short01", "wear": SHIRT,
+                "face": {"head/head-square": 0.35, "chin/chin-jaw-drop-incr": 0.3, "nose/nose-scale-vert-incr": 0.3, "nose/nose-scale-horiz-incr": 0.3, "cheek/*-cheek-bones-incr": 0.4, "mouth/mouth-laugh-lines-in": 0.5, "eyebrows/eyebrows-trans-down": 0.4}},
+    "alley": {"macro": {"caucasian-male-young": 0.25, "caucasian-male-old": 0.75}, "skin": f"{SYSTEM}/skins/old_caucasian_male", "eyes": "brown", "brows": "001", "hair": "short04", "wear": {**SUIT, "hat": f"{SYSTEM}/clothes/fedora01"},
+              "face": {"head/head-round": 0.35, "chin/chin-height-decr": 0.25, "nose/nose-scale-horiz-incr": 0.4, "nose/nose-scale-vert-incr": 0.2, "ears/*-ear-scale-incr": 0.5, "mouth/mouth-laugh-lines-in": 0.6, "eyes/*-eye-bag-incr": 0.5, "cheek/*-cheek-volume-incr": 0.2}},
 }
 UNITS = {"blink": ["eye-left-closure", "eye-right-closure"], "frown": ["eyebrows-left-down", "eyebrows-right-down", "eye-left-slit", "eye-right-slit"],
          "talk": ["mouth-open"], "press": ["mouth-compression"], "raise": ["eyebrows-left-up", "eyebrows-right-up"],
@@ -202,9 +217,9 @@ def main():
             if part == "eyes":
                 shapes["gaze"] = turned(at, math.radians(GAZE_DEG))
             keep(part, at, f, t, uv, w, shapes, tex)
-        # the skin that shows: all of it but what clothes hide; without clothes, the head and neck
+        # the skin that shows: all of it but what clothes hide; without clothes, the head and neck, or (bare) all but the feet
         region = np.array([base.region_of(b) for b in np.array(bones)[table.argmax(axis=1)]])
-        show = ~np.isin(np.arange(len(v)), list(hidden)) if wear else (norm(v)[:, 2] > NECK["fromZ"]) & (np.abs(norm(v)[:, 0]) < NECK["halfX"])
+        show = ~np.isin(np.arange(len(v)), list(hidden)) if wear else region != "foot" if spec.get("bare") else (norm(v)[:, 2] > NECK["fromZ"]) & (np.abs(norm(v)[:, 0]) < NECK["halfX"])
         if "boots" in wear: show &= region != "foot"
         if "gloves" in wear: show &= region != "hand"
         on = np.all(show[skin_f], axis=1)
