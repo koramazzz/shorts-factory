@@ -1,0 +1,39 @@
+{
+ "id": "stall-2",
+ "overlay": "doc",
+ "data": {},
+ "total": 39.519,
+ "scenes": [
+  {
+   "id": "film",
+   "start": 0.0,
+   "duration": 39.519,
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.25,
+     "t1": 0.37
+    },
+    {
+     "w": "center",
+     "t0": 0.37,
+     "t1": 0.63
+    },
+    {
+     "w": "is",
+     "t0": 0.63,
+     "t1": 0.87
+    },
+    {
+     "w": "ready.",
+     "t0": 0.87,
+     "t1": 1.17
+    }
+   ],
+   "highlight": [],
+   "shots": [],
+   "fx": [],
+   "graphics": []
+  }
+ ]
+}
