@@ -6,10 +6,10 @@ from .person import fabric
 
 
 def wear(fig, name, cloth, folds, stripes, hands=None):
-    """cloth: colours of the jersey, pants, sleeves (under the jersey), socks, stripe and gloves; folds: how deep each creases (m);
+    """cloth: colours of the jersey, pants, sleeves (under the jersey), socks, stripe and gloves, and "pins": pinstripes for a piece (see person.fabric); folds: how deep each creases (m);
     stripes: where they run on the socks (heights) and the jersey's sleeves (shares of the arm), how far to the side the pants'
-    seam is, where the gloves start, how thick an arm is; hands: a material for bare hands instead of gloves."""
-    paint = {k: fabric(f"{name} {k}", cloth[k], depth) for k, depth in folds.items()}
+    seam is, where the gloves start, how thick an arm is, and (if any) how wide a jersey's button band is to either side and from where up its collar is; hands: a material for bare hands instead of gloves."""
+    paint = {k: fabric(f"{name} {k}", cloth[k], depth, cloth.get("pins", {}).get(k)) for k, depth in folds.items()}
     for obj in fig.root.children_recursive:
         used = {slot.material for slot in obj.material_slots}
         worn = obj.name.split(" ")[-1].split(".")[0]
@@ -41,6 +41,10 @@ def _paint(obj, fig, mats, which, stripes):
         bmesh.ops.bisect_plane(bm, geom=list({g for f in faces for g in (f, *f.edges, *f.verts)}), plane_co=at, plane_no=normal, dist=1e-5)
 
     bm = bmesh.new(); bm.from_mesh(obj.data)
+    for side in (-1, 1) if "placket" in stripes else ():
+        cut(lambda c: c.z > 0.4 * fig.h and abs(c.x) < 0.06 * fig.h, (side * stripes["placket"] * fig.h, 0.0, 0.0), (1.0, 0.0, 0.0))
+    if "collar" in stripes:
+        cut(lambda c: c.z > 0.75 * fig.h and abs(c.x) < 0.12 * fig.h, (0.0, 0.0, stripes["collar"] * fig.h), (0.0, 0.0, 1.0))
     for z in stripes["socks"]:
         cut(lambda c: c.z < 0.3 * fig.h, (0.0, 0.0, z * fig.h), (0.0, 0.0, 1.0))
     for side, (a, arm) in arms.items():
@@ -56,7 +60,9 @@ def _on_seam(stripes, c, n, arm):
 
 
 def _on_sleeve(stripes, c, n, arm):
-    return int(stripes["sleeve"][0] < arm < stripes["sleeve"][1])
+    buttons = abs(c.x) < stripes.get("placket", 0.0) and n.y < -0.2
+    collar = c.z > stripes.get("collar", 9.0) and abs(c.x) < 0.09
+    return int(buttons or collar or stripes["sleeve"][0] < arm < stripes["sleeve"][1])
 
 
 def _under(stripes, c, n, arm):

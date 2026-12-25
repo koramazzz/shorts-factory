@@ -56,10 +56,11 @@ LOOK = {
 
 # a wool uniform of the 1950s: a jersey and pants that hang loose, creased, the pants down to the calf
 FLANNEL = {
-    "jersey": {"from": 0.515, "sleeve": 0.50, "collarDrop": 0.006, "offset": 0.0165, "smooth": 160, "gap": 0.0050,
-               "folds": (0.0060, 20.0), "solid": 0.0020, "loose": {"from": 0.53, "to": 0.74, "extra": 0.026}},
-    "pants": {"top": 0.560, "hem": 0.215, "offset": 0.0205, "smooth": 60, "gap": 0.0060, "folds": (0.0058, 17.0), "solid": 0.0020},
+    "jersey": {"from": 0.546, "sleeve": 0.50, "collarDrop": 0.006, "offset": 0.0180, "smooth": 200, "gap": 0.0050,
+               "folds": (0.0085, 19.0), "solid": 0.0020, "loose": {"from": 0.555, "to": 0.76, "extra": 0.034}},
+    "pants": {"top": 0.560, "hem": 0.215, "offset": 0.0300, "smooth": 90, "gap": 0.0070, "folds": (0.0110, 15.0), "solid": 0.0020},
 }
+BELT = {"from": 0.534, "to": 0.560, "offset": 0.0600, "smooth": 120, "gap": 0.005, "solid": 0.0030}
 
 # the players' gear round the figure (metres round its skull and hand; pads as fractions of height)
 GEAR = {
@@ -173,6 +174,12 @@ def cap(fig, mat, name="cap", turn=1.0):
             "cut": sorted((a if turn > 0 else 180 - a, k * z) for a, z in spec["cut"]),
             "brim": sorted((a if turn > 0 else 180 - a, k * out) for a, out in spec["brim"])}
     return gear.helmet(fig, name, {**spec, **size}, mat)[0]
+
+
+def belt(fig, mat):
+    """The belt between a flannel jersey and its pants."""
+    d = body(); z = d["verts"][:, 2]
+    return fig.shell("belt", d["regions"]["torso"] & (z > BELT["from"]) & (z < BELT["to"]), BELT, mat)
 
 
 def _chest():
