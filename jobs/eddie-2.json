@@ -1,15 +1,19 @@
 {
  "id": "eddie-2",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/eddie_2.py",
  "commit": "0003c642327ce4e91d46266bd99bea832e08e31c",
  "created": "2026-12-25T00:24:34+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-25T01:44:33+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-25T04:40:07+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "eddie-2/blender.mp4",
+  "ref": "49f25156c4e171ee8d7d01e56ad28dc4ea3b62a6",
+  "render_seconds": 10511.0
+ },
  "video": {
   "width": 1920,
   "height": 1080,
