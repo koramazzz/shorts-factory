@@ -1,0 +1,162 @@
+{
+ "id": "stall-2",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/stall_2.py",
+ "commit": "d8022dc26569588e72db9f9c462d4686a3f2d2a3",
+ "created": "2026-12-25T01:02:30+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 24
+ },
+ "render": {
+  "samples": 40,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "AgX",
+  "look": "AgX - High Contrast",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "stall-2",
+  "format": "blender",
+  "profile": "long",
+  "overlay": "doc",
+  "title": "stall-2",
+  "description": "",
+  "tags": [],
+  "hashtags": [],
+  "sources": [
+   "Stew Thornley, '19-18 Loss' (stewthornley.net): 22 November 1950, Minneapolis Auditorium, 7,021 people; Larry Foust at midcourt with the ball on his hip; held up to three minutes at a time; the crowd booed and stomped; officials yelled to play ball; 8-7, 13-11, 17-16; the Lakers held the ball in the last minute; nine seconds left when their pass went out of bounds; Foust's running hook over Mikan, who touched it; Kundla: 'if that's basketball, I don't want any part of it'; Mendenhall: tried for three years to stop Mikan",
+   "ESPN Classic, 'Stall tactics work as Pistons win, 19-18': defending champions with 29 home wins in a row; rookie Larry Foust; Mikan 15 of 18",
+   "Basketball-Reference box score 195011220MNL; still the lowest score in NBA history (Land of Basketball)",
+   "Today I Found Out, 'The Lowest Scoring Game in NBA History': Mikan 12 of 13 at the half; 24-second clock from the 1954-55 season",
+   "Sports Illustrated Vault 1989, 'In the Nick of Time': Danny Biasone, bowling alley proprietor and owner of the Syracuse Nationals; about 60 shots a team, 120 a game; 2,880 seconds / 120 = 24; Yardbarker: he looked at the box scores of games he enjoyed",
+   "Wikipedia, 'Key (basketball)': the lane was 6 ft wide until 1951"
+  ],
+  "overrides": {
+   "video": {
+    "fps": 24
+   },
+   "voice": {
+    "tail": 38.1
+   },
+   "blender": {
+    "render": {
+     "samples": 40,
+     "view_transform": "AgX",
+     "look": "AgX - High Contrast"
+    }
+   }
+  },
+  "scenes": [
+   {
+    "id": "film",
+    "text": "The center is ready.",
+    "highlight": [],
+    "fx": []
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.5,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 38.1,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
