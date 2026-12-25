@@ -1,0 +1,161 @@
+{
+ "id": "eddie-3",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/eddie_3.py",
+ "commit": "0003c642327ce4e91d46266bd99bea832e08e31c",
+ "created": "2026-12-25T00:24:39+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 24
+ },
+ "render": {
+  "samples": 40,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "AgX",
+  "look": "AgX - High Contrast",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "eddie-3",
+  "format": "blender",
+  "profile": "long",
+  "overlay": "doc",
+  "title": "eddie-3",
+  "description": "",
+  "tags": [],
+  "hashtags": [],
+  "sources": [
+   "SABR BioProject, Eddie Gaedel (3 ft 7 in, 26; the seven-foot cake; Ed Hurley: 'What the hell?'; Zack Taylor showed the contract; told to crouch and not to swing; a strike zone of an inch and a half; the number 1/8; voided two days later)",
+   "Wikipedia, 'Eddie Gaedel' (19 August 1951; contract filed late on Friday, not looked at before Monday; Veeck said he would be on the roof with a rifle; Bob Swift on his knees, Bob Cain laughing; four balls, all high; bowed twice; 18,369 people; contracts must now be approved by the Commissioner; died 1961; Cain the only figure from Major League Baseball at the funeral)",
+   "SABR National Pastime and LAist (Cain drove about 300 miles to the funeral); SI Vault 1996 (the only mourner with a baseball connection)",
+   "MLB.com, strike zone history (1950-62: armpits to the top of the knees)",
+   "Baseball-Reference, 1951 St. Louis Browns (last in the American League)"
+  ],
+  "overrides": {
+   "video": {
+    "fps": 24
+   },
+   "voice": {
+    "tail": 25.2
+   },
+   "blender": {
+    "render": {
+     "samples": 40,
+     "view_transform": "AgX",
+     "look": "AgX - High Contrast"
+    }
+   }
+  },
+  "scenes": [
+   {
+    "id": "film",
+    "text": "The batter is ready.",
+    "highlight": [],
+    "fx": []
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.5,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 25.2,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
