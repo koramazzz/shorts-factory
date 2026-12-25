@@ -20,7 +20,7 @@ from sports.basketball import POSES, stand
 CFG = {
     "world": ((0.30, 0.40, 0.55), 0.035), "haze": {"density": 0.010, "anisotropy": 0.45, "color": (0.86, 0.92, 1.0), "boxM": (64.0, 74.0, 16.0)},
     "back": {"color": (0.74, 0.87, 1.0), "sizeM": 0.9, "spotDeg": 48.0}, "warm": {"color": (1.0, 0.88, 0.72), "sizeM": 1.1, "spotDeg": 62.0}, "fStop": 1.9,
-    "lamps": {"at": [(x, y) for y in (-9.0, 0.0, 9.0) for x in (-4.2, 4.2)], "highM": 10.5, "watts": 2700.0, "specular": 0.12, "color": (1.0, 0.95, 0.86), "sizeM": 0.35, "spotDeg": 74.0, "shadeM": 0.42},
+    "lamps": {"at": [(x, y) for y in (-9.0, 0.0, 9.0) for x in (-4.2, 4.2)], "highM": 10.5, "watts": 2700.0, "color": (1.0, 0.95, 0.86), "sizeM": 0.35, "spotDeg": 74.0, "shadeM": 0.42},
     "heights": {"center": 2.06, "giant": 2.08, "guard": 1.86, "schemer": 1.78, "loser": 1.83, "referee": 1.80, "alley": 1.72},
     "away": (0.0, 220.0, 0.0),
     "kits": {   # two plain wool-and-satin kits, nobody's real colours
@@ -112,11 +112,12 @@ class Film(film.Film):
         people.LOOK["snow"]["amount"] = 0.0
         self.nets = basketball.court("nba1950")
         dark_world(*CFG["world"]); haze(CFG["haze"])
+        self.back.visible_glossy = False                 # or it would mirror itself in the varnished floor
         self.crowds = [o for o in bpy.data.objects if o.name.startswith("crowd")]
         L = CFG["lamps"]; shine = draw.glow("lamp", {"color": L["color"], "strength": 14.0, "alpha": 1.0}); tin = fabric("tin", (0.03, 0.035, 0.035), 0.001)
         self.lamps = []
         for i, (x, y) in enumerate(L["at"]):
-            lamp = film.spot(f"lamp {i}", L); film.aim(lamp, (x, y, L["highM"]), (x, y, 0.0)); lamp.data.energy, lamp.data.specular_factor = L["watts"], L["specular"]; self.lamps.append(lamp)
+            lamp = film.spot(f"lamp {i}", L); film.aim(lamp, (x, y, L["highM"]), (x, y, 0.0)); lamp.data.energy, lamp.visible_glossy = L["watts"], False; self.lamps.append(lamp)
             shade = mesh.lathe(f"shade {i}", [(0.0, L["shadeM"]), (0.32, 0.10), (0.36, 0.0)], 32, tin); shade.location = (x, y, L["highM"] + 0.03)
             disc = mesh.lathe(f"bulb {i}", [(0.0, 0.0), (0.0, L["shadeM"] * 0.8), (0.02, 0.0)], 32, shine); disc.location = (x, y, L["highM"] + 0.05)
             mesh.box(f"cord {i}", (x, y, L["highM"] + 3.3), (0.03, 0.03, 6.0), tin)

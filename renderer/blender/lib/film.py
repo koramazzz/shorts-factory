@@ -106,5 +106,28 @@ class Film:
                 *[(l.data, ("energy",)) for l in (self.back, self.warm)], *[x for man in self.acting for x in man.targets()]]
 
 
+OFFSTAGE_CHECKS = (0.01, 0.25, 0.5, 0.75, 0.99)          # where in a shot (shares of it) a man is looked for
+
+
 def bake(film, timing):
     rig.bake(timing, film.update, film.targets(), cuts=[s["t"][0] for s in film.shots[1:]])
+    _send_off(film, timing)
+
+
+def _send_off(film, timing):
+    """Leave the men who wait at the look's "away" out of the shots they are not in: unseen, they would still cost each frame
+    most of its time (their meshes are smoothed again for it)."""
+    away = film.look["away"]
+    for s in film.shots:
+        frame = timing.first_frame(s["t"][0])
+        if frame >= timing.frames:
+            break
+        off = {fig: True for fig in film.acting}
+        for share in OFFSTAGE_CHECKS:
+            film.update(s["t"][0] + share * s["seconds"])
+            for fig in off:
+                off[fig] &= math.dist(fig.root.location, away) < 1.0
+        for fig, gone in off.items():
+            for part in fig.root.children_recursive:
+                part.hide_render = gone
+                part.keyframe_insert("hide_render", frame=frame)
