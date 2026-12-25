@@ -173,6 +173,30 @@ def cicadas(seconds, seed=8):
     return ambience.band_noise(n, RATE, 4300, 6200, seed) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t)) * ambience.drift(n, RATE, 0.35, 0.8, seed)
 
 
+def whistle():
+    """A referee's whistle, one hard blow."""
+    t = np.arange(int(0.55 * RATE)) / RATE
+    return np.sin(2 * np.pi * 2650 * t + 9 * np.sin(2 * np.pi * 38 * t)) * np.clip(np.minimum(t / 0.012, (0.55 - t) / 0.06), 0, 1) + 0.25 * ambience.band_noise(len(t), RATE, 2200, 6000, 3) * np.clip((0.55 - t) / 0.1, 0, 1)
+
+
+def buzzer(seconds=1.0):
+    """The horn at the end of the clock."""
+    t = np.arange(int(seconds * RATE)) / RATE
+    return np.tanh(1.6 * sum(np.sin(2 * np.pi * f * t) for f in (196, 247, 294, 392))) * np.clip(np.minimum(t / 0.01, (seconds - t) / 0.08), 0, 1)
+
+
+def bounce():
+    """A basketball on a wooden floor."""
+    t = np.arange(int(0.4 * RATE)) / RATE
+    return np.sin(2 * np.pi * (112 * t - 50 * t ** 2)) * np.exp(-t / 0.055) + 0.35 * np.sin(2 * np.pi * 870 * t) * np.exp(-t / 0.018) + 0.25 * ambience.band_noise(len(t), RATE, 500, 3500, 6) * np.exp(-t / 0.01)
+
+
+def swish():
+    """A ball through a net."""
+    n = int(0.42 * RATE); t = np.arange(n) / RATE
+    return ambience.band_noise(n, RATE, 1800, 8000, 12) * np.sin(np.pi * np.clip(t / 0.42, 0, 1)) ** 1.5
+
+
 class Mix:
     """The sound of a story: beds and single sounds laid at their seconds, one low held note, and the voice over them."""
     def __init__(self, reading):
