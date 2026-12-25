@@ -6,11 +6,12 @@ from proto.cut import A, bounce, buzzer, slap, swish, thump, tick, whistle
 
 CARD = 1.5                                                # the chapter's card, before the reading starts
 READING = cut.Reading([str(Path("/home/claude/work/v5/charon"))], gaps=(CARD,), tail=3.4)
-FILMS = [A / "film" / f"stall-{i}.mp4" for i in (1, 2, 3)]
+FILMS = [A / "film" / f"stall-{i}.mp4" for i in (1, 2, 3, 4)]                                                    # the last: pick-ups
 LENGTHS = [
     {"holds": 3.4, "clock": 2.3, "face": 3.8, "hall": 5.1, "champions": 5.4, "giant": 3.2, "star": 3.5, "schemer": 3.5, "block": 2.0, "thinks": 5.0, "huddle": 4.4, "above": 3.9, "hip": 3.9},
     {"waits": 1.95, "one minute": 1.3, "two minutes": 1.4, "three": 1.0, "boo": 2.75, "stomp": 1.85, "yells": 2.4, "nothing": 4.55, "8-7": 3.4, "13-11": 3.0, "scores": 2.7, "last minute": 4.4, "they hold": 3.4, "nine": 1.9, "pass": 1.75, "out": 1.5},
-    {"throw in": 2.4, "straight": 2.35, "hook": 3.4, "drops": 1.8, "19-18": 2.9, "silence": 2.7, "loser": 5.0, "counts": 5.2, "twenty-four": 3.6, "buzzer": 3.9, "still": 5.2}]
+    {"throw in": 2.4, "straight": 2.35, "hook": 3.4, "drops": 1.8, "19-18": 2.9, "silence": 2.7, "loser": 5.0, "counts": 5.2, "twenty-four": 3.6, "buzzer": 3.9, "still": 5.2},
+    {"straight": 2.35, "silence": 2.7}]
 said = lambda s: CARD + s
 CUTS = [(0.0, "card", 0.0), *[(said(a), what, begins) for a, what, begins in (
     (-0.05, "holds", 0.0), (3.35, "clock", 0.0), (5.65, "face", 0.0), (9.45, "hall", 0.0), (14.55, "champions", 0.0), (19.9, "giant", 0.0), (23.1, "star", 0.0), (26.6, "schemer", 0.0), (30.1, "block", 0.0), (32.1, "thinks", 0.0), (37.1, "huddle", 0.0),
