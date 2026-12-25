@@ -55,7 +55,7 @@ def _hair(g, tex, tint):
     return g.principled(Base_Color=g.multiply((im, "Color"), (*tint, 1)), Alpha=(im, "Alpha"), Roughness=0.6)
 
 
-def _cloth(g, tex, tint, rough=None, folds=0.0, pins=None):
+def _cloth(g, tex, tint, rough=None, folds=0.0, pins=None, trim=None):
     """The garment's own texture, tinted, with snow settling where it faces up; folds: how deep the cloth creases (m)."""
     L, S = LOOK["cloth"], LOOK["snow"]
     if "color" in tex:                                   # a tint's fourth number, if any, is how much of the texture's own colour stays
@@ -69,6 +69,9 @@ def _cloth(g, tex, tint, rough=None, folds=0.0, pins=None):
         colour = _pinstripes(g, tint, *pins)
     else:
         colour = (*tint, 1)
+    if trim:                                             # a border of another colour along the open edges (see uniform.mark_edges)
+        edge = g.math("LESS_THAN", (g.node("ShaderNodeAttribute", attribute_name="edge"), "Factor"), trim[1])
+        colour = g.mix((edge, 0), colour, (*trim[0], 1))
     up = g.node("ShaderNodeSeparateXYZ"); g.tree.links.new(g.node("ShaderNodeNewGeometry").outputs["Normal"], up.inputs[0])
     flakes = g.ramp((g.noise(g.coords(), 260.0, 5.0), 0), [(0.50, (0, 0, 0)), (0.60, (1, 1, 1))])
     level = g.ramp((up, "Z"), [(0.35, (0, 0, 0)), (0.95, (1, 1, 1))])
@@ -91,9 +94,9 @@ def _pinstripes(g, color, line, lines, share):
     return g.mix((on, 0), (*color, 1), (*line, 1))
 
 
-def fabric(name, color, folds=0.0, pins=None):
-    """Plain cloth of one colour, with the weave and the settled snow of the baked clothes; pins: see _pinstripes."""
-    return material(name, lambda g: _cloth(g, {}, color, folds=folds, pins=pins))
+def fabric(name, color, folds=0.0, pins=None, trim=None):
+    """Plain cloth of one colour, with the weave and the settled snow of the baked clothes; pins: see _pinstripes; trim: a border's (colour, width in m)."""
+    return material(name, lambda g: _cloth(g, {}, color, folds=folds, pins=pins, trim=trim))
 
 
 MATERIALS = {"skin": _skin, "eyes": _eye, "lashes": _hair, "brows": _hair, "hair": _hair, "teeth": lambda g, t, c: g.principled(Base_Color=(g.node("ShaderNodeTexImage", image=_image(t["color"])), "Color"), Roughness=0.25),

@@ -1,0 +1,41 @@
+{
+  "id": "stall-3",
+  "format": "blender",
+  "profile": "long",
+  "overlay": "doc",
+  "title": "stall-3",
+  "description": "",
+  "tags": [],
+  "hashtags": [],
+  "sources": [
+    "Stew Thornley, '19-18 Loss' (stewthornley.net): 22 November 1950, Minneapolis Auditorium, 7,021 people; Larry Foust at midcourt with the ball on his hip; held up to three minutes at a time; the crowd booed and stomped; officials yelled to play ball; 8-7, 13-11, 17-16; the Lakers held the ball in the last minute; nine seconds left when their pass went out of bounds; Foust's running hook over Mikan, who touched it; Kundla: 'if that's basketball, I don't want any part of it'; Mendenhall: tried for three years to stop Mikan",
+    "ESPN Classic, 'Stall tactics work as Pistons win, 19-18': defending champions with 29 home wins in a row; rookie Larry Foust; Mikan 15 of 18",
+    "Basketball-Reference box score 195011220MNL; still the lowest score in NBA history (Land of Basketball)",
+    "Today I Found Out, 'The Lowest Scoring Game in NBA History': Mikan 12 of 13 at the half; 24-second clock from the 1954-55 season",
+    "Sports Illustrated Vault 1989, 'In the Nick of Time': Danny Biasone, bowling alley proprietor and owner of the Syracuse Nationals; about 60 shots a team, 120 a game; 2,880 seconds / 120 = 24; Yardbarker: he looked at the box scores of games he enjoyed",
+    "Wikipedia, 'Key (basketball)': the lane was 6 ft wide until 1951"
+  ],
+  "overrides": {
+    "video": {
+      "fps": 24
+    },
+    "voice": {
+      "tail": 37.2
+    },
+    "blender": {
+      "render": {
+        "samples": 40,
+        "view_transform": "AgX",
+        "look": "AgX - High Contrast"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "film",
+      "text": "The center is ready.",
+      "highlight": [],
+      "fx": []
+    }
+  ]
+}

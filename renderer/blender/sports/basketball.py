@@ -17,7 +17,8 @@ Basketball (ball)).
 
 Rules change the markings: RULES["nba1962"] is the court before 1964-65, when the lane was 12 ft
 (widened to 16 ft that season, NBA.com 1964-65 season recap) and before the three-point line
-(1979-80) and the restricted area."""
+(1979-80) and the restricted area; RULES["nba1950"] is the 6 ft lane before 1951-52 (doubled that
+season because of George Mikan, Wikipedia, Key (basketball))."""
 import math
 
 import bmesh
@@ -42,6 +43,7 @@ DIMENSIONS = {
 
 RULES = {
     "nba": {"laneWidthM": 16 * FT, "threePoint": True, "restrictedArea": True},
+    "nba1950": {"laneWidthM": 6 * FT, "threePoint": False, "restrictedArea": False},
     "nba1962": {"laneWidthM": 12 * FT, "threePoint": False, "restrictedArea": False},
 }
 

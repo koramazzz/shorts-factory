@@ -8,13 +8,16 @@ from .person import fabric
 def wear(fig, name, cloth, folds, stripes, hands=None):
     """cloth: colours of the jersey, pants, sleeves (under the jersey), socks, stripe and gloves, and "pins": pinstripes for a piece (see person.fabric); folds: how deep each creases (m);
     stripes: where they run on the socks (heights) and the jersey's sleeves (shares of the arm), how far to the side the pants'
-    seam is, where the gloves start, how thick an arm is, and (if any) how wide a jersey's button band is to either side and from where up its collar is; hands: a material for bare hands instead of gloves."""
-    paint = {k: fabric(f"{name} {k}", cloth[k], depth, cloth.get("pins", {}).get(k)) for k, depth in folds.items()}
+    seam is, where the gloves start, how thick an arm is, how wide the border along a garment's open edges is ("trim", m, if any), and (if any) how wide a jersey's button band is to either side and from where up its collar is; hands: a material for bare hands instead of gloves."""
+    border = (cloth["stripe"], stripes["trim"]) if "trim" in stripes else None
+    paint = {k: fabric(f"{name} {k}", cloth[k], depth, cloth.get("pins", {}).get(k), border if k in ("jersey", "pants") else None) for k, depth in folds.items()}
     for obj in fig.root.children_recursive:
         used = {slot.material for slot in obj.material_slots}
         worn = obj.name.split(" ")[-1].split(".")[0]
         if fig.mats["kit"] in used:
             _paint(obj, fig, [paint[worn], paint["stripe"]], _on_seam if worn == "pants" else _on_sleeve, stripes)
+            if border:
+                mark_edges(obj, stripes["waist"], fig.h)
         elif fig.mats["vinyl"] in used and worn == "body":
             _paint(obj, fig, [paint["sleeves"], hands or paint["gloves"], paint["socks"], paint["stripe"]], _under, stripes)
         elif worn == "shoe":
@@ -55,6 +58,17 @@ def _paint(obj, fig, mats, which, stripes):
         f.material_index = which(stripes, f.center / fig.h, f.normal, arm_share(f.center))
 
 
+def mark_edges(obj, waist, tall):
+    """Store on each vertex of a garment how far it is from the nearest open edge (neck, armholes, legs), leaving out the edges
+    at the waist (between these shares of his height tall), for a border drawn by fabric()'s trim."""
+    bm = bmesh.new(); bm.from_mesh(obj.data)
+    ends = [(e.verts[0].co.copy(), e.verts[1].co.copy()) for e in bm.edges if e.is_boundary and not waist[0] * tall < e.verts[0].co.z < waist[1] * tall]
+    bm.free()
+    def away(p):
+        return min((p - (a + (b - a) * min(1.0, max(0.0, (p - a).dot(b - a) / max((b - a).length_squared, 1e-12))))).length for a, b in ends)
+    obj.data.attributes.new("edge", "FLOAT", "POINT").data.foreach_set("value", [away(v.co) for v in obj.data.vertices])
+
+
 def _on_seam(stripes, c, n, arm):
     return int(abs(n.x) > stripes["seam"] and c.x * n.x > 0)
 
@@ -73,7 +87,16 @@ def _under(stripes, c, n, arm):
 
 def tuck(fig, half_wide, below):
     """Cut away the skin that a loose collar covers, so that it never shows through the shoulders."""
+    _cut_skin(fig, lambda x, z: x > half_wide and z < below)
+
+
+def cover(fig, boxes):
+    """Cut away a bare man's skin that his clothes cover: boxes of (from, to, half width), shares of his height."""
+    _cut_skin(fig, lambda x, z: any(low < z < high and x < half for low, high, half in boxes))
+
+
+def _cut_skin(fig, gone):
     skin = fig.person.parts["skin"].data
     bm = bmesh.new(); bm.from_mesh(skin)
-    bmesh.ops.delete(bm, geom=[v for v in bm.verts if abs(v.co.x) > half_wide * fig.h and v.co.z < below * fig.h], context="VERTS")
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if gone(abs(v.co.x) / fig.h, v.co.z / fig.h)], context="VERTS")
     bm.to_mesh(skin); bm.free()
