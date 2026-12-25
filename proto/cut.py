@@ -13,6 +13,7 @@ from pipeline import ambience
 from pipeline.config import load_config
 
 A, W, H, FPS, RATE = Path("/home/claude/work/lp"), 1920, 1080, 24, 48000
+BAR = 108                                                 # the black bars that make the picture 2.4:1
 RED, WHITE, GREY = (255, 104, 80), (240, 240, 236), (196, 202, 212)
 
 
@@ -229,12 +230,13 @@ class Mix:
 class Story:
     """reading; films: their files (mp4, or a folder of stills); lengths: per film, its shots and their seconds (a later film's shot replaces an earlier one's);
     cuts: (from, what, from which second of it), what being a shot's name, "clip:<file>" or one of `pictures`; plates: (from, to, small line, big line);
-    grades: how to treat a clip that is not just `grade`d; pictures: name -> f(name's argument, second, seconds), for a cut called "name" or "name:argument"."""
-    def __init__(self, reading, films, lengths, cuts, plates, grade=cold, grades=None, pictures=None):
+    grades: how to treat a clip that is not just `grade`d; pictures: name -> f(name's argument, second, seconds), for a cut called "name" or "name:argument";
+    lower: shots whose picture is let down by so many pixels (at most BAR), so that the upper bar does not cut a head off."""
+    def __init__(self, reading, films, lengths, cuts, plates, grade=cold, grades=None, pictures=None, lower=None):
         self.reading, self.films, self.lengths, self.cuts = reading, films, lengths, cuts
         self.shots = {k: (film, sum(list(q.values())[:i]), q[k]) for film, q in enumerate(lengths) for i, k in enumerate(q)}
         self.plates = [(a, b, *plate_image(s, t)) for a, b, s, t in plates]
-        self.grade, self.grades, self.pictures, self.sources = grade, grades or {}, pictures or {}, {}
+        self.grade, self.grades, self.pictures, self.lower, self.sources = grade, grades or {}, pictures or {}, lower or {}, {}
 
     def source(self, path):
         if path not in self.sources: self.sources[path] = Source(path)
@@ -249,7 +251,8 @@ class Story:
         film, start, length = self.shots[kind]
         if self.films[film].is_dir():
             return cv2.resize(cv2.imread(str(sorted(self.films[film].glob("*.png"))[list(self.lengths[film]).index(kind)])), (W, H))
-        return self.source(self.films[film]).at(start + min(s, length - 0.05) + 0.5 / FPS)
+        f = self.source(self.films[film]).at(start + min(s, length - 0.05) + 0.5 / FPS); down = self.lower.get(kind, 0)
+        return np.roll(f, down, axis=0) if down else f       # what wraps round is behind the bar
 
     def finish(self, f, t, k):
         f = cv2.multiply(bloom(f), vignette, scale=1 / 255)
@@ -259,7 +262,7 @@ class Story:
                 f = cv2.multiply(f, 255 - cv2.merge([cv2.convertScaleAbs(shade, alpha=o)] * 3), scale=1 / 255)
                 f = cv2.add(cv2.multiply(f, 255 - m, scale=1 / 255), cv2.multiply(rgb, m, scale=1 / 255))
         f = cv2.addWeighted(f, 1.0, cv2.merge([grains[k % 6]] * 3), 0.55, -0.55 * 128)
-        bar = 108; f[:bar] = 0; f[-bar:] = 0              # a 2.4:1 picture
+        f[:BAR] = 0; f[-BAR:] = 0
         fade = min(1, max(0, self.reading.end - 0.5 - t) / 0.5)      # no fade in: the first frame is already the picture
         return cv2.convertScaleAbs(f, alpha=fade) if fade < 1 else f
 

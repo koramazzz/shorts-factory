@@ -25,7 +25,8 @@ PLATES = [(said(a), said(b), small, big) for a, b, small, big in (
     (102.0, 104.1, "THE LOWEST EVER", "37 points"), (104.7, 108.8, "THE LOSING COACH", "John Kundla"), (115.2, 119.4, "SYRACUSE'S OWNER", "Danny Biasone"), (120.2, 124.0, "SHOTS IN A GAME", "60 + 60 = 120"), (125.2, 128.2, "SECONDS IN A GAME", "2,880"), (128.6, 130.1, "DIVIDED UP", "2,880 \u00f7 120"))]
 CARD_IMAGE = cut.card_image("1950", "BASKETBALL", "The team that wouldn't shoot")
 GRADES = {"208442": lambda f, _: cut.cold(f, 0.85), "104177": lambda f, _: cut.warm(f, 1.15), "73144": lambda f, _: cut.warm(f, 0.95), "43295": lambda f, _: cut.warm(f, 0.85), "50803": lambda f, _: cut.warm(cut.crop(f, 1.35, 0.30, 0.55), 0.8)}
-STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades=GRADES, pictures={"card": lambda _, s, seconds: cut.push(CARD_IMAGE, 1.0 + 0.035 * s / seconds)})
+LOWER = {"holds": 95, "nothing": 85, "they hold": 60, "still": 95}
+STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades=GRADES, lower=LOWER, pictures={"card": lambda _, s, seconds: cut.push(CARD_IMAGE, 1.0 + 0.035 * s / seconds)})
 BEDS = {"air": 0.012, "hall": 0.012, "murmur": 0.022, "boo": 0.070, "cheer": 0.055, "wind": 0.018, "card": 0.16, "tick": 0.09, "stomp": 0.22, "whistle": 0.05, "ball": 0.15, "swat": 0.20, "swish": 0.09, "pencil": 0.05, "horn": 0.055, "lamp": 0.16, "note": 0.30}
 
 
