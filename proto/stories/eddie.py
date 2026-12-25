@@ -16,7 +16,7 @@ CUTS = [(0.0, "card", 0.0), *[(said(a), what, begins) for a, what, begins in (
     (-0.05, "cake", 0.0), (3.25, "inside", 0.0), (7.6, "pop", 0.0), (10.0, "tall", 0.0), (15.1, "clip:171435", 2.0), (17.55, "loser", 0.0), (20.25, "empty", 0.0), (22.85, "owner", 0.0), (26.95, "clip:207982", 3.6),
     (28.5, "zone", 0.0), (35.1, "small", 0.0), (39.4, "clip:349087", 2.0), (44.0, "clip:37006", 6.5), (47.4, "pull", 0.0), (50.9, "walkout", 0.0), (54.1, "number", 0.0), (57.5, "shouts", 0.0), (60.1, "paper", 0.0), (65.5, "reads", 0.0),
     (67.1, "points", 0.0), (68.8, "order", 0.0), (72.4, "roof", 0.0), (76.8, "crouch", 0.0), (81.4, "ball", 0.0), (83.5, "knees", 0.0), (85.7, "laugh", 0.0), (87.7, "ball 1", 0.0), (89.1, "ball 2", 0.0), (90.5, "ball 3", 0.0), (92.0, "ball 4", 0.0),
-    (93.3, "base", 0.0), (94.75, "bows", 0.0), (97.95, "feet", 0.0), (100.75, "alone", 0.0), (105.15, "clip:198890", 4.6), (109.8, "one", 0.0), (114.7, "clip:110151", 2.0), (117.5, "clip:28236", 1.0), (122.3, "clip:136460", 2.0), (125.2, "pitcher", 0.0))]]
+    (93.3, "base", 0.0), (94.75, "bows", 0.0), (97.95, "feet", 0.0), (100.75, "alone", 0.0), (105.15, "clip:198890", 4.6), (109.8, "one", 0.0), (114.7, "clip:110151", 2.0), (117.5, "clip:28236", 1.0), (122.3, "clip:136460", 6.5), (125.2, "pitcher", 0.0))]]
 PLATES = [(said(a), said(b), small, big) for a, b, small, big in (
     (7.9, 11.6, "THE MAN IN THE CAKE", "Eddie Gaedel, 26"), (12.1, 15.0, "HIS HEIGHT", "3 ft 7 in"), (23.4, 26.8, "THE OWNER", "Bill Veeck"), (30.4, 34.2, "THE STRIKE ZONE", "Armpits to knees"),
     (47.7, 50.8, "AUGUST 19, 1951", "Bottom of the 1st"), (79.0, 81.3, "HIS STRIKE ZONE", "1.5 inches"), (81.6, 83.4, "THE BALL", "2.9 inches"),
