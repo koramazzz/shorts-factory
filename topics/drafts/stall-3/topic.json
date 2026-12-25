@@ -24,9 +24,10 @@
     },
     "blender": {
       "render": {
-        "samples": 40,
+        "samples": 24,
         "view_transform": "AgX",
-        "look": "AgX - High Contrast"
+        "look": "AgX - High Contrast",
+        "adaptive_threshold": 0.05
       }
     }
   },
