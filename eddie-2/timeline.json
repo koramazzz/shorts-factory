@@ -1,0 +1,39 @@
+{
+ "id": "eddie-2",
+ "overlay": "doc",
+ "data": {},
+ "total": 40.456,
+ "scenes": [
+  {
+   "id": "film",
+   "start": 0.0,
+   "duration": 40.456,
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.25,
+     "t1": 0.33
+    },
+    {
+     "w": "batter",
+     "t0": 0.33,
+     "t1": 0.47
+    },
+    {
+     "w": "is",
+     "t0": 0.47,
+     "t1": 0.73
+    },
+    {
+     "w": "ready.",
+     "t0": 0.73,
+     "t1": 0.99
+    }
+   ],
+   "highlight": [],
+   "shots": [],
+   "fx": [],
+   "graphics": []
+  }
+ ]
+}
