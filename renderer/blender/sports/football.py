@@ -25,9 +25,9 @@ import bpy
 import numpy as np
 from mathutils import Quaternion, Vector
 
-from lib import crowd, gear, lighting, materials, mesh, poses
+from lib import crowd, gear, lighting, materials, mesh, poses, throwing
 from lib.figure import Figure
-from lib.motion import ease, facing_deg, lerp3
+from lib.motion import ease, facing_deg
 from lib.nodes import material
 from lib.timing import progress
 
@@ -119,22 +119,6 @@ POSES = {
               "fingers_l": (15, 25, 0), "fingers_r": (15, 25, 0), "neck": (-12, 0, 0)},
     "block": {"hip_l": (-45, 0, 0), "knee_l": (60, 0, 0), "hip_r": (-45, 0, 0), "knee_r": (60, 0, 0), "waist": (35, 0, 0),
               "shoulder_l": (-70, -10, 0), "shoulder_r": (-70, 10, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0)},
-}
-# a right-hander's throw, k 0 ready .. 1 the ball leaves his hand .. 1.5 the follow-through: the body
-# and where his wrists are in his own frame (metres for a 1.88 m man, facing -Y)
-THROW = {
-    "keys": [
-        {"k": 0.0, "body": {"knee_l": (12, 0, 0), "knee_r": (14, 0, 0), "hip_l": (-10, 0, 0), "hip_r": (-10, 0, 0), "waist": (4, 0, -20)},
-         "hands": {"_r": (-0.10, -0.26, 1.38), "_l": (0.06, -0.28, 1.36)}},
-        {"k": 0.6, "body": {"hip_l": (-28, 0, 0), "knee_l": (16, 0, 0), "hip_r": (12, 0, 0), "knee_r": (24, 0, 0), "waist": (-4, 0, -55)},
-         "hands": {"_r": (-0.36, 0.16, 1.68), "_l": (0.34, -0.42, 1.52)}},
-        {"k": 1.0, "body": {"hip_l": (-32, 0, 0), "knee_l": (28, 0, 0), "hip_r": (26, 0, 0), "knee_r": (28, 0, 0), "waist": (10, 0, 15)},
-         "hands": {"_r": (-0.24, -0.42, 1.92), "_l": (0.36, 0.02, 1.25)}},
-        {"k": 1.5, "body": {"hip_l": (-34, 0, 0), "knee_l": (30, 0, 0), "hip_r": (34, 0, 0), "knee_r": (40, 0, 0), "waist": (24, 0, 40)},
-         "hands": {"_r": (0.12, -0.48, 1.12), "_l": (0.38, 0.12, 1.22)}},
-    ],
-    "poles": {"_r": (-1.0, 0.5, -0.2), "_l": (1.0, 0.2, -0.8)},
-    "grip": (40, 30, 0), "heightM": 1.88,
 }
 BALL = {"tuckAt": 0.72, "tuckOut": 0.05,     # the tucked ball: along the forearm (0 elbow, 1 wrist), and above it
         "palmAt": 0.75}                      # a ball in the hand: from the wrist (0) to the fingertip (1)
@@ -574,13 +558,8 @@ class Player:
         self.stand(xy, direction, poses.onto(body, POSES["tuck"], tucked))
 
     def throw(self, xy, direction, k):
-        """His throw at k (THROW), both hands where its keys put them."""
-        a, b, w = poses.between(THROW["keys"], k, "k")
-        self.stand(xy, direction, {**poses.mix(a["body"], b["body"], w), "fingers_r": THROW["grip"]})
-        frame, scale = self.fig.root.matrix_basis, self.fig.h / THROW["heightM"]
-        for side, pole in THROW["poles"].items():
-            hand = lerp3(a["hands"][side], b["hands"][side], w)
-            self.fig.reach(side, frame @ (Vector(hand) * scale), frame.to_3x3() @ Vector(pole))
+        """His throw at k (lib/throwing.py)."""
+        throwing.overhand(self.fig, xy, direction, k)
 
     def tucked_ball(self):
         """Where a ball tucked in his left arm is, and the direction of its long axis."""
