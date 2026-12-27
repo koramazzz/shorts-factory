@@ -12,7 +12,7 @@ from lib.motion import Flight, ease, lerp3
 from lib.timing import progress
 from sports import basketball as bb
 
-LIGHT, DARK = (0.55, 0.55, 0.53), (0.05, 0.055, 0.07)
+BLUE, DARK = (0.05, 0.17, 0.36), (0.05, 0.055, 0.07)
 CFG = {
     "gravityMs2": 9.81, "starM": 2.01, "foulerM": 1.96, "menM": 1.98,
     # the toss: from where (metres from the point under the basket: x, y toward the baseline), where on the rim it hits
@@ -25,7 +25,7 @@ CFG = {
              "grab": {"waist": (26, 0, 0), "neck": (-14, 0, 0), "shoulder_l": (-78, 22, 0), "shoulder_r": (-78, -22, 0), "elbow_l": (-48, 0, 0), "elbow_r": (-48, 0, 0),
                       "hip_l": (-30, 0, 0), "knee_l": (42, 0, 0), "hip_r": (12, 0, 0), "knee_r": (24, 0, 0)},
              "reel": {"waist": (-14, 0, 22), "neck": (16, 0, 0), "hips": (-6, 0, 0), "hip_l": (-22, 0, 0), "knee_l": (34, 0, 0), "hip_r": (10, 0, 0), "knee_r": (20, 0, 0)}},
-    "others": [{"at": (-4.6, -9.6), "kit": LIGHT}, {"at": (3.6, -10.4), "kit": DARK}, {"at": (-1.6, -12.0), "kit": DARK}, {"at": (5.2, -8.2), "kit": LIGHT}],
+    "others": [{"at": (-4.6, -9.6), "kit": BLUE}, {"at": (3.6, -10.4), "kit": DARK}, {"at": (-1.6, -12.0), "kit": DARK}, {"at": (5.2, -8.2), "kit": BLUE}],
     "takes": [
         {"when": ("scene", "hook"), "play": "toss"}, {"when": ("word", "In", "hook"), "play": "wait"}, {"when": ("scene", "plan"), "play": "turn"},
         {"when": ("word", "throws", "plan", -0.35), "play": "toss"}, {"when": ("scene", "foul"), "play": "toss"},
@@ -76,7 +76,7 @@ def build(timing):
     lighting.indoor_arena()
     ball, rim, P = bb.ball(), bb.basket_center(1), bb.POSES
     S, W, F, T = (CFG[k] for k in ("toss", "wait", "foul", "trail"))
-    star, fouler = Figure("star", CFG["starM"], LIGHT, outfit=bb.OUTFIT), Figure("fouler", CFG["foulerM"], DARK, outfit=bb.OUTFIT)
+    star, fouler = Figure("star", CFG["starM"], BLUE, outfit=bb.OUTFIT), Figure("fouler", CFG["foulerM"], DARK, outfit=bb.OUTFIT)
     others = [Figure(f"other {i}", CFG["menM"] + 0.02 * i, o["kit"], outfit=bb.OUTFIT) for i, o in enumerate(CFG["others"])]
 
     def floor(xy):
