@@ -1,0 +1,213 @@
+{
+  "id": "sport-holy-roller",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "They Fumbled Their Way to an NFL Touchdown",
+  "description": "The Holy Roller. September 10, 1978: Oakland trailed 20-14 in San Diego with 10 seconds left. About to be sacked, Ken Stabler flipped the ball forward; Pete Banaszak pushed it on; Dave Casper knocked it over the goal line and fell on it. Oakland won 21-20.\nThe rule changed after that season: in the last two minutes, and on fourth down, only the player who fumbled may advance the ball. Stabler later admitted he did it on purpose.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#holyroller",
+    "#nflrules"
+  ],
+  "tags": [
+    "holy roller play",
+    "holy roller raiders chargers",
+    "ken stabler fumble",
+    "nfl fumble rule last 2 minutes",
+    "dave casper fumble touchdown",
+    "raiders chargers 1978",
+    "weird nfl rules",
+    "nfl rule changes",
+    "nfl rules explained",
+    "nfl history",
+    "nfl shorts"
+  ],
+  "pronounce": {
+    "1978": "nineteen seventy-eight"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You are about to lose, so you drop the ball on purpose. In 1978, it won a game. How?",
+      "highlight": [
+        "lose,",
+        "purpose.",
+        "won"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "On purpose",
+          "lines": [
+            "FUMBLE"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "setup",
+      "text": "September 1978, in San Diego. Oakland is down by 6, with 10 seconds left.",
+      "highlight": [
+        "1978,",
+        "6,",
+        "10"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "September",
+          "label": "September 10, 1978",
+          "lines": [
+            {
+              "text": "San Diego 20",
+              "word": "San"
+            },
+            {
+              "text": "Oakland 14",
+              "word": "Oakland"
+            },
+            {
+              "text": "10 seconds left",
+              "word": "seconds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sack",
+      "text": "Quarterback Ken Stabler is caught. If he goes down, it is over. So he flips the ball forward.",
+      "highlight": [
+        "stabler",
+        "over.",
+        "forward."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Ken",
+          "headline": "Quarterback: Ken Stabler",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "push",
+      "text": "Pete Banaszak gets there first. He does not pick it up. He pushes it on.",
+      "highlight": [
+        "banaszak",
+        "not",
+        "pushes"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Pete",
+          "headline": "Pete Banaszak",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "casper",
+      "text": "Then Dave Casper kicks it over the goal line, and falls on it. Touchdown.",
+      "highlight": [
+        "casper",
+        "goal",
+        "touchdown."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Dave",
+          "headline": "Dave Casper",
+          "y": 330,
+          "untilWord": "Touchdown"
+        },
+        {
+          "kind": "title",
+          "word": "Touchdown",
+          "headline": "Touchdown",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": "The clock shows 0. The extra point is good. 21 to 20.",
+      "highlight": [
+        "0.",
+        "21"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "extra",
+          "label": "Final score",
+          "lines": [
+            {
+              "text": "Oakland 21",
+              "word": "21"
+            },
+            {
+              "text": "San Diego 20",
+              "word": "20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": "After that season, the NFL changed the rule. In the last 2 minutes, only the man who drops it can carry it on.",
+      "highlight": [
+        "changed",
+        "2",
+        "only"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "changed",
+          "label": "Last 2 minutes",
+          "lines": [
+            {
+              "text": "Only the man who fumbled",
+              "word": "only"
+            },
+            {
+              "text": "can take it forward",
+              "word": "carry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So hold on to it, even when",
+      "highlight": [
+        "hold"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "September 10, 1978: Oakland trailed 20-14 with 10 seconds left; Stabler, about to be sacked, let the ball go forward, Banaszak pitched it on, Casper batted and kicked it into the end zone and fell on it; time ran out; Mann's kick made it 21-20; Stabler (2008), Banaszak and Casper admitted it was deliberate: 'you drop the ball on purpose', 'he flips the ball forward', 'He pushes it on', 'kicks it over the goal line, and falls on it'; checked 2026-12-28",
+      "source": "Wikipedia, Holy Roller (American football)",
+      "url": "https://en.wikipedia.org/wiki/Holy_Roller_(American_football)"
+    },
+    {
+      "claim": "The league changed its rules the following offseason: after the two-minute warning only the player who fumbled can advance the ball: 'only the man who drops it can carry it on'; checked 2026-12-28",
+      "source": "ESPN, 40 years later, the Holy Roller still a zany, impossible dream of a play",
+      "url": "https://www.espn.com/blog/nflnation/post/_/id/283374/40-years-later-the-holy-roller-still-a-zany-impossible-dream-of-a-play"
+    }
+  ]
+}
