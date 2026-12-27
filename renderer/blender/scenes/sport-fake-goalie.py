@@ -14,7 +14,7 @@ from lib.motion import ease, facing_deg, lerp3
 from lib.timing import progress
 from sports import hockey
 
-LIGHT, DARK, SUIT = (0.62, 0.62, 0.60), (0.045, 0.05, 0.06), (0.10, 0.075, 0.05)
+GREEN, DARK, SUIT = (0.03, 0.22, 0.15), (0.045, 0.05, 0.06), (0.10, 0.075, 0.05)
 CFG = {
     "menM": 1.84, "goalieM": 1.85, "coachM": 1.80, "aheadM": 1.0,
     # places are metres (side, out from the goal line)
@@ -91,7 +91,7 @@ def build(timing):
     gl, D = hockey.goal_line_y(), hockey.DIMENSIONS
     U, R, C, B, S, K, E = (CFG[k] for k in ("duel", "rush", "charge", "bounce", "swap", "coach", "crease"))
     GLIDE, CARRY, STRIDE = hockey.POSES["glide"], hockey.SHOT["carryDeg"], hockey.RUSH["strideHz"]
-    goalie, shooter = hockey.Goalie("goalie", CFG["goalieM"], DARK), hockey.Skater("shooter", CFG["menM"], LIGHT)
+    goalie, shooter = hockey.Goalie("goalie", CFG["goalieM"], DARK), hockey.Skater("shooter", CFG["menM"], GREEN)
     defender, coach = hockey.Skater("defender", CFG["menM"] + 0.05, DARK), Figure("coach", CFG["coachM"], SUIT)
     puck, high = hockey.puck(), D["puckM"][1] / 2
 
