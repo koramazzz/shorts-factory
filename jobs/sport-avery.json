@@ -1,19 +1,15 @@
 {
  "id": "sport-avery",
- "status": "composing",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-avery.py",
- "commit": "0a0b9e029f83a7dcd43ba39e1906fbcfa6d7056b",
- "created": "2026-12-27T22:26:59+00:00",
- "attempts": 1,
- "worker": "\u00f6mer",
- "claimed_at": "2026-12-27T22:28:20+00:00",
- "finished_at": "2026-12-27T23:12:03+00:00",
+ "commit": "d5f0db97bda84e05760591def7c6c147b584b2bf",
+ "created": "2026-12-27T23:23:43+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
  "error": null,
- "clip": {
-  "path": "sport-avery/blender.mp4",
-  "ref": "762af7a33f5f5c73296b08fe5b1c9ce88f47918a",
-  "render_seconds": 2595.9
- },
+ "clip": null,
  "video": {
   "width": 1080,
   "height": 1920,
@@ -314,6 +310,5 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null,
- "composed_at": "2026-12-27T23:13:22+00:00"
+ "timeline": null
 }
