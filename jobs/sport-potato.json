@@ -1,0 +1,314 @@
+{
+ "id": "sport-potato",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-potato.py",
+ "commit": "46886c0a344ac43e1ec2995e8c55990f47f1d15f",
+ "created": "2026-12-27T23:43:16+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-potato",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "He Threw a Potato in a Pro Baseball Game",
+  "description": "The Great Potato Caper. August 31, 1987, Williamsport against Reading in the minor leagues. Catcher Dave Bresnahan hid a peeled potato in his glove, threw it past third base, and tagged the runner with the real ball when he trotted home. The umpire counted the run anyway. Bresnahan was fined 50 dollars and released the next day.\nIn May 1988 Williamsport retired his number, 59.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by Minor League Baseball or MLB.",
+  "hashtags": [
+   "#shorts",
+   "#baseball",
+   "#mlb",
+   "#baseballhistory",
+   "#funnysports"
+  ],
+  "tags": [
+   "dave bresnahan potato",
+   "great potato caper",
+   "catcher threw a potato",
+   "potato baseball",
+   "hidden ball trick",
+   "funniest baseball plays",
+   "weird baseball moments",
+   "williamsport bills",
+   "minor league baseball stories",
+   "baseball rules explained",
+   "baseball shorts"
+  ],
+  "pronounce": {
+   "1987": "nineteen eighty-seven",
+   "31": "thirty-first"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You catch the ball, but you throw a potato. In 1987, 1 man did it. Did it work?",
+    "highlight": [
+     "ball,",
+     "potato.",
+     "work?"
+    ],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "That is not a ball",
+      "lines": [
+       "A POTATO"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ],
+    "fx": []
+   },
+   {
+    "id": "setup",
+    "text": "August 31, 1987, a minor league game. Reading has a runner on third.",
+    "highlight": [
+     "1987,",
+     "third."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "August",
+      "label": "August 31, 1987",
+      "lines": [
+       {
+        "text": "Williamsport vs Reading",
+        "word": "minor"
+       },
+       {
+        "text": "Runner on third",
+        "word": "third"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "text": "Catcher Dave Bresnahan has peeled a potato until it looks like a baseball. He hides it in his glove.",
+    "highlight": [
+     "bresnahan",
+     "peeled",
+     "hides"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Dave",
+      "headline": "Catcher: Dave Bresnahan",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "throw",
+    "text": "The pitch comes in. He jumps up, and throws the potato past third base, into left field.",
+    "highlight": [
+     "throws",
+     "potato",
+     "left"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "throws",
+      "headline": "A terrible throw?",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "run",
+    "text": "The runner sees a wild throw, and heads home. But Bresnahan is waiting, with the real ball.",
+    "highlight": [
+     "wild",
+     "waiting,",
+     "real"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "real",
+      "headline": "The real ball",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "call",
+    "text": "Out? No. The umpire is not amused. The run counts.",
+    "highlight": [
+     "no.",
+     "counts."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "No",
+      "headline": "Safe: the run counts",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "price",
+    "text": "His manager fines him 50 dollars, and the next day, he loses his job.",
+    "highlight": [
+     "50",
+     "loses"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "fines",
+      "label": "The price",
+      "lines": [
+       {
+        "text": "A 50 dollar fine",
+        "word": "50"
+       },
+       {
+        "text": "Released the next day",
+        "word": "loses"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "close",
+    "text": "A few months later, the club retires his number. For 1 potato. Follow for more.",
+    "highlight": [
+     "retires",
+     "potato."
+    ],
+    "graphics": []
+   }
+  ],
+  "sources": [
+   {
+    "claim": "August 31, 1987, fifth inning, runner Rick Lundblade on third: Bresnahan fetched a glove with a carved potato inside, threw it into left field, and waited at the plate with the real ball; umpire Scott Potter counted the run; $50 fine; released September 1; No. 59 retired May 30, 1988: 'throws the potato past third base, into left field', 'waiting, with the real ball', 'The run counts', '50 dollars', 'he loses his job', 'the club retires his number'; checked 2026-12-28",
+    "source": "SABR, The hidden potato trick",
+    "url": "https://sabr.org/?p=103850"
+   },
+   {
+    "claim": "He peeled potatoes until one had the right shape: 'has peeled a potato until it looks like a baseball'; checked 2026-12-28",
+    "source": "Yahoo Sports, Tater toss",
+    "url": "https://www.yahoo.com/news/tater-toss-010500168--mlb.html"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
