@@ -1,0 +1,196 @@
+{
+  "id": "sport-wide-lane",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "The NBA Repainted Its Court Twice to Stop 2 Men",
+  "description": "The paint under an NBA basket was once only 6 feet wide. In 1951 the league doubled it to 12 feet because of George Mikan (28.4 points a game the season before, 23.8 the season after). In 1964 it was widened again, to 16 feet, because of Wilt Chamberlain. He still led the league in 1964-65, with 34.7 points a game.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+    "#shorts",
+    "#nba",
+    "#basketball",
+    "#wiltchamberlain",
+    "#nbarules"
+  ],
+  "tags": [
+    "why is the nba paint 16 feet wide",
+    "nba lane widened",
+    "george mikan rule",
+    "mikan rule 1951",
+    "wilt chamberlain rule changes",
+    "nba rule changes",
+    "3 seconds rule basketball",
+    "nba key width history",
+    "nba history",
+    "basketball rules explained",
+    "nba shorts"
+  ],
+  "pronounce": {
+    "1951": "nineteen fifty-one",
+    "1964": "nineteen sixty-four"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You score too much, so the NBA moves this line to stop you. But why did it fail?",
+      "highlight": [
+        "too",
+        "line",
+        "fail?"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "To stop 1 man",
+          "lines": [
+            "THEY MOVE",
+            "THIS LINE"
+          ],
+          "highlight": 1,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "paint",
+      "text": "Attackers may only stand in the paint for 3 seconds. But once, the paint was just 6 feet wide.",
+      "highlight": [
+        "3",
+        "just",
+        "6"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "6",
+          "value": 6,
+          "label": "wide",
+          "y": 360,
+          "from": 0,
+          "count": 0.4,
+          "suffix": " ft"
+        }
+      ]
+    },
+    {
+      "id": "mikan",
+      "text": "So George Mikan, 6 feet 10, waits right next to it. 1 step, 1 shot, 28 points a game.",
+      "highlight": [
+        "mikan,",
+        "next",
+        "28"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "George",
+          "label": "George Mikan",
+          "lines": [
+            {
+              "text": "6 feet 10 inches",
+              "word": "10"
+            },
+            {
+              "text": "28 points a game",
+              "word": "28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twelve",
+      "text": "In 1951, the NBA doubles it to 12 feet. He drops to 24.",
+      "highlight": [
+        "1951,",
+        "12",
+        "24."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "12",
+          "value": 12,
+          "label": "wide",
+          "y": 360,
+          "from": 6,
+          "count": 0.4,
+          "suffix": " ft"
+        }
+      ]
+    },
+    {
+      "id": "wilt",
+      "text": "Then comes Wilt Chamberlain, 7 feet 1. In 1964, they paint it again: 16 feet.",
+      "highlight": [
+        "wilt",
+        "1964,",
+        "16"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "16",
+          "value": 16,
+          "label": "wide",
+          "y": 360,
+          "from": 12,
+          "count": 0.4,
+          "suffix": " ft"
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "text": "He leads the league anyway, with 35 points a game.",
+      "highlight": [
+        "anyway,",
+        "35"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "leads",
+          "label": "Wilt, the next season",
+          "lines": [
+            {
+              "text": "35 points a game",
+              "word": "35"
+            },
+            {
+              "text": "Best in the NBA",
+              "word": "game"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "You can move a line. You cannot move Wilt. Follow for more.",
+      "highlight": [
+        "line.",
+        "wilt."
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The lane was widened from 6 to 12 feet in 1951 because of Mikan and to 16 feet in 1964 because of Chamberlain: 'the NBA moves this line to stop you', 'just 6 feet wide', 'doubles it to 12 feet', 'they paint it again: 16 feet'; checked 2026-12-28",
+      "source": "NBA.com, NBA things that have been ghosted",
+      "url": "https://www.nba.com/news/nba-things-have-been-ghosted"
+    },
+    {
+      "claim": "Mikan averaged 28.4 in 1950-51 and 23.8 in 1951-52; he stood 6 feet 10: '28 points a game', 'He drops to 24'; checked 2026-12-28",
+      "source": "NBA.com, History: season review 1951-52; Next Impulse Sports",
+      "url": "https://www.nba.com/news/history-season-review-1951-52"
+    },
+    {
+      "claim": "In 1964-65, with the lane at 16 feet, Chamberlain led the NBA with 34.7 points a game: 'He leads the league anyway, with 35 points a game'; checked 2026-12-28",
+      "source": "NBA.com, Season recap 1964-65",
+      "url": "https://www.nba.com/history/season-recap/1964-65"
+    }
+  ]
+}
