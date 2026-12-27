@@ -1,6 +1,6 @@
 """sport-wide-lane: the paint under the +Y basket, 6 feet wide, then 12, then 16, to move 2 tall men away.
 
-The star (light kit) waits right beside the lane and shoots over his man; each time the lane grows he has
+The star (blue kit) waits right beside the lane and shoots over his man; each time the lane grows he has
 to start farther out (CFG["shots"]). Lane is the painted area and its lines at any width (CFG["width"], in
 feet); they glow while they move."""
 import bpy
@@ -14,14 +14,14 @@ from lib.nodes import material
 from lib.timing import progress
 from sports import basketball as bb
 
-LIGHT, DARK, FT = (0.55, 0.55, 0.53), (0.05, 0.055, 0.07), 0.3048
+BLUE, DARK, FT = (0.05, 0.17, 0.36), (0.05, 0.055, 0.07), 0.3048
 CFG = {
     "gravityMs2": 9.81, "starM": 2.12, "guardM": 2.03, "menM": 1.93,
     # where he shoots from at each width (metres from the point under the basket: x, y toward the baseline), his man, his jump, the ball's time in the air
     "shots": {"six": {"at": (1.30, -0.55), "guard": (0.45, -0.30), "jumpM": 0.32, "airS": 0.72}, "twelve": {"at": (2.25, -0.85), "guard": (1.35, -0.60), "jumpM": 0.36, "airS": 0.85},
               "sixteen": {"at": (2.95, -1.20), "guard": (2.05, -0.90), "jumpM": 0.40, "airS": 0.95}},
-    "others": [{"at": (-5.4, -1.2), "kit": LIGHT}, {"at": (-4.4, -1.5), "kit": DARK}, {"at": (-3.6, -6.4), "kit": LIGHT}, {"at": (-3.0, -5.4), "kit": DARK},
-               {"at": (4.6, -6.6), "kit": LIGHT}, {"at": (3.9, -5.6), "kit": DARK}],
+    "others": [{"at": (-5.4, -1.2), "kit": BLUE}, {"at": (-4.4, -1.5), "kit": DARK}, {"at": (-3.6, -6.4), "kit": BLUE}, {"at": (-3.0, -5.4), "kit": DARK},
+               {"at": (4.6, -6.6), "kit": BLUE}, {"at": (3.9, -5.6), "kit": DARK}],
     "width": [                                               # feet
         {"when": ("scene", "hook"), "v": 12.0}, {"when": ("word", "moves", "hook"), "v": 12.0}, {"when": ("word", "to stop", "hook", 0.2), "v": 16.0},
         {"when": ("scene", "paint"), "v": 6.0, "cut": True}, {"when": ("word", "12", "twelve", -0.2), "v": 6.0}, {"when": ("word", "12", "twelve", 0.5), "v": 12.0},
@@ -112,7 +112,7 @@ def build(timing):
     nets = bb.court("nba1962")
     lighting.indoor_arena()
     lane, ball, rim, P, T, G = Lane(bb.RULES["nba1962"]["laneWidthM"] / FT), bb.ball(), bb.basket_center(1), bb.POSES, CFG["trail"], CFG["glow"]
-    star, guard = Figure("star", CFG["starM"], LIGHT, outfit=bb.OUTFIT), Figure("guard", CFG["guardM"], DARK, outfit=bb.OUTFIT)
+    star, guard = Figure("star", CFG["starM"], BLUE, outfit=bb.OUTFIT), Figure("guard", CFG["guardM"], DARK, outfit=bb.OUTFIT)
     others = [Figure(f"other {i}", CFG["menM"] + 0.02 * i, o["kit"], outfit=bb.OUTFIT) for i, o in enumerate(CFG["others"])]
 
     def floor(xy):
