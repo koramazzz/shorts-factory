@@ -2,6 +2,10 @@
 
 Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı. Yeni sohbetteki Claude: önce bunu oku, sonra repo'daki CLAUDE.md'yi oku. Ömer kısa Türkçe yazar, sen de kısa Türkçe cevap ver. Karar onunsa (içerik, kanal yönü, para) soru kutusuyla sor; diğer her şeyde makul varsayılanı seç ve söyle.
 
+## 27 Aralık 23:40 — uzun video birleşti, kısa video analizi
+- Ömer: "3 hikayelik video olsun". Uzun video 7:34, `/home/claude/work/uzun-video.mp4` (açılış + traktör, Gaedel, 19-18, kapanış). Yeniden kurmak: `python3 proto/edit.py prisoner|eddie|stall|closing <çıktı>`, sonra concat. Başlık, açıklama, bölümler: `proto/upload.txt` (`long-prototype`). Kapak seçimi (A/B/C) ve yayın onayı Ömer'de.
+- 4 mecra analizi: https://claude.ai/artifact/GmRaEB1Xntqg3a7histR9A. Özet: "garip ama yasal" kural videoları taşıyor; YouTube videoların yarısını neredeyse yalnız Türkiye'de gösterdi (ABD %73,5, Türkiye %8,9 izlemeye devam); TikTok ~200'de takılı. Öneri (karar Ömer'de): günde 2 video, 14:00 ve 02:00, çoğu NBA/NHL kuralı.
+
 ## 25 Aralık 14:00 — hikâye 1, 2, 3 bitti
 - Bitenler: `/home/claude/work/kar-hikayesi.mp4`, `eddie-hikayesi.mp4`, `stall-hikayesi.mp4` (üçü de Ömer'e gönderildi, 2 ve 3 için görüşü bekleniyor). Filmleri `clips` dalında; yeniden kurmak: `python3 proto/edit.py <hikâye> <çıktı>` (`long-prototype`).
 - Render: sahnede olmayan oyuncular artık hesaplanmıyor, yeni işlerde 24 örnek yeterli (`overrides.blender.render`).
