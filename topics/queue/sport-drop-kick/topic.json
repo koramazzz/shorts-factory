@@ -1,0 +1,189 @@
+{
+  "id": "sport-drop-kick",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "The Legal NFL Kick Nobody Made for 64 Years",
+  "description": "The drop kick: drop the ball, let it touch the ground, and kick it. It is still in the NFL rulebook. Ray McLean made one for an extra point on December 21, 1941. The next came on January 1, 2006, when Doug Flutie, 43 years old, made one for New England against Miami in the last game of his career.\nThe kick died out as the ball grew more pointed and its bounce less predictable.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#dropkick",
+    "#nflrules"
+  ],
+  "tags": [
+    "drop kick nfl",
+    "doug flutie drop kick",
+    "is the drop kick legal in the nfl",
+    "last drop kick nfl",
+    "nfl rules explained",
+    "weird nfl rules",
+    "ray mclean 1941",
+    "extra point drop kick",
+    "nfl history",
+    "patriots dolphins 2006",
+    "nfl shorts"
+  ],
+  "pronounce": {
+    "1941": "nineteen forty-one",
+    "21": "twenty-first",
+    "2006": "two thousand six"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You can score in the NFL with a kick nobody made for 64 years. But why did it die?",
+      "highlight": [
+        "score",
+        "64",
+        "die?"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "Legal, but forgotten",
+          "lines": [
+            "64 YEARS"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "how",
+      "text": "No holder, no tee. You drop the ball, and kick it just as it touches the ground.",
+      "highlight": [
+        "no",
+        "drop",
+        "touches"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "drop",
+          "headline": "The drop kick",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "Old footballs were rounder, so they bounced straight up. Then the ball got its points, and nobody could trust the bounce.",
+      "highlight": [
+        "rounder,",
+        "points,",
+        "trust"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "rounder",
+          "headline": "Rounder: a safe bounce",
+          "y": 330,
+          "untilWord": "Then"
+        },
+        {
+          "kind": "title",
+          "word": "points",
+          "headline": "Pointed: anything goes",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "last",
+      "text": "The last one went in on December 21, 1941.",
+      "highlight": [
+        "last",
+        "1941."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "last",
+          "label": "The last drop kick",
+          "lines": [
+            {
+              "text": "December 21, 1941",
+              "word": "December"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flutie",
+      "text": "Then comes New Year's Day, 2006. Doug Flutie, 43 years old, drops it, and kicks it through.",
+      "highlight": [
+        "2006.",
+        "flutie,",
+        "through."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Doug",
+          "label": "New Year's Day, 2006",
+          "lines": [
+            {
+              "text": "Doug Flutie, 43",
+              "word": "43"
+            },
+            {
+              "text": "Extra point: good",
+              "word": "through"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "point",
+      "text": "1 point, in the last game of his career.",
+      "highlight": [
+        "1",
+        "last"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "point",
+          "value": 1,
+          "label": "point",
+          "y": 360,
+          "from": 0,
+          "count": 0.4
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "It is still in the rulebook today, waiting for someone to dare. Follow for more.",
+      "highlight": [
+        "still",
+        "dare."
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "January 1, 2006: Flutie, 43, converts the NFL's first successful drop kick since Ray McLean's on December 21, 1941; the drop kick remains in the rulebook; it became riskier as the ball changed and grew less predictable: 'a kick nobody made for 64 years', 'December 21, 1941', 'Doug Flutie, 43 years old', 'It is still in the rulebook today'; checked 2026-12-28",
+      "source": "ESPN, Flutie converts first drop kick since 1941 championship",
+      "url": "https://www.espn.co.uk/nfl/news/story?id=2277308"
+    },
+    {
+      "claim": "A kick by a player who drops the ball and kicks it as, or immediately after, it touches the ground: 'kick it just as it touches the ground'; the ball was more rounded and in 1934 it was made more pointed: 'Old footballs were rounder', 'the ball got its points'; checked 2026-12-28",
+      "source": "Wikipedia, Drop kick; Pro Football Hall of Fame, The last dropkick",
+      "url": "https://en.wikipedia.org/wiki/Drop_kick"
+    },
+    {
+      "claim": "It came in the final game of his career, for a one-point PAT: '1 point, in the last game of his career'; checked 2026-12-28",
+      "source": "NBC Sports, Farewell to the drop kick",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/farewell-to-the-drop-kick"
+    }
+  ]
+}
