@@ -27,8 +27,9 @@ from mathutils import Vector
 from lib import crowd, lighting, materials, mesh
 from lib import gear, poses
 from lib.figure import Figure, body
-from lib.motion import ease, facing_deg, lerp
+from lib.motion import ease, facing_deg, lerp, lerp3
 from lib.nodes import material
+from lib.timing import progress
 
 FT, IN = 0.3048, 0.0254
 
@@ -113,7 +114,15 @@ POSES = {
               "ankle_l": (-18, 0, 0), "hip_r": (-55, 0, 0), "knee_r": (55, 0, 0), "ankle_r": (-18, 0, 0),
               "shoulder_r": (-60, 0, -20), "elbow_r": (-40, 0, 0), "shoulder_l": (-70, 0, 15), "elbow_l": (-15, 0, 0),
               "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)},
+    "sit": {"waist": (26, 0, 0), "neck": (-14, 0, 0), "hip_l": (-88, -8, 0), "knee_l": (84, 0, 0), "hip_r": (-88, 8, 0), "knee_r": (84, 0, 0),
+            "shoulder_l": (-34, -6, 0), "elbow_l": (-52, 0, 0), "shoulder_r": (-40, 8, 0), "elbow_r": (-60, 0, 0), "fingers_l": (40, 20, 0), "fingers_r": (70, 40, 0)},
 }
+# the penalty box, set against the +X boards: its bench, the low wall in front of it and how a man sits
+# there (hipM: his hip joints over the bench; the stick stands by his right knee, in his own frame)
+BOX = {"lengthM": 3.2, "benchM": (0.40, 0.46), "gapM": 0.12, "wallM": (0.08, 0.72), "wallOutM": 1.35, "capM": 0.05, "hipM": 0.13,
+       "bench": (0.30, 0.17, 0.08), "wall": (0.80, 0.81, 0.82), "cap": (0.62, 0.05, 0.04), "stick": {"x": -0.34, "y": -0.50, "grip": 0.92}}
+# a man skating in for a wrist shot: his speed and his glide after it (m/s, s), the puck's speed and how it settles in the net
+RUSH = {"ms": 7.0, "puckMs": 21.0, "windupS": 0.42, "followS": 0.6, "glideShare": 0.35, "glideS": 1.0, "settleS": 0.5, "restM": 0.55, "strideHz": 1.5}
 
 
 # how a skater holds his stick and the puck: the left hand's place down the shaft (0 top, 1 heel) and
@@ -620,6 +629,11 @@ def dress(fig, helmet=True):
 
 # ---- skating ----
 
+def _unit(a, b):
+    n = math.dist(a[:2], b[:2]) or 1.0
+    return ((b[0] - a[0]) / n, (b[1] - a[1]) / n)
+
+
 def _turn(v, deg):
     a = math.radians(deg)
     return (v[0] * math.cos(a) - v[1] * math.sin(a), v[0] * math.sin(a) + v[1] * math.cos(a))
@@ -685,6 +699,71 @@ def wrist_shot(k):
     sweep = ease(max(0.0, (k - S["windupShare"]) / (1 - S["windupShare"])))
     pose = poses.onto(poses.onto(P["carry"], P["windup"], wind), P["follow"], sweep)
     return pose, lerp(lerp(S["carryDeg"], S["windupDeg"], wind), S["releaseDeg"], sweep)
+
+
+class Rush:
+    """A man skating in from start to where he lets a wrist shot go at a target in a net; play(tau)
+    moves him, tau seconds after the puck leaves his blade, and returns where the puck is."""
+
+    def __init__(self, man, start, at, target, ms=RUSH["ms"]):
+        self.man, self.start, self.at, self.target, self.ms = man, start, at, target, ms
+        self.way, self.toward = _unit(start, at), _unit(at, target)
+        self.origin = self._carry(0.0)
+        self.seconds = math.dist(self.origin, target) / RUSH["puckMs"]              # the puck's time in the air
+        end = math.copysign(1.0, target[1])
+        self.rest = (target[0] * 0.8, target[1] + end * RUSH["restM"], DIMENSIONS["puckM"][1] / 2)
+
+    def _carry(self, tau):
+        R = RUSH
+        gone = self.ms * tau if tau < 0 else self.ms * R["glideShare"] * R["glideS"] * (1 - math.exp(-tau / R["glideS"]))
+        xy = (self.at[0] + self.way[0] * gone, self.at[1] + self.way[1] * gone)
+        k = progress(tau, -R["windupS"], 0.0)
+        if k <= 0:
+            return self.man.puck_spot(*self.man.set(xy, self.way, stride(POSES["carry"], tau, R["strideHz"], 0.9), SHOT["carryDeg"]))
+        back = ease(progress(tau, R["followS"], 2 * R["followS"]))
+        turn = ease(k) * (1 - back)
+        pose, deg = wrist_shot(k)
+        return self.man.puck_spot(*self.man.set(xy, _unit((0, 0), [lerp(a, b, turn) for a, b in zip(self.way, self.toward)]),
+                                                poses.mix(pose, POSES["glide"], back), lerp(deg, SHOT["carryDeg"], back)))
+
+    def play(self, tau):
+        held = self._carry(tau)
+        if tau < 0:
+            return held
+        if tau < self.seconds:
+            return lerp3(self.origin, self.target, tau / self.seconds)
+        return lerp3(self.target, self.rest, ease(progress(tau, self.seconds, self.seconds + RUSH["settleS"])))
+
+
+class PenaltyBox:
+    """A bench against the +X boards behind a low wall, y metres along the rink; seat(man) sits a skater there."""
+
+    def __init__(self, y):
+        B, x = BOX, half_width(y)
+        (deep, high), (thick, tall), long = B["benchM"], B["wallM"], B["lengthM"]
+        self.at = (x - B["gapM"] - deep / 2, y)
+        wall = x - B["wallOutM"]
+        mesh.box("penalty bench", (self.at[0], y, high - 0.03), (deep, long, 0.06), plain("bench", B["bench"], 0.4))
+        mesh.box("penalty bench legs", (self.at[0], y, high / 2 - 0.03), (deep * 0.6, long * 0.9, high - 0.06), plain("bench legs", B["bench"], 0.6))
+        mesh.box("penalty wall", (wall, y, tall / 2), (thick, long, tall), plain("box wall", B["wall"], 0.35))
+        mesh.box("penalty wall cap", (wall, y, tall + B["capM"] / 2), (thick * 1.6, long, B["capM"]), plain("box cap", B["cap"], 0.35))
+
+    def seat(self, man, rise=0.0, pose=POSES["glide"], turn_deg=0.0):
+        """Sit him on the bench facing the ice; rise 1 has him on his feet in pose, turn_deg turns his head."""
+        f, S, facing = man.fig, BOX["stick"], (-1.0, 0.0)
+        f.place((*self.at, 0.0), facing_deg(facing))
+        f.pose({**poses.mix(POSES["sit"], pose, rise), "head": (0.0, 0.0, turn_deg)})
+        f.root.location.z += BOX["benchM"][1] + BOX["hipM"] - f.position("hip_l")[2]
+        seated = f.root.location.z
+        f.root.location.z = 0.0
+        f.plant(skate_height())
+        f.root.location.z = lerp(seated, f.root.location.z, rise)
+        frame = f.root.matrix_basis.copy()
+        frame.translation.z = 0.0
+        heel = frame @ Vector((S["x"], S["y"], 0.0))
+        if rise < 1:
+            f.reach("_r", heel + Vector((0.0, 0.0, S["grip"])), frame.to_3x3() @ Vector((-1.0, 0.3, -0.6)))
+        man.stick.hold(heel + Vector((0.0, 0.0, man.stick.length)), heel, facing)
 
 
 class Goalie:
