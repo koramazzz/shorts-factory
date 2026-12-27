@@ -8,7 +8,7 @@ from proto import cut
 from proto.cut import A, H, W, bell, clang, key, thump
 
 WORK = Path("/home/claude/work")
-READING = cut.Reading([f"{WORK}/{v}/charon" for v in ("v0", "v2b", "v3")], gaps=(0.25, 0.5, 1.7), tail=2.3)      # the cold open, then the story in two halves
+READING = cut.Reading([f"{WORK}/{v}/charon" for v in ("v6", "v2b", "v3")], gaps=(0.25, 0.5, 1.7), tail=2.3)      # the cold open, then the story in two halves
 FILMS = [A / "film" / f"{i}.mp4" for i in (1, 2, 3)]
 at = READING.at
 second = lambda s: READING.opens[-1] + s                 # a second of the story's second half, whose film runs on the reading's clock
@@ -16,12 +16,12 @@ LENGTHS = [   # the shots of the films and how long they are; a pick-up takes th
     {"silhouette": 3.5, "driver": 3.4, "reveal": 2.4, "line": 4.9, "posts": 3.2, "foot": 2.4, "cold": 2.9, "run": 3.5, "looking": 2.1, "run to us": 3.7, "him": 2.7, "order": 1.6, "says": 2.2, "hears": 2.1, "go": 2.6},
     {"along": 3.5, "eyes": 3.3, "turn": 3.8, "patch": 4.4, "scream": 3.3, "ready": 1.3, "kick": 1.9, "flight": 1.9, "joy": 3.8, "furious": 4.0, "rule": 1.9, "asked": 3.0, "answer": 5.6},
     {"lights": 1.6, "brush": 1.7, "grin": 2.4, "hero": 3.4, "ball": 3.3, "him": 2.7, "says": 2.2, "hears": 2.1, "eyes": 3.3, "flight": 2.3, "furious": 4.0, "answer": 5.6}]
-CARDS = [("1932", "HOCKEY", "87 times in one night"), ("1950", "BASKETBALL", "The team that wouldn't shoot"), ("1951", "BASEBALL", "The 3-foot-7 batter"),
-         ("1978", "FOOTBALL", "The fumble that wasn't"), ("1982", "FOOTBALL", "The tractor"), ("2008", "HOCKEY", "The man who turned around")]
-CARD_AT = [float(x) for x in np.linspace(at("this is six"), at("and every time"), len(CARDS), endpoint=False)]
+CARDS = [("1982", "FOOTBALL", "The tractor"), ("1951", "BASEBALL", "The 3-foot-7 batter"), ("1950", "BASKETBALL", "The team that wouldn't shoot")]
+BEHIND = [(A / "film/2.mp4", 0.0), (A / "film/eddie-2.mp4", 6.7), (A / "film/stall-2.mp4", 12.7)]                    # what goes on behind each card: a shot of its story
+CARD_AT = [float(x) for x in np.linspace(at("this is three"), at("and every time"), len(CARDS), endpoint=False)]
 CUTS = [   # when it starts, what it is, from which second of it
     (0.0, "clip:51771", 5.0), (at("an nfl"), "lights", 0.0), (at("game", 0, 0.1), "brush", 0.0), (at("and break", 0, 0.38), "grin", 0.0), (at("in 1982", 0, -0.4), "hero", 0.0), (at("and the league"), "clip:272756", 1.5),
-    (at("this isn't"), "ball", 0.0), *[(t, f"card:{i}", 0.0) for i, t in enumerate(CARD_AT)], (at("and every time"), "clip:131993", 2.0), (at("write a"), "clip:1334", 3.0), (at("it starts"), "silhouette", 0.0),
+    (at("this isn't"), "ball", 0.0), *[(t, f"card {i}", 0.0) for i, t in enumerate(CARD_AT)], (at("and every time"), "clip:131993", 2.0), (at("write a"), "clip:1334", 3.0), (at("it starts"), "silhouette", 0.0),
     (at("his name"), "driver", 0.0), (at("and he's doing"), "clip:20837", 0.5),
     (at("and today"), "clip:345020", 0.5), (at("drive"), "reveal", 0.0), (at("it's december"), "aerial", 0.0), (at("it has been"), "line", 0.0), (at("two field"), "posts", 0.0), (at("there's ice"), "foot", 0.0), (at("these guys"), "cold", 0.0), (at("then"), "clip:90453", 3.0), (at("the new england coach"), "run", 0.0),
     (at("he's looking"), "looking", 0.0), (at("it's not"), "run to us", 0.0), (at("it's the guy"), "him", 0.0), (at("and he says"), "order", 0.0), (at("get on"), "says", 0.0), (at("and do"), "hears", 0.0), (at("do something", 0, 0.45), "go", 0.0),
@@ -54,14 +54,10 @@ def from_above(_, s, seconds):
     return cv2.convertScaleAbs(cv2.multiply(cv2.addWeighted(f, 0.35, g, 0.65, 0), (0.80, 0.68, 0.58, 0)), alpha=0.95, beta=-12)
 
 
-CARD_IMAGES = [cut.card_image(*c) for c in CARDS]
+CARD_PICTURES = {f"card {i}": cut.carded(cut.card_image(*card), [(0, *behind)]) for i, (card, behind) in enumerate(zip(CARDS, BEHIND))}
 
 
-def card(i, s, seconds):
-    return cut.push(CARD_IMAGES[int(i)], 1.0 + 0.035 * s / seconds)
-
-
-STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades={"51771": bars, "108946": lambda f, _: cut.cold(f, 1.4)}, pictures={"card": card, "aerial": from_above})
+STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades={"51771": bars, "108946": lambda f, _: cut.cold(f, 1.4)}, pictures={**CARD_PICTURES, "aerial": from_above})
 BEDS = {"wind": 0.022, "high wind": 0.008, "crowd": 0.012, "cheer": 0.070, "engine": 0.055, "door": 0.075, "card": 0.16, "kick": 0.30, "bell": 0.035, "keys": 0.10, "note": 0.35}     # how loud each thing round the voice is
 
 

@@ -1,11 +1,9 @@
 """stall.py: the team that wouldn't shoot, 1950: its cuts, plates and sound. Every second below is a second of the reading."""
-from pathlib import Path
-
 from proto import cut
 from proto.cut import A, bounce, buzzer, slap, swish, thump, tick, whistle
 
-CARD = 1.5                                                # the chapter's card, before the reading starts
-READING = cut.Reading([str(Path("/home/claude/work/v5/charon"))], gaps=(CARD,), tail=3.4)
+READING = cut.Reading([f"/home/claude/work/{v}/charon" for v in ("b2", "v5")], gaps=(0.7, 0.55), tail=3.4)     # the line that leads here, over the chapter's card, then the story
+CARD = READING.opens[-1]                                  # how long the card stays
 FILMS = [A / "film" / f"stall-{i}.mp4" for i in (1, 2, 3, 4)]                                                    # the last: pick-ups
 LENGTHS = [
     {"holds": 3.4, "clock": 2.3, "face": 3.8, "hall": 5.1, "champions": 5.4, "giant": 3.2, "star": 3.5, "schemer": 3.5, "block": 2.0, "thinks": 5.0, "huddle": 4.4, "above": 3.9, "hip": 3.9},
@@ -26,7 +24,7 @@ PLATES = [(said(a), said(b), small, big) for a, b, small, big in (
 CARD_IMAGE = cut.card_image("1950", "BASKETBALL", "The team that wouldn't shoot")
 GRADES = {"208442": lambda f, _: cut.cold(f, 0.85), "104177": lambda f, _: cut.warm(f, 1.15), "73144": lambda f, _: cut.warm(f, 0.95), "43295": lambda f, _: cut.warm(f, 0.85), "50803": lambda f, _: cut.warm(cut.crop(f, 1.35, 0.30, 0.55), 0.8)}
 LOWER = {"holds": 95, "nothing": 85, "they hold": 60, "still": 95}
-STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades=GRADES, lower=LOWER, pictures={"card": lambda _, s, seconds: cut.push(CARD_IMAGE, 1.0 + 0.035 * s / seconds)})
+STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades=GRADES, lower=LOWER, pictures={"card": cut.carded(CARD_IMAGE, [(0, A / "film/stall-1.mp4", 9.5), (0.62, A / "film/stall-2.mp4", 12.65)])})
 BEDS = {"air": 0.012, "hall": 0.012, "murmur": 0.022, "boo": 0.070, "cheer": 0.055, "wind": 0.018, "card": 0.16, "tick": 0.09, "stomp": 0.22, "whistle": 0.05, "ball": 0.15, "swat": 0.20, "swish": 0.09, "pencil": 0.05, "horn": 0.055, "lamp": 0.16, "note": 0.30}
 
 

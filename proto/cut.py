@@ -2,6 +2,7 @@
 and its sound; Story.make writes the video: footage graded cold, bloom, grain, plates, a 2.4:1 picture, and a mix that stays under the voice."""
 import json
 import subprocess
+from functools import lru_cache
 from pathlib import Path
 
 import cv2
@@ -85,6 +86,24 @@ def card_image(year, sport, what):
     for text, size, bold, y, colour in ((" ".join(sport), 34, True, 318, RED), (year, 330, True, 520, WHITE), (what, 62, False, 748, GREY)):
         d.text((W / 2, y), text, font=font(size, BOLD if bold else SEMI), fill=colour, anchor="mm")
     return np.asarray(im)[..., ::-1].copy()
+
+
+@lru_cache
+def film(path):
+    """A film or a clip that a picture reads from, opened once."""
+    return Source(path)
+
+
+BEHIND = 0.42                                             # how bright the film behind a card is
+
+
+def carded(image, behind):
+    """A picture for a Story: a card over films that go on behind it, dimmed. behind: (from which share of the card, film, from which second of it)."""
+    def picture(_, s, seconds):
+        begins, path, start = [b for b in behind if b[0] * seconds <= s][-1]
+        dim = cv2.convertScaleAbs(cold(film(path).at(start + s - begins * seconds)), alpha=BEHIND)
+        return push(cv2.max(cv2.resize(dim, (W, H)), image), 1.0 + 0.035 * s / seconds)
+    return picture
 
 
 def bloom(f):

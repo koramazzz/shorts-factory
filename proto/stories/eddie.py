@@ -1,11 +1,9 @@
 """eddie.py: the 3-foot-7 batter, 1951: its cuts, plates and sound. Every second below is a second of the reading."""
-from pathlib import Path
-
 from proto import cut
 from proto.cut import A, cicadas, key, rustle, slap, thump, tick
 
-CARD = 1.5                                                # the chapter's card, before the reading starts
-READING = cut.Reading([str(Path("/home/claude/work/v4/charon"))], gaps=(CARD,), tail=3.0)
+READING = cut.Reading([f"/home/claude/work/{v}/charon" for v in ("b1", "v4")], gaps=(0.7, 0.55), tail=3.0)     # the line that leads here, over the chapter's card, then the story
+CARD = READING.opens[-1]                                  # how long the card stays
 FILMS = [A / "film" / f"eddie-{i}.mp4" for i in (1, 2, 3)]
 LENGTHS = [
     {"cake": 3.3, "inside": 4.4, "pop": 2.4, "tall": 5.1, "loser": 2.7, "empty": 2.6, "owner": 4.1, "zone": 6.6, "small": 4.4},
@@ -26,7 +24,7 @@ GRADES = {   # the office and the old things are browned like the summer; the te
     "171435": lambda f, s: cut.warm(cut.crop(f, 1.45 + 0.03 * s, 0.44, 0.52), 1.25), "207982": lambda f, _: cut.warm(f, 1.35), "349087": lambda f, _: cut.warm(cut.crop(f, 1.3, 0.55, 0.62), 0.8), "37006": lambda f, _: cut.warm(f, 0.95),
     "198890": lambda f, s: cut.warm(cut.crop(f, 1.6 + 0.02 * s, 0.42, 0.68), 0.8), "110151": lambda f, _: cut.cold(f, 0.7), "28236": lambda f, _: cut.cold(f, 0.85), "136460": lambda f, s: cut.cold(cut.crop(f, 1.5, 0.5, 0.5), 0.95)}
 LOWER = {"knees": 105, "number": 60}
-STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades=GRADES, lower=LOWER, pictures={"card": lambda _, s, seconds: cut.push(CARD_IMAGE, 1.0 + 0.035 * s / seconds)})
+STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, PLATES, grades=GRADES, lower=LOWER, pictures={"card": cut.carded(CARD_IMAGE, [(0, A / "film/eddie-2.mp4", 25.1), (0.7, A / "film/eddie-1.mp4", 24.6)])})
 BEDS = {"air": 0.012, "crowd": 0.014, "murmur": 0.022, "cheer": 0.060, "wind": 0.024, "cicadas": 0.006, "radio": 0.010, "rain": 0.012, "card": 0.16, "burst": 0.16, "keys": 0.08, "tick": 0.10, "paper": 0.09, "mitt": 0.26, "stamp": 0.20, "note": 0.30}
 MITT = {"ball 1": 0.75, "ball 2": 0.85, "ball 3": 0.80, "ball 4": 0.70}      # the second of its shot each pitch is caught (the film's CFG)
 SPREAD = 0.05                                             # how much later the leather is heard than the ball is seen to stop
