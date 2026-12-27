@@ -1,0 +1,307 @@
+{
+ "id": "sport-own-basket",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-own-basket.py",
+ "commit": "6b9164227de87ed9b202c06c2e11cb69fd5af32e",
+ "created": "2026-12-27T22:39:45+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-own-basket",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "He Shot at His Own Basket. On Purpose.",
+  "description": "March 16, 2003, Cleveland against Utah. In the final seconds Ricky Davis had 26 points, 12 assists and 9 rebounds, 1 rebound short of his first triple-double. So he threw the ball at his own basket and grabbed the miss. DeShawn Stevenson fouled him hard, and Davis made both free throws: 122-95.\nThe rebound never counted. A shot at your own basket is not a field goal attempt, so nobody can rebound it.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+   "#shorts",
+   "#nba",
+   "#basketball",
+   "#tripledouble",
+   "#nbarules"
+  ],
+  "tags": [
+   "ricky davis own basket",
+   "ricky davis triple double",
+   "ricky davis wrong basket",
+   "shot at own basket nba rule",
+   "fake triple double",
+   "weird nba moments",
+   "cavaliers jazz 2003",
+   "nba rules explained",
+   "stat padding nba",
+   "deshawn stevenson",
+   "nba shorts"
+  ],
+  "pronounce": {
+   "16": "sixteenth",
+   "2003": "two thousand three"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You are winning by 25, but you shoot at your own basket. In 2003, 1 man did it. Why?",
+    "highlight": [
+     "25,",
+     "own",
+     "why?"
+    ],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "On purpose",
+      "lines": [
+       "WRONG",
+       "BASKET"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ],
+    "fx": []
+   },
+   {
+    "id": "stats",
+    "text": "March 16, 2003. Ricky Davis has 26 points, 12 assists, and 9 rebounds.",
+    "highlight": [
+     "2003.",
+     "davis",
+     "9"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "Ricky",
+      "label": "Ricky Davis",
+      "lines": [
+       {
+        "text": "26 points",
+        "word": "26"
+       },
+       {
+        "text": "12 assists",
+        "word": "12"
+       },
+       {
+        "text": "9 rebounds",
+        "word": "9"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "need",
+    "text": "1 more rebound, and he has his first triple-double. But only seconds are left.",
+    "highlight": [
+     "1",
+     "triple-double.",
+     "seconds"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "triple-double",
+      "headline": "He needs 1 more rebound",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "text": "So he turns to his own basket, throws the ball at the rim, and catches the miss.",
+    "highlight": [
+     "own",
+     "rim,",
+     "catches"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "own",
+      "headline": "His own basket",
+      "y": 330,
+      "untilWord": "catches"
+     },
+     {
+      "kind": "title",
+      "word": "catches",
+      "headline": "Rebound number 10?",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "foul",
+    "text": "Utah is furious. DeShawn Stevenson fouls him, hard.",
+    "highlight": [
+     "furious.",
+     "hard."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "fouls",
+      "headline": "Utah answers",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "rule",
+    "text": "And it was all for nothing. In the NBA, a shot at your own basket is not a shot, so there is no rebound.",
+    "highlight": [
+     "nothing.",
+     "not",
+     "no"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "nothing",
+      "headline": "It never counted",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "He stays at 9. So do not even try it when",
+    "highlight": [
+     "9.",
+     "try"
+    ],
+    "graphics": []
+   }
+  ],
+  "sources": [
+   {
+    "claim": "March 16, 2003, Cleveland 122, Utah 95; Davis finished with 28 points, 12 assists and 9 rebounds, his last 2 points on the free throws after the foul (so 26 and a 25-point lead before it); he missed at the wrong basket on purpose and grabbed the ball for what he thought was his 10th rebound: 'winning by 25', '26 points, 12 assists, and 9 rebounds', 'throws the ball at the rim, and catches the miss', 'fouls him, hard'; checked 2026-12-28",
+    "source": "Associated Press, March 17, 2003",
+    "url": "https://www.arizonasportsfans.com/forum/threads/whats-wrong-with-sports.7239/"
+   },
+   {
+    "claim": "Shots at one's own basket do not count as attempts, so no rebound is credited; Stevenson fouled him: 'a shot at your own basket is not a shot, so there is no rebound'; checked 2026-12-28",
+    "source": "Wikipedia, Ricky Davis",
+    "url": "https://en.wikipedia.org/wiki/Ricky_Davis"
+   },
+   {
+    "claim": "Utah scored with six seconds left before the inbounds pass; first career triple-double missed by one rebound; the Jazz coach was fuming: 'only seconds are left', 'his first triple-double', 'Utah is furious'; checked 2026-12-28",
+    "source": "Deseret News, Cavs blast woeful Jazz",
+    "url": "https://www.deseret.com/2003/3/17/19710027/cavs-blast-woeful-jazz/"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
