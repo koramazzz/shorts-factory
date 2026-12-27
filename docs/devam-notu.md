@@ -4,7 +4,8 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 
 ## 28 Aralık 02:30 — 5 günlük seri kuyrukta
 - Ömer günde 3 videoyu onayladı ve 5 günlük video istedi: 15 video, takvim `docs/yayin-plani.md` içinde. `sport-five-ways` hazır; kalan 14'ü PC'de sırayla render oluyor.
-- Yeni 8 konu: six-fouls, dunk-ban, trapezoid, fake-goalie, bonds-walk, holy-roller, potato, one-point. Açık renk forma çıplak ten gibi duruyordu; own-basket, wide-lane, steal-first maviye çevrilip yeniden kuyruğa girdi. Kolu bacağı açık sporlarda `(0.55, 0.55, 0.53)` forması kullanılmasın.
+- Yeni 8 konu: six-fouls, dunk-ban, trapezoid, fake-goalie, bonds-walk, holy-roller, potato, one-point. Açık renk forma figürde çıplak ten gibi duruyordu; own-basket, wide-lane, steal-first, drop-kick mavi, avery, canadiens-44, trapezoid, fake-goalie yeşil oldu ve yeniden kuyruğa girdi. Yeni sahnelerde beyaz/krem forma kullanılmasın.
+- `sport-canadiens-44` eski renkle render oluyordu; yeşil sahnesi main'de. Bitince `topics/done/` içinden kuyruğa geri alınacak (yayını 29 Aralık 14:00).
 - Sıradaki iş: biten videoların karelerine bakmak, saat 10:00'dan sonra Mac'in Chrome'undan 4 mecrada zamanlamak.
 
 ## 28 Aralık 01:40 — kural serisi kuyrukta
