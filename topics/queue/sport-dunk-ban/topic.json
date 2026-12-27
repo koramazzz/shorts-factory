@@ -1,0 +1,218 @@
+{
+  "id": "sport-dunk-ban",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "College Basketball Banned the Dunk for 9 Seasons",
+  "description": "On March 28, 1967, three days after 7-foot-2 Lew Alcindor won the national title with UCLA, the college rules committee banned the dunk. A dunk cost you the points and the ball. The committee spoke of injuries; everyone else called it the Alcindor rule. The dunk came back for the 1976-77 season.\nAlcindor leaned on his hook shot, won the next two titles as well, and later, as Kareem Abdul-Jabbar, was the NBA's top scorer for almost 39 years.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NCAA or the NBA.",
+  "hashtags": [
+    "#shorts",
+    "#basketball",
+    "#collegebasketball",
+    "#dunk",
+    "#kareem"
+  ],
+  "tags": [
+    "why was dunking banned",
+    "ncaa dunk ban",
+    "lew alcindor rule",
+    "kareem abdul-jabbar skyhook",
+    "dunk banned 1967",
+    "college basketball rules history",
+    "ucla 1967",
+    "banned basketball moves",
+    "basketball rule changes",
+    "sky hook",
+    "basketball shorts"
+  ],
+  "pronounce": {
+    "1967": "nineteen sixty-seven",
+    "25": "twenty-fifth"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You dunk the ball, but you get 0 points. For 9 seasons, that was the rule. Why?",
+      "highlight": [
+        "dunk",
+        "0",
+        "9"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "For 9 seasons",
+          "lines": [
+            "NO DUNKING"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "star",
+      "text": "1967. Lew Alcindor is 7 feet 2, and he wins the college title with UCLA.",
+      "highlight": [
+        "1967.",
+        "alcindor",
+        "7"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Lew",
+          "label": "Lew Alcindor, 1967",
+          "lines": [
+            {
+              "text": "7 feet 2 inches",
+              "word": "2"
+            },
+            {
+              "text": "College champion",
+              "word": "title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ban",
+      "text": "3 days later, college basketball bans the dunk. No points, and you lose the ball.",
+      "highlight": [
+        "3",
+        "bans",
+        "lose"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "bans",
+          "label": "The dunk",
+          "lines": [
+            {
+              "text": "0 points",
+              "word": "points"
+            },
+            {
+              "text": "The other team's ball",
+              "word": "lose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "The rule makers talk about injuries. Everyone else calls it the Alcindor rule.",
+      "highlight": [
+        "injuries.",
+        "alcindor"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "calls",
+          "headline": "The Alcindor rule",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "text": "So he trusts another shot. 1 hand, high above his head, where nobody can reach it: the hook.",
+      "highlight": [
+        "another",
+        "nobody",
+        "hook."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "hand",
+          "headline": "The hook shot",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "text": "UCLA wins the next 2 titles as well.",
+      "highlight": [
+        "next",
+        "2"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "wins",
+          "label": "College champions",
+          "lines": [
+            {
+              "text": "1968: UCLA",
+              "word": "next"
+            },
+            {
+              "text": "1969: UCLA",
+              "word": "titles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "text": "Later, he changes his name to Kareem Abdul-Jabbar. For almost 39 years, nobody in the NBA has more points.",
+      "highlight": [
+        "kareem",
+        "39",
+        "more"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Kareem",
+          "label": "Kareem Abdul-Jabbar",
+          "lines": [
+            {
+              "text": "38,387 points",
+              "word": "39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "They took away his dunk, and got something worse. Follow for more.",
+      "highlight": [
+        "dunk,",
+        "worse."
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The rule was passed on March 28, 1967, three days after 7-foot-2 Alcindor and UCLA won the title; at first a dunk cost the points and possession: '3 days later', 'No points, and you lose the ball', '7 feet 2'; checked 2026-12-28",
+      "source": "The Wolfpacker, Pack legend David Thompson only dunked once in a college game",
+      "url": "https://ncstate.rivals.com/news/pack-legend-david-thompson-only-dunked-once-in-a-college-game"
+    },
+    {
+      "claim": "Banned before 1967-68 and back for 1976-77, so 9 seasons: 'For 9 seasons'; injuries were among the official reasons and the media named it after Alcindor: 'The rule makers talk about injuries', 'the Alcindor rule'; checked 2026-12-28",
+      "source": "NCAA News, Chronicle of the jam; Sportscasting, Why did the NCAA ban dunking for 10 years?",
+      "url": "https://s3.amazonaws.com/ncaanewsarchive/2007/Association-wide/chronicle-of-the-jam---07-30-07-ncaa-news.html"
+    },
+    {
+      "claim": "UCLA won the title in both seasons after the ban; he led it to the 1967, 1968 and 1969 championships and changed his name in 1971: 'UCLA wins the next 2 titles as well', 'he changes his name to Kareem Abdul-Jabbar'; checked 2026-12-28",
+      "source": "History.com, Kareem Abdul-Jabbar breaks points record; Mental Floss, A brief history of the slam dunk",
+      "url": "https://www.history.com/this-day-in-history/abdul-jabbar-breaks-points-record"
+    },
+    {
+      "claim": "Top of the NBA's scoring list from April 5, 1984 to February 7, 2023 with 38,387 points: 'For almost 39 years, nobody in the NBA has more points'; checked 2026-12-28",
+      "source": "NPR, LeBron James breaks the NBA career scoring record",
+      "url": "https://www.npr.org/2023/02/07/1152839238/lebron-james-nba-scoring-record-kareem-abdul-jabbar"
+    }
+  ]
+}
