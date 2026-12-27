@@ -15,7 +15,7 @@ from lib.motion import ease, facing_deg
 from lib.timing import progress
 from sports import baseball
 
-LIGHT, DARK, BLUE = (0.55, 0.55, 0.53), (0.05, 0.055, 0.07), (0.03, 0.045, 0.09)
+BLUE, DARK, NAVY = (0.05, 0.17, 0.36), (0.05, 0.055, 0.07), (0.03, 0.045, 0.09)
 CFG = {
     "menM": 1.80, "catcherBallM": (0.10, -0.52, 0.66),
     # where the runner is between first (0) and second (1); he leads off a little way from the base he is on
@@ -83,9 +83,9 @@ def build(timing):
     first, second, third = (baseball.base_at(n) for n in (1, 2, 3))
     G, H, R, A, O, TH = (CFG[k] for k in ("gait", "home", "rings", "argue", "out", "third"))
     baseball.Pitcher(baseball.rubber_front()[1] - 1.9, kit=DARK).pose(0.0)
-    baseball.Batter((0.02, 0.50, 0.85), kit=LIGHT).pose(0.0)
+    baseball.Batter((0.02, 0.50, 0.85), kit=BLUE).pose(0.0)
     baseball.catcher(DARK)
-    runner, mate = Figure("runner", CFG["menM"], LIGHT), Figure("mate", CFG["menM"] + 0.03, LIGHT)
+    runner, mate = Figure("runner", CFG["menM"], BLUE), Figure("mate", CFG["menM"] + 0.03, BLUE)
     for name, (n, (dx, dy)) in CFG["fielders"].items():
         fig, base = Figure(name, CFG["menM"] + 0.04, DARK), baseball.base_at(n)
         baseball.dress(fig, "pitcher")
@@ -93,7 +93,7 @@ def build(timing):
         fig.place((*at, 0.0), facing_deg(_unit(at, (0.0, 0.0))))
         fig.pose(baseball.POSES["lead"])
         fig.plant()
-    umpire, manager = Figure("umpire", A["umpireM"], BLUE), Figure("manager", A["managerM"], DARK)
+    umpire, manager = Figure("umpire", A["umpireM"], NAVY), Figure("manager", A["managerM"], DARK)
     ball = baseball.ball()
     ball.location = Vector(baseball.PLAYERS["catcher"]["at"]) + Vector((CFG["catcherBallM"][0], -CFG["catcherBallM"][1], CFG["catcherBallM"][2]))
     path_m, way = math.dist(first[:2], second[:2]), _unit(first, second)
