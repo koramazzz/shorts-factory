@@ -16,6 +16,9 @@ Yayın defteri: `reports` dalı, `uploads/schedule.json`.
 | 25 Ara | sport-half-foot | sport-christmas-60 | sport-triple-alone | sport-icing-87 | sport-26-innings |
 | 26 Ara | sport-one-eighth | sport-wrong-way | sport-first-mask | sport-24-seconds | sport-snow-plow |
 
+Kural serisi (28 Aralık'ta yazıldı, PC'de render sırasında; analiz: "garip ama yasal" kurallar taşıyor). Önerim günde en fazla 3 kısa video, 14:00, 20:00 ve 02:00; sayı ve saatler Ömer'in onayını bekliyor:
+`sport-avery`, `sport-wide-lane`, `sport-steal-first`, `sport-canadiens-44`, `sport-own-basket`; `sport-drop-kick` 1 Ocak'ta (yıldönümü).
+
 Günü belli olanlar: `sport-five-ways` 31 Ara, `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
 
 ## Konu havuzu (hepsi yazılmadan önce kaynakla doğrulanacak)
