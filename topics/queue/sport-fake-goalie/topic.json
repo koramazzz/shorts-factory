@@ -1,0 +1,200 @@
+{
+  "id": "sport-fake-goalie",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "The Coach Who Replaced His Goalie With a Defenseman",
+  "description": "September 26, 1968, a junior game in Canada: Toronto got a penalty shot against Peterborough. Coach Roger Neilson took his goalie off and sent out defenseman Ron Stackhouse, who charged Frank Hamill as soon as he crossed the blue line and blocked the shot. The NHL's head of referees said it would have been legal in the NHL too.\nToday the rules demand a goaltender, and he has to stay in his crease until the puck is touched.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#nhl",
+    "#hockey",
+    "#hockeyrules",
+    "#penaltyshot"
+  ],
+  "tags": [
+    "roger neilson penalty shot",
+    "defenseman in net penalty shot",
+    "ron stackhouse",
+    "penalty shot rules hockey",
+    "hockey loopholes",
+    "weird hockey rules",
+    "peterborough petes 1968",
+    "nhl rules explained",
+    "nhl rule changes",
+    "smartest coach in hockey",
+    "hockey shorts"
+  ],
+  "pronounce": {
+    "1968": "nineteen sixty-eight",
+    "26": "twenty-sixth"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You get a free shot, but there is no goalie. In 1968, 1 man missed. How?",
+      "highlight": [
+        "free",
+        "no",
+        "missed."
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "Penalty shot",
+          "lines": [
+            "NO GOALIE"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "normal",
+      "text": "A penalty shot is 1 shooter against 1 goalie. The goalie waits, and hopes.",
+      "highlight": [
+        "1",
+        "waits,"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "shooter",
+          "headline": "1 against 1",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "text": "September 26, 1968, a junior game in Canada. Toronto gets a penalty shot against Peterborough.",
+      "highlight": [
+        "1968,",
+        "toronto",
+        "penalty"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "September",
+          "label": "September 26, 1968",
+          "lines": [
+            {
+              "text": "Junior hockey, Canada",
+              "word": "junior"
+            },
+            {
+              "text": "Penalty shot: Toronto",
+              "word": "Toronto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coach",
+      "text": "But coach Roger Neilson knows the rulebook. It never says who has to stand in the net.",
+      "highlight": [
+        "neilson",
+        "never",
+        "who"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Roger",
+          "headline": "Coach Roger Neilson",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": "So he takes his goalie off, and sends in a defenseman, Ron Stackhouse.",
+      "highlight": [
+        "off,",
+        "defenseman,"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "sends",
+          "headline": "In net: a defenseman",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "text": "The shooter crosses the blue line, and Stackhouse charges right at him. No time. No angle. Blocked.",
+      "highlight": [
+        "charges",
+        "time.",
+        "blocked."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "charges",
+          "headline": "He attacks the shooter",
+          "y": 330,
+          "untilWord": "No time"
+        },
+        {
+          "kind": "title",
+          "word": "Blocked",
+          "headline": "No goal",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": "It was legal, even in the NHL. So today, only a goalie may do it, and he has to wait in his crease.",
+      "highlight": [
+        "legal,",
+        "only",
+        "wait"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "today",
+          "label": "The rule today",
+          "lines": [
+            {
+              "text": "Only a goalie",
+              "word": "only"
+            },
+            {
+              "text": "He waits in his crease",
+              "word": "wait"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So look twice when",
+      "highlight": [
+        "twice"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "September 26, 1968, Peterborough Petes against Toronto Marlboros: Frank Hamill's penalty shot; Neilson put defenceman Ron Stackhouse in net, who came out as Hamill crossed the blue line and blocked the hurried shot; the NHL's referee-in-chief said it was legal in the NHL: 'Toronto gets a penalty shot against Peterborough', 'Stackhouse charges right at him', 'Blocked', 'It was legal, even in the NHL'; checked 2026-12-28",
+      "source": "The National, Wild idea: let defenders defend NHL penalty shots",
+      "url": "https://www.thenationalnews.com/sport/wild-idea-let-defenders-defend-nhl-penalty-shots-in-the-innovative-spirit-of-roger-neilson-1.660767"
+    },
+    {
+      "claim": "The rule was changed to insist on a goaltender, who may not leave his crease until the shooter has touched the puck: 'only a goalie may do it, and he has to wait in his crease'; checked 2026-12-28",
+      "source": "The Pink Puck, August 15, 1989: Neilson's knack",
+      "url": "https://thepinkpuck.com/2019/08/15/this-day-in-hockey-history-august-15-1989-neilsons-knack"
+    }
+  ]
+}
