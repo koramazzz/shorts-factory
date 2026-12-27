@@ -1,0 +1,341 @@
+{
+ "id": "sport-six-fouls",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-six-fouls.py",
+ "commit": "480c6ffdc0a1eb1bf90c47c27faf7277c0dea332",
+ "created": "2026-12-27T23:46:51+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-six-fouls",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "He Fouled Out. The NBA Made Him Keep Playing.",
+  "description": "February 5, 2014, Los Angeles at Cleveland. The Lakers dressed only 8 players, then lost Nick Young and Jordan Farmar to injury and Chris Kaman to fouls. With 3:32 left Robert Sacre picked up his sixth foul, and nobody was left to replace him. By rule he stayed in, and his team was charged with a technical foul. The Lakers won 119-108.\nThe rule: no NBA team may be reduced to fewer than 5 players.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+   "#shorts",
+   "#nba",
+   "#basketball",
+   "#lakers",
+   "#nbarules"
+  ],
+  "tags": [
+   "robert sacre six fouls",
+   "can you play with 6 fouls in the nba",
+   "nba foul out rule",
+   "what happens if a team runs out of players nba",
+   "lakers cavaliers 2014",
+   "weird nba rules",
+   "nba rules explained",
+   "lakers 5 players",
+   "technical foul rule",
+   "fouled out stays in game",
+   "nba shorts"
+  ],
+  "pronounce": {
+   "2014": "twenty fourteen"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You foul out, but the referee keeps you in the game. In 2014, 1 man did it. Why?",
+    "highlight": [
+     "out,",
+     "keeps",
+     "why?"
+    ],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "6 fouls",
+      "lines": [
+       "STILL PLAYING?"
+      ],
+      "highlight": 0,
+      "instant": true
+     }
+    ],
+    "fx": []
+   },
+   {
+    "id": "normal",
+    "text": "In the NBA, 6 fouls and you are out. Someone from the bench takes your place.",
+    "highlight": [
+     "6",
+     "out.",
+     "bench"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "fouls",
+      "headline": "6 fouls: you are out",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "eight",
+    "text": "But on February 5, 2014, the Lakers come to Cleveland with only 8 players.",
+    "highlight": [
+     "2014,",
+     "only",
+     "8"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "February",
+      "label": "February 5, 2014",
+      "lines": [
+       {
+        "text": "Lakers at Cavaliers",
+        "word": "Lakers"
+       },
+       {
+        "text": "Only 8 players",
+        "word": "8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fall",
+    "text": "Nick Young hurts his knee. Chris Kaman fouls out. Jordan Farmar cramps up. Now there are 5.",
+    "highlight": [
+     "knee.",
+     "out.",
+     "5."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "Nick",
+      "label": "Lakers left",
+      "lines": [
+       {
+        "text": "Young: hurt",
+        "word": "hurts"
+       },
+       {
+        "text": "Kaman: 6 fouls",
+        "word": "fouls"
+       },
+       {
+        "text": "Farmar: cramps",
+        "word": "cramps"
+       },
+       {
+        "text": "5 players",
+        "word": "5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sixth",
+    "text": "Then Robert Sacre picks up foul number 6. And the bench is empty.",
+    "highlight": [
+     "sacre",
+     "6.",
+     "empty."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Sacre",
+      "headline": "Robert Sacre: foul number 6",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "rule",
+    "text": "So he stays. A team can never drop below 5. The price is 1 technical foul.",
+    "highlight": [
+     "stays.",
+     "5.",
+     "price"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "stays",
+      "label": "The rule",
+      "lines": [
+       {
+        "text": "Never fewer than 5",
+        "word": "never"
+       },
+       {
+        "text": "The price: 1 technical foul",
+        "word": "technical"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "win",
+    "text": "He plays on, and the Lakers win, 119 to 108.",
+    "highlight": [
+     "on,",
+     "win,"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "Lakers",
+      "label": "Final score",
+      "lines": [
+       {
+        "text": "Lakers 119",
+        "word": "119"
+       },
+       {
+        "text": "Cavaliers 108",
+        "word": "108"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "So do not sit down too soon when",
+    "highlight": [
+     "not",
+     "soon"
+    ],
+    "graphics": []
+   }
+  ],
+  "sources": [
+   {
+    "claim": "February 5, 2014: 8 players dressed; Young twisted his knee, Kaman fouled out, Farmar left with leg cramps; Sacre's sixth foul came with 3:32 left and he stayed in, the Lakers charged with a technical foul: 'only 8 players', 'Nick Young hurts his knee', 'Now there are 5', 'he stays'; checked 2026-12-28",
+    "source": "ESPN, Lakers at Cavaliers recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/400489598"
+   },
+   {
+    "claim": "The rule book: 'No team may be reduced to less than five players'; a technical foul is assessed; final score 119-108: 'A team can never drop below 5', 'The price is 1 technical foul', '119 to 108'; checked 2026-12-28",
+    "source": "NESN, Lakers beat Cavaliers with four active players",
+    "url": "https://nesn.com/2014/02/lakers-beat-cavaliers-with-four-active-players-robert-sacre-plays-with-six-fouls/amp/"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
