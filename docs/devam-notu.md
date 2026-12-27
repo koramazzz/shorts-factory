@@ -2,6 +2,11 @@
 
 Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı. Yeni sohbetteki Claude: önce bunu oku, sonra repo'daki CLAUDE.md'yi oku. Ömer kısa Türkçe yazar, sen de kısa Türkçe cevap ver. Karar onunsa (içerik, kanal yönü, para) soru kutusuyla sor; diğer her şeyde makul varsayılanı seç ve söyle.
 
+## 28 Aralık 02:30 — 5 günlük seri kuyrukta
+- Ömer günde 3 videoyu onayladı ve 5 günlük video istedi: 15 video, takvim `docs/yayin-plani.md` içinde. `sport-five-ways` hazır; kalan 14'ü PC'de sırayla render oluyor.
+- Yeni 8 konu: six-fouls, dunk-ban, trapezoid, fake-goalie, bonds-walk, holy-roller, potato, one-point. Açık renk forma çıplak ten gibi duruyordu; own-basket, wide-lane, steal-first maviye çevrilip yeniden kuyruğa girdi. Kolu bacağı açık sporlarda `(0.55, 0.55, 0.53)` forması kullanılmasın.
+- Sıradaki iş: biten videoların karelerine bakmak, saat 10:00'dan sonra Mac'in Chrome'undan 4 mecrada zamanlamak.
+
 ## 28 Aralık 01:40 — kural serisi kuyrukta
 - Ömer: uzun videonun kapağı "HE'S IN PRISON", video çıksın; kısa video üretimi yeniden başlasın. 296 MB'lık dosyayı YouTube'a kendisi yükler (tarayıcı eklentisi 3,8 MB taşıyor); metin `proto/upload.txt` (`long-prototype`).
 - 6 yeni kural videosu yazıldı ve kuyruğa girdi: avery, canadiens-44, wide-lane, own-basket, steal-first, drop-kick (1 Ocak). Yayın sayısı ve saatler onay bekliyor (`docs/yayin-plani.md`).

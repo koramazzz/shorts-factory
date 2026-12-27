@@ -1,4 +1,4 @@
-# Yayın planı: günde 5 video, 4 platform (22 Aralık 2026'da başladı)
+# Yayın planı: günde 3 video (28 Aralık'tan beri; önceden 5), 4 platform (22 Aralık 2026'da başladı)
 
 Ömer'in kararı: her gün 5 spor videosu, YouTube + TikTok + Instagram + Facebook'ta aynı saatte.
 Saatler (İstanbul): 14:00, 17:00, 20:00, 23:00, 02:00 = ABD doğu saatiyle 06:00, 09:00, 12:00, 15:00, 18:00.
@@ -16,15 +16,24 @@ Yayın defteri: `reports` dalı, `uploads/schedule.json`.
 | 25 Ara | sport-half-foot | sport-christmas-60 | sport-triple-alone | sport-icing-87 | sport-26-innings |
 | 26 Ara | sport-one-eighth | sport-wrong-way | sport-first-mask | sport-24-seconds | sport-snow-plow |
 
-Kural serisi (28 Aralık'ta yazıldı, PC'de render sırasında; analiz: "garip ama yasal" kurallar taşıyor). Önerim günde en fazla 3 kısa video, 14:00, 20:00 ve 02:00; sayı ve saatler Ömer'in onayını bekliyor:
-`sport-avery`, `sport-wide-lane`, `sport-steal-first`, `sport-canadiens-44`, `sport-own-basket`; `sport-drop-kick` 1 Ocak'ta (yıldönümü).
+## 28 Aralık - 1 Ocak: günde 3 video (Ömer'in onayı, 28 Aralık 01:39)
 
-Günü belli olanlar: `sport-five-ways` 31 Ara, `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
+Saatler (İstanbul): 14:00, 20:00, 02:00 (ertesi gün). Kural serisi; "garip ama yasal" konular analizde kanalı taşıyanlar.
+
+| Gün | 14:00 | 20:00 | 02:00 |
+|---|---|---|---|
+| 28 Ara | sport-avery | sport-own-basket | sport-steal-first |
+| 29 Ara | sport-canadiens-44 | sport-holy-roller | sport-six-fouls |
+| 30 Ara | sport-bonds-walk | sport-trapezoid | sport-wide-lane |
+| 31 Ara | sport-potato | sport-five-ways | sport-one-point |
+| 1 Oca | sport-dunk-ban | sport-drop-kick | sport-fake-goalie |
+
+Günü belli olanlar: `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
 
 ## Konu havuzu (hepsi yazılmadan önce kaynakla doğrulanacak)
 
 - NBA: tek çeyrekte 37 sayı (Klay Thompson, 23 Oca 2015: 23 Ocak'ta çıkar); orta sahadan sayılmayan son saniye atışı kuralı; 48 dakikada 0 dinlenme.
-- NFL: maçı tam 1 sayıyla bitirmek (2015 kuralı, hiç olmadı); tek maçta 6 touchdown; "Hail Mary" fiziği; oyun
+- NFL: tek maçta 6 touchdown; "Hail Mary" fiziği; oyun
   kurucunun kendi pasını yakalaması (Marcus Mariota, 6 Oca 2018: 6 Ocak'ta çıkar).
 - MLB: topun 0,4 saniyede
   aldığı karar; knuckleball neden dönmez; vuruş yapmadan kazanılan maç.
