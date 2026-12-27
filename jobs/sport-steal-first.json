@@ -1,0 +1,306 @@
+{
+ "id": "sport-steal-first",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-steal-first.py",
+ "commit": "25fddce8463ea481a5fc28c2d1256b33bbc05c86",
+ "created": "2026-12-27T22:43:52+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-steal-first",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "He Stole First Base. From Second Base.",
+  "description": "August 4, 1911, Chicago at Washington, 0-0 in the bottom of the ninth. Clyde Milan was on third, Germany Schaefer on first. Schaefer stole second, hoping for a throw that would let Milan run home. The catcher held the ball, so Schaefer ran back and stole first base, to try it again. Chicago's manager protested, but no rule was against it.\nToday a runner who goes backwards to confuse the defense is out.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by MLB.",
+  "hashtags": [
+   "#shorts",
+   "#mlb",
+   "#baseball",
+   "#baseballhistory",
+   "#baseballrules"
+  ],
+  "tags": [
+   "germany schaefer stole first base",
+   "can you steal first base",
+   "stealing first base from second",
+   "running the bases backwards rule",
+   "weird baseball rules",
+   "clyde milan",
+   "washington senators 1911",
+   "baseball rules explained",
+   "funniest baseball plays",
+   "baseball history",
+   "baseball shorts"
+  ],
+  "pronounce": {
+   "1911": "nineteen eleven",
+   "4": "fourth"
+  },
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You already stole second base, but you run back and steal first. In 1911, 1 man did it. Why?",
+    "highlight": [
+     "second",
+     "back",
+     "first."
+    ],
+    "graphics": [
+     {
+      "kind": "headline",
+      "kicker": "The wrong way",
+      "lines": [
+       "STEALING",
+       "FIRST BASE"
+      ],
+      "highlight": 1,
+      "instant": true
+     }
+    ],
+    "fx": []
+   },
+   {
+    "id": "setup",
+    "text": "August 4, 1911. It is 0 to 0 in the ninth, and Washington has a man on third.",
+    "highlight": [
+     "1911.",
+     "0",
+     "third."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "August",
+      "label": "August 4, 1911",
+      "lines": [
+       {
+        "text": "0 to 0 in the ninth",
+        "word": "ninth"
+       },
+       {
+        "text": "A man on third",
+        "word": "third"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "text": "Germany Schaefer runs from first to second. If the catcher throws at him, the man on third runs home and wins.",
+    "highlight": [
+     "schaefer",
+     "throws",
+     "wins."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "throws",
+      "headline": "The trap: make him throw",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "hold",
+    "text": "But the catcher is not fooled. He keeps the ball.",
+    "highlight": [
+     "not",
+     "keeps"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "keeps",
+      "headline": "No throw",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "back",
+    "text": "So Schaefer goes back. He steals first base, just to try the same trick again.",
+    "highlight": [
+     "back.",
+     "first",
+     "again."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "steals",
+      "headline": "He steals first base",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "legal",
+    "text": "Chicago protests, but the umpires find no rule against it.",
+    "highlight": [
+     "protests,",
+     "no"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "no",
+      "headline": "1911: perfectly legal",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "rule",
+    "text": "Today, there is one. Run backwards to confuse the defense, and you are out.",
+    "highlight": [
+     "today,",
+     "backwards",
+     "out."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "backwards",
+      "headline": "Today: you are out",
+      "y": 330
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "So stay where you are when",
+    "highlight": [
+     "stay"
+    ],
+    "graphics": []
+   }
+  ],
+  "sources": [
+   {
+    "claim": "August 4, 1911, bottom of the ninth, game tied, Milan on third and Schaefer on first; he stole second hoping for a throw, catcher Fred Payne held the ball, and he returned to first on a later pitch: 'It is 0 to 0 in the ninth', 'runs from first to second', 'He keeps the ball', 'He steals first base'; checked 2026-12-28",
+    "source": "SABR BioProject, Germany Schaefer",
+    "url": "https://sabr.org/bioproj/person/germany-schaefer/"
+   },
+   {
+    "claim": "Tied 0-0; the White Sox manager argued, the umpires let it stand because there was no rule against it; the later rule calls the runner out for running in reverse to confuse the defense: 'the umpires find no rule against it', 'Run backwards to confuse the defense, and you are out'; checked 2026-12-28",
+    "source": "Today I Found Out, There Once was a Major League Baseball Player Who Stole First From Second",
+    "url": "https://www.todayifoundout.com/index.php/2012/08/there-once-was-a-major-league-baseball-player-who-stole-first-from-second/"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
