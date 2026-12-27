@@ -1,0 +1,194 @@
+{
+  "id": "sport-one-point",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "The NFL Score Nobody Has Ever Seen: 1 Point",
+  "description": "No NFL team has ever finished a game with exactly 1 point, but since 2015 it is possible. If the team that scored a touchdown goes for 2 and is somehow driven back and tackled in its own end zone, the defense gets a 1-point safety: 6 to 1.\nIn September 2025 Baltimore nearly gave away a 1-point safety of the other kind against Buffalo: a player took an intercepted 2-point try out of his end zone by just 1 yard.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#nflrules",
+    "#scorigami"
+  ],
+  "tags": [
+    "one point safety",
+    "can an nfl team score 1 point",
+    "1 point safety nfl",
+    "rarest score in the nfl",
+    "scorigami",
+    "conversion safety",
+    "weird nfl rules",
+    "nfl rules explained",
+    "ravens bills one point safety",
+    "two point conversion rules",
+    "nfl shorts"
+  ],
+  "pronounce": {
+    "2025": "twenty twenty-five",
+    "2015": "twenty fifteen"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You lose 6 to 1 in the NFL. It is legal, but nobody has ever done it. How?",
+      "highlight": [
+        "6",
+        "legal,",
+        "how?"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "Never happened",
+          "lines": [
+            "6 TO 1"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "normal",
+      "text": "An extra point is worth 1, but you need a touchdown first. So how do you end with just 1?",
+      "highlight": [
+        "1,",
+        "first.",
+        "just"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "touchdown",
+          "headline": "First you need a touchdown",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "text": "Your team has 0. The other team scores a touchdown, and goes for 2 more.",
+      "highlight": [
+        "0.",
+        "touchdown,",
+        "2"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "team",
+          "label": "Score",
+          "lines": [
+            {
+              "text": "Them: 6",
+              "word": "touchdown"
+            },
+            {
+              "text": "You: 0",
+              "word": "goes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chase",
+      "text": "Then it all goes wrong. The man with the ball runs from your tacklers. Back, and back, over the whole field.",
+      "highlight": [
+        "wrong.",
+        "back,",
+        "whole"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "runs",
+          "headline": "The wrong way",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "tackle",
+      "text": "You catch him in his own end zone. On that play, a safety is not worth 2. It is worth 1.",
+      "highlight": [
+        "own",
+        "not",
+        "1."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "own",
+          "headline": "His own end zone",
+          "y": 330,
+          "untilWord": "worth"
+        },
+        {
+          "kind": "stat",
+          "word": "worth",
+          "value": 1,
+          "label": "point",
+          "y": 360,
+          "from": 0,
+          "count": 0.4
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "text": "Since 2015, the NFL rules allow it. It has never happened.",
+      "highlight": [
+        "2015,",
+        "never"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "never",
+          "headline": "In the NFL: never",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "In 2025, Baltimore came 1 yard from giving a point away like that.",
+      "highlight": [
+        "2025,",
+        "yard"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "yard",
+          "headline": "2025: 1 yard away",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "So keep running when",
+      "highlight": [
+        "keep"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "It is possible to finish an NFL game with one point, through a safety on a conversion try, since the 2015 rule change; it has never happened in the NFL: 'nobody has ever done it', 'Since 2015, the NFL rules allow it', 'It has never happened'; checked 2026-12-28",
+      "source": "NBC Sports, Yes, it's possible to score only one point in an NFL game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/yes-its-possible-to-score-only-one-point-in-an-nfl-game"
+    },
+    {
+      "claim": "The team trying for 2 would have to be tackled in its own end zone; Baltimore's Van Noy knelt at the 1-yard line on an intercepted Buffalo 2-point try in Week 1 of 2025, 1 yard from a one-point safety: 'You catch him in his own end zone', 'Baltimore came 1 yard from giving a point away like that'; checked 2026-12-28",
+      "source": "CBS Sports, NFL's rarest play nearly happened in Week 1",
+      "url": "https://www.cbssports.com/nfl/news/nfls-rarest-play-nearly-happened-in-week-1-ravens-almost-gave-up-first-one-point-safety-in-league-history"
+    }
+  ]
+}
