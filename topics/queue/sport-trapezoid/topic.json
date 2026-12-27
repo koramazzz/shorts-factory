@@ -1,0 +1,196 @@
+{
+  "id": "sport-trapezoid",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "The Strange Shape Behind Every NHL Net",
+  "description": "The trapezoid behind an NHL net shows where the goalie may play the puck behind the goal line. Outside it: 2 minutes for delay of game. The league added it in 2005, after goalies like New Jersey's Martin Brodeur kept getting to the puck first and passing it straight back out. Most people call it the Brodeur rule.\nBrodeur still finished with 691 wins, the most of any NHL goalie.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#nhl",
+    "#hockey",
+    "#hockeyrules",
+    "#goalie"
+  ],
+  "tags": [
+    "nhl trapezoid rule",
+    "why is there a trapezoid behind the net",
+    "martin brodeur rule",
+    "brodeur trapezoid",
+    "goalie delay of game",
+    "hockey rink lines explained",
+    "nhl rules explained",
+    "nhl rule changes 2005",
+    "hockey rules for beginners",
+    "goalie playing the puck",
+    "hockey shorts"
+  ],
+  "pronounce": {
+    "2005": "two thousand five",
+    "2005,": "two thousand five"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You touch the puck here, but it costs you 2 minutes. In 2005, 1 goalie caused this rule. Why?",
+      "highlight": [
+        "here,",
+        "2",
+        "1"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "The goalie can't",
+          "lines": [
+            "TOUCH IT",
+            "HERE"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "dump",
+      "text": "To attack, a team shoots the puck in behind the net, and races after it.",
+      "highlight": [
+        "behind",
+        "races"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "shoots",
+          "headline": "Shoot it in, chase it",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "brodeur",
+      "text": "But against New Jersey, Martin Brodeur gets there first. He leaves his net, and passes it straight back out.",
+      "highlight": [
+        "brodeur",
+        "first.",
+        "out."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Martin",
+          "label": "Martin Brodeur",
+          "lines": [
+            {
+              "text": "Goalie, New Jersey",
+              "word": "first"
+            },
+            {
+              "text": "Plays it like a defenseman",
+              "word": "passes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": "In, and out. The attack is dead before it starts.",
+      "highlight": [
+        "in,",
+        "dead"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "attack",
+          "headline": "No chase, no attack",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "shape",
+      "text": "So in 2005, the NHL paints this shape. Inside it, the goalie may play the puck.",
+      "highlight": [
+        "2005,",
+        "shape.",
+        "inside"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Inside",
+          "headline": "Inside: allowed",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "corner",
+      "text": "In the corners, he may not. 1 touch, and it is a penalty: 2 minutes.",
+      "highlight": [
+        "corners,",
+        "1",
+        "2"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "corners",
+          "headline": "In the corners: a penalty",
+          "y": 330,
+          "untilWord": "minutes"
+        },
+        {
+          "kind": "title",
+          "word": "minutes",
+          "headline": "2 minutes",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "wins",
+      "text": "Brodeur hates it. And he still wins more games than any goalie in history: 691.",
+      "highlight": [
+        "hates",
+        "more",
+        "691."
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "691",
+          "value": 691,
+          "label": "wins",
+          "y": 360,
+          "from": 0,
+          "count": 0.4
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "Some players break records. He also moved the lines. Follow for more.",
+      "highlight": [
+        "records.",
+        "lines."
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Since 2005-06 a goalie who plays the puck behind the goal line outside the trapezoid gets a two-minute minor for delay of game; it is known as the Brodeur rule because his puck handling is believed to be the cause: 'it costs you 2 minutes', '1 goalie caused this rule'; checked 2026-12-28",
+      "source": "Wikipedia, National Hockey League rules",
+      "url": "https://en.wikipedia.org/wiki/National_Hockey_League_rules"
+    },
+    {
+      "claim": "Goalies kept throwing dumped-in pucks back out (Brian Burke: like a tennis match); the rule was to bring back forechecking; Brodeur disliked it, and holds the record with 691 wins: 'gets there first', 'In, and out', 'Brodeur hates it', '691'; checked 2026-12-28",
+      "source": "Scouting the Refs, Brodeur's legacy: the trapezoid rule",
+      "url": "https://scoutingtherefs.com/2016/02/11917/brodeurs-legacy-the-trapezoid-rule/"
+    }
+  ]
+}
