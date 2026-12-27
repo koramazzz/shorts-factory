@@ -1,0 +1,206 @@
+{
+  "id": "sport-bonds-walk",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "They Gave Away a Run Because They Feared Him",
+  "description": "May 28, 1998, Arizona at San Francisco. Two outs in the ninth, bases loaded, Arizona ahead 8-6, and Barry Bonds at bat. Manager Buck Showalter had him walked on purpose, which forced in a run: 8-7. Brent Mayne then worked a full count and lined out to right field. Arizona won.\nBefore that night the last known intentional walk with the bases loaded in the majors was in 1944.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by MLB.",
+  "hashtags": [
+    "#shorts",
+    "#mlb",
+    "#baseball",
+    "#barrybonds",
+    "#baseballrules"
+  ],
+  "tags": [
+    "barry bonds bases loaded walk",
+    "barry bonds intentional walk bases loaded",
+    "buck showalter barry bonds",
+    "intentional walk bases loaded",
+    "diamondbacks giants 1998",
+    "brent mayne",
+    "most feared hitter in baseball",
+    "craziest mlb decisions",
+    "baseball strategy",
+    "baseball history",
+    "baseball shorts"
+  ],
+  "pronounce": {
+    "1998": "nineteen ninety-eight",
+    "28": "twenty-eighth",
+    "1944": "nineteen forty-four"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You lead by 2, but you give away a free run. In 1998, 1 man did it. Why?",
+      "highlight": [
+        "2,",
+        "free",
+        "why?"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "On purpose",
+          "lines": [
+            "A FREE RUN"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "setup",
+      "text": "May 28, 1998. Arizona leads San Francisco 8 to 6. Ninth inning, 2 outs, bases loaded.",
+      "highlight": [
+        "1998.",
+        "6.",
+        "loaded."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Arizona",
+          "label": "Ninth inning, 2 outs",
+          "lines": [
+            {
+              "text": "Arizona 8",
+              "word": "8"
+            },
+            {
+              "text": "San Francisco 6",
+              "word": "6"
+            },
+            {
+              "text": "Bases loaded",
+              "word": "loaded"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonds",
+      "text": "And here comes Barry Bonds. 1 good swing, and the game is over.",
+      "highlight": [
+        "bonds.",
+        "over."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Barry",
+          "headline": "At bat: Barry Bonds",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": "So manager Buck Showalter holds up 4 fingers. Do not pitch to him. Walk him.",
+      "highlight": [
+        "4",
+        "not",
+        "walk"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "fingers",
+          "headline": "4 fingers: walk him",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "text": "4 wide pitches. Bonds takes first base, everybody moves up, and the man on third walks home. 8 to 7.",
+      "highlight": [
+        "4",
+        "home.",
+        "7."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "home",
+          "label": "A free run",
+          "lines": [
+            {
+              "text": "Arizona 8",
+              "word": "8"
+            },
+            {
+              "text": "San Francisco 7",
+              "word": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "text": "In the majors, the last known time was 1944.",
+      "highlight": [
+        "last",
+        "1944."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "last",
+          "headline": "Last known time: 1944",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "mayne",
+      "text": "Now it is Brent Mayne. He hits it hard to right field, and it is caught. Arizona wins.",
+      "highlight": [
+        "mayne.",
+        "caught.",
+        "wins."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "hits",
+          "headline": "Brent Mayne",
+          "y": 330,
+          "untilWord": "caught"
+        },
+        {
+          "kind": "title",
+          "word": "caught",
+          "headline": "Caught. Arizona wins.",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "1 run was cheaper than 1 swing from Bonds. Follow for more.",
+      "highlight": [
+        "cheaper",
+        "bonds."
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "May 28, 1998, bottom of the ninth, two outs, bases loaded, 8-6; Showalter flashed four fingers; Mayne ran the count full and lined out to right fielder Brent Brede; 8-7: 'Arizona leads San Francisco 8 to 6', 'holds up 4 fingers', 'it is caught'; checked 2026-12-28",
+      "source": "Sports Illustrated, An oral history of Barry Bonds's intentional walk with the bases loaded",
+      "url": "https://www.si.com/mlb/2020/05/28/barry-bonds-intentional-walk-bases-loaded"
+    },
+    {
+      "claim": "Earlier cases found by research: Bill Nicholson in 1944, Mel Ott in 1929, Nap Lajoie in 1901: 'the last known time was 1944'; checked 2026-12-28",
+      "source": "SABR, 'Bucking' the odds: Showalter's bases-full intentional walk",
+      "url": "https://sabr.org/journal/article/bucking-the-odds-showalters-bases-full-intentional-walk/"
+    }
+  ]
+}
