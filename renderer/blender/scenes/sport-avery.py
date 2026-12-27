@@ -1,6 +1,6 @@
 """sport-avery: the man who turned his back on the puck and waved in the goalie's face.
 
-Everything happens at the +Y net, 5 attackers (light) against 3. The scenes are pictures (CFG["takes"]):
+Everything happens at the +Y net, 5 attackers (green) against 3. The scenes are pictures (CFG["takes"]):
 the usual screen, his arrival, the waving itself, his goal, and the penalty box that waits for the
 next man who tries it. The goalkeeper leans from side to side and he copies him, a moment late."""
 import math
@@ -14,7 +14,7 @@ from lib.motion import ease, facing_deg, lerp, lerp3
 from lib.timing import progress
 from sports import hockey
 
-LIGHT, DARK = (0.62, 0.62, 0.60), (0.045, 0.05, 0.06)
+GREEN, DARK = (0.03, 0.22, 0.15), (0.045, 0.05, 0.06)
 CFG = {
     "menM": 1.84, "goalieM": 1.85, "aheadM": 1.15, "gapM": 1.30, "boxY": 6.0,
     # the goalkeeper's lean from side to side, and how late the man in front copies it
@@ -86,8 +86,8 @@ def build(timing):
     S, W, A, G, O, T = (CFG[k] for k in ("sway", "wave", "arrive", "goal", "others", "trail"))
     GLIDE, CARRY = hockey.POSES["glide"], hockey.SHOT["carryDeg"]
     goalie = hockey.Goalie("goalie", CFG["goalieM"], DARK)
-    avery, shooter = hockey.Skater("avery", CFG["menM"], LIGHT), hockey.Skater("shooter", CFG["menM"] + 0.02, LIGHT)
-    men = {side: [hockey.Skater(f"{side} {i}", CFG["menM"] + 0.02 * i, kit) for i in range(3)] for side, kit in (("light", LIGHT), ("dark", DARK))}
+    avery, shooter = hockey.Skater("avery", CFG["menM"], GREEN), hockey.Skater("shooter", CFG["menM"] + 0.02, GREEN)
+    men = {side: [hockey.Skater(f"{side} {i}", CFG["menM"] + 0.02 * i, kit) for i in range(3)] for side, kit in (("light", GREEN), ("dark", DARK))}
     box, puck = hockey.PenaltyBox(CFG["boxY"]), hockey.puck()
 
     def out(place):
