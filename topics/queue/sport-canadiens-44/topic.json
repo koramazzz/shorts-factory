@@ -1,0 +1,186 @@
+{
+  "id": "sport-canadiens-44",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "3 Goals in 44 Seconds. The NHL Changed the Rule.",
+  "description": "November 5, 1955, Montreal against Boston. Jean Beliveau scored at 0:42, 1:08 and 1:26 of the second period: 3 goals in 44 seconds, all during the same penalty. Back then a penalized player served his full 2 minutes no matter how many goals went in.\nIn June 1956 the NHL's governors voted to let him back on the ice after 1 goal.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#nhl",
+    "#hockey",
+    "#hockeyrules",
+    "#nhlhistory"
+  ],
+  "tags": [
+    "jean beliveau 44 seconds",
+    "jean beliveau hat trick",
+    "why does a power play end after a goal",
+    "power play rule history",
+    "canadiens rule 1956",
+    "nhl rules explained",
+    "nhl rule changes",
+    "montreal canadiens power play",
+    "minor penalty rule",
+    "hockey history",
+    "hockey shorts"
+  ],
+  "pronounce": {
+    "1955": "nineteen fifty-five",
+    "1956": "nineteen fifty-six"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You take 1 penalty, but it costs you 3 goals in 44 seconds. How is that possible?",
+      "highlight": [
+        "1",
+        "3",
+        "44"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "1 penalty",
+          "lines": [
+            "3 GOALS"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "before",
+      "text": "It is 1955. If you take a penalty, you sit for the full 2 minutes, even if the other team scores.",
+      "highlight": [
+        "1955.",
+        "full",
+        "even"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "full",
+          "headline": "1955: the full 2 minutes",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "text": "In Montreal, Boston leads 2 to 0. Then Boston takes a penalty.",
+      "highlight": [
+        "2",
+        "penalty."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Montreal",
+          "label": "November 5, 1955",
+          "lines": [
+            {
+              "text": "Boston 2, Montreal 0",
+              "word": "leads"
+            },
+            {
+              "text": "Penalty: Boston",
+              "word": "penalty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goals",
+      "text": "Jean Beliveau scores. 26 seconds later, he scores again. 18 seconds after that, he scores a third.",
+      "highlight": [
+        "beliveau",
+        "again.",
+        "third."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "Beliveau",
+          "label": "Jean Beliveau",
+          "lines": [
+            {
+              "text": "Goal 1",
+              "word": "scores"
+            },
+            {
+              "text": "Goal 2: 26 seconds later",
+              "word": "again"
+            },
+            {
+              "text": "Goal 3: 18 seconds later",
+              "word": "third"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": "And Boston's man is still sitting in the box, on the same penalty.",
+      "highlight": [
+        "still",
+        "same"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "still",
+          "headline": "Still the same penalty",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": "In 1956, the NHL votes. From now on, 1 goal sets him free.",
+      "highlight": [
+        "1956,",
+        "1",
+        "free."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "votes",
+          "headline": "1956: 1 goal, and he is out",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Nobody wants to go back to a time when",
+      "highlight": [
+        "nobody",
+        "back"
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "November 5, 1955: Beliveau scores all four Montreal goals in a 4-2 win over Boston, three on the same penalty in 44 seconds: '3 goals in 44 seconds', 'on the same penalty'; checked 2026-12-28",
+      "source": "NHL.com, This Date in History: Nov. 5",
+      "url": "https://www.nhl.com/news/this-date-in-nhl-history-november-5-283308796"
+    },
+    {
+      "claim": "Goals at 0:42, 1:08 and 1:26 of the second period (26 and 18 seconds apart); Boston led 2-0; June 1956 the governors voted the change: '26 seconds later', '18 seconds after that', 'Boston leads 2 to 0', 'In 1956, the NHL votes'; checked 2026-12-28",
+      "source": "Habs Eyes on the Prize, Nov. 5, 1955: How Beliveau's 3 in :44 led to the Canadiens rule",
+      "url": "https://www.habseyesontheprize.com/nov-5-1955-how-beliveaus-3-in-44-led-to-the-canadiens-rule/"
+    },
+    {
+      "claim": "Before the change a player served his full two minutes regardless of goals: 'you sit for the full 2 minutes, even if the other team scores', '1 goal sets him free'; checked 2026-12-28",
+      "source": "The Pink Puck, June 6, 1956: Goal Grants Freedom",
+      "url": "https://thepinkpuck.com/2019/06/06/this-day-in-hockey-history-june-6-1956-goal-grants-freedom/"
+    }
+  ]
+}
