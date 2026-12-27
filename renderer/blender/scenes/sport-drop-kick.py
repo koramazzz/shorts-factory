@@ -15,7 +15,7 @@ from lib.timing import progress
 from sports import football
 
 CFG = {
-    "gravityMs2": 9.81, "heightM": 1.80, "menM": 1.88, "yards": 24, "light": None, "dark": (0.05, 0.055, 0.07),
+    "gravityMs2": 9.81, "heightM": 1.80, "menM": 1.88, "yards": 24, "light": (0.05, 0.17, 0.36), "dark": (0.05, 0.055, 0.07),
     # the drop: how high he holds the ball and how far in front of his hips, and when it touches the turf (s before the strike)
     "drop": {"handsM": 1.02, "aheadM": 0.50, "gripM": 0.13, "touchS": -0.05, "riseM": 0.06, "elbows": (0.75, -0.6)},
     "flight": {"seconds": 1.65, "barClearM": 2.6, "afterS": 0.6, "spinRadS": 15.0},
