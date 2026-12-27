@@ -1,0 +1,193 @@
+{
+  "id": "sport-avery",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "1 Man Forced the NHL to Change a Rule Overnight",
+  "description": "The Avery Rule. April 13, 2008, New York against New Jersey in the playoffs: with a two-man advantage, Sean Avery turned his back on the play, faced goalie Martin Brodeur and waved his arms and stick in front of him. No penalty was called, and Avery scored on the same power play.\nThe next day the NHL ruled that doing this is unsportsmanlike conduct: a minor penalty, 2 minutes.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+    "#shorts",
+    "#nhl",
+    "#hockey",
+    "#hockeyrules",
+    "#nhlplayoffs"
+  ],
+  "tags": [
+    "sean avery rule",
+    "avery rule",
+    "sean avery martin brodeur",
+    "nhl rules explained",
+    "nhl rule changes",
+    "hockey rules",
+    "unsportsmanlike conduct nhl",
+    "weird nhl rules",
+    "2008 nhl playoffs",
+    "screening the goalie",
+    "hockey shorts"
+  ],
+  "pronounce": {
+    "2008": "two thousand eight",
+    "13": "thirteenth"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You wave your stick in the goalie's face, but nobody calls a penalty. In 2008, 1 man did it. Why was it legal?",
+      "highlight": [
+        "wave",
+        "nobody",
+        "legal?"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "In the goalie's face",
+          "lines": [
+            "NO PENALTY?"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "normal",
+      "text": "Every team blocks the goalie's view. But the man in front always faces the puck.",
+      "highlight": [
+        "view.",
+        "faces",
+        "puck."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "blocks",
+          "headline": "Blocking his view: fine",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "avery",
+      "text": "April 13, 2008, in the playoffs. New York has 2 extra men, and Sean Avery tries something new.",
+      "highlight": [
+        "2008,",
+        "avery",
+        "new."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "April",
+          "label": "April 13, 2008",
+          "lines": [
+            {
+              "text": "New York: 2 extra men",
+              "word": "extra"
+            },
+            {
+              "text": "Sean Avery has an idea",
+              "word": "Avery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "text": "He faces the goalie, Martin Brodeur, and copies his every move. Arms up. Stick up.",
+      "highlight": [
+        "faces",
+        "brodeur,",
+        "stick"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "faces",
+          "headline": "He faces the goalie",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "goal",
+      "text": "The referee has no penalty for that. And on the same power play, Avery scores.",
+      "highlight": [
+        "no",
+        "scores."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "referee",
+          "label": "The result",
+          "lines": [
+            {
+              "text": "Penalty: none",
+              "word": "penalty"
+            },
+            {
+              "text": "Goal: Sean Avery",
+              "word": "Avery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": "The very next day, the NHL bans it. Wave in a goalie's face now, and you sit for 2 minutes.",
+      "highlight": [
+        "next",
+        "bans",
+        "2"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "next",
+          "headline": "The next day: banned",
+          "y": 330,
+          "untilWord": "Wave"
+        },
+        {
+          "kind": "stat",
+          "word": "sit",
+          "value": 2,
+          "label": "minutes in the box",
+          "y": 360,
+          "from": 0,
+          "count": 0.4
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "1 man, 1 night, 1 new rule. Follow for more.",
+      "highlight": [
+        "1",
+        "rule."
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "April 13, 2008, first round, Rangers-Devils: on a five-on-three Avery turned his back to the play, faced Brodeur, waved his arms and stick and mimicked his every move: 'You wave your stick in the goalie's face', 'New York has 2 extra men', 'copies his every move'; checked 2026-12-28",
+      "source": "Bleacher Report, Sean Avery and The Avery Rule",
+      "url": "https://bleacherreport.com/articles/118839-the-avery-rule"
+    },
+    {
+      "claim": "No penalty was called on the play and Avery himself scored on that power play; the league acted the next day: 'The referee has no penalty for that', 'on the same power play, Avery scores', 'The very next day'; checked 2026-12-28",
+      "source": "Bleacher Report, NHL to Market Avery Rule T-Shirt; Martin Brodeur Had Avery Reason to be Upset",
+      "url": "https://bleacherreport.com/articles/19363-nhl-to-market-avery-rule-t-shirt"
+    },
+    {
+      "claim": "The NHL's statement: an unsportsmanlike conduct minor penalty, effective immediately, for facing the goaltender and waving arms or stick in front of his face: 'the NHL bans it', 'you sit for 2 minutes'; checked 2026-12-28",
+      "source": "ESPN, NHL amends unsportsmanlike conduct rule in response to Avery's antics",
+      "url": "https://www.espn.com.sg/nhl/playoffs2008/news/story?id=3346729"
+    }
+  ]
+}
