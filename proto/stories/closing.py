@@ -16,7 +16,7 @@ CUTS = [(0.0, "tractor", 0.0), (at("a man"), "one eighth", 0.0), (at("and a cent
 GRADES = {"107240": lambda f, _: cut.cold(f, 1.5), "107242": lambda f, _: cut.cold(f, 1.2), "143683": lambda f, _: cut.cold(cut.crop(f, 1.4, 0.62, 0.45), 1.25)}
 
 PANEL, GAP, TOP, FOOT = 520, 40, 330, 850                                                                       # the three pictures of the question
-CHOICES = [("THE TRACTOR", A / "film/close-1.mp4", 4.8, (0.56, 0.56), 0.9), ("THE BATTER", A / "film/eddie-2.mp4", 7.8, (0.50, 0.45), 0.9), ("THE STALL", A / "film/stall-2.mp4", 14.2, (0.36, 0.45), 0.6)]      # name, film, second, middle, zoom
+CHOICES = [("THE TRACTOR", A / "film/close-1.mp4", 4.8, (0.56, 0.56), 0.9), ("THE BATTER", A / "film/eddie-2.mp4", 7.8, (0.50, 0.45), 0.9), ("THE STALL", A / "film/stall-2.mp4", 14.2, (0.44, 0.40), 0.8)]      # name, film, second, middle, zoom
 ASKED = [at("the tractor the"), at("the batter"), at("the stall")]
 OFF, LIT = 0.40, 1.0                                      # how bright a picture is before and after its name is said
 
@@ -46,7 +46,7 @@ def question(_, s, seconds):
     return cut.push(f, 1.0 + 0.02 * s / seconds)
 
 
-STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, [], grades=GRADES, lower={"center": 0}, pictures={"question": question})
+STORY = cut.Story(READING, FILMS, LENGTHS, CUTS, [], grades=GRADES, lower={"one eighth": 75, "center": 60}, pictures={"question": question})
 BEDS = {"wind": 0.016, "crowd": 0.016, "pick": 0.15, "keys": 0.05, "note": 0.32}
 
 
