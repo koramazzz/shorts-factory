@@ -1,0 +1,193 @@
+{
+  "id": "sport-potato",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "He Threw a Potato in a Pro Baseball Game",
+  "description": "The Great Potato Caper. August 31, 1987, Williamsport against Reading in the minor leagues. Catcher Dave Bresnahan hid a peeled potato in his glove, threw it past third base, and tagged the runner with the real ball when he trotted home. The umpire counted the run anyway. Bresnahan was fined 50 dollars and released the next day.\nIn May 1988 Williamsport retired his number, 59.\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by Minor League Baseball or MLB.",
+  "hashtags": [
+    "#shorts",
+    "#baseball",
+    "#mlb",
+    "#baseballhistory",
+    "#funnysports"
+  ],
+  "tags": [
+    "dave bresnahan potato",
+    "great potato caper",
+    "catcher threw a potato",
+    "potato baseball",
+    "hidden ball trick",
+    "funniest baseball plays",
+    "weird baseball moments",
+    "williamsport bills",
+    "minor league baseball stories",
+    "baseball rules explained",
+    "baseball shorts"
+  ],
+  "pronounce": {
+    "1987": "nineteen eighty-seven",
+    "31": "thirty-first"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You catch the ball, but you throw a potato. In 1987, 1 man did it. Did it work?",
+      "highlight": [
+        "ball,",
+        "potato.",
+        "work?"
+      ],
+      "graphics": [
+        {
+          "kind": "headline",
+          "kicker": "That is not a ball",
+          "lines": [
+            "A POTATO"
+          ],
+          "highlight": 0,
+          "instant": true
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "setup",
+      "text": "August 31, 1987, a minor league game. Reading has a runner on third.",
+      "highlight": [
+        "1987,",
+        "third."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "August",
+          "label": "August 31, 1987",
+          "lines": [
+            {
+              "text": "Williamsport vs Reading",
+              "word": "minor"
+            },
+            {
+              "text": "Runner on third",
+              "word": "third"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": "Catcher Dave Bresnahan has peeled a potato until it looks like a baseball. He hides it in his glove.",
+      "highlight": [
+        "bresnahan",
+        "peeled",
+        "hides"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Dave",
+          "headline": "Catcher: Dave Bresnahan",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "throw",
+      "text": "The pitch comes in. He jumps up, and throws the potato past third base, into left field.",
+      "highlight": [
+        "throws",
+        "potato",
+        "left"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "throws",
+          "headline": "A terrible throw?",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": "The runner sees a wild throw, and heads home. But Bresnahan is waiting, with the real ball.",
+      "highlight": [
+        "wild",
+        "waiting,",
+        "real"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "real",
+          "headline": "The real ball",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": "Out? No. The umpire is not amused. The run counts.",
+      "highlight": [
+        "no.",
+        "counts."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "No",
+          "headline": "Safe: the run counts",
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "text": "His manager fines him 50 dollars, and the next day, he loses his job.",
+      "highlight": [
+        "50",
+        "loses"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "fines",
+          "label": "The price",
+          "lines": [
+            {
+              "text": "A 50 dollar fine",
+              "word": "50"
+            },
+            {
+              "text": "Released the next day",
+              "word": "loses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "text": "A few months later, the club retires his number. For 1 potato. Follow for more.",
+      "highlight": [
+        "retires",
+        "potato."
+      ],
+      "graphics": []
+    }
+  ],
+  "sources": [
+    {
+      "claim": "August 31, 1987, fifth inning, runner Rick Lundblade on third: Bresnahan fetched a glove with a carved potato inside, threw it into left field, and waited at the plate with the real ball; umpire Scott Potter counted the run; $50 fine; released September 1; No. 59 retired May 30, 1988: 'throws the potato past third base, into left field', 'waiting, with the real ball', 'The run counts', '50 dollars', 'he loses his job', 'the club retires his number'; checked 2026-12-28",
+      "source": "SABR, The hidden potato trick",
+      "url": "https://sabr.org/?p=103850"
+    },
+    {
+      "claim": "He peeled potatoes until one had the right shape: 'has peeled a potato until it looks like a baseball'; checked 2026-12-28",
+      "source": "Yahoo Sports, Tater toss",
+      "url": "https://www.yahoo.com/news/tater-toss-010500168--mlb.html"
+    }
+  ]
+}
