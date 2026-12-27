@@ -13,7 +13,7 @@ from lib.motion import ease, facing_deg, lerp, lerp3
 from lib.timing import progress
 from sports import hockey
 
-LIGHT, DARK, GREY = (0.62, 0.62, 0.60), (0.045, 0.05, 0.06), (0.16, 0.17, 0.18)
+GREEN, DARK, GREY = (0.03, 0.22, 0.15), (0.045, 0.05, 0.06), (0.16, 0.17, 0.18)
 CFG = {
     "menM": 1.84, "goalieM": 1.85, "refM": 1.82, "aheadM": 1.0,
     # places are metres (side, out from the goal line; behind the net is negative)
@@ -97,8 +97,8 @@ def build(timing):
     U, G, O, C, S = (CFG[k] for k in ("dump", "goalie", "out", "corner", "sheets"))
     GLIDE, CARRY, STRIDE = hockey.POSES["glide"], hockey.SHOT["carryDeg"], hockey.RUSH["strideHz"]
     goalie = hockey.Goalie("goalie", CFG["goalieM"], DARK)
-    shooter = hockey.Skater("shooter", CFG["menM"], LIGHT)
-    chasers = [hockey.Skater(f"chaser {i}", CFG["menM"] + 0.02 * i, LIGHT) for i in range(2)]
+    shooter = hockey.Skater("shooter", CFG["menM"], GREEN)
+    chasers = [hockey.Skater(f"chaser {i}", CFG["menM"] + 0.02 * i, GREEN) for i in range(2)]
     mates = [hockey.Skater(f"mate {i}", CFG["menM"] + 0.02, DARK) for i in range(2)]
     ref = Figure("referee", CFG["refM"], GREY, outfit=hockey.LOOK["outfit"])
     hockey.dress(ref)
