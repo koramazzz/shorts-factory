@@ -11,7 +11,7 @@ from lib.motion import ease, lerp
 from lib.timing import progress
 from sports import hockey
 
-LIGHT, DARK = (0.62, 0.62, 0.60), (0.045, 0.05, 0.06)
+GREEN, DARK = (0.03, 0.22, 0.15), (0.045, 0.05, 0.06)
 CFG = {
     "scorerM": 1.90, "menM": 1.82, "goalieM": 1.83, "aheadM": 1.2, "boxY": 6.0,
     # each goal: where he comes from and lets go (side, out from the goal line), where it crosses the line (side, height)
@@ -91,8 +91,8 @@ def build(timing):
     GLIDE, CARRY = hockey.POSES["glide"], hockey.SHOT["carryDeg"]
     crease = (0.0, gl - CFG["aheadM"])
     goalie = hockey.Goalie("goalie", CFG["goalieM"], DARK, bare=True)
-    scorer, guilty = hockey.Skater("scorer", CFG["scorerM"], LIGHT, helmet=False), hockey.Skater("guilty", CFG["menM"], DARK, helmet=False)
-    men = {side: [hockey.Skater(f"{side} {i}", CFG["menM"] + 0.02 * i, kit, helmet=False) for i in range(3)] for side, kit in (("light", LIGHT), ("dark", DARK))}
+    scorer, guilty = hockey.Skater("scorer", CFG["scorerM"], GREEN, helmet=False), hockey.Skater("guilty", CFG["menM"], DARK, helmet=False)
+    men = {side: [hockey.Skater(f"{side} {i}", CFG["menM"] + 0.02 * i, kit, helmet=False) for i in range(3)] for side, kit in (("light", GREEN), ("dark", DARK))}
 
     def out(place):
         """A place given as (side, metres out from the goal line)."""
