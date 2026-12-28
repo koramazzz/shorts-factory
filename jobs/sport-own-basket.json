@@ -1,6 +1,6 @@
 {
  "id": "sport-own-basket",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-own-basket.py",
  "commit": "a600551a44bcfc12a14fdf9f20ce5a6e13f0184a",
  "created": "2026-12-27T23:39:20+00:00",
@@ -307,5 +307,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T05:11:03+00:00"
 }
