@@ -1762,9 +1762,28 @@
         "status": "scheduled",
         "note": "Business Suite"
       }
+    },
+    "sport-canadiens-44": {
+      "slot": "2027-01-01T14:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/xaEks8Ly_mc"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
     }
   },
-  "updated": "2026-12-28T11:52:42+00:00",
+  "updated": "2026-12-28T12:47:13+00:00",
   "notes": [
     "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
     "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
