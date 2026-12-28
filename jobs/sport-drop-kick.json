@@ -1,15 +1,19 @@
 {
  "id": "sport-drop-kick",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-drop-kick.py",
  "commit": "d934071e6903848beb0352bb7d26865e3ed0525a",
  "created": "2026-12-27T23:27:21+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T02:59:58+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T03:18:23+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-drop-kick/blender.mp4",
+  "ref": "6f8270214c6f01bd1177e946213a9d0dcd82d949",
+  "render_seconds": 1081.9
+ },
  "video": {
   "width": 1080,
   "height": 1920,
