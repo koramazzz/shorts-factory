@@ -1,15 +1,19 @@
 {
  "id": "sport-holy-roller",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-holy-roller.py",
  "commit": "10d4d410acafbf6d0cf6efdbc5d86dc78299f0a8",
  "created": "2026-12-27T23:20:20+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T01:33:32+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T02:15:56+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-holy-roller/blender.mp4",
+  "ref": "7c2e455080a1189454f227b0ccbcdab7c80e04f6",
+  "render_seconds": 2515.6
+ },
  "video": {
   "width": 1080,
   "height": 1920,
