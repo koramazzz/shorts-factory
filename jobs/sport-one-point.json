@@ -1,6 +1,6 @@
 {
  "id": "sport-one-point",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-one-point.py",
  "commit": "a3eb17ff0f9cacb4ec3f7abddb483f99b53f6004",
  "created": "2026-12-27T23:35:43+00:00",
@@ -315,5 +315,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T04:47:37+00:00"
 }
