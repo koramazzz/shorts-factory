@@ -1,6 +1,6 @@
 {
  "id": "sport-avery",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-avery.py",
  "commit": "d5f0db97bda84e05760591def7c6c147b584b2bf",
  "created": "2026-12-27T23:23:43+00:00",
@@ -314,5 +314,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T03:02:18+00:00"
 }
