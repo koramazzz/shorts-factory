@@ -1,6 +1,6 @@
 {
  "id": "sport-holy-roller",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-holy-roller.py",
  "commit": "10d4d410acafbf6d0cf6efdbc5d86dc78299f0a8",
  "created": "2026-12-27T23:20:20+00:00",
@@ -334,5 +334,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T02:18:27+00:00"
 }
