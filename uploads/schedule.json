@@ -1496,9 +1496,275 @@
         "status": "scheduled",
         "note": "Business Suite"
       }
+    },
+    "sport-avery": {
+      "slot": "2026-12-28T14:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/NkRouK3Dnyg"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-own-basket": {
+      "slot": "2026-12-28T20:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/gqodkHO-PV0"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-wide-lane": {
+      "slot": "2026-12-29T02:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/EXHzkp9bn1s"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-bonds-walk": {
+      "slot": "2026-12-29T14:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/r0iGTBNi2L4"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-holy-roller": {
+      "slot": "2026-12-29T20:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/e1sfhNVsuXc"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-six-fouls": {
+      "slot": "2026-12-30T02:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/J_KBR-yewks"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-steal-first": {
+      "slot": "2026-12-30T14:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/gI1IYxCzYpo"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-trapezoid": {
+      "slot": "2026-12-30T20:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/MZuvqWZzXWw"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-dunk-ban": {
+      "slot": "2026-12-31T02:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/sryg6Nc5sr4"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-potato": {
+      "slot": "2026-12-31T14:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/yPnzKNr_yCI"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-five-ways": {
+      "slot": "2026-12-31T20:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/5psfp7NOhxY"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-one-point": {
+      "slot": "2027-01-01T02:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/nuB8MlzwxoY"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-drop-kick": {
+      "slot": "2027-01-01T20:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/SjguGMZyVc0"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-fake-goalie": {
+      "slot": "2027-01-02T02:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/ZG1BRRUfElk"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
     }
   },
-  "updated": "2026-12-23T17:11:35+00:00",
+  "updated": "2026-12-28T11:52:42+00:00",
   "notes": [
     "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
     "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
@@ -1516,6 +1782,7 @@
     "22 Dec: from today only 3D (blender) sports videos, 5 a day (Omer). Slots Istanbul 14:00, 17:00, 20:00, 23:00, 02:00. The Business Suite Reels composer drops the caption: after scheduling, add it with Gonderiyi yonet > (Reels videosunu / Gonderiyi) duzenle on each Instagram and Facebook post, then check the list; done for all 18 posts below.",
     "24-26 Dec: 8 videos scheduled on 4 platforms on 23 Dec; Meta captions were kept this time",
     "26 Dec: 5 shorts scheduled on 4 platforms. Meta dropped every caption at first save; re-entered through edit and seen in the list.",
-    "23 Dec 2026: the owner had the old science and history videos under 500 (YouTube), 1000 (Instagram, Facebook) and 100 (TikTok) views deleted; sports kept. Facebook and TikTok keep them in the trash for 30 days."
+    "23 Dec 2026: the owner had the old science and history videos under 500 (YouTube), 1000 (Instagram, Facebook) and 100 (TikTok) views deleted; sports kept. Facebook and TikTok keep them in the trash for 30 days.",
+    "28 Dec: moved to 3 a day; avery was posted by hand at 14:02, the rest scheduled through 2 Jan 02:00"
   ]
 }
