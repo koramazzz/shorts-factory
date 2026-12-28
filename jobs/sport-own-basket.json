@@ -1,15 +1,19 @@
 {
  "id": "sport-own-basket",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-own-basket.py",
  "commit": "a600551a44bcfc12a14fdf9f20ce5a6e13f0184a",
  "created": "2026-12-27T23:39:20+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T04:45:56+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T05:08:43+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-own-basket/blender.mp4",
+  "ref": "2ebac879af0c3f3d6f7af574f84f7add68a0bb98",
+  "render_seconds": 1345.4
+ },
  "video": {
   "width": 1080,
   "height": 1920,
