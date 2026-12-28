@@ -1,6 +1,6 @@
 {
  "id": "sport-steal-first",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-steal-first.py",
  "commit": "1bca6ebac3dbd06f1a3c4c87cea5995ba8bd06e6",
  "created": "2026-12-27T23:51:55+00:00",
@@ -306,5 +306,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T06:28:46+00:00"
 }
