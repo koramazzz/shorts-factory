@@ -1,15 +1,19 @@
 {
  "id": "sport-six-fouls",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-six-fouls.py",
  "commit": "480c6ffdc0a1eb1bf90c47c27faf7277c0dea332",
  "created": "2026-12-27T23:46:51+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T05:36:29+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T06:05:27+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-six-fouls/blender.mp4",
+  "ref": "f382e4eecadc17ce3f2d5f926bbd96fe3a16607b",
+  "render_seconds": 1713.9
+ },
  "video": {
   "width": 1080,
   "height": 1920,
