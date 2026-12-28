@@ -1,15 +1,19 @@
 {
  "id": "sport-wide-lane",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-wide-lane.py",
  "commit": "460891d7c0d4d703decd443a80a032279775d835",
  "created": "2026-12-28T01:15:44+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T07:11:17+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T07:37:48+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-wide-lane/blender.mp4",
+  "ref": "dd6078554bc17e810bddf1a51676fab80e2e2780",
+  "render_seconds": 1567.9
+ },
  "video": {
   "width": 1080,
   "height": 1920,
