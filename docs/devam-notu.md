@@ -3,7 +3,7 @@
 Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı. Yeni sohbetteki Claude: önce bunu oku, sonra repo'daki CLAUDE.md'yi oku. Ömer kısa Türkçe yazar, sen de kısa Türkçe cevap ver. Karar onunsa (içerik, kanal yönü, para) soru kutusuyla sor; diğer her şeyde makul varsayılanı seç ve söyle.
 
 ## 28 Aralık 14:55 — 5 günlük seri zamanlandı
-- `sport-avery` 14:02'de elle paylaşıldı; 2 Ocak 02:00'ye kadar kalan videolar 4 mecrada zamanlandı (takvim `docs/yayin-plani.md`, bağlantılar `reports` dalında). Yalnız `sport-canadiens-44` (1 Ocak 14:00) yeşil render'ı bekliyor; bitince aynı saate zamanlanacak.
+- `sport-avery` 14:02'de elle paylaşıldı; 2 Ocak 02:00'ye kadar kalan videolar 4 mecrada zamanlandı (takvim `docs/yayin-plani.md`, bağlantılar `reports` dalında). `sport-canadiens-44` yeşil render'la 1 Ocak 14:00'e zamanlandı; seri tamam.
 - Hazır ama zamanlanmamış: `sport-99-yards` (3 Ocak), `sport-music-city` (8 Ocak).
 - Meta: `business.facebook.com/latest/reels_composer` tek seferde Facebook + Instagram'ı zamanlıyor; Paylaş adımında "Planla", tarih `GG.AA.YYYY` yazılır, saat ve dakika ayrı kutu. Bu yolla açıklamalar kayboldu mu diye liste yine kontrol edilir (bu sefer hepsi durdu).
 - TikTok yüklemesi %99'da takılırsa sayfayı yenile, tekrar yükle, kalan taslağı sil.
