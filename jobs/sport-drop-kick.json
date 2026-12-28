@@ -1,6 +1,6 @@
 {
  "id": "sport-drop-kick",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-drop-kick.py",
  "commit": "d934071e6903848beb0352bb7d26865e3ed0525a",
  "created": "2026-12-27T23:27:21+00:00",
@@ -310,5 +310,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T03:21:08+00:00"
 }
