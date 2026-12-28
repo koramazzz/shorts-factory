@@ -22,11 +22,11 @@ Saatler (İstanbul): 14:00, 20:00, 02:00 (ertesi gün). Kural serisi; "garip ama
 
 | Gün | 14:00 | 20:00 | 02:00 |
 |---|---|---|---|
-| 28 Ara | sport-avery | sport-own-basket | sport-steal-first |
-| 29 Ara | sport-canadiens-44 | sport-holy-roller | sport-six-fouls |
-| 30 Ara | sport-bonds-walk | sport-trapezoid | sport-wide-lane |
+| 28 Ara | sport-avery | sport-own-basket | sport-wide-lane |
+| 29 Ara | sport-bonds-walk | sport-holy-roller | sport-six-fouls |
+| 30 Ara | sport-steal-first | sport-trapezoid | sport-dunk-ban |
 | 31 Ara | sport-potato | sport-five-ways | sport-one-point |
-| 1 Oca | sport-dunk-ban | sport-drop-kick | sport-fake-goalie |
+| 1 Oca | sport-canadiens-44 | sport-drop-kick | sport-fake-goalie |
 
 Günü belli olanlar: `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
 
