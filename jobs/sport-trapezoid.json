@@ -1,15 +1,19 @@
 {
  "id": "sport-trapezoid",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-trapezoid.py",
  "commit": "c0edee2d3d8f047e7c43c0feb4c92ed30f8df073",
  "created": "2026-12-27T23:56:32+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T06:27:02+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T07:10:53+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-trapezoid/blender.mp4",
+  "ref": "32724b2f90439bb6cf336f1959af9a980b62de7b",
+  "render_seconds": 2601.1
+ },
  "video": {
   "width": 1080,
   "height": 1920,
