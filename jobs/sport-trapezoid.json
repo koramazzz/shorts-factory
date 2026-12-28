@@ -1,6 +1,6 @@
 {
  "id": "sport-trapezoid",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-trapezoid.py",
  "commit": "c0edee2d3d8f047e7c43c0feb4c92ed30f8df073",
  "created": "2026-12-27T23:56:32+00:00",
@@ -317,5 +317,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T07:13:08+00:00"
 }
