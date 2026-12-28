@@ -1,15 +1,19 @@
 {
  "id": "sport-potato",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-potato.py",
  "commit": "46886c0a344ac43e1ec2995e8c55990f47f1d15f",
  "created": "2026-12-27T23:43:16+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T05:09:05+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T05:36:07+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-potato/blender.mp4",
+  "ref": "a479a76fd69e048b8e9f4f797f386b646a3b0a62",
+  "render_seconds": 1596.6
+ },
  "video": {
   "width": 1080,
   "height": 1920,
