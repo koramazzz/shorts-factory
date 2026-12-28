@@ -1,6 +1,6 @@
 {
  "id": "sport-canadiens-44",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-canadiens-44.py",
  "commit": "3e1210b21c41463bdea94b2ea66f3ff397d82fa1",
  "created": "2026-12-27T22:30:11+00:00",
@@ -307,5 +307,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T00:00:26+00:00"
 }
