@@ -1,15 +1,19 @@
 {
  "id": "sport-one-point",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-one-point.py",
  "commit": "a3eb17ff0f9cacb4ec3f7abddb483f99b53f6004",
  "created": "2026-12-27T23:35:43+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T04:03:37+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T04:45:34+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-one-point/blender.mp4",
+  "ref": "976a0645aca3741cf768d999a88e73d3356d6563",
+  "render_seconds": 2487.1
+ },
  "video": {
   "width": 1080,
   "height": 1920,
