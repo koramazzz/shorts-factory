@@ -1,15 +1,19 @@
 {
  "id": "sport-fake-goalie",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-fake-goalie.py",
  "commit": "ed75f245521596e4b89e2f75f3d06e5b6e4dc530",
  "created": "2026-12-27T23:31:32+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T03:18:44+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T04:03:15+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-fake-goalie/blender.mp4",
+  "ref": "cf18b7115ec026dd41b1a7c6b5faf120deb63785",
+  "render_seconds": 2640.9
+ },
  "video": {
   "width": 1080,
   "height": 1920,
