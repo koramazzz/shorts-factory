@@ -1,15 +1,19 @@
 {
  "id": "sport-bonds-walk",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-bonds-walk.py",
  "commit": "d3eb44a5bcdae722c8b99128b7801ec89e47eb4a",
  "created": "2026-12-27T23:01:56+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T00:30:05+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T01:06:05+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-bonds-walk/blender.mp4",
+  "ref": "9acb5020a7542ba599bc9350a642357973c7f569",
+  "render_seconds": 2135.0
+ },
  "video": {
   "width": 1080,
   "height": 1920,
