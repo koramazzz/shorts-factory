@@ -7,7 +7,7 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 - Hazır ama zamanlanmamış: `sport-99-yards` (3 Ocak), `sport-music-city` (8 Ocak).
 - Meta: `business.facebook.com/latest/reels_composer` tek seferde Facebook + Instagram'ı zamanlıyor; Paylaş adımında "Planla", tarih `GG.AA.YYYY` yazılır, saat ve dakika ayrı kutu. Bu yolla açıklamalar kayboldu mu diye liste yine kontrol edilir (bu sefer hepsi durdu).
 - TikTok yüklemesi %99'da takılırsa sayfayı yenile, tekrar yükle, kalan taslağı sil.
-- Uzun videoyu YouTube'a Ömer kendisi yükler.
+- Uzun video 28 Aralık 18:20'de yayınlandı: https://youtu.be/gZYGpCYkCiA. Dosyayı Ömer yükledi, metinleri Claude girdi. YouTube'un "Yapay zeka kullanımı" sorusuna Ömer "Evet" dedi (anlatıcı yapay zeka sesi, sahneler gerçekçi); sonraki uzun videolarda da böyle.
 
 ## 28 Aralık 02:30 — 5 günlük seri kuyrukta
 - Ömer günde 3 videoyu onayladı ve 5 günlük video istedi: 15 video, takvim `docs/yayin-plani.md` içinde. `sport-five-ways` hazır; kalan 14'ü PC'de sırayla render oluyor.
