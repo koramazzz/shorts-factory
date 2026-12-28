@@ -1,6 +1,6 @@
 {
  "id": "sport-fake-goalie",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-fake-goalie.py",
  "commit": "ed75f245521596e4b89e2f75f3d06e5b6e4dc530",
  "created": "2026-12-27T23:31:32+00:00",
@@ -321,5 +321,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T04:06:17+00:00"
 }
