@@ -1,15 +1,19 @@
 {
  "id": "sport-steal-first",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-steal-first.py",
  "commit": "1bca6ebac3dbd06f1a3c4c87cea5995ba8bd06e6",
  "created": "2026-12-27T23:51:55+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-28T06:05:49+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-28T06:26:40+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-steal-first/blender.mp4",
+  "ref": "f6220aa5fdb03a3c261b9cf739a31935fcd82174",
+  "render_seconds": 1227.3
+ },
  "video": {
   "width": 1080,
   "height": 1920,
