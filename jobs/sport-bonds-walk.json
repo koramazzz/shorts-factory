@@ -1,6 +1,6 @@
 {
  "id": "sport-bonds-walk",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-bonds-walk.py",
  "commit": "d3eb44a5bcdae722c8b99128b7801ec89e47eb4a",
  "created": "2026-12-27T23:01:56+00:00",
@@ -327,5 +327,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T01:08:50+00:00"
 }
