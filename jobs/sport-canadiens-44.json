@@ -1,19 +1,15 @@
 {
  "id": "sport-canadiens-44",
- "status": "composing",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-canadiens-44.py",
- "commit": "3e1210b21c41463bdea94b2ea66f3ff397d82fa1",
- "created": "2026-12-27T22:30:11+00:00",
- "attempts": 1,
- "worker": "\u00f6mer",
- "claimed_at": "2026-12-27T23:12:29+00:00",
- "finished_at": "2026-12-27T23:57:37+00:00",
+ "commit": "9107eae364a260ceacb6e64d54125aa87e539bf3",
+ "created": "2026-12-28T11:11:09+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
  "error": null,
- "clip": {
-  "path": "sport-canadiens-44/blender.mp4",
-  "ref": "1d05e513f0063fe860405766f9d17296952dc4b7",
-  "render_seconds": 2684.6
- },
+ "clip": null,
  "video": {
   "width": 1080,
   "height": 1920,
@@ -307,6 +303,5 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null,
- "composed_at": "2026-12-28T00:00:26+00:00"
+ "timeline": null
 }
