@@ -1,6 +1,6 @@
 {
  "id": "sport-dunk-ban",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-dunk-ban.py",
  "commit": "72614809a70d860a354768cd68cba25c47c469b9",
  "created": "2026-12-27T23:05:22+00:00",
@@ -339,5 +339,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-28T01:35:21+00:00"
 }
