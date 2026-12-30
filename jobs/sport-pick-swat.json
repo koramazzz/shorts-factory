@@ -1,9 +1,9 @@
 {
  "id": "sport-pick-swat",
- "status": "queued",
+ "status": "held",
  "scene": "renderer/blender/scenes/sport-pick-swat.py",
  "commit": "83c1d259d07f744e6d823a36bb935174e16518dd",
- "created": "2026-12-30T21:32:36+00:00",
+ "created": "2026-12-30T21:52:23+00:00",
  "attempts": 0,
  "worker": null,
  "claimed_at": null,
