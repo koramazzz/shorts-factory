@@ -303,15 +303,17 @@ def _stadium(mats):
     _tiers("stadium", _stadium_profile(DIMENSIONS["backstopBehindPlateM"]), _angles(0.0, S["arcDeg"], S["segments"]), mats)
 
 
-def outfield_stands():
-    """The outfield wall from foul pole to foul pole and one bank of seats behind it."""
+def outfield_stands(arc_deg=None):
+    """The outfield wall and one bank of seats behind it, from foul pole to foul pole; a wider arc also
+    closes the view past first and third base."""
     S = LOOK["outfield"]
+    arc = arc_deg or S["arcDeg"]
     prof = [(S["wallM"], 0.0, None), (S["wallM"], S["heightM"], "padding"), (S["wallM"] + S["gapM"], S["heightM"], "stands")]
     for _ in range(S["rows"]):
         d, h, _ = prof[-1]
         prof += [(d, h + S["riseM"], SEATS), (d + S["depthM"], h + S["riseM"], SEATS)]
     mats = {"padding": materials.plain("outfield wall", "padding"), "stands": materials.stands()}
-    _tiers("outfield stands", prof, _angles(180.0, S["arcDeg"], S["segments"]), mats)
+    _tiers("outfield stands", prof, _angles(180.0, arc, round(S["segments"] * arc / S["arcDeg"])), mats)
 
 
 # ---- bat ----
@@ -452,13 +454,14 @@ class Batter:
     """A batter with his bat; pose(s) sets his swing, s 0 stance .. 1 finish. He is posed as a
     right-hander; a left-hander is his mirror image across the plate."""
 
-    def __init__(self, aim, left_handed=False, kit=None):
-        """aim: where (world) the bat's sweet spot crosses the plate: where he thinks the ball goes."""
+    def __init__(self, aim, left_handed=False, kit=None, wooden=False):
+        """aim: where (world) the bat's sweet spot crosses the plate: where he thinks the ball goes;
+        wooden: a bat of bare wood instead of one that matches his gear."""
         B = PLAYERS["batter"]
         aim = (-aim[0], *aim[1:]) if left_handed else aim
         self.fig = Figure("batter", height=B["height"], kit=kit, location=B["at"], facing_deg=B["facingDeg"])
         dress(self.fig, "batter")
-        self.bat = bat(self.fig.mats["accent"])
+        self.bat = bat(None if wooden else self.fig.mats["accent"])
         self.box = self.fig.root.matrix_basis.copy()        # his frame in the box (he sinks; it does not)
         d = Vector(B["contactDir"]).normalized()
         hands = self.box.inverted() @ Vector(aim) - d * (B["sweetSpotM"] - POSES["swing"]["wristFromGripM"])
