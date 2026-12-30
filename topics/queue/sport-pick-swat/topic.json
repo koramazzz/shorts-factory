@@ -1,0 +1,261 @@
+{
+  "id": "sport-pick-swat",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "4th Down: Catch It or Knock It Down?",
+  "description": "They throw deep on 4th down and the ball comes right at you. Catch it, or knock it down?\nCatch it at your own 5 and your team starts there. Knock it down and the ball goes back to where the play started, here the 40: 35 yards better.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#footballiq",
+    "#nflrules"
+  ],
+  "tags": [
+    "4th down interception",
+    "why defenders knock the ball down",
+    "should you intercept on 4th down",
+    "football iq test",
+    "turnover on downs explained",
+    "nfl rules explained",
+    "field position",
+    "interception or knock it down",
+    "what would you do football",
+    "defensive back tips",
+    "nfl shorts"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "They throw it right at you on 4th down. Pick wrong, and you lose 35 yards. Catch it, or knock it down?",
+      "highlight": [
+        "4th",
+        "35",
+        "catch",
+        "knock"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "title",
+          "headline": "4th down",
+          "y": 350,
+          "instant": true
+        },
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Swat it"
+          ],
+          "instant": true
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "text": "Decide. 3... 2... 1...",
+      "highlight": [
+        "3...",
+        "2...",
+        "1..."
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Swat it"
+          ],
+          "beats": [
+            "3...",
+            "2...",
+            "1..."
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": "You caught it? They tackle you at your own 5. Now your team has 95 yards to go.",
+      "highlight": [
+        "caught",
+        "5.",
+        "95"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "caught",
+          "headline": "You caught it",
+          "y": 430,
+          "untilWord": "tackle"
+        },
+        {
+          "kind": "title",
+          "word": "tackle",
+          "headline": "Your ball, at your own 5",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "caught"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "But it was 4th down. Any miss was enough, and the ball goes back to where the play started: your 40.",
+      "highlight": [
+        "4th",
+        "miss",
+        "40."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "But",
+          "label": "4th down",
+          "y": 300,
+          "lines": [
+            {
+              "text": "Catch it: your own 5",
+              "word": "But"
+            },
+            {
+              "text": "Miss: back to the 40",
+              "word": "goes back"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": "Same throw. This time, swat it to the ground.",
+      "highlight": [
+        "swat",
+        "ground."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "This",
+          "headline": "Do not catch it",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": "Now your team starts at the 40. That is 35 yards better, for dropping the ball.",
+      "highlight": [
+        "40.",
+        "35",
+        "dropping"
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Swat it"
+          ],
+          "answer": 1,
+          "answerWord": "Now"
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "Now"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "text": "So when do you catch it? Only if you can run it back past the 40.",
+      "highlight": [
+        "when",
+        "past",
+        "40."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Only",
+          "headline": "Only if you pass the 40",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "run it"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "Every defender wants that catch. So be honest: what did you pick?",
+      "highlight": [
+        "wants",
+        "honest:",
+        "you"
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Swat it"
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "On a failed 4th down the defense takes over at the previous spot (the line of scrimmage), so a defender should knock the ball down rather than intercept it deep: 'the ball goes back to where the play started'; checked 2026-12-31",
+      "source": "Chattanooga Times Free Press, on Iowa's 4th-and-10 interception against Kentucky",
+      "url": "https://www.timesfreepress.com/?p=23604"
+    },
+    {
+      "claim": "After an interception the team starts where the man who caught it is tackled; on 4th down an incompletion can be the better result; the 5 and the 40 are this video's own example: 40 - 5 = 35 yards, 100 - 5 = 95 yards: 'They tackle you at your own 5', '35 yards better', '95 yards to go'; checked 2026-12-31",
+      "source": "Straight Dope Message Board, A football rule question",
+      "url": "https://boards.straightdope.com/t/a-football-rule-question/432582"
+    }
+  ]
+}
