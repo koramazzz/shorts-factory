@@ -194,6 +194,14 @@ near a minute so its render fits the worker's time limit.
 - Men who hold one pose are statues (`lib/statue.py`: one shared mesh per pose), so a crowded field
   stays light; only men who move keep their skeleton.
 
+"You decide" videos (`sport-pick-*`, the owner's pick of 30 December 2026: draw the viewer in): the
+camera is the player's own eyes, and the first second asks for a choice of two. Scenes: hook (what
+comes at you, the stakes, the two options), count ("Decide. 3... 2... 1..."), wrong (what the tempting
+pick costs), why (the rule), again + win (the right pick, from the same eyes), twist (when it flips),
+loop ("what did you pick?"). No history and no names. The camera follows `Figure.eyes()` with
+`Figure.head_parts()` hidden (`eyeOn`/`lookOn` in the camera keys); the overlay asks with the doc
+graphic `choice`.
+
 Sports rights (these protect the channel): no broadcast or league footage; no league, team,
 sponsor or event logos; no team names, numbers or real team colour schemes on kits; no likeness of
 real athletes (faces, signature looks): people are only the generic faceless figure in a neutral
