@@ -12,6 +12,8 @@
 //   tracker { of, given }                              one dot per clue, "given" of them filled
 //   countdown { beats }                                a draining ring and the beat being spoken (words)
 //   reveal { name, lines: [{ text, word }] }           the answer: a big name, then its lines
+//   choice { options, beats, answer, answerWord }      two options side by side; "beats" (words) count down
+//                                                      above them, "answer" (index) turns that one gold
 //
 // Every graphic takes optional "at" and "until" (seconds within the scene). With "word" it appears as
 // that spoken word starts (plus "at"), with "untilWord" it leaves as that word starts, so it lands on
@@ -100,6 +102,35 @@
       c.restore();
       const i = beats.reduce((last, b, k) => (t >= b ? k : last), 0);
       K.text(g.beats[i].replace(/[^0-9]/g, ""), cx, cy + C.digitDrop, { font: "count", alpha, scale: pop(t, beats[i]) });
+    },
+
+    choice(g, t, a, scene) {
+      const C = D.choice, c = ctx(), y = g.y ?? C.y, w = (K.W * D.lineWidth - C.gap) / 2;
+      const answered = g.answer === undefined ? 0 : shown(t, g.answerWord ? K.wordAt(scene, g.answerWord) : g.at || 0);
+      g.options.forEach((text, i) => {
+        const right = i === g.answer, cx = K.W / 2 + (i ? 1 : -1) * (w + C.gap) / 2;
+        const alpha = a * (right ? 1 : 1 - C.dim * answered), font = "title";
+        const box = (color, k) => {
+          c.save(); c.globalAlpha = alpha * k; c.fillStyle = color;
+          c.beginPath(); c.roundRect(cx - w / 2, y, w, C.height, C.corner); c.fill();
+          c.lineWidth = C.edge; c.strokeStyle = K.color("text"); c.stroke(); c.restore();
+        };
+        box(C.box, 1);
+        if (right) box(K.color("highlight"), answered);
+        const dark = right && answered > 0.5;
+        K.text(text.toUpperCase(), cx, y + C.height / 2, { font, alpha, color: dark ? "#000000" : "text", shadow: dark ? 0 : undefined,
+          scale: Math.min(1, (w - C.pad) / K.measure(text.toUpperCase(), font)) });
+      });
+      if (!g.beats) return;
+      const beats = g.beats.map(b => K.wordAt(scene, b)), left = 1 - K.seg(t, beats[0], scene.duration), full = K.W * D.lineWidth;
+      const bar = (color, share) => {
+        c.save(); c.globalAlpha = a; c.fillStyle = color;
+        c.beginPath(); c.roundRect((K.W - full) / 2, y + C.height + C.barGap, full * share, C.bar, C.bar / 2); c.fill(); c.restore();
+      };
+      bar(C.track, 1);
+      if (left > 0) bar(K.color("highlight"), left);
+      const i = beats.reduce((last, b, k) => (t >= b ? k : last), -1);
+      if (i >= 0) K.text(g.beats[i].replace(/[^0-9]/g, ""), K.W / 2, y - C.digitUp, { font: "count", alpha: a, scale: pop(t, beats[i]) });
     },
 
     reveal(g, t, a, scene) {

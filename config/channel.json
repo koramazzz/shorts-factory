@@ -263,6 +263,7 @@
         "digitDrop": 8,
         "track": "rgba(255,255,255,0.22)"
       },
+      "choice": {"y": 440, "height": 128, "gap": 28, "corner": 22, "pad": 40, "dim": 0.7, "box": "rgba(24,40,66,0.86)", "edge": 4, "bar": 14, "barGap": 22, "track": "rgba(255,255,255,0.22)", "digitUp": 130},
       "reveal": {
         "y": 370,
         "above": 90,
