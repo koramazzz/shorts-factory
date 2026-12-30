@@ -1,0 +1,389 @@
+{
+ "id": "sport-pick-tip",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-pick-tip.py",
+ "commit": "94aa68907161ef4729f1d68e0d05193887d835e8",
+ "created": "2026-12-30T21:12:43+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-pick-tip",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "0.2 Seconds Left: Catch It or Tip It?",
+  "description": "You are down 1 with 0.2 seconds left and the pass is coming. Catch it, or tip it?\nIn the NBA a catch and a shot needs at least 0.3 seconds on the clock. With 0.2 or 0.1 left, only a tip can count.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+   "#shorts",
+   "#nba",
+   "#basketball",
+   "#nbarules",
+   "#basketballiq"
+  ],
+  "tags": [
+   "0.2 seconds left nba",
+   "trent tucker rule",
+   "catch or tip",
+   "nba rules explained",
+   "can you catch and shoot with 0.2 seconds",
+   "0.3 second rule",
+   "tip in buzzer beater",
+   "nba last second shot rule",
+   "what would you do basketball",
+   "basketball iq test",
+   "nba shorts"
+  ],
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "0.2 seconds left, and you are down 1. Pick wrong, and you lose. Catch it, or tip it?",
+    "highlight": [
+     "0.2",
+     "wrong,",
+     "catch",
+     "tip"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "title",
+      "headline": "0.2 seconds left, down 1",
+      "y": 350,
+      "instant": true
+     },
+     {
+      "kind": "choice",
+      "options": [
+       "Catch it",
+       "Tip it"
+      ],
+      "instant": true
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "text": "Decide. 3... 2... 1...",
+    "highlight": [
+     "3...",
+     "2...",
+     "1..."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Catch it",
+       "Tip it"
+      ],
+      "beats": [
+       "3...",
+       "2...",
+       "1..."
+      ]
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "wrong",
+    "text": "You caught it? The shot goes in, but the referee says no. You lose.",
+    "highlight": [
+     "caught",
+     "no.",
+     "lose."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "caught",
+      "headline": "You caught it",
+      "y": 430,
+      "untilWord": "but"
+     },
+     {
+      "kind": "title",
+      "word": "but",
+      "headline": "No basket",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "goes in"
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "text": "The NBA says a catch and a shot takes at least 0.3 seconds. So with 0.2 left, it can never count.",
+    "highlight": [
+     "0.3",
+     "0.2",
+     "never"
+    ],
+    "graphics": [
+     {
+      "kind": "stat",
+      "word": "0.3",
+      "value": 0.3,
+      "from": 0,
+      "decimals": 1,
+      "suffix": " s",
+      "count": 0.4,
+      "label": "to catch and shoot",
+      "y": 430
+     }
+    ]
+   },
+   {
+    "id": "again",
+    "text": "Same pass. This time, do not hold it. Just touch it toward the rim.",
+    "highlight": [
+     "not",
+     "touch"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "This",
+      "headline": "Do not hold it",
+      "y": 430,
+      "untilWord": "Just"
+     },
+     {
+      "kind": "title",
+      "word": "Just",
+      "headline": "Just touch it",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "win",
+    "text": "It goes in, and it counts. You win by 1.",
+    "highlight": [
+     "counts.",
+     "win"
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Catch it",
+       "Tip it"
+      ],
+      "answer": 1,
+      "answerWord": "counts"
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "goes in"
+     }
+    ]
+   },
+   {
+    "id": "twist",
+    "text": "Now put 0.3 on the clock. Same catch, same shot, and this time it is good.",
+    "highlight": [
+     "0.3",
+     "good."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "0.3",
+      "headline": "0.3 on the clock",
+      "y": 430,
+      "untilWord": "this time"
+     },
+     {
+      "kind": "title",
+      "word": "this time",
+      "headline": "The basket counts",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "it is good"
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "0.1 seconds decides everything. So be honest: what did you pick?",
+    "highlight": [
+     "0.1",
+     "honest:",
+     "you"
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Catch it",
+       "Tip it"
+      ]
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "The game clock must show 0.3 or more for a player to secure a throw-in and attempt a field goal; at 0.2 or 0.1 only a tip-in or high lob counts: 'a catch and a shot takes at least 0.3 seconds', 'with 0.2 left, it can never count', '0.3 on the clock. Same catch, same shot, and this time it is good'; checked 2026-12-31",
+    "source": "NBA.com, New York Knicks, A Rule Book Legacy",
+    "url": "https://www.nba.com/knicks/rule-book-legacy"
+   },
+   {
+    "claim": "With 0.2 or 0.1 on the clock the only field goal that can be made is a tip-in or a high lob: 'Just touch it toward the rim', 'it counts'; checked 2026-12-31",
+    "source": "Wikipedia, Trent Tucker Rule",
+    "url": "https://en.wikipedia.org/wiki/Trent_Tucker_Rule"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
