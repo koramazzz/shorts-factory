@@ -1,0 +1,259 @@
+{
+  "id": "sport-pick-run",
+  "format": "blender",
+  "ending": "loop",
+  "overlay": "doc",
+  "title": "You Missed Strike 3: Walk Away or Run?",
+  "description": "You swing at strike 3 and miss. Walk away, or run?\nIf the catcher does not catch strike 3, and there are 2 outs or first base is empty, you are not out yet: beat the throw to first and you are safe. The pitcher still gets the strikeout.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the MLB.",
+  "hashtags": [
+    "#shorts",
+    "#mlb",
+    "#baseball",
+    "#baseballrules",
+    "#baseballiq"
+  ],
+  "tags": [
+    "dropped third strike rule",
+    "strike 3 not caught",
+    "can you run on strike 3",
+    "uncaught third strike",
+    "mlb rules explained",
+    "baseball iq test",
+    "weird baseball rules",
+    "batter runs to first after strikeout",
+    "what would you do baseball",
+    "baseball rules for beginners",
+    "mlb shorts"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You swing at strike 3, but you miss. Pick wrong, and you lose the game. Walk away, or run?",
+      "highlight": [
+        "strike",
+        "miss.",
+        "walk",
+        "run?"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "title",
+          "headline": "Strike 3, you missed",
+          "y": 350,
+          "instant": true
+        },
+        {
+          "kind": "choice",
+          "options": [
+            "Walk away",
+            "Run"
+          ],
+          "instant": true
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "text": "Decide. 3... 2... 1...",
+      "highlight": [
+        "3...",
+        "2...",
+        "1..."
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Walk away",
+            "Run"
+          ],
+          "beats": [
+            "3...",
+            "2...",
+            "1..."
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": "You walked away? The catcher picks up the ball and tags you. You are out, and it is over.",
+      "highlight": [
+        "walked",
+        "tags",
+        "out,"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "walked",
+          "headline": "You walked away",
+          "y": 430,
+          "untilWord": "tags"
+        },
+        {
+          "kind": "title",
+          "word": "tags",
+          "headline": "Out",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "tags"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "But look behind you. He never caught it. And if strike 3 is not caught, you are not out yet.",
+      "highlight": [
+        "behind",
+        "never",
+        "not"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "He never",
+          "headline": "He never caught it",
+          "y": 430,
+          "untilWord": "And"
+        },
+        {
+          "kind": "title",
+          "word": "And",
+          "headline": "You are not out yet",
+          "y": 430
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": "Same swing. This time, drop the bat, and run to first.",
+      "highlight": [
+        "drop",
+        "run"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "This",
+          "headline": "Run",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": "You beat the throw, and you are safe. You struck out, and you are still in the game.",
+      "highlight": [
+        "beat",
+        "safe.",
+        "struck"
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Walk away",
+            "Run"
+          ],
+          "answer": 1,
+          "answerWord": "safe"
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "safe"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "text": "It works with 2 outs, or with nobody on first. And the pitcher still gets his strikeout.",
+      "highlight": [
+        "2",
+        "nobody",
+        "still"
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "It works",
+          "label": "When you can run",
+          "y": 300,
+          "lines": [
+            {
+              "text": "2 outs",
+              "word": "2 outs"
+            },
+            {
+              "text": "or nobody on first",
+              "word": "nobody"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "The catcher hopes you walk back. So be honest: what did you pick?",
+      "highlight": [
+        "hopes",
+        "honest:",
+        "you"
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Walk away",
+            "Run"
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Rule 5.05(a)(2): the batter becomes a runner when 'the third strike called by the umpire is not caught, providing (1) first base is unoccupied, or (2) first base is occupied with two out': 'if strike 3 is not caught, you are not out yet', 'It works with 2 outs, or with nobody on first'; checked 2026-12-31",
+      "source": "MLB.com, Odd, but not out: Baseball's most bizarre rule",
+      "url": "https://www.mlb.com/news/dropped-third-strike-strangest-baseball-rule"
+    },
+    {
+      "claim": "The batter must then be tagged or thrown out at first; reaching first, he is still credited with having struck out and the pitcher records a strikeout: 'tags you. You are out', 'You struck out, and you are still in the game', 'the pitcher still gets his strikeout'; checked 2026-12-31",
+      "source": "MLB.com, Obscure baseball rules, explained",
+      "url": "https://www.mlb.com/news/obscure-baseball-rules-explained"
+    }
+  ]
+}
