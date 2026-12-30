@@ -9,8 +9,9 @@ from .motion import ease, lerp, lerp3
 class Camera:
     """A camera that follows keyed shots {"when", "eye", "look", "fov"}, gliding (eased) from key to
     key or jumping to one with "cut". Eye and look are offsets from the key's subject ("on": a name
-    in subjects, functions giving where that subject is now), or world points without one. "focus"
-    names the subject the lens focuses on (default: the look point)."""
+    in subjects, functions giving where that subject is now), or world points without one; "eyeOn" and
+    "lookOn" name a subject for one of the two (a player's eyes watching the ball). "focus" names the
+    subject the lens focuses on (default: the look point)."""
 
     def __init__(self, timing, keys, fstop, subjects=None):
         self.keys, self.subjects = resolve(timing, keys), subjects or {}
@@ -18,7 +19,8 @@ class Camera:
         self.cam = camera.create(focus=self.focus, fstop=fstop)
 
     def _point(self, key, field):
-        base = self.subjects[key["on"]]() if "on" in key else (0.0, 0.0, 0.0)
+        subject = key.get(f"{field}On", key.get("on"))
+        base = self.subjects[subject]() if subject else (0.0, 0.0, 0.0)
         return [a + b for a, b in zip(base, key[field])]
 
     def update(self, t):

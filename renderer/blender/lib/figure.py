@@ -306,6 +306,16 @@ class Figure:
         """World position of a joint as posed now."""
         return list(self.root.matrix_basis @ Vector(self.skeleton.position(joint)))
 
+    def eyes(self) -> list:
+        """World position of his eyes as posed now: the front of the cranium at eye height."""
+        centre, half = self.skull()
+        m, t = self.skeleton.transform("head")
+        return list(self.root.matrix_basis @ Vector(m @ (centre - np.array((0.0, half[1], 0.0))) + t))
+
+    def head_parts(self) -> list:
+        """Everything his head carries (the egg, a helmet): what a camera at his eyes must not see."""
+        return [o for o in self.root.children_recursive if o.parent_bone in ("head", "neck03")]
+
     def reach(self, side: str, target, pole, limb="arm"):
         """Bend one arm (or leg) so its wrist (ankle) lands on target (a world point), with the
         elbow (knee) toward pole (a world direction). Pose the body first."""
