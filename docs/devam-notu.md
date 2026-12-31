@@ -2,6 +2,12 @@
 
 Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı. Yeni sohbetteki Claude: önce bunu oku, sonra repo'daki CLAUDE.md'yi oku. Ömer kısa Türkçe yazar, sen de kısa Türkçe cevap ver. Karar onunsa (içerik, kanal yönü, para) soru kutusuyla sor; diğer her şeyde makul varsayılanı seç ve söyle.
 
+## 31 Aralık 10:20 — "sen karar ver" formatı
+- Ömer: videolar izleyiciyi içeri çekmiyor. Yeni format: kamera oyuncunun gözü, ilk saniyede iki seçenek (kurallar CLAUDE.md'de, "You decide" videos). Üç video istedi.
+- `sport-pick-tip` (31 Ara 17:00) ve `sport-pick-swat` (31 Ara 23:00) 4 mecrada zamanlandı. `sport-pick-run` PC'de render'da; 1 Ocak 17:00'ye zamanlanacak.
+- PC yoğunken seslendirme 30 dakikalık sınıra takılıyor (iki deneme boşa gitti).
+- Meta'da ilk tıklama yalnızca sekmeyi öne getiriyor: açıklama kutusuna iki kez tıkla, metni kontrol et.
+
 ## 28 Aralık 14:55 — 5 günlük seri zamanlandı
 - `sport-avery` 14:02'de elle paylaşıldı; 2 Ocak 02:00'ye kadar kalan videolar 4 mecrada zamanlandı (takvim `docs/yayin-plani.md`, bağlantılar `reports` dalında). `sport-canadiens-44` yeşil render'la 1 Ocak 14:00'e zamanlandı; seri tamam.
 - Hazır ama zamanlanmamış: `sport-99-yards` (3 Ocak), `sport-music-city` (8 Ocak).

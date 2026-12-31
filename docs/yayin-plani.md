@@ -28,6 +28,11 @@ Saatler (İstanbul): 14:00, 20:00, 02:00 (ertesi gün). Kural serisi; "garip ama
 | 31 Ara | sport-potato | sport-five-ways | sport-one-point |
 | 1 Oca | sport-canadiens-44 | sport-drop-kick | sport-fake-goalie |
 
+## "Sen karar ver" denemesi (Ömer'in isteği, 30 Aralık 23:55)
+
+Serinin aralarına: `sport-pick-tip` 31 Ara 17:00, `sport-pick-swat` 31 Ara 23:00, `sport-pick-run` 1 Oca 17:00. Yaklaşık bir hafta sonra
+diğer kural videolarıyla karşılaştırılacak.
+
 Günü belli olanlar: `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
 
 ## Konu havuzu (hepsi yazılmadan önce kaynakla doğrulanacak)
