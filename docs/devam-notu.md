@@ -4,7 +4,8 @@ Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı
 
 ## 31 Aralık 10:20 — "sen karar ver" formatı
 - Ömer: videolar izleyiciyi içeri çekmiyor. Yeni format: kamera oyuncunun gözü, ilk saniyede iki seçenek (kurallar CLAUDE.md'de, "You decide" videos). Üç video istedi.
-- `sport-pick-tip` (31 Ara 17:00) ve `sport-pick-swat` (31 Ara 23:00) 4 mecrada zamanlandı. `sport-pick-run` PC'de render'da; 1 Ocak 17:00'ye zamanlanacak.
+- Üçü de 4 mecrada zamanlandı: `sport-pick-tip` 31 Ara 17:00, `sport-pick-swat` 31 Ara 23:00, `sport-pick-run` 1 Oca 17:00. Karar ölçütü: yaklaşık bir hafta sonra kural videolarıyla karşılaştır.
+- `sport-pick-run`: arkaya dönüş anında çeyrek saniye bulanık omuz görünüyor; sonraki sahnelerde dönüşte `eye` kaydırmasını iki uçta da ver.
 - PC yoğunken seslendirme 30 dakikalık sınıra takılıyor (iki deneme boşa gitti).
 - Meta'da ilk tıklama yalnızca sekmeyi öne getiriyor: açıklama kutusuna iki kez tıkla, metni kontrol et.
 
