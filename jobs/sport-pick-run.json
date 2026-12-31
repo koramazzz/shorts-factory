@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-run",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-run.py",
  "commit": "56f06a478b48504df0fdbba98ed6230d8fa73fe5",
  "created": "2026-12-31T02:01:41+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-31T07:04:02+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-31T08:37:06+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-run/blender.mp4",
+  "ref": "5d192e14c2985ffee0fd6e1100717d877d0e9217",
+  "render_seconds": 5525.1
+ },
  "video": {
   "width": 1080,
   "height": 1920,
