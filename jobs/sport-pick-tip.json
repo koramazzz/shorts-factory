@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-tip",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-tip.py",
  "commit": "94aa68907161ef4729f1d68e0d05193887d835e8",
  "created": "2026-12-31T02:01:38+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-31T02:02:27+00:00",
- "finished_at": null,
+ "finished_at": "2026-12-31T02:59:30+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-tip/blender.mp4",
+  "ref": "62e72f5d87463d5788c6b85c6ccde0ee29a4ee38",
+  "render_seconds": 3364.3
+ },
  "video": {
   "width": 1080,
   "height": 1920,
