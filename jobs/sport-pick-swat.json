@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-swat",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-swat.py",
  "commit": "83c1d259d07f744e6d823a36bb935174e16518dd",
  "created": "2026-12-31T02:01:39+00:00",
  "attempts": 3,
  "worker": "\u00f6mer",
  "claimed_at": "2026-12-31T04:20:09+00:00",
- "finished_at": "2026-12-31T04:17:14+00:00",
+ "finished_at": "2026-12-31T07:02:08+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-swat/blender.mp4",
+  "ref": "c5f953267388bd09bd46063e7fd2fdefd7936c5d",
+  "render_seconds": 9642.4
+ },
  "video": {
   "width": 1080,
   "height": 1920,
