@@ -1,6 +1,6 @@
 {
  "id": "sport-pick-run",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-pick-run.py",
  "commit": "56f06a478b48504df0fdbba98ed6230d8fa73fe5",
  "created": "2026-12-31T02:01:41+00:00",
@@ -380,5 +380,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-31T08:39:42+00:00"
 }
