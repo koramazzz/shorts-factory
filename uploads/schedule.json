@@ -1819,9 +1819,28 @@
         "status": "scheduled",
         "note": "Business Suite"
       }
+    },
+    "sport-pick-run": {
+      "slot": "2027-01-01T17:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/JCsnyR4al-g"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
     }
   },
-  "updated": "2026-12-31T07:18:54+00:00",
+  "updated": "2026-12-31T10:07:18+00:00",
   "notes": [
     "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
     "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
@@ -1841,6 +1860,7 @@
     "26 Dec: 5 shorts scheduled on 4 platforms. Meta dropped every caption at first save; re-entered through edit and seen in the list.",
     "23 Dec 2026: the owner had the old science and history videos under 500 (YouTube), 1000 (Instagram, Facebook) and 100 (TikTok) views deleted; sports kept. Facebook and TikTok keep them in the trash for 30 days.",
     "28 Dec: moved to 3 a day; avery was posted by hand at 14:02, the rest scheduled through 2 Jan 02:00",
-    "31 Aralık: ilk iki 'sen karar ver' videosu (pick-tip, pick-swat) planlandı; pick-run render'da."
+    "31 Aralık: ilk iki 'sen karar ver' videosu (pick-tip, pick-swat) planlandı; pick-run render'da.",
+    "31 Aralık 13:08: üç 'sen karar ver' videosunun üçü de 4 mecrada planlı."
   ]
 }
