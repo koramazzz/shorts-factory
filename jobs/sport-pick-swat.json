@@ -1,14 +1,14 @@
 {
  "id": "sport-pick-swat",
- "status": "queued",
+ "status": "claimed",
  "scene": "renderer/blender/scenes/sport-pick-swat.py",
  "commit": "83c1d259d07f744e6d823a36bb935174e16518dd",
  "created": "2026-12-31T02:01:39+00:00",
- "attempts": 2,
+ "attempts": 3,
  "worker": "\u00f6mer",
- "claimed_at": "2026-12-31T03:44:26+00:00",
+ "claimed_at": "2026-12-31T04:20:09+00:00",
  "finished_at": "2026-12-31T04:17:14+00:00",
- "error": "narration: python.exe did not finish in 30 minutes",
+ "error": null,
  "clip": null,
  "video": {
   "width": 1080,
