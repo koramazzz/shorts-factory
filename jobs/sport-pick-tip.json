@@ -1,6 +1,6 @@
 {
  "id": "sport-pick-tip",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-pick-tip.py",
  "commit": "94aa68907161ef4729f1d68e0d05193887d835e8",
  "created": "2026-12-31T02:01:38+00:00",
@@ -389,5 +389,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2026-12-31T03:02:08+00:00"
 }
