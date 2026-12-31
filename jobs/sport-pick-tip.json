@@ -1,9 +1,9 @@
 {
  "id": "sport-pick-tip",
- "status": "held",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-pick-tip.py",
  "commit": "94aa68907161ef4729f1d68e0d05193887d835e8",
- "created": "2026-12-30T21:52:21+00:00",
+ "created": "2026-12-31T02:01:38+00:00",
  "attempts": 0,
  "worker": null,
  "claimed_at": null,

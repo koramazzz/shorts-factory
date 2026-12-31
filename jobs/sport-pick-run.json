@@ -1,9 +1,9 @@
 {
  "id": "sport-pick-run",
- "status": "held",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-pick-run.py",
  "commit": "56f06a478b48504df0fdbba98ed6230d8fa73fe5",
- "created": "2026-12-30T21:52:24+00:00",
+ "created": "2026-12-31T02:01:41+00:00",
  "attempts": 0,
  "worker": null,
  "claimed_at": null,
