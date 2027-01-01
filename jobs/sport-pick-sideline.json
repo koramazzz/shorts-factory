@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-sideline",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-sideline.py",
  "commit": "87e940b1ec000ce909528d583f7434fe3b00698d",
  "created": "2027-01-01T09:02:17+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2027-01-01T12:55:16+00:00",
- "finished_at": null,
+ "finished_at": "2027-01-01T14:02:33+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-sideline/blender.mp4",
+  "ref": "d358762cb8f8e5dcba9e0bc50694bb3d2ece29bd",
+  "render_seconds": 3991.9
+ },
  "video": {
   "width": 1080,
   "height": 1920,
