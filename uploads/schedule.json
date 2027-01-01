@@ -1838,9 +1838,85 @@
         "status": "scheduled",
         "note": "Business Suite"
       }
+    },
+    "sport-pick-sideline": {
+      "slot": "2027-01-03T02:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/zN_qtxDVOXA"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-pick-miss": {
+      "slot": "2027-01-03T14:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/kshVwRPFLW0"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-99-yards": {
+      "slot": "2027-01-03T20:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/IJMwWjVXqYQ"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
+    },
+    "sport-pick-stop": {
+      "slot": "2027-01-04T02:00:00+03:00",
+      "format": "blender",
+      "youtube": {
+        "status": "scheduled",
+        "link": "https://youtube.com/shorts/kaE1U-U778c"
+      },
+      "tiktok": {
+        "status": "scheduled"
+      },
+      "instagram": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      },
+      "facebook": {
+        "status": "scheduled",
+        "note": "Business Suite"
+      }
     }
   },
-  "updated": "2027-01-01T08:45:31+00:00",
+  "updated": "2027-01-01T19:35:31+00:00",
   "notes": [
     "Upload method (2026-12-08): download each release on the Mac with device_bash into ~/Downloads/38SecondsOf-uploads, split into 9.5 MB parts, stage the parts, upload each part into a temporary file input and join them in the page (byte-identical, verified by SHA-256). Files written to the cloud outputs folder get an Anthropic C2PA manifest, so never upload from there.",
     "The 9 videos scheduled earlier on 2026-12-08 (light-tick ... krakatoa-boom) were uploaded from the cloud outputs folder and carry that C2PA manifest.",
@@ -1862,6 +1938,7 @@
     "28 Dec: moved to 3 a day; avery was posted by hand at 14:02, the rest scheduled through 2 Jan 02:00",
     "31 Aralık: ilk iki 'sen karar ver' videosu (pick-tip, pick-swat) planlandı; pick-run render'da.",
     "31 Aralık 13:08: üç 'sen karar ver' videosunun üçü de 4 mecrada planlı.",
-    "1 Jan: sport-pick-run moved to 2 Jan 14:00 on YouTube only; TikTok, Instagram and Facebook stay at 1 Jan 17:00"
+    "1 Jan: sport-pick-run moved to 2 Jan 14:00 on YouTube only; TikTok, Instagram and Facebook stay at 1 Jan 17:00",
+    "1 Jan 22:50: second round of \"you decide\", first 3 of 6 scheduled on all 4 platforms, plus sport-99-yards"
   ]
 }
