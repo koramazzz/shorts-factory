@@ -1,9 +1,9 @@
 {
  "id": "sport-pick-leave",
- "status": "queued",
+ "status": "held",
  "scene": "renderer/blender/scenes/sport-pick-leave.py",
  "commit": "3b813640ac393d61941b912b615e084da51538b6",
- "created": "2027-01-01T08:56:51+00:00",
+ "created": "2027-01-01T09:13:56+00:00",
  "attempts": 0,
  "worker": null,
  "claimed_at": null,
