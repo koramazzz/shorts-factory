@@ -1,0 +1,285 @@
+{
+  "id": "sport-pick-drop",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "Foul Ball, Tie Game: Catch It or Let It Drop?",
+  "description": "You are in left field, the game is tied, and the winning run is on third. A long fly drifts foul. Catch it, or let it drop?\nCatch it and the runner can tag up and score. Let it drop foul and nothing happens: it is only a strike.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the MLB.",
+  "hashtags": [
+    "#shorts",
+    "#mlb",
+    "#baseball",
+    "#baseballiq",
+    "#baseballrules"
+  ],
+  "tags": [
+    "let foul ball drop on purpose",
+    "tag up rule explained",
+    "sacrifice fly foul ball",
+    "can you tag up on a foul ball",
+    "mlb rules explained",
+    "baseball iq test",
+    "walk off sacrifice fly",
+    "garry hancock 1984",
+    "what would you do baseball",
+    "outfielder baseball iq",
+    "mlb shorts"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You are in left field, tied 3 to 3, 1 out in the 9th. Foul ball! Pick wrong, and you lose. Catch it, or let it drop?",
+      "highlight": [
+        "left",
+        "3",
+        "1",
+        "foul",
+        "catch",
+        "drop?"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "title",
+          "headline": "Tie game, runner on third",
+          "y": 350,
+          "instant": true
+        },
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Let it drop"
+          ],
+          "instant": true
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "text": "Decide. 3... 2... 1...",
+      "highlight": [
+        "3...",
+        "2...",
+        "1..."
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Let it drop"
+          ],
+          "beats": [
+            "3...",
+            "2...",
+            "1..."
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": "You caught it? That is an out. But there was only 1 out, so the man on third runs home, and the game is over.",
+      "highlight": [
+        "caught",
+        "1",
+        "third",
+        "over."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "caught",
+          "headline": "You caught it",
+          "y": 430,
+          "untilWord": "But"
+        },
+        {
+          "kind": "title",
+          "word": "But",
+          "headline": "The winning run scores",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "runs home"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "On any catch, even a foul one, the runner may go once you touch it. If it drops foul, he has to stay.",
+      "highlight": [
+        "any",
+        "foul",
+        "go",
+        "stay."
+      ],
+      "graphics": [
+        {
+          "kind": "card",
+          "word": "On",
+          "label": "Runner on third",
+          "y": 300,
+          "lines": [
+            {
+              "text": "Caught foul: he can run",
+              "word": "any catch"
+            },
+            {
+              "text": "Drops foul: he stays",
+              "word": "If it"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": "Same ball. This time, pull your glove away, and let it fall.",
+      "highlight": [
+        "pull",
+        "fall."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "This",
+          "headline": "Do not catch it",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": "Foul ball. He goes back to third, nobody scores, and you are still in the game.",
+      "highlight": [
+        "foul",
+        "nobody",
+        "still"
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Let it drop"
+          ],
+          "answer": 1,
+          "answerWord": "Foul"
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "Foul"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "text": "In 1984, Garry Hancock dropped one on purpose. The umpires said he caught it, and his team lost.",
+      "highlight": [
+        "Hancock",
+        "purpose.",
+        "lost."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Garry",
+          "headline": "Garry Hancock, 1984",
+          "y": 430,
+          "untilWord": "The umpires"
+        },
+        {
+          "kind": "title",
+          "word": "The umpires",
+          "headline": "Ruled a catch",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "lost"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "The best catch is sometimes no catch. What did you pick? Follow for more: the next play is yours.",
+      "highlight": [
+        "best",
+        "no",
+        "you",
+        "Follow",
+        "yours."
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Catch it",
+            "Let it drop"
+          ]
+        },
+        {
+          "kind": "title",
+          "word": "Follow",
+          "headline": "Follow: you play next",
+          "y": 1120
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "June 9, 1984: score tied 3-3, bases loaded in the 12th; left fielder Garry Hancock decided to drop Pete O'Brien's long foul fly so it would not become a game-ending sacrifice fly, but the umpires ruled he had caught it and Wayne Tolleson tagged up with the winning run: 'Garry Hancock dropped one on purpose. The umpires said he caught it, and his team lost'; checked 2027-01-01",
+      "source": "This Day in Baseball, June 9, 1984",
+      "url": "https://thisdayinbaseball.com/with-the-score-tied-3-3-and-the-bases-loaded-in-the-12th-inning-garry-hancock-decides-to-drop-pete-obriens-long-foul-flyball-to-prevent-the-out-from-becoming-a-game-ending-sacrifice-fly-wayne-toll/"
+    },
+    {
+      "claim": "A runner may tag up and advance once a fly ball, fair or foul, is first touched by a fielder; on an uncaught foul the ball is dead and runners return: 'even a foul one, the runner may go once you touch it', 'If it drops foul, he has to stay'; checked 2027-01-01",
+      "source": "Wikipedia, Tag up",
+      "url": "https://en.wikipedia.org/wiki/Tag_up"
+    },
+    {
+      "claim": "Once a foul ball lands it is dead and the runner cannot advance: 'If it drops foul, he has to stay', 'He goes back to third, nobody scores'; checked 2027-01-01",
+      "source": "Straight Dope Message Board, Baseball's Sacrifice Fly Rules",
+      "url": "https://boards.straightdope.com/t/baseballs-sacrifice-fly-rules/783698"
+    }
+  ]
+}
