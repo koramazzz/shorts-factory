@@ -197,10 +197,14 @@ near a minute so its render fits the worker's time limit.
 "You decide" videos (`sport-pick-*`, the owner's pick of 30 December 2026: draw the viewer in): the
 camera is the player's own eyes, and the first second asks for a choice of two. Scenes: hook (what
 comes at you, the stakes, the two options), count ("Decide. 3... 2... 1..."), wrong (what the tempting
-pick costs), why (the rule), again + win (the right pick, from the same eyes), twist (when it flips),
-loop ("what did you pick?"). No history and no names. The camera follows `Figure.eyes()` with
-`Figure.head_parts()` hidden (`eyeOn`/`lookOn` in the camera keys); the overlay asks with the doc
-graphic `choice`.
+pick costs), why (the rule), again + win (the right pick, from the same eyes), twist (when it flips,
+or the one real game where it happened: the only place for a name or a year), loop ("what did you
+pick?"). The first sentence gives the viewer's role ("You are the punter"), or they pick for the wrong
+side. Since 1 January 2027 (the owner: call people to follow) these videos all have `ending`
+"follow": the last scene ends "What did you pick? Follow for more: the next play is yours.", with
+a `title` graphic on "Follow" in place of the pill. `lib/pov.py` (`Pov`) runs the takes, the clock,
+the camera at `Figure.eyes()` with his head hidden, the marks and who is there in which take; the
+overlay asks with the doc graphic `choice`.
 
 Sports rights (these protect the channel): no broadcast or league footage; no league, team,
 sponsor or event logos; no team names, numbers or real team colour schemes on kits; no likeness of
