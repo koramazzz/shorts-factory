@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-drop",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-drop.py",
  "commit": "aaf84add236db9b0997522528c0e8d940d1a2940",
  "created": "2027-01-01T19:07:15+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2027-01-01T19:41:10+00:00",
- "finished_at": null,
+ "finished_at": "2027-01-01T20:06:44+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-drop/blender.mp4",
+  "ref": "d5d7570eff8a2c3835b98a3f2c87f59f9c837a4f",
+  "render_seconds": 1503.0
+ },
  "video": {
   "width": 1080,
   "height": 1920,
