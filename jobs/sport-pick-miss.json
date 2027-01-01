@@ -1,14 +1,14 @@
 {
  "id": "sport-pick-miss",
- "status": "claimed",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-pick-miss.py",
  "commit": "f16e4f8b36bdb094894a9e0b1775707d474e3653",
  "created": "2027-01-01T08:39:57+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2027-01-01T09:09:39+00:00",
- "finished_at": null,
- "error": null,
+ "finished_at": "2027-01-01T09:41:45+00:00",
+ "error": "narration: python.exe did not finish in 30 minutes",
  "clip": null,
  "video": {
   "width": 1080,
