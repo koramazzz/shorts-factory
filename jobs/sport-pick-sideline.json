@@ -1,0 +1,409 @@
+{
+ "id": "sport-pick-sideline",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-pick-sideline.py",
+ "commit": "87e940b1ec000ce909528d583f7434fe3b00698d",
+ "created": "2027-01-01T09:02:17+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-pick-sideline",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "Kick by the Sideline: Pick It Up or Step Out?",
+  "description": "You are the kick returner and the ball is dying next to the sideline. Pick it up, or step out first?\nIn the NFL, if a returner is touching out of bounds when he touches the kick, the kick itself is out of bounds, and his team starts at its own 40.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+   "#shorts",
+   "#nfl",
+   "#football",
+   "#footballiq",
+   "#nflrules"
+  ],
+  "tags": [
+   "nfl kickoff out of bounds rule",
+   "kickoff returner steps out of bounds",
+   "luke mccaffrey kickoff",
+   "nfl rules explained",
+   "smart nfl plays",
+   "football iq test",
+   "kick return trick",
+   "ball at the 40 yard line",
+   "what would you do football",
+   "nfl loophole",
+   "nfl shorts"
+  ],
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You are the returner, and the ball stops by the sideline. Pick wrong, and you lose 35 yards. Pick it up, or step out first?",
+    "highlight": [
+     "returner,",
+     "35",
+     "pick",
+     "step"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "title",
+      "headline": "You are the kick returner",
+      "y": 350,
+      "instant": true
+     },
+     {
+      "kind": "choice",
+      "options": [
+       "Pick it up",
+       "Step out first"
+      ],
+      "instant": true
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "text": "Decide. 3... 2... 1...",
+    "highlight": [
+     "3...",
+     "2...",
+     "1..."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Pick it up",
+       "Step out first"
+      ],
+      "beats": [
+       "3...",
+       "2...",
+       "1..."
+      ]
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "wrong",
+    "text": "You picked it up? They hit you at once. Your team starts at your own 5.",
+    "highlight": [
+     "picked",
+     "5."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "picked",
+      "headline": "You picked it up",
+      "y": 430,
+      "untilWord": "They"
+     },
+     {
+      "kind": "title",
+      "word": "starts",
+      "headline": "Your ball, at your own 5",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "They"
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "text": "But a kick out of bounds goes to the 40. And if you are out when you touch the ball, the ball is out too.",
+    "highlight": [
+     "40.",
+     "you",
+     "ball"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "But",
+      "label": "NFL kickoff",
+      "y": 300,
+      "lines": [
+       {
+        "text": "Out of bounds: ball at the 40",
+        "word": "goes to"
+       },
+       {
+        "text": "You are out: the ball is out",
+        "word": "if you"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "again",
+    "text": "Same kick. This time, put a foot on the white line first. Then touch the ball.",
+    "highlight": [
+     "foot",
+     "white",
+     "then"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "This",
+      "headline": "Step out first",
+      "y": 430,
+      "untilWord": "Then"
+     },
+     {
+      "kind": "title",
+      "word": "Then",
+      "headline": "Then touch it",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "win",
+    "text": "The referee stops it. Your team starts at the 40. That is 35 yards, for one step.",
+    "highlight": [
+     "40.",
+     "35",
+     "one"
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Pick it up",
+       "Step out first"
+      ],
+      "answer": 1,
+      "answerWord": "starts"
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "starts"
+     }
+    ]
+   },
+   {
+    "id": "twist",
+    "text": "In November 2026, Luke McCaffrey did it at his own 3, and Washington got the ball at the 40.",
+    "highlight": [
+     "McCaffrey",
+     "3,",
+     "40."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Luke",
+      "headline": "Luke McCaffrey, 2026",
+      "y": 430,
+      "untilWord": "got"
+     },
+     {
+      "kind": "title",
+      "word": "got",
+      "headline": "From the 3 to the 40",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "got"
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "One foot can be worth 35 yards. What did you pick? Follow for more: the next play is yours.",
+    "highlight": [
+     "foot",
+     "35",
+     "you",
+     "Follow",
+     "yours."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Pick it up",
+       "Step out first"
+      ]
+     },
+     {
+      "kind": "title",
+      "word": "Follow",
+      "headline": "Follow: you play next",
+      "y": 1120
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "A receiving-team player who is out of bounds when he touches the kick makes it a kickoff out of bounds: 'if you are out when you touch the ball, the ball is out too'; checked 2027-01-01",
+    "source": "NFL, 2025 Official Playing Rules (approved rulings on kickoffs out of bounds, B20)",
+    "url": "https://media.nfl.com/content/dam/communications/Official%20Playing%20Rules/2025%20Official%20Playing%20Rules.pdf"
+   },
+   {
+    "claim": "A kickoff out of bounds gives the receiving team the ball 25 yards from the spot of the kick, typically its own 40: 'a kick out of bounds goes to the 40'; the 5 is this video's own example: 40 - 5 = 35 yards; checked 2027-01-01",
+    "source": "Sports Illustrated, Explaining the NFL's Five New Rule Changes Ahead of the 2026 Season",
+    "url": "https://www.si.com/nfl/explaining-five-new-nfl-rules-for-2026-season"
+   },
+   {
+    "claim": "Week 10, November 2026: Luke McCaffrey of Washington stood out of bounds and fielded a kickoff level with his own 3; Washington got the ball at its own 40; checked 2027-01-01",
+    "source": "AOL, NFL fans want to change 'high IQ' kick-off play",
+    "url": "https://www.aol.com/articles/nfl-fans-want-change-high-164754000.html"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
