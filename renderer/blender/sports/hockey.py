@@ -114,6 +114,10 @@ POSES = {
               "ankle_l": (-18, 0, 0), "hip_r": (-55, 0, 0), "knee_r": (55, 0, 0), "ankle_r": (-18, 0, 0),
               "shoulder_r": (-60, 0, -20), "elbow_r": (-40, 0, 0), "shoulder_l": (-70, 0, 15), "elbow_l": (-15, 0, 0),
               "fingers_l": (70, 40, 0), "fingers_r": (70, 40, 0)},
+    # the referee upright on his skates, and with an arm up: a penalty is coming
+    "upright": {"hips": (6, 0, 0), "waist": (6, 0, 0), "neck": (-6, 0, 0), "hip_l": (-14, -4, 0), "knee_l": (18, 0, 0), "ankle_l": (-6, 0, 0), "hip_r": (-14, 4, 0), "knee_r": (18, 0, 0), "ankle_r": (-6, 0, 0),
+                "shoulder_l": (4, -10, 0), "elbow_l": (-20, 0, 0), "shoulder_r": (4, 10, 0), "elbow_r": (-20, 0, 0)},
+    "armUp": {"shoulder_r": (-174, 6, 0), "elbow_r": (-6, 0, 0)},
     "sit": {"waist": (26, 0, 0), "neck": (-14, 0, 0), "hip_l": (-88, -8, 0), "knee_l": (84, 0, 0), "hip_r": (-88, 8, 0), "knee_r": (84, 0, 0),
             "shoulder_l": (-34, -6, 0), "elbow_l": (-52, 0, 0), "shoulder_r": (-40, 8, 0), "elbow_r": (-60, 0, 0), "fingers_l": (40, 20, 0), "fingers_r": (70, 40, 0)},
 }
@@ -608,16 +612,17 @@ def skate_height():
     return LOOK["kit"]["holderM"][2] + LOOK["kit"]["bladeM"][2]
 
 
-def dress(fig, helmet=True):
+def dress(fig, helmet=True, gloves=True):
     """Hockey gear on a figure dressed in LOOK["outfit"]: helmet (none in the early NHL), gauntlet gloves
-    and skates (a holder and a steel blade under each boot), all in its accent but the steel."""
+    (officials wear none) and skates (a holder and a steel blade under each boot), all in its accent but the steel."""
     K, accent = LOOK["kit"], fig.mats["accent"]
     if helmet:
         gear.helmet(fig, "helmet", K["helmet"], accent)
     steel = plain(f"{fig.name} steel", K["steel"], 0.2, Metallic=1.0)
     d = body()
     for side, S in (("_l", ".L"), ("_r", ".R")):
-        gear.hand_pad(fig, side, "glove", K["glove"], accent)
+        if gloves:
+            gear.hand_pad(fig, side, "glove", K["glove"], accent)
         foot = d["verts"][d["regions"]["foot"] & (np.sign(d["verts"][:, 0]) == (1 if side == "_l" else -1))] * fig.h
         mid = (foot.min(axis=0) + foot.max(axis=0)) / 2
         z = foot[:, 2].min()
