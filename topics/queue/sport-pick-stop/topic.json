@@ -1,0 +1,272 @@
+{
+  "id": "sport-pick-stop",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "Up 1, 60 Seconds Left: Score or Stop?",
+  "description": "You have the ball, you are up 1, and nobody can catch you. Score, or stop at the 1?\nIf they have no timeouts, stopping before the goal line lets your team kneel and run out the clock. Score, and they get the ball back with time to tie it.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+    "#shorts",
+    "#nfl",
+    "#football",
+    "#footballiq",
+    "#nickchubb"
+  ],
+  "tags": [
+    "why didn't he score touchdown",
+    "nick chubb stops at 1 yard line",
+    "nfl clock management",
+    "kneel down explained",
+    "football iq test",
+    "smartest nfl plays",
+    "victory formation",
+    "should you score or go down",
+    "what would you do football",
+    "running back iq",
+    "nfl shorts"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You have the ball, up 1, with 60 seconds left. Pick wrong, and they get another chance. Score, or stop at the 1?",
+      "highlight": [
+        "1,",
+        "60",
+        "score,",
+        "stop"
+      ],
+      "fx": [],
+      "graphics": [
+        {
+          "kind": "title",
+          "headline": "Up 1, 60 seconds left",
+          "y": 350,
+          "instant": true
+        },
+        {
+          "kind": "choice",
+          "options": [
+            "Score",
+            "Stop at the 1"
+          ],
+          "instant": true
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "text": "Decide. 3... 2... 1...",
+      "highlight": [
+        "3...",
+        "2...",
+        "1..."
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Score",
+            "Stop at the 1"
+          ],
+          "beats": [
+            "3...",
+            "2...",
+            "1..."
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": "You scored? Now you are up 8. But they get the ball back, with time to tie it.",
+      "highlight": [
+        "scored?",
+        "8.",
+        "back,"
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "scored",
+          "headline": "You scored",
+          "y": 430,
+          "untilWord": "But"
+        },
+        {
+          "kind": "title",
+          "word": "But",
+          "headline": "They get the ball back",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "scored"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "They have no timeouts. Every time you kneel, up to 40 seconds disappear. 2 kneels, and it is over.",
+      "highlight": [
+        "no",
+        "40",
+        "2"
+      ],
+      "graphics": [
+        {
+          "kind": "stat",
+          "word": "40",
+          "value": 40,
+          "from": 0,
+          "suffix": " s",
+          "count": 0.5,
+          "label": "gone with every kneel",
+          "y": 430
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": "Same run. This time, slow down, and go down at the 1.",
+      "highlight": [
+        "slow",
+        "down",
+        "1."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "This",
+          "headline": "Do not score",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": "They never touch the ball again. You win by 1, because you did not score.",
+      "highlight": [
+        "never",
+        "win",
+        "not"
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Score",
+            "Stop at the 1"
+          ],
+          "answer": 1,
+          "answerWord": "win"
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "win"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "text": "In 2020, Nick Chubb ran 59 yards, and stepped out at the 1. Cleveland kneeled twice, and won.",
+      "highlight": [
+        "Chubb",
+        "59",
+        "1.",
+        "won."
+      ],
+      "graphics": [
+        {
+          "kind": "title",
+          "word": "Nick",
+          "headline": "Nick Chubb, 2020",
+          "y": 430,
+          "untilWord": "stepped"
+        },
+        {
+          "kind": "title",
+          "word": "stepped",
+          "headline": "Stepped out at the 1",
+          "y": 430
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        },
+        {
+          "kind": "cheer",
+          "word": "won"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": "The smartest touchdown is sometimes no touchdown. What did you pick? Follow for more: the next play is yours.",
+      "highlight": [
+        "smartest",
+        "no",
+        "you",
+        "Follow",
+        "yours."
+      ],
+      "graphics": [
+        {
+          "kind": "choice",
+          "options": [
+            "Score",
+            "Stop at the 1"
+          ]
+        },
+        {
+          "kind": "title",
+          "word": "Follow",
+          "headline": "Follow: you play next",
+          "y": 1120
+        }
+      ],
+      "sounds": [
+        {
+          "kind": "crowd"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "November 15, 2020: with a 10-7 lead and 1:07 left Nick Chubb ran 59 yards and intentionally stepped out of bounds at the 1 with 56 seconds remaining; Houston was out of timeouts and Cleveland kneeled twice to run out the clock: 'Nick Chubb ran 59 yards, and stepped out at the 1. Cleveland kneeled twice, and won', 'They have no timeouts', '2 kneels, and it is over'; checked 2027-01-01",
+      "source": "CBS Sports, Nick Chubb crushes gamblers by stepping out of bounds at 1-yard line",
+      "url": "https://www.cbssports.com/nfl/news/nick-chubb-crushes-gamblers-who-bet-on-browns-by-stepping-out-of-bounds-at-1-yard-line-in-ultimate-bad-beat"
+    },
+    {
+      "claim": "The play clock is 40 seconds from the end of the previous play: 'up to 40 seconds disappear'; a touchdown and the extra point turn a lead of 1 into 8, which one touchdown with a 2-point try can tie: 1 + 6 + 1 = 8, 6 + 2 = 8; checked 2027-01-01",
+      "source": "Wikipedia, Play clock",
+      "url": "https://en.wikipedia.org/wiki/Play_clock"
+    }
+  ]
+}
