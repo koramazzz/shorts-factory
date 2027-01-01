@@ -1,6 +1,6 @@
 {
  "id": "sport-pick-drop",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-pick-drop.py",
  "commit": "aaf84add236db9b0997522528c0e8d940d1a2940",
  "created": "2027-01-01T19:07:15+00:00",
@@ -406,5 +406,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2027-01-01T20:08:16+00:00"
 }
