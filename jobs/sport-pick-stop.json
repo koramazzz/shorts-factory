@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-stop",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-stop.py",
  "commit": "c7f6ae2961d4f20ace37ea93d5a164ac4a211c49",
  "created": "2027-01-01T09:08:26+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2027-01-01T14:04:06+00:00",
- "finished_at": null,
+ "finished_at": "2027-01-01T15:09:18+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-stop/blender.mp4",
+  "ref": "41d053e4575687779e29506e0fa4419129dba9db",
+  "render_seconds": 3865.5
+ },
  "video": {
   "width": 1080,
   "height": 1920,
