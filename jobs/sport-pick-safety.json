@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-safety",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-safety.py",
  "commit": "b55bb65c01aec691f11f56c42f811aca255d38db",
  "created": "2027-01-01T19:07:14+00:00",
  "attempts": 1,
  "worker": "\u00f6mer",
  "claimed_at": "2027-01-01T19:12:21+00:00",
- "finished_at": null,
+ "finished_at": "2027-01-01T19:40:44+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-safety/blender.mp4",
+  "ref": "b196aa8c0d494ff4054684391ccbc9f13885bd72",
+  "render_seconds": 1673.6
+ },
  "video": {
   "width": 1080,
   "height": 1920,
