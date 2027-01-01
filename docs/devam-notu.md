@@ -2,6 +2,13 @@
 
 Bu not, önceki uzun sohbeti yeni bir sohbette aynen sürdürmek için yazıldı. Yeni sohbetteki Claude: önce bunu oku, sonra repo'daki CLAUDE.md'yi oku. Ömer kısa Türkçe yazar, sen de kısa Türkçe cevap ver. Karar onunsa (içerik, kanal yönü, para) soru kutusuyla sor; diğer her şeyde makul varsayılanı seç ve söyle.
 
+## 1 Ocak 10:15 — "sen karar ver" ilk analiz
+- Instagram: `sport-pick-swat` 11 saatte 31.524 izlenme (diğer spor videolarının ortancası 2.360), 408 beğeni, 8 yorum. `sport-pick-tip` 3.464.
+- TikTok ortalama izlenme: swat 12,4 sn, tip 11,4 sn (dunk-ban 9,4, potato 6,1); tip 482 izlenmeyle serinin en yükseği. Facebook normal (7.177 ve 5.942).
+- YouTube: tip %11,1, swat %8,4 izlemeye devam; aynı gün çıkan potato, five-ways, one-point de %8,7-12,8. Ülke verisi henüz yok; son 7 günde ABD %73,6, Türkiye %11,3. Format YouTube'da henüz ölçülemedi.
+- YouTube saatleri (%40 üstü devam oranı): 14:00'te 5/8, 02:00'de 4/9, 20:00'de trapezoid ile 4/8, 17:00'de 1/4, 23:00'te 0/6.
+- Ders: Instagram'da üç kişi savunmada olduğunu anlamadı ("I thought we were in offence", 29 beğeni). İlk cümle izleyicinin rolünü söylesin ("You are on defense").
+
 ## 31 Aralık 10:20 — "sen karar ver" formatı
 - Ömer: videolar izleyiciyi içeri çekmiyor. Yeni format: kamera oyuncunun gözü, ilk saniyede iki seçenek (kurallar CLAUDE.md'de, "You decide" videos). Üç video istedi.
 - Üçü de 4 mecrada zamanlandı: `sport-pick-tip` 31 Ara 17:00, `sport-pick-swat` 31 Ara 23:00, `sport-pick-run` 1 Oca 17:00. Karar ölçütü: yaklaşık bir hafta sonra kural videolarıyla karşılaştır.
