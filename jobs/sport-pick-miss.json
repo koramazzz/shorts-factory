@@ -1,15 +1,19 @@
 {
  "id": "sport-pick-miss",
- "status": "claimed",
+ "status": "rendered",
  "scene": "renderer/blender/scenes/sport-pick-miss.py",
  "commit": "f16e4f8b36bdb094894a9e0b1775707d474e3653",
  "created": "2027-01-01T08:39:57+00:00",
  "attempts": 2,
  "worker": "\u00f6mer",
  "claimed_at": "2027-01-01T09:50:40+00:00",
- "finished_at": "2027-01-01T09:41:45+00:00",
+ "finished_at": "2027-01-01T12:50:44+00:00",
  "error": null,
- "clip": null,
+ "clip": {
+  "path": "sport-pick-miss/blender.mp4",
+  "ref": "0984ead3dde2e930347d8fa8e314dee7c900860e",
+  "render_seconds": 10559.0
+ },
  "video": {
   "width": 1080,
   "height": 1920,
