@@ -1,0 +1,405 @@
+{
+ "id": "sport-pick-miss",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-pick-miss.py",
+ "commit": "f16e4f8b36bdb094894a9e0b1775707d474e3653",
+ "created": "2027-01-01T08:39:57+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-pick-miss",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "Down 2, 1 Second Left: Make It or Miss It?",
+  "description": "You have one free throw, down 2, with 1 second left. Make it, or miss it on purpose?\nMake it, and the other team gets the ball with a 1-point lead. Hit the rim and miss, and your team can grab the rebound and tie it.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NBA.",
+  "hashtags": [
+   "#shorts",
+   "#nba",
+   "#basketball",
+   "#basketballiq",
+   "#nbarules"
+  ],
+  "tags": [
+   "miss free throw on purpose",
+   "intentional missed free throw",
+   "nba free throw rules",
+   "kyrie irving free throw miss",
+   "free throw must hit the rim",
+   "basketball iq test",
+   "down 2 one free throw",
+   "nba rules explained",
+   "what would you do basketball",
+   "last second nba",
+   "nba shorts"
+  ],
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You are down 2, with 1 second left, and 1 free throw. Pick wrong, and you lose. Make it, or miss it?",
+    "highlight": [
+     "2,",
+     "1",
+     "make",
+     "miss"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "title",
+      "headline": "Down 2, 1 second left",
+      "y": 350,
+      "instant": true
+     },
+     {
+      "kind": "choice",
+      "options": [
+       "Make it",
+       "Miss it"
+      ],
+      "instant": true
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "text": "Decide. 3... 2... 1...",
+    "highlight": [
+     "3...",
+     "2...",
+     "1..."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Make it",
+       "Miss it"
+      ],
+      "beats": [
+       "3...",
+       "2...",
+       "1..."
+      ]
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "wrong",
+    "text": "You made it? Now you are down 1, but it is their ball. They throw it in, and time is up.",
+    "highlight": [
+     "made",
+     "1,",
+     "their",
+     "up."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "made",
+      "headline": "You made it",
+      "y": 430,
+      "untilWord": "time"
+     },
+     {
+      "kind": "title",
+      "word": "time",
+      "headline": "Time is up. You lose",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "made"
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "text": "After a make, the ball is theirs. But after a miss, anyone can grab it, and the clock waits until someone does.",
+    "highlight": [
+     "theirs.",
+     "miss,",
+     "anyone",
+     "waits"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "After",
+      "label": "1 second left",
+      "y": 300,
+      "lines": [
+       {
+        "text": "Make it: their ball",
+        "word": "make"
+       },
+       {
+        "text": "Miss it: anyone's ball",
+        "word": "miss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "again",
+    "text": "Same shot. This time, throw it hard, at the front of the rim.",
+    "highlight": [
+     "hard,",
+     "front"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "This",
+      "headline": "Miss on purpose",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "win",
+    "text": "Your teammate grabs it, and puts it back in. Tie game. You are going to overtime.",
+    "highlight": [
+     "grabs",
+     "tie",
+     "overtime."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Make it",
+       "Miss it"
+      ],
+      "answer": 1,
+      "answerWord": "Tie"
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "Tie"
+     }
+    ]
+   },
+   {
+    "id": "twist",
+    "text": "But it must touch the rim, or it is their ball. In 2018, Kyrie Irving tried to miss, and it went in.",
+    "highlight": [
+     "rim,",
+     "Irving",
+     "miss,",
+     "in."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "must",
+      "headline": "It must touch the rim",
+      "y": 430,
+      "untilWord": "In 2018"
+     },
+     {
+      "kind": "title",
+      "word": "Kyrie",
+      "headline": "Kyrie Irving, 2018",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "went in"
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "The best free throw can be a miss. What did you pick? Follow for more: the next play is yours.",
+    "highlight": [
+     "best",
+     "miss.",
+     "you",
+     "Follow",
+     "yours."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Make it",
+       "Miss it"
+      ]
+     },
+     {
+      "kind": "title",
+      "word": "Follow",
+      "headline": "Follow: you play next",
+      "y": 1120
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "A deliberately missed free throw has to hit the rim or it is a violation; on March 3, 2018, Kyrie Irving, with Boston down 3 in Houston, made the first and tried to miss the second off the rim for a tying tip-in, but it went in and Houston got the ball: 'it must touch the rim, or it is their ball', 'Kyrie Irving tried to miss, and it went in', 'After a make, the ball is theirs'; checked 2027-01-01",
+    "source": "Bleacher Report, For NBA's Best Shooters, Missing Free Throws Is Tougher Than It Looks",
+    "url": "https://bleacherreport.com/articles/2769097-for-nbas-best-shooters-missing-free-throws-is-tougher-than-it-looks"
+   },
+   {
+    "claim": "The free throw must enter the basket or touch the ring: 'it must touch the rim'; checked 2027-01-01",
+    "source": "NBA, Rule No. 9: Free Throws and Penalties",
+    "url": "https://official.nba.com/rule-no-9-free-throws/"
+   },
+   {
+    "claim": "On a missed free throw that stays in play the clock starts when a player touches the ball: 'the clock waits until someone does'; checked 2027-01-01",
+    "source": "NBA, Rule No. 5: Scoring and Timing",
+    "url": "https://official.nba.com/rule-no-5-scoring/"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
