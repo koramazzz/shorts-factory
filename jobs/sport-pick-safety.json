@@ -1,0 +1,409 @@
+{
+ "id": "sport-pick-safety",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-pick-safety.py",
+ "commit": "b55bb65c01aec691f11f56c42f811aca255d38db",
+ "created": "2027-01-01T08:45:12+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-pick-safety",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "Up 5, 12 Seconds Left: Punt or Give Up 2?",
+  "description": "You are the punter, up 5, with 12 seconds left and your own end zone behind you. Punt it, or give them 2 points?\nRun around, burn the clock, and step out of your own end zone: it is a safety, they get 2, and you are still up 3. The Ravens won a Super Bowl this way.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NFL.",
+  "hashtags": [
+   "#shorts",
+   "#nfl",
+   "#superbowl",
+   "#football",
+   "#footballiq"
+  ],
+  "tags": [
+   "intentional safety",
+   "ravens super bowl safety",
+   "sam koch safety",
+   "super bowl xlvii ending",
+   "why take a safety in football",
+   "nfl rules explained",
+   "football iq test",
+   "smartest super bowl plays",
+   "what would you do football",
+   "punter trick",
+   "nfl shorts"
+  ],
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You are the punter, up 5, with 12 seconds left. Pick wrong, and you lose. Punt it, or give them 2 points?",
+    "highlight": [
+     "punter,",
+     "5,",
+     "12",
+     "punt",
+     "2"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "title",
+      "headline": "You are the punter, up 5",
+      "y": 350,
+      "instant": true
+     },
+     {
+      "kind": "choice",
+      "options": [
+       "Punt it",
+       "Give up 2 points"
+      ],
+      "instant": true
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "text": "Decide. 3... 2... 1...",
+    "highlight": [
+     "3...",
+     "2...",
+     "1..."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Punt it",
+       "Give up 2 points"
+      ],
+      "beats": [
+       "3...",
+       "2...",
+       "1..."
+      ]
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "wrong",
+    "text": "You punted? They block it, and fall on it in your end zone. Touchdown. You lose by 1.",
+    "highlight": [
+     "block",
+     "touchdown.",
+     "lose"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "punted",
+      "headline": "You punted",
+      "y": 430,
+      "untilWord": "Touchdown"
+     },
+     {
+      "kind": "title",
+      "word": "Touchdown",
+      "headline": "Touchdown. You lose",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "Touchdown"
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "text": "But if you run out of your own end zone, they only get 2 points. You are still up 3.",
+    "highlight": [
+     "out",
+     "2",
+     "3."
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "But",
+      "label": "Up 5",
+      "y": 300,
+      "lines": [
+       {
+        "text": "Blocked punt: they get 6",
+        "word": "But"
+       },
+       {
+        "text": "Safety: they get 2",
+        "word": "only"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "again",
+    "text": "Same snap. This time, keep it, and run. Every second you run is a second they lose.",
+    "highlight": [
+     "keep",
+     "run.",
+     "second"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "This",
+      "headline": "Do not punt",
+      "y": 430,
+      "untilWord": "Every"
+     },
+     {
+      "kind": "stat",
+      "word": "Every",
+      "value": 4,
+      "from": 12,
+      "suffix": " s",
+      "count": 2.2,
+      "label": "left in the game",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "win",
+    "text": "Step out. They get 2, but you are up 3, and only 4 seconds are left.",
+    "highlight": [
+     "2,",
+     "3,",
+     "4"
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Punt it",
+       "Give up 2 points"
+      ],
+      "answer": 1,
+      "answerWord": "up 3"
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "up 3"
+     }
+    ]
+   },
+   {
+    "id": "twist",
+    "text": "In 2013, Sam Koch did exactly this for Baltimore. It won them the Super Bowl.",
+    "highlight": [
+     "Koch",
+     "super"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Sam",
+      "headline": "Sam Koch, 2013",
+      "y": 430,
+      "untilWord": "It won"
+     },
+     {
+      "kind": "title",
+      "word": "It won",
+      "headline": "Super Bowl champions",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "It won"
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "Sometimes you give up 2 points to win it all. What did you pick? Follow for more: the next play is yours.",
+    "highlight": [
+     "2",
+     "win",
+     "you",
+     "Follow",
+     "yours."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Punt it",
+       "Give up 2 points"
+      ]
+     },
+     {
+      "kind": "title",
+      "word": "Follow",
+      "headline": "Follow: you play next",
+      "y": 1120
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "Super Bowl XLVII, February 3, 2013: with 12 seconds left and a five-point lead, fourth down at their own 7, Baltimore had punter Sam Koch run around the end zone and concede a safety: 'up 5, with 12 seconds left', 'Sam Koch did exactly this for Baltimore'; checked 2027-01-01",
+    "source": "Yahoo Sports, Sam Koch, Ravens catch Niners off guard with safety in closing seconds",
+    "url": "https://sports.yahoo.com/sam-koch--ravens-catch-niners-off-guard-with-safety-in-closing-seconds--073309992.html"
+   },
+   {
+    "claim": "The safety came with 0:04 left and made it 34-31, the final score: 'They get 2, but you are up 3, and only 4 seconds are left', 'It won them the Super Bowl'; a blocked punt recovered in the end zone is a touchdown, 6 points: 5 - 6 = -1, 'You lose by 1'; checked 2027-01-01",
+    "source": "Pro Football Reference, Super Bowl XLVII",
+    "url": "https://www.pro-football-reference.com/super-bowl/xlvii.htm"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
