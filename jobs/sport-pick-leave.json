@@ -1,0 +1,407 @@
+{
+ "id": "sport-pick-leave",
+ "status": "queued",
+ "scene": "renderer/blender/scenes/sport-pick-leave.py",
+ "commit": "3b813640ac393d61941b912b615e084da51538b6",
+ "created": "2027-01-01T08:56:51+00:00",
+ "attempts": 0,
+ "worker": null,
+ "claimed_at": null,
+ "finished_at": null,
+ "error": null,
+ "clip": null,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "render": {
+  "samples": 32,
+  "adaptive_threshold": 0.03,
+  "denoiser": "OPENIMAGEDENOISE",
+  "bounces": {
+   "max": 4,
+   "diffuse": 2,
+   "glossy": 2,
+   "transmission": 0
+  },
+  "motion_blur_shutter": 0.5,
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": 0.0
+ },
+ "topic": {
+  "id": "sport-pick-leave",
+  "format": "blender",
+  "ending": "follow",
+  "overlay": "doc",
+  "title": "The Referee's Arm Is Up: Stay or Leave Your Net?",
+  "description": "You are the goalie, your team has the puck, and the referee's arm is up: a penalty on them is coming. Stay in your net, or leave it empty?\nThe whistle blows as soon as they control the puck, so they cannot score. Race to the bench and your team attacks with 6.\nWhat did you pick?\nRecreated in 3D at true scale with generic faceless figures: no real players' likeness, no team names or logos on them. Not affiliated with or endorsed by the NHL.",
+  "hashtags": [
+   "#shorts",
+   "#nhl",
+   "#hockey",
+   "#hockeyiq",
+   "#goalie"
+  ],
+  "tags": [
+   "delayed penalty explained",
+   "why do goalies leave the net",
+   "goalie pulled delayed penalty",
+   "extra attacker hockey",
+   "nhl rules explained",
+   "hockey iq test",
+   "empty net delayed penalty",
+   "hockey rules for beginners",
+   "what would you do hockey",
+   "goalie iq",
+   "nhl shorts"
+  ],
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "You are the goalie, tied 2 to 2, and the referee's arm is up. Pick wrong, and you waste a free attacker. Stay, or leave your net empty?",
+    "highlight": [
+     "goalie,",
+     "arm",
+     "free",
+     "stay",
+     "leave"
+    ],
+    "fx": [],
+    "graphics": [
+     {
+      "kind": "title",
+      "headline": "The referee's arm is up",
+      "y": 350,
+      "instant": true
+     },
+     {
+      "kind": "choice",
+      "options": [
+       "Stay in the net",
+       "Leave it empty"
+      ],
+      "instant": true
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "text": "Decide. 3... 2... 1...",
+    "highlight": [
+     "3...",
+     "2...",
+     "1..."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Stay in the net",
+       "Leave it empty"
+      ],
+      "beats": [
+       "3...",
+       "2...",
+       "1..."
+      ]
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "wrong",
+    "text": "You stayed? Your team attacks with 5 against 5, and the chance is gone.",
+    "highlight": [
+     "stayed?",
+     "5",
+     "gone."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "stayed",
+      "headline": "You stayed",
+      "y": 430,
+      "untilWord": "chance"
+     },
+     {
+      "kind": "title",
+      "word": "chance",
+      "headline": "No goal",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "attacks"
+     }
+    ]
+   },
+   {
+    "id": "why",
+    "text": "That arm means a penalty on them. The moment they control the puck, the whistle blows. So they cannot score.",
+    "highlight": [
+     "penalty",
+     "them.",
+     "whistle",
+     "cannot"
+    ],
+    "graphics": [
+     {
+      "kind": "card",
+      "word": "That",
+      "label": "Delayed penalty",
+      "y": 300,
+      "lines": [
+       {
+        "text": "They control the puck: whistle",
+        "word": "moment"
+       },
+       {
+        "text": "So they cannot score",
+        "word": "So they"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "again",
+    "text": "Same play. This time, leave your net, and race to the bench. A sixth attacker jumps on.",
+    "highlight": [
+     "leave",
+     "bench.",
+     "sixth"
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "This",
+      "headline": "Leave the net",
+      "y": 430,
+      "untilWord": "A sixth"
+     },
+     {
+      "kind": "title",
+      "word": "A sixth",
+      "headline": "6 against 5",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   },
+   {
+    "id": "win",
+    "text": "6 against 5. Somebody is open, and he scores.",
+    "highlight": [
+     "6",
+     "open,",
+     "scores."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Stay in the net",
+       "Leave it empty"
+      ],
+      "answer": 1,
+      "answerWord": "scores"
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "scores"
+     }
+    ]
+   },
+   {
+    "id": "twist",
+    "text": "Only 1 thing can go wrong: your own team sends the puck into your empty net. And yes, it has happened.",
+    "highlight": [
+     "1",
+     "own",
+     "happened."
+    ],
+    "graphics": [
+     {
+      "kind": "title",
+      "word": "Only",
+      "headline": "The only danger",
+      "y": 430,
+      "untilWord": "your own"
+     },
+     {
+      "kind": "title",
+      "word": "your own",
+      "headline": "An own goal",
+      "y": 430
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     },
+     {
+      "kind": "cheer",
+      "word": "happened"
+     }
+    ]
+   },
+   {
+    "id": "loop",
+    "text": "An empty net can be the safest net on the ice. What did you pick? Follow for more: the next play is yours.",
+    "highlight": [
+     "empty",
+     "safest",
+     "you",
+     "Follow",
+     "yours."
+    ],
+    "graphics": [
+     {
+      "kind": "choice",
+      "options": [
+       "Stay in the net",
+       "Leave it empty"
+      ]
+     },
+     {
+      "kind": "title",
+      "word": "Follow",
+      "headline": "Follow: you play next",
+      "y": 1120
+     }
+    ],
+    "sounds": [
+     {
+      "kind": "crowd"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "claim": "On a delayed penalty play continues until the penalized team controls the puck, and the other team often pulls its goalie for an extra attacker; empty net goals scored then are accidental own goals, because the whistle blows once the offending team has the puck: 'The moment they control the puck, the whistle blows. So they cannot score', 'your own team sends the puck into your empty net. And yes, it has happened'; checked 2027-01-01",
+    "source": "Wikipedia, Empty net goal",
+    "url": "https://en.wikipedia.org/wiki/Empty_net_goal"
+   },
+   {
+    "claim": "Ottawa had pulled its goalie for an extra attacker on a delayed penalty when Chicago put the puck in the empty net; the goal did not count: 'So they cannot score', 'A sixth attacker jumps on'; checked 2027-01-01",
+    "source": "Scouting the Refs, Blackhawks Empty-Net Goal Disallowed on Delayed Penalty",
+    "url": "https://scoutingtherefs.com/2025/10/50007/blackhawks-empty-net-goal-disallowed-on-delayed-penalty/"
+   }
+  ]
+ },
+ "config": {
+  "voice": {
+   "engine": "chatterbox",
+   "engines": {
+    "kokoro": {
+     "model_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+     "voices_url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+     "voice": "am_michael",
+     "speed": 1.05,
+     "lang": "en-us",
+     "takes": 1,
+     "require_check": false
+    },
+    "chatterbox": {
+     "device": "cuda",
+     "exaggeration": 0.7,
+     "cfg_weight": 0.4,
+     "seed": 38,
+     "takes": 6,
+     "require_check": true
+    }
+   },
+   "lead_in": 0.25,
+   "tail": 0.35,
+   "silence_db": -40,
+   "trim_pad": 0.03,
+   "peak": 0.9,
+   "fidelity": {
+    "enabled": true,
+    "frame_seconds": 0.01,
+    "speech_db": -30,
+    "min_word_seconds": 0.08,
+    "similar_ratio": 0.75,
+    "min_match_ratio": 0.8,
+    "max_extra_function_words": 0,
+    "max_missing_function_words": 1,
+    "function_words": [
+     "a",
+     "an",
+     "the",
+     "and",
+     "or",
+     "but",
+     "of",
+     "to",
+     "in",
+     "on",
+     "at",
+     "for",
+     "with",
+     "by",
+     "from",
+     "as",
+     "is",
+     "are",
+     "was",
+     "it",
+     "its",
+     "this",
+     "that",
+     "so",
+     "then",
+     "just"
+    ],
+    "symbols": {
+     "%": "percent",
+     "$": "dollars",
+     "\u20ac": "euros",
+     "\u00a3": "pounds",
+     "\u00b0": "degrees",
+     "&": "and"
+    }
+   }
+  },
+  "align": {
+   "enabled": true,
+   "model": "base.en",
+   "compute_type": "int8",
+   "rate": 16000,
+   "beam_size": 1,
+   "language": "en",
+   "max_words_per_second": 6
+  },
+  "shots": {
+   "cut_lead": 0.08
+  }
+ },
+ "timeline": null
+}
