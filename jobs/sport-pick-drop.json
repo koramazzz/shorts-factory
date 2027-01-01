@@ -1,9 +1,9 @@
 {
  "id": "sport-pick-drop",
- "status": "held",
+ "status": "queued",
  "scene": "renderer/blender/scenes/sport-pick-drop.py",
  "commit": "aaf84add236db9b0997522528c0e8d940d1a2940",
- "created": "2027-01-01T09:13:55+00:00",
+ "created": "2027-01-01T19:07:15+00:00",
  "attempts": 0,
  "worker": null,
  "claimed_at": null,
