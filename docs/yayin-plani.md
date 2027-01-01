@@ -33,6 +33,21 @@ Saatler (İstanbul): 14:00, 20:00, 02:00 (ertesi gün). Kural serisi; "garip ama
 Serinin aralarına: `sport-pick-tip` 31 Ara 17:00, `sport-pick-swat` 31 Ara 23:00, `sport-pick-run` 1 Oca 17:00. Yaklaşık bir hafta sonra
 diğer kural videolarıyla karşılaştırılacak.
 
+### İkinci tur (Ömer'in onayı, 1 Ocak 10:21): 6 video daha, yarısı NFL
+
+YouTube'da yalnızca 14:00 ve 02:00 (23:00 ve 17:00 zayıf çıktı); hepsi takip çağrısıyla biter. `sport-pick-run` YouTube'da
+2 Oca 14:00'e alındı, diğer üç platformda 1 Oca 17:00'de kaldı.
+
+| Yayın (gece saatleri o günün 02:00'si) | Video |
+|---|---|
+| 3 Oca 02:00 | sport-pick-sideline |
+| 3 Oca 14:00 | sport-pick-miss |
+| 3 Oca 20:00 | sport-99-yards (günü belli) |
+| 4 Oca 02:00 | sport-pick-stop |
+| 4 Oca 14:00 | sport-pick-leave |
+| 5 Oca 02:00 | sport-pick-safety |
+| 5 Oca 14:00 | sport-pick-drop |
+
 Günü belli olanlar: `sport-99-yards` 3 Oca, `sport-music-city` 8 Oca.
 
 ## Konu havuzu (hepsi yazılmadan önce kaynakla doğrulanacak)
