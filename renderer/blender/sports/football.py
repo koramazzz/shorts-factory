@@ -27,7 +27,7 @@ from mathutils import Quaternion, Vector
 
 from lib import crowd, gear, lighting, materials, mesh, poses, throwing
 from lib.figure import Figure
-from lib.motion import ease, facing_deg
+from lib.motion import ease, facing_deg, lerp, unit
 from lib.nodes import material
 from lib.timing import progress
 
@@ -95,7 +95,9 @@ DAY = {**lighting.STADIUM_DAY, "skyStrength": 0.12,
        "floods": [{"azimuthDeg": 62, "elevationDeg": 58, "strength": 4.6}]}
 # poses for the figure (lib/skeleton.py: joint angles in degrees): the kicker's stance, run-up
 # strides, plant, contact and follow-through; the holder kneeling; a lineman blocking and set in his
-# stance; an arm tucking the ball away, and hands up for a catch
+# stance; an arm tucking the ball away, hands up for a catch, bent down to a ball on the grass, and
+# waiting for one with his hands in front of him; the officials' signals for a touchdown and a safety;
+# a tackler's arms round a man, and the two on the ground: one on his back with the ball, one face down
 POSES = {
     "stance": {"waist": (8, 0, 0), "shoulder_l": (0, -12, 0), "shoulder_r": (0, 12, 0), "elbow_l": (-15, 0, 0),
                "elbow_r": (-15, 0, 0), "knee_l": (8, 0, 0), "knee_r": (8, 0, 0), "hip_l": (-6, 0, 0), "hip_r": (-6, 0, 0)},
@@ -119,6 +121,18 @@ POSES = {
               "fingers_l": (15, 25, 0), "fingers_r": (15, 25, 0), "neck": (-12, 0, 0)},
     "block": {"hip_l": (-45, 0, 0), "knee_l": (60, 0, 0), "hip_r": (-45, 0, 0), "knee_r": (60, 0, 0), "waist": (35, 0, 0),
               "shoulder_l": (-70, -10, 0), "shoulder_r": (-70, 10, 0), "elbow_l": (-50, 0, 0), "elbow_r": (-50, 0, 0)},
+    "pickUp": {"hips": (16, 0, 0), "waist": (78, 0, 0), "neck": (-30, 0, 0), "hip_l": (-112, -10, 0), "knee_l": (112, 0, 0), "hip_r": (-84, 10, 0), "knee_r": (112, 0, 0),
+               "ankle_l": (-16, 0, 0), "ankle_r": (-44, 0, 0), "shoulder_l": (-62, 0, 0), "shoulder_r": (-62, 0, 0), "fingers_l": (20, 22, 0), "fingers_r": (20, 22, 0)},
+    "await": {"waist": (8, 0, 0), "shoulder_l": (-62, -8, 0), "shoulder_r": (-62, 8, 0), "elbow_l": (-62, 0, 0), "elbow_r": (-62, 0, 0), "fingers_l": (10, 22, 0), "fingers_r": (10, 22, 0),
+              "knee_l": (8, 0, 0), "knee_r": (8, 0, 0), "hip_l": (-6, 0, 0), "hip_r": (-6, 0, 0)},
+    "touchdown": {**poses.STAND, "shoulder_l": (-176, -4, 0), "shoulder_r": (-176, 4, 0), "elbow_l": (-4, 0, 0), "elbow_r": (-4, 0, 0)},
+    "safety": {**poses.STAND, "shoulder_l": (-172, 15, 0), "shoulder_r": (-172, -15, 0), "elbow_l": (-10, 0, 0), "elbow_r": (-10, 0, 0)},
+    "wrap": {"waist": (34, 0, 0), "neck": (-18, 0, 0), "shoulder_l": (-82, 20, 0), "shoulder_r": (-82, -20, 0), "elbow_l": (-40, 0, 0), "elbow_r": (-40, 0, 0),
+             "hip_l": (-34, 0, 0), "knee_l": (46, 0, 0), "hip_r": (14, 0, 0), "knee_r": (26, 0, 0)},
+    "onBack": {"hips": (-80, 0, 0), "waist": (14, 0, 0), "neck": (30, 0, 0), "hip_l": (-34, -8, 0), "knee_l": (52, 0, 0), "hip_r": (-18, 8, 0), "knee_r": (30, 0, 0),
+               "shoulder_l": (12, -8, 0), "elbow_l": (-108, 0, 0), "wrist_l": (-15, 0, 0), "fingers_l": (45, 25, 0), "shoulder_r": (-20, 38, 0), "elbow_r": (-30, 0, 0)},
+    "onFront": {"hips": (80, 0, 0), "neck": (-30, 0, 0), "shoulder_l": (-120, -14, 0), "shoulder_r": (-120, 14, 0), "elbow_l": (-60, 0, 0), "elbow_r": (-60, 0, 0),
+                "knee_l": (10, 0, 0), "knee_r": (26, 0, 0)},
 }
 BALL = {"tuckAt": 0.72, "tuckOut": 0.05,     # the tucked ball: along the forearm (0 elbow, 1 wrist), and above it
         "palmAt": 0.75}                      # a ball in the hand: from the wrist (0) to the fingertip (1)
@@ -556,6 +570,12 @@ class Player:
         ball is put away in his left arm; amount: 0 standing still .. 1 at a sprint."""
         body = poses.mix(still, poses.sprint(metres / poses.STRIDE_M), amount)
         self.stand(xy, direction, poses.onto(body, POSES["tuck"], tucked))
+
+    def go(self, a, b, k, still=POSES["stance"]):
+        """At a run from a to b, k of the way there, slowing into still at the end; returns where he is."""
+        metres, spot = math.dist(a, b) * k, (lerp(a[0], b[0], k), lerp(a[1], b[1], k))
+        self.run(spot, unit(a, b), metres, amount=ease(min(1.0, 5.0 * (1.0 - k))), still=still)
+        return spot
 
     def throw(self, xy, direction, k):
         """His throw at k (lib/throwing.py)."""
