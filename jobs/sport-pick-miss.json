@@ -1,6 +1,6 @@
 {
  "id": "sport-pick-miss",
- "status": "rendered",
+ "status": "composing",
  "scene": "renderer/blender/scenes/sport-pick-miss.py",
  "commit": "f16e4f8b36bdb094894a9e0b1775707d474e3653",
  "created": "2027-01-01T08:39:57+00:00",
@@ -405,5 +405,6 @@
    "cut_lead": 0.08
   }
  },
- "timeline": null
+ "timeline": null,
+ "composed_at": "2027-01-01T12:52:57+00:00"
 }
