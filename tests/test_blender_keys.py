@@ -7,7 +7,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "renderer" / "blender"))
 
 from lib import poses  # noqa: E402
-from lib.motion import facing_deg  # noqa: E402
+from lib.motion import facing_deg, turn, unit  # noqa: E402
 from lib.keys import Track, around, resolve, when  # noqa: E402
 from lib.timing import Timing  # noqa: E402
 
@@ -72,3 +72,15 @@ def test_between_eases_from_key_to_key():
 @pytest.mark.parametrize("direction, turn", [((0, -1), 0), ((1, 0), 90), ((-1, 0), -90), ((1, -1), 45)])
 def test_a_figure_turns_to_face_a_direction(direction, turn):
     assert facing_deg(direction) == pytest.approx(turn)
+
+
+@pytest.mark.parametrize("a, b, way", [((1, 1), (1, 5), (0, 1)), ((0, 0, 9), (-3, 0, 2), (-1, 0)), ((2, 2), (2, 2), (0, 0))])
+def test_unit_points_from_one_place_to_another_on_the_ground(a, b, way):
+    assert unit(a, b) == pytest.approx(way)
+
+
+@pytest.mark.parametrize("a, b, k, way", [
+    ((1, 0), (0, 1), 0.0, (1, 0)), ((1, 0), (0, 1), 1.0, (0, 1)), ((1, 0), (0, 1), 0.5, (0.7071, 0.7071)),
+    ((-0.7071, 0.7071), (-0.7071, -0.7071), 0.5, (-1, 0))])
+def test_turn_goes_the_short_way_round(a, b, k, way):
+    assert turn(a, b, k) == pytest.approx(way, abs=1e-3)

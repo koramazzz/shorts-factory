@@ -21,6 +21,19 @@ def facing_deg(direction):
     return math.degrees(math.atan2(direction[0], -direction[1]))
 
 
+def unit(a, b):
+    """The direction (x, y), one long, from a toward b on the ground."""
+    n = math.dist(a[:2], b[:2]) or 1.0
+    return ((b[0] - a[0]) / n, (b[1] - a[1]) / n)
+
+
+def turn(a, b, k):
+    """The direction (x, y) k of the way round from a to b, the short way."""
+    p, q = math.atan2(a[1], a[0]), math.atan2(b[1], b[0])
+    d = (q - p + math.pi) % (2 * math.pi) - math.pi
+    return (math.cos(p + d * k), math.sin(p + d * k))
+
+
 class Flight:
     """A ball flying from start to end in `seconds` under a constant acceleration (gravity plus any
     steady sideways force, such as a curveball's spin): v0 = (end - start - a T^2 / 2) / T."""
